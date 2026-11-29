@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-11-29T11:31:02.776Z",
+ "lastUpdated": "2026-11-29T11:35:33.875Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
    "nom": "franceinfo",
    "site": "https://www.francetvinfo.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Monde",
@@ -45,12 +45,12 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "RFI",
    "site": "https://www.rfi.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "L'Express",
@@ -155,15 +155,16 @@
    "motifs": [
     "présidentielle",
     "candidat",
-    "donne",
-    "soutiens"
+    "antisémitisme",
+    "rassemblement"
    ],
    "medias": [
+    "BFMTV",
     "Sud Ouest",
     "Le Monde",
     "La Dépêche",
     "Europe 1",
-    "BFMTV",
+    "Mediapart",
     "Le JDD",
     "20 Minutes",
     "Le Progrès",
@@ -176,15 +177,17 @@
     "Libération",
     "Public Sénat",
     "Nice-Matin",
+    "France 24",
     "L'Obs"
    ],
-   "mediasDistincts": 14,
+   "mediasDistincts": 16,
    "sources": [
+    "BFMTV",
     "Sud Ouest",
     "Le Monde",
     "La Dépêche",
     "Groupe Bolloré",
-    "BFMTV",
+    "Mediapart",
     "20 Minutes",
     "EBRA",
     "Ouest-France",
@@ -193,11 +196,19 @@
     "Libération",
     "Public Sénat",
     "Nice-Matin",
+    "France 24",
     "L'Obs"
    ],
-   "nb": 73,
-   "derniere": "2026-11-29T11:21:03.000Z",
+   "nb": 78,
+   "derniere": "2026-11-29T11:28:15.000Z",
    "articles": [
+    {
+     "media": "BFMTV",
+     "titre": "Accusée d'avoir cautionné des écrits antisémites, Laure Lavalette a \"purgé largement cette faute\", estime Sébastien Chenu, président du groupe RN à l'Assemblée",
+     "url": "https://www.bfmtv.com/politique/video-accusee-d-avoir-cautionne-des-ecrits-antisemites-laure-lavalette-a-purge-largement-cette-faute-estime-sebastien-chenu-president-du-groupe-rn-a-l-assemblee_VN-202611290227.html",
+     "date": "2026-11-29T11:28:15.000Z",
+     "video": true
+    },
     {
      "media": "Sud Ouest",
      "titre": "Présidentielle 2027 : l’ancien maire de Bergerac Daniel Garrigue part en campagne pour Dominique de Villepin",
@@ -223,10 +234,10 @@
      "date": "2026-11-29T10:50:00.000Z"
     },
     {
-     "media": "BFMTV",
-     "titre": "Présidentielle 2027: si un maire est candidat... peut-il se parrainer lui-même?",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-si-un-maire-est-candidat-peut-il-se-parrainer-lui-meme_AN-202611290056.html",
-     "date": "2026-11-29T09:12:00.000Z"
+     "media": "Mediapart",
+     "titre": "«Pourquoi vous tolérez ce type de rassemblement?»: des manifestants perturbent le banquet du Canon français à Biarritz",
+     "url": "https://www.mediapart.fr/journal/france/291126/pourquoi-vous-tolerez-ce-type-de-rassemblement-des-manifestants-perturbent-le-banquet-du-canon-francais-bi",
+     "date": "2026-11-29T09:46:47.000Z"
     },
     {
      "media": "Le JDD",
@@ -300,6 +311,12 @@
      "url": "https://www.nicematin.com/societe/politique/video-il-faut-qu-on-se-rassemble-autour-de-david-lisnard-le-depute-lr-des-alpes-maritimes-eric-pauget-explique-pourquoi-il-soutient-le-maire-de-cannes-pour-la-presidentielle-10769384",
      "date": "2026-11-27T18:00:05.000Z",
      "video": true
+    },
+    {
+     "media": "France 24",
+     "titre": "Présidentielle française : cinq ans après, la guerre en Ukraine ne fait pas recette dans la campagne",
+     "url": "https://www.france24.com/fr/france/20261127-presidentielle-fran%C3%A7aise-cinq-ans-apr%C3%A8s-la-guerre-en-ukraine-ne-fait-pas-recette-dans-la-campagne",
+     "date": "2026-11-27T16:15:25.000Z"
     },
     {
      "media": "L'Obs",
@@ -431,36 +448,73 @@
    ]
   },
   {
-   "id": "budget",
-   "titre": "Budget",
+   "id": "interieur",
+   "titre": "Intérieur",
    "motifs": [
-    "budget",
-    "règle"
+    "intérieur",
+    "soupçons"
    ],
    "medias": [
-    "Le Monde",
+    "BFMTV",
     "Le JDD",
-    "Dernières Nouvelles d'Alsace",
-    "L'Est républicain",
-    "Public Sénat",
-    "Europe 1",
-    "20 Minutes",
-    "L'Obs",
-    "Le Figaro"
-   ],
-   "mediasDistincts": 7,
-   "sources": [
+    "Ouest-France",
+    "Nice-Matin",
     "Le Monde",
-    "Groupe Bolloré",
-    "EBRA",
-    "Public Sénat",
-    "20 Minutes",
-    "L'Obs",
-    "Le Figaro"
+    "RFI",
+    "Le Dauphiné libéré",
+    "La Dépêche",
+    "France 24",
+    "Libération",
+    "L'Humanité"
    ],
-   "nb": 21,
-   "derniere": "2026-11-29T08:30:24.000Z",
+   "mediasDistincts": 10,
+   "sources": [
+    "BFMTV",
+    "Le JDD",
+    "Ouest-France",
+    "Nice-Matin",
+    "Le Monde",
+    "France Médias Monde",
+    "Le Dauphiné libéré",
+    "La Dépêche",
+    "Libération",
+    "L'Humanité"
+   ],
+   "nb": 15,
+   "derniere": "2026-11-29T11:33:09.000Z",
    "articles": [
+    {
+     "media": "BFMTV",
+     "titre": "Soupçons de fuites du ministère de l'Intérieur au profit du RN: \"Les fonctionnaires qui sont soumis à un droit de réserve ne nous communiquent aucun élément\", réagit Sébastien Chenu",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-soupcons-de-fuites-du-ministere-de-l-interieur-au-profit-du-rn-les-fonctionnaires-qui-sont-soumis-a-un-droit-de-reserve-ne-nous-communiquent-aucun-element-reagit-sebastien-chenu_VN-202611290229.html",
+     "date": "2026-11-29T11:33:09.000Z",
+     "video": true
+    },
+    {
+     "media": "Le JDD",
+     "titre": "Monaco : soupçons d’espionnage, guerre de clans autour d’Albert II… L’affaire qui remonte jusqu’à l’Élysée",
+     "url": "https://www.lejdd.fr/International/monaco-soupcons-despionnage-guerre-de-clans-autour-dalbert-ii-laffaire-qui-remonte-jusqua-lelysee-189870",
+     "date": "2026-11-29T11:19:03.000Z"
+    },
+    {
+     "media": "Ouest-France",
+     "titre": "ENTRETIEN. « C’est une boisson d’avenir » : le cidre n’a pas dit son dernier mot, selon le président de l’interprofession cidricole",
+     "url": "https://www.ouest-france.fr/economie/agriculture/entretien-cest-une-boisson-davenir-le-cidre-na-pas-dit-son-dernier-mot-selon-le-president-de-linterprofession-cidricole-cf3af052-e363-11f1-9a72-32f9104dab1b?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "date": "2026-11-29T11:01:03.000Z"
+    },
+    {
+     "media": "Nice-Matin",
+     "titre": "Tribune libre. Dr Hervé Caël : « La République a besoin de ses corps intermédiaires »",
+     "url": "https://www.nicematin.com/societe/debat/tribune-libre-dr-herve-cael-la-republique-a-besoin-de-ses-corps-intermediaires-10769826",
+     "date": "2026-11-29T09:00:01.000Z"
+    },
+    {
+     "media": "BFMTV",
+     "titre": "Soupçons de fuite vers le RN, accusations d'antisémitisme: la candidate à l'élection présidentielle Marine Le Pen fragilisée par ces polémiques?",
+     "url": "https://www.bfmtv.com/politique/sondages/video-soupcons-de-fuite-vers-le-rn-accusations-d-antisemitisme-la-candidate-a-l-election-presidentielle-marine-le-pen-fragilisee-par-ces-polemiques_VN-202611290182.html",
+     "date": "2026-11-29T08:56:40.000Z",
+     "video": true
+    },
     {
      "media": "Le Monde",
      "titre": "Budget de la Sécurité sociale : près de 300 patrons appellent Emmanuel Macron à préserver l’intéressement des salariés",
@@ -468,82 +522,53 @@
      "date": "2026-11-29T08:30:24.000Z"
     },
     {
-     "media": "Le JDD",
-     "titre": "Budget 2027 : «Refuser le compromis, ce serait jouer contre les Français», avertit Mathieu Lefèvre",
-     "url": "https://www.lejdd.fr/politique/budget-2027-refuser-le-compromis-ce-serait-jouer-contre-les-francais-avertit-mathieu-lefevre-189951",
-     "date": "2026-11-29T07:05:04.000Z"
+     "media": "RFI",
+     "titre": "France: interrogée par la cour d'assises spéciale, la jihadiste Émilie König livre son récit",
+     "url": "https://www.rfi.fr/fr/france/20261129-france-interrog%C3%A9e-par-la-cour-d-assises-sp%C3%A9ciale-la-jihadiste-%C3%A9milie-k%C3%B6nig-livre-son-r%C3%A9cit",
+     "date": "2026-11-29T08:02:50.000Z"
     },
     {
      "media": "Le JDD",
-     "titre": "France en récession : l’exécutif sous pression à l’approche du vote du budget 2027",
-     "url": "https://www.lejdd.fr/politique/france-en-recession-lexecutif-sous-pression-a-lapproche-du-vote-du-budget-2027-189945",
-     "date": "2026-11-29T06:36:04.000Z"
+     "titre": "Affaires du RN : le soupçon d'un maccarthysme d'État",
+     "url": "https://www.lejdd.fr/politique/affaires-du-rn-le-soupcon-dun-maccarthysme-detat-189972",
+     "date": "2026-11-29T06:33:49.000Z"
     },
     {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Alsace. Transparence budgétaire : le sénateur Benjamin Huin veut soumettre les parlementaires",
-     "url": "https://www.dna.fr/politique/2026/11/29/le-senateur-huin-veut-soumettre-les-parlementaires-a-la-transparence-budgetaire",
-     "date": "2026-11-29T05:00:00.000Z"
+     "media": "BFMTV",
+     "titre": "Jordan Bardella, présidentielle 2027: l'interview de Bernard Henri-Lévy, écrivain et philosophe",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-jordan-bardella-presidentielle-2027-l-interview-de-bernard-henri-levy-ecrivain-et-philosophe_VN-202611280468.html",
+     "date": "2026-11-28T22:41:08.000Z",
+     "video": true
     },
     {
-     "media": "Le Monde",
-     "titre": "Budget 2027 : le Sénat réduit de plusieurs milliards d’euros l’effort demandé aux collectivités locales",
-     "url": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-reduit-de-plusieurs-milliards-d-euros-l-effort-demande-aux-collectivites-locales_6816154_823448.html",
-     "date": "2026-11-28T23:59:57.000Z"
+     "media": "Le Dauphiné libéré",
+     "titre": "Vanosc. Maison de santé : la convention intercommunale au prochain conseil municipal",
+     "url": "https://www.ledauphine.com/politique/2026/11/28/maison-de-sante-la-convention-intercommunale-au-prochain-conseil-municipal",
+     "date": "2026-11-28T18:31:27.000Z"
     },
     {
-     "media": "L'Est républicain",
-     "titre": "Meuse. « J’avais une dette à régler… » : de Verdun à Bar-le-Duc, comme un air de campagne pour François Hollande",
-     "url": "https://www.estrepublicain.fr/culture-loisirs/2026/11/28/j-avais-une-dette-a-regler-de-verdun-a-bar-le-duc-comme-un-air-de-campagne-pour-francois-hollande",
-     "date": "2026-11-28T20:30:00.000Z"
+     "media": "La Dépêche",
+     "titre": "En Espagne, les influenceurs se sont invités dans la campagne : \"C'est quelque chose de nouveau qu'un youtubeur interviewe les principaux candidats\"",
+     "url": "https://www.ladepeche.fr/2026/11/28/en-espagne-les-influenceurs-se-sont-invites-dans-la-campagne-cest-quelque-chose-de-nouveau-quun-youtubeur-interviewe-les-principaux-candidats-13674731.php",
+     "date": "2026-11-28T15:38:02.000Z"
     },
     {
-     "media": "Public Sénat",
-     "titre": "Budget : le Sénat diminue l’effort budgétaire des collectivités territoriales à 2,4 milliards d’euros au lieu de 5,5 milliards d’euros",
-     "url": "https://www.publicsenat.fr/actualites/politique/budget-le-senat-diminue-leffort-budgetaire-des-collectivites-territoriales-a-24-milliards-deuros-au-lieu-de-55-milliards-deuros",
-     "date": "2026-11-28T19:09:40.000Z"
+     "media": "France 24",
+     "titre": "Fuites au ministère de l'Intérieur : l'ancien chef de cabinet de Marine Le Pen perquisitionné",
+     "url": "https://www.france24.com/fr/france/20261128-rassemblement-national-fuites-minist%C3%A8re-int%C3%A9rieur-ancien-chef-cabinet-marine-le-pen-perquisition-rancourt-moutouh",
+     "date": "2026-11-28T15:21:54.000Z"
     },
     {
-     "media": "Le JDD",
-     "titre": "Règle d’or budgétaire : pourquoi Marc Touati dénonce «une belle arnaque» d’Emmanuel Macron",
-     "url": "https://www.lejdd.fr/economie/regle-dor-budgetaire-pourquoi-marc-touati-denonce-une-belle-arnaque-demmanuel-macron-189888",
-     "date": "2026-11-28T18:30:08.000Z"
+     "media": "Libération",
+     "titre": "Fuite d’infos du ministère de l’Intérieur vers le RN : Ambroise de Rancourt, responsable du programme du parti, soupçonné d’être le principal destinataire",
+     "url": "https://www.liberation.fr/politique/fuite-dinfos-du-ministere-de-linterieur-vers-le-rn-ambroise-de-rancourt-responsable-du-programme-du-parti-soupconne-detre-le-principal-destinataire-20261127_EUCHKEJEYNGQFF4CHZADDU7HCQ/",
+     "date": "2026-11-28T10:39:45.000Z"
     },
     {
-     "media": "Europe 1",
-     "titre": "Noël : comment les Français adaptent leur budget cadeaux face à la hausse du coût de la vie",
-     "url": "https://www.europe1.fr/societe/noel-comment-les-francais-adaptent-leur-budget-cadeaux-face-a-la-hausse-du-cout-de-la-vie-1246810?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "date": "2026-11-28T18:29:00.000Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Philippe Brun : « Le budget 2027 ne sera pas adopté cette année. Plutôt que d’entretenir une fiction, il faut nommer le blocage et organiser la sortie de crise »",
-     "url": "https://www.lemonde.fr/idees/article/2026/11/28/philippe-brun-le-budget-2027-ne-sera-pas-adopte-cette-annee-plutot-que-d-entretenir-une-fiction-il-faut-nommer-le-blocage-et-organiser-la-sortie-de-crise_6816133_3232.html",
-     "date": "2026-11-28T17:30:07.000Z"
-    },
-    {
-     "media": "Public Sénat",
-     "titre": "Budget : un amendement de Bruno Retailleau double le prix des demandes de titres de séjour et de naturalisation",
-     "url": "https://www.publicsenat.fr/actualites/politique/budget-un-amendement-de-bruno-retailleau-double-le-prix-des-demandes-de-titres-de-sejour-et-de-naturalisation",
-     "date": "2026-11-28T14:56:31.000Z"
-    },
-    {
-     "media": "20 Minutes",
-     "titre": "Budget : Le Sénat vote maintenant une baisse de TVA pour tenter de relancer l’investissement locatif",
-     "url": "https://www.20minutes.fr/economie/immobilier/4266310-20261127-budget-senat-vote-maintenant-baisse-tva-tenter-relancer-investissement-locatif?at_medium=display&at_campaign=149",
-     "date": "2026-11-27T13:56:55.000Z"
-    },
-    {
-     "media": "L'Obs",
-     "titre": "Macron tacle « l’arrogance » de Le Pen : pourquoi le budget de l’UE s’invite dans la présidentielle ?",
-     "url": "https://www.nouvelobs.com/monde/20261127.OBS121366/macron-tacle-l-arrogance-de-le-pen-pourquoi-le-budget-de-l-ue-s-invite-dans-la-presidentielle.html",
-     "date": "2026-11-27T13:30:04.000Z"
-    },
-    {
-     "media": "Le Figaro",
-     "titre": "Règle d’or budgétaire : Emmanuel Macron face à la faisabilité d’un ultime défi",
-     "url": "https://www.lefigaro.fr/politique/regle-d-or-budgetaire-emmanuel-macron-face-a-la-faisabilite-d-un-ultime-defi-20261123",
-     "date": "2026-11-27T11:34:35.000Z"
+     "media": "L'Humanité",
+     "titre": "Un très proche de Marine Le Pen soupçonné d’être le destinataire des fuites du ministère de l’Intérieur",
+     "url": "https://www.humanite.fr/politique/extreme-droite/un-tres-proche-de-marine-le-pen-soupconne-detre-le-destinataire-des-fuites-du-ministere-de-linterieur",
+     "date": "2026-11-28T10:30:00.000Z"
     }
    ]
   }
@@ -612,69 +637,6 @@
    }
   },
   {
-   "medias": 5,
-   "mediasDistincts": 5,
-   "sources": [
-    "Le Figaro",
-    "L'Obs",
-    "Public Sénat",
-    "Libération",
-    "Nice-Matin"
-   ],
-   "derniere": "2026-11-26T19:39:45.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jordan Bardella",
-      "photo": "photos/personnalites/jordan-bardella.jpg",
-      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
-      "parti": "RN",
-      "credit": "European Union, European Parliament, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Ecrits antisémites : Jordan Bardella visé par de nouvelles révélations du «Monde» et de «Mediapart»",
-     "url": "https://www.liberation.fr/politique/ecrits-antisemites-le-monde-et-mediapart-revelent-de-nouveaux-elements-attribuant-les-propos-a-jordan-bardella-20261126_BNWRSU22LNFUFJT2CZYNGRILZI/",
-     "media": "Libération",
-     "date": "2026-11-26T07:21:38.000Z"
-    },
-    {
-     "titre": "Écrits antisémites : Jordan Bardella fragilisé par de nouvelles révélations",
-     "url": "https://www.lefigaro.fr/politique/jordan-bardella-fragilise-par-de-nouvelles-revelations-20261126",
-     "media": "Le Figaro",
-     "date": "2026-11-26T19:39:45.000Z"
-    },
-    {
-     "titre": "Affaire Bardella : de nouveaux écrits antisémites révélés par « Le Monde » et Mediapart",
-     "url": "https://www.nouvelobs.com/politique/20261126.OBS120453/affaire-bardella-de-nouveaux-ecrits-antisemites-reveles-par-le-monde-et-mediapart.html",
-     "media": "L'Obs",
-     "date": "2026-11-26T08:32:43.000Z"
-    },
-    {
-     "titre": "Ecrits antisémites : Jordan Bardella mis en cause par de nouvelles preuves révélées par Le Monde et Mediapart",
-     "url": "https://www.publicsenat.fr/actualites/politique/ecrits-antisemites-jordan-bardella-mis-en-cause-par-de-nouvelles-preuves-revelees-par-le-monde-et-mediapart",
-     "media": "Public Sénat",
-     "date": "2026-11-26T08:17:13.000Z"
-    },
-    {
-     "titre": "Écrits antisémites : de nouveaux éléments compromettants pour Jordan Bardella révélés par Le Monde et Mediapart",
-     "url": "https://www.nicematin.com/societe/justice/ecrits-antisemites-de-nouveaux-elements-compromettants-pour-jordan-bardella-reveles-par-le-monde-et-mediapart-10768809",
-     "media": "Nice-Matin",
-     "date": "2026-11-26T07:11:30.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Écrits antisémites",
-    "origine": "recoupement"
-   },
-   "rubrique": "Politique"
-  },
-  {
    "medias": 4,
    "mediasDistincts": 4,
    "sources": [
@@ -740,6 +702,65 @@
      "source": "Wikipédia (infobox du parti)"
     }
    ]
+  },
+  {
+   "medias": 4,
+   "mediasDistincts": 4,
+   "sources": [
+    "France 24",
+    "L'Humanité",
+    "Nice-Matin",
+    "20 Minutes"
+   ],
+   "derniere": "2026-11-28T15:21:54.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [
+     "RN"
+    ],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "« Fuites » au profit du RN : le bureau et le domicile de l’ex-directeur de cabinet de Marine Le Pen perquisitionnés",
+     "url": "https://www.nicematin.com/societe/politique/fuites-au-profit-du-rn-le-bureau-et-le-domicile-de-l-ex-directeur-de-cabinet-de-marine-le-pen-perquisitionnes-10769565",
+     "media": "Nice-Matin",
+     "date": "2026-11-28T08:14:55.000Z"
+    },
+    {
+     "titre": "Fuites au ministère de l'Intérieur : l'ancien chef de cabinet de Marine Le Pen perquisitionné",
+     "url": "https://www.france24.com/fr/france/20261128-rassemblement-national-fuites-minist%C3%A8re-int%C3%A9rieur-ancien-chef-cabinet-marine-le-pen-perquisition-rancourt-moutouh",
+     "media": "France 24",
+     "date": "2026-11-28T15:21:54.000Z"
+    },
+    {
+     "titre": "Un très proche de Marine Le Pen soupçonné d’être le destinataire des fuites du ministère de l’Intérieur",
+     "url": "https://www.humanite.fr/politique/extreme-droite/un-tres-proche-de-marine-le-pen-soupconne-detre-le-destinataire-des-fuites-du-ministere-de-linterieur",
+     "media": "L'Humanité",
+     "date": "2026-11-28T10:30:00.000Z"
+    },
+    {
+     "titre": "Fuites présumées vers le RN : Le bureau et le domicile de l’ex-directeur de cabinet de Marine Le Pen perquisitionnés",
+     "url": "https://www.20minutes.fr/politique/4266426-20261128-fuites-presumees-vers-rn-bureau-domicile-ex-directeur-cabinet-marine-pen-perquisitionnes?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-11-28T00:02:44.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Intérieur",
+    "origine": "dossier"
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 3,
@@ -882,6 +903,57 @@
    "accroche": "Le Sénat vote une baisse de la TVA pour relancer l’investissement locatif",
    "essentiel": "Sur le budget, le Sénat vote maintenant une baisse de TVA pour tenter de relancer l’investissement locatif. Le Sénat vote une baisse de TVA pour l’acquisition de logements dans le cadre du dispositif de relance de l’investissement locatif. Trois médias en parlent.",
    "rubrique": "Budget"
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 2,
+   "sources": [
+    "France Médias Monde",
+    "Nice-Matin"
+   ],
+   "derniere": "2026-11-26T11:14:20.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jordan Bardella",
+      "photo": "photos/personnalites/jordan-bardella.jpg",
+      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
+      "parti": "RN",
+      "credit": "European Union, European Parliament, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Écrits antisémites: «Le Monde» et Mediapart révèlent de nouveaux éléments compromettants pour Jordan Bardella",
+     "url": "https://www.rfi.fr/fr/france/20261126-%C3%A9crits-antis%C3%A9mites-le-monde-et-mediapart-r%C3%A9v%C3%A8lent-de-nouveaux-%C3%A9l%C3%A9ments-compromettants-pour-jordan-bardella",
+     "media": "RFI",
+     "date": "2026-11-26T07:20:24.000Z"
+    },
+    {
+     "titre": "Propos antisémites de Jordan Bardella : Le Monde et Médiapart révèlent de nouveaux éléments",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261126-propos-antis%C3%A9mites-de-jordan-bardella-le-monde-et-m%C3%A9diapart-r%C3%A9v%C3%A8lent-de-nouveaux-%C3%A9l%C3%A9ments",
+     "media": "France 24",
+     "date": "2026-11-26T11:14:20.000Z"
+    },
+    {
+     "titre": "Écrits antisémites : de nouveaux éléments compromettants pour Jordan Bardella révélés par Le Monde et Mediapart",
+     "url": "https://www.nicematin.com/societe/justice/ecrits-antisemites-de-nouveaux-elements-compromettants-pour-jordan-bardella-reveles-par-le-monde-et-mediapart-10768809",
+     "media": "Nice-Matin",
+     "date": "2026-11-26T07:11:30.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Nouveaux éléments",
+    "origine": "recoupement"
+   },
+   "fait": "De nouveaux éléments compromettants pour Jordan Bardella révélés par Le Monde et Mediapart",
+   "accroche": "De nouveaux éléments compromettants pour Jordan Bardella révélés par Le Monde et Mediapart",
+   "essentiel": "De nouveaux éléments compromettants pour Jordan Bardella révélés par Le Monde et Mediapart. Trois médias en parlent : RFI, France 24 et Nice-Matin.",
+   "rubrique": "Politique"
   },
   {
    "medias": 2,
@@ -1101,8 +1173,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
+    "titre": "Milliards d euros",
+    "origine": "recoupement"
    },
    "fait": "Le Sénat réduit de plusieurs milliards d’euros l’effort demandé aux collectivités locales",
    "accroche": "Le Sénat réduit de plusieurs milliards d’euros l’effort demandé aux collectivités locales",
@@ -1204,47 +1276,47 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "Nice-Matin",
-    "20 Minutes"
+    "20 Minutes",
+    "France 24"
    ],
-   "derniere": "2026-11-28T08:14:55.000Z",
+   "derniere": "2026-11-27T17:20:01.000Z",
    "illustration": {
     "personnes": [
      {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
      }
     ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "politique",
-    "vignette": null
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
    },
    "articles": [
     {
-     "titre": "« Fuites » au profit du RN : le bureau et le domicile de l’ex-directeur de cabinet de Marine Le Pen perquisitionnés",
-     "url": "https://www.nicematin.com/societe/politique/fuites-au-profit-du-rn-le-bureau-et-le-domicile-de-l-ex-directeur-de-cabinet-de-marine-le-pen-perquisitionnes-10769565",
-     "media": "Nice-Matin",
-     "date": "2026-11-28T08:14:55.000Z"
+     "titre": "Présidentielle 2027 : A Berlin, Mélenchon loue Marx ou Beethoven et se défend de toute germanophobie",
+     "url": "https://www.20minutes.fr/politique/4266400-20261127-presidentielle-2027-berlin-melenchon-loue-marx-beethoven-defend-toute-germanophobie?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-11-27T17:20:01.000Z"
     },
     {
-     "titre": "Fuites présumées vers le RN : Le bureau et le domicile de l’ex-directeur de cabinet de Marine Le Pen perquisitionnés",
-     "url": "https://www.20minutes.fr/politique/4266426-20261128-fuites-presumees-vers-rn-bureau-domicile-ex-directeur-cabinet-marine-pen-perquisitionnes?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-11-28T00:02:44.000Z"
+     "titre": "\"Disciple de Marx\" et \"amateur\" de Beethoven : à Berlin, Mélenchon se défend d'être germanophobe",
+     "url": "https://www.france24.com/fr/france/20261127-allemagne-disciple-marx-amateur-beethoven-visite-berlin-m%C3%A9lenchon-livre-se-d%C3%A9fend-germanophobe",
+     "media": "France 24",
+     "date": "2026-11-27T16:48:40.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
+    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
     "origine": "regles",
     "generique": true
    },
-   "rubrique": "Politique"
+   "fait": "A Berlin, Mélenchon loue Marx ou Beethoven et se défend de toute germanophobie",
+   "accroche": "A Berlin, Mélenchon loue Marx ou Beethoven et se défend de toute germanophobie",
+   "essentiel": "Pour la présidentielle 2027, a Berlin, Mélenchon loue Marx ou Beethoven et se défend de toute germanophobie. Deux médias en parlent : 20 Minutes et France 24.",
+   "rubrique": "Élysée 2027"
   },
   {
    "medias": 2,
@@ -1292,6 +1364,105 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
+    "France 24",
+    "Nice-Matin"
+   ],
+   "derniere": "2026-11-27T11:26:17.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     },
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "France : Emmanuel Macron critique la “drôle d’arrogance” de Marine Le Pen",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261127-france-emmanuel-macron-critique-la-dr%C3%B4le-d-arrogance-de-marine-le-pen",
+     "media": "France 24",
+     "date": "2026-11-27T11:26:17.000Z"
+    },
+    {
+     "titre": "« Jusqu’à preuve du contraire, elle n’a pas été élue » : Emmanuel Macron critique la « drôle d’arrogance » de Marine Le Pen",
+     "url": "https://www.nicematin.com/societe/politique/jusqu-a-preuve-du-contraire-elle-n-a-pas-ete-elue-emmanuel-macron-critique-la-drole-d-arrogance-de-marine-le-pen-10768961",
+     "media": "Nice-Matin",
+     "date": "2026-11-26T20:52:13.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Drôle d arrogance",
+    "origine": "recoupement"
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "Le Figaro",
+    "RFI"
+   ],
+   "derniere": "2026-11-27T05:30:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "L’obsession antiallemande de Jean-Luc Mélenchon, en visite ce vendredi à Berlin",
+     "url": "https://www.lefigaro.fr/politique/l-obsession-antiallemande-de-jean-luc-melenchon-en-visite-ce-vendredi-a-berlin-20261127",
+     "media": "Le Figaro",
+     "date": "2026-11-27T05:30:00.000Z"
+    },
+    {
+     "titre": "France: Jean-Luc Mélenchon en visite à Berlin, malgré sa méfiance envers l'Allemagne",
+     "url": "https://www.rfi.fr/fr/france/20261127-france-jean-luc-m%C3%A9lenchon-en-visite-%C3%A0-berlin-malgr%C3%A9-sa-m%C3%A9fiance-envers-l-allemagne",
+     "media": "RFI",
+     "date": "2026-11-27T03:24:29.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
     "La Croix",
     "Nice-Matin"
    ],
@@ -1319,6 +1490,92 @@
    "titrePropre": {
     "titre": "Présidentielle 2027 : ce que disent les médias",
     "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "Le Figaro",
+    "Libération"
+   ],
+   "derniere": "2026-11-26T19:39:45.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jordan Bardella",
+      "photo": "photos/personnalites/jordan-bardella.jpg",
+      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
+      "parti": "RN",
+      "credit": "European Union, European Parliament, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Écrits antisémites : Jordan Bardella fragilisé par de nouvelles révélations",
+     "url": "https://www.lefigaro.fr/politique/jordan-bardella-fragilise-par-de-nouvelles-revelations-20261126",
+     "media": "Le Figaro",
+     "date": "2026-11-26T19:39:45.000Z"
+    },
+    {
+     "titre": "Ecrits antisémites : Jordan Bardella visé par de nouvelles révélations du «Monde» et de «Mediapart»",
+     "url": "https://www.liberation.fr/politique/ecrits-antisemites-le-monde-et-mediapart-revelent-de-nouveaux-elements-attribuant-les-propos-a-jordan-bardella-20261126_BNWRSU22LNFUFJT2CZYNGRILZI/",
+     "media": "Libération",
+     "date": "2026-11-26T07:21:38.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Écrits antisémites",
+    "origine": "recoupement"
+   },
+   "fait": "Jordan Bardella fragilisé par de nouvelles révélations",
+   "accroche": "Jordan Bardella fragilisé par de nouvelles révélations",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "RFI",
+    "Nice-Matin"
+   ],
+   "derniere": "2026-11-25T13:41:27.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "David Lisnard, candidat à la présidentielle, réélu à la tête de l'Association des maires de France",
+     "url": "https://www.rfi.fr/fr/france/20261125-david-lisnard-candidat-%C3%A0-la-pr%C3%A9sidentielle-r%C3%A9%C3%A9lu-%C3%A0-la-t%C3%AAte-de-l-association-des-maires-de-france",
+     "media": "RFI",
+     "date": "2026-11-25T13:41:27.000Z"
+    },
+    {
+     "titre": "« Je remercie chaleureusement tous les maires pour leur confiance » : le maire de Cannes et candidat à la Présidentielle David Lisnard, réélu à la tête de l’Association des Maires de France",
+     "url": "https://www.nicematin.com/societe/politique/le-maire-de-cannes-et-candidat-a-la-presidentielle-david-lisnard-reelu-a-la-tete-de-l-association-des-maires-de-france-10768533",
+     "media": "Nice-Matin",
+     "date": "2026-11-25T12:37:11.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Réélu à la tête",
+    "origine": "recoupement"
    },
    "rubrique": "Élysée 2027"
   },
@@ -1657,6 +1914,150 @@
    "rubrique": "Élysée 2027"
   },
   {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "France Médias Monde"
+   ],
+   "derniere": "2026-11-26T13:46:59.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "Gérard Depardieu renvoyé en procès pour une partie des viols dont l'accuse Charlotte Arnould",
+     "url": "https://www.france24.com/fr/france/20261126-gerard-depardieu-renvoy%C3%A9-en-appel-pour-une-partie-des-viols-dont-il-est-accuse-par-charlotte-arnould",
+     "media": "France 24",
+     "date": "2026-11-26T13:46:59.000Z"
+    },
+    {
+     "titre": "Le renvoi en procès de Gérard Depardieu pour une partie des viols dont il est accusé confirmé en appel",
+     "url": "https://www.rfi.fr/fr/france/20261126-le-renvoi-en-proc%C3%A8s-de-g%C3%A9rard-depardieu-pour-une-partie-des-viols-dont-il-est-accus%C3%A9-confirm%C3%A9-en-appel",
+     "media": "RFI",
+     "date": "2026-11-26T13:36:27.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Partie des viols",
+    "origine": "recoupement"
+   },
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "France Médias Monde"
+   ],
+   "derniere": "2026-11-26T12:02:28.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "France: le procès d'Émilie König, «égérie du jihad», s'ouvre devant la cour d'assises spéciale de Paris",
+     "url": "https://www.rfi.fr/fr/france/20261126-france-le-proc%C3%A8s-d-%C3%A9milie-k%C3%B6nig-%C3%A9g%C3%A9rie-du-jihad-commence-aux-assises-%C3%A0-paris",
+     "media": "RFI",
+     "date": "2026-11-26T03:44:17.000Z"
+    },
+    {
+     "titre": "Ouverture du procès d'Émilie König, \"l'égérie du jihad\"",
+     "url": "https://www.france24.com/fr/%C3%A9missions/parlons-en-les-invit%C3%A9s/20261126-ouverture-du-proc%C3%A8s-de-l-%C3%A9g%C3%A9rie-du-jihad",
+     "media": "France 24",
+     "date": "2026-11-26T12:02:28.000Z"
+    },
+    {
+     "titre": "Le procès d'Émilie König, propagandiste du jihad, s'ouvre devant la cour d'assises spéciale de Paris",
+     "url": "https://www.france24.com/fr/france/20261126-le-proc%C3%A8s-d-%C3%A9milie-k%C3%B6nig-propagandiste-du-jihad-s-ouvre-devant-la-cour-d-assises-sp%C3%A9ciale-de-paris",
+     "media": "France 24",
+     "date": "2026-11-26T05:31:24.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Ouvre devant la cour",
+    "origine": "recoupement"
+   },
+   "fait": "Le procès d'Émilie König s'ouvre devant la cour d'assises spéciale de Paris",
+   "accroche": "Le procès d'Émilie König s'ouvre devant la cour d'assises spéciale de Paris",
+   "essentiel": "Le procès d'Émilie König, propagandiste du jihad, s'ouvre devant la cour d'assises spéciale de Paris. Deux médias en parlent : RFI et France 24.",
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le JDD"
+   ],
+   "derniere": "2026-11-29T11:34:51.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "RN"
+    ],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Augmentation des salaires : pour Alain Madelin, «la moins mauvaise proposition est celle du RN»",
+     "url": "https://www.lejdd.fr/politique/augmentation-des-salaires-pour-alain-madelin-la-moins-mauvaise-proposition-est-celle-du-rn-189999",
+     "media": "Le JDD",
+     "date": "2026-11-29T11:34:51.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-11-29T11:33:09.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Chenu",
+      "photo": "photos/deputes/PA720468.jpg",
+      "photoHd": "photos/deputes/hd/PA720468.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720468",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [
+     "RN"
+    ],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Soupçons de fuites du ministère de l'Intérieur au profit du RN: \"Les fonctionnaires qui sont soumis à un droit de réserve ne nous communiquent aucun élément\", réagit Sébastien Chenu",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-soupcons-de-fuites-du-ministere-de-l-interieur-au-profit-du-rn-les-fonctionnaires-qui-sont-soumis-a-un-droit-de-reserve-ne-nous-communiquent-aucun-element-reagit-sebastien-chenu_VN-202611290229.html",
+     "media": "BFMTV",
+     "date": "2026-11-29T11:33:09.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Intérieur",
+    "origine": "dossier"
+   },
+   "rubrique": "Politique"
+  },
+  {
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
@@ -1792,6 +2193,50 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Le Figaro"
+   ],
+   "derniere": "2026-11-29T11:26:51.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "«La haute fonction publique est totalement résignée» : comment l’appareil d’État anticipe une élection de Marine Le Pen en 2027",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/la-haute-fonction-publique-est-totalement-resignee-comment-l-appareil-d-etat-anticipe-une-election-de-marine-le-pen-en-2027-20261128",
+     "media": "Le Figaro",
+     "date": "2026-11-29T11:26:51.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "BFMTV"
    ],
    "derniere": "2026-11-29T11:25:16.000Z",
@@ -1857,8 +2302,8 @@
     "partis": [
      "RN"
     ],
-    "theme": "election",
-    "vignette": "election"
+    "theme": "gouvernement",
+    "vignette": "gouvernement"
    },
    "articles": [
     {
@@ -1867,24 +2312,70 @@
      "media": "BFMTV",
      "date": "2026-11-29T11:21:27.000Z",
      "video": true
-    },
+    }
+   ],
+   "titrePropre": {
+    "titre": "Sébastien Chenu : déclaration sur l'action du gouvernement",
+    "origine": "regles"
+   },
+   "rubrique": "Gouvernement",
+   "contexte": [
     {
-     "titre": "DIRECT. Présidentielle: Sébastien Chenu estime que le ministre de l'Intérieur \"sous-estime\" les menaces contre le Rassemblement national",
+     "type": "personnes",
+     "texte": "Sébastien Chenu : député RN (Nord)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-11-29T11:21:25.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Chenu",
+      "photo": "photos/deputes/PA720468.jpg",
+      "photoHd": "photos/deputes/hd/PA720468.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720468",
+      "credit": "Assemblée nationale"
+     },
+     {
+      "nom": "Jordan Bardella",
+      "photo": "photos/personnalites/jordan-bardella.jpg",
+      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
+      "parti": "RN",
+      "credit": "European Union, European Parliament, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "justice",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "DIRECT. Présidentielle: Sébastien Chenu juge que Jordan Bardella “subit une espèce de chasse à l’homme”",
      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
      "media": "BFMTV",
      "date": "2026-11-29T11:21:25.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Sébastien Chenu (Rassemblement national) : ce que disent les médias",
+    "titre": "Sébastien Chenu : ce qu'il faut savoir sur la présidentielle de 2027",
     "origine": "regles",
     "generique": true
    },
-   "rubrique": "Élysée 2027",
+   "fait": "Pour la présidentielle, Sébastien Chenu juge que Jordan Bardella",
+   "accroche": "Pour la présidentielle, Sébastien Chenu juge que Jordan Bardella",
+   "rubrique": "Justice",
    "contexte": [
     {
      "type": "personnes",
-     "texte": "Sébastien Chenu : député RN (Nord)",
+     "texte": "Sébastien Chenu : député RN (Nord) · Jordan Bardella : président du Rassemblement national",
      "source": "Assemblée nationale (open data)"
     }
    ]
@@ -2120,9 +2611,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "ENTRETIEN : actualité locale",
-    "origine": "regles",
-    "generique": true
+    "titre": "Intérieur",
+    "origine": "dossier"
    },
    "fait": "Le cidre n’a pas dit son dernier mot, selon le président de l’interprofession cidricole",
    "accroche": "Le cidre n’a pas dit son dernier mot, selon le président de l’interprofession cidricole",
@@ -2865,6 +3355,36 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "France 24"
+   ],
+   "derniere": "2026-11-29T09:07:24.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "Irak : sept nouveaux jihadistes français condamnés à la perpétuité, dont Quentin Le Brun",
+     "url": "https://www.france24.com/fr/france/20261129-irak-sept-nouveaux-jihadistes-fran%C3%A7ais-condamn%C3%A9s-%C3%A0-la-perp%C3%A9tuit%C3%A9-dont-quentin-le-brun",
+     "media": "France 24",
+     "date": "2026-11-29T09:07:24.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Irak : actualité de la justice",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Sept nouveaux jihadistes français condamnés à la perpétuité",
+   "accroche": "Sept nouveaux jihadistes français condamnés à la perpétuité",
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Le Dauphiné libéré"
    ],
    "derniere": "2026-11-29T09:05:00.000Z",
@@ -2946,8 +3466,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Politique : opinion d'un média",
-    "origine": "regles"
+    "titre": "Intérieur",
+    "origine": "dossier"
    },
    "rubrique": "Politique"
   },
@@ -3215,6 +3735,39 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "RFI"
+   ],
+   "derniere": "2026-11-29T08:02:50.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "France: interrogée par la cour d'assises spéciale, la jihadiste Émilie König livre son récit",
+     "url": "https://www.rfi.fr/fr/france/20261129-france-interrog%C3%A9e-par-la-cour-d-assises-sp%C3%A9ciale-la-jihadiste-%C3%A9milie-k%C3%B6nig-livre-son-r%C3%A9cit",
+     "media": "RFI",
+     "date": "2026-11-29T08:02:50.000Z"
+    },
+    {
+     "titre": "France: un expert psychologue livre son analyse au procès de la jihadiste Émilie König",
+     "url": "https://www.rfi.fr/fr/france/20261128-france-un-expert-psychologue-livre-son-analyse-au-proc%C3%A8s-de-la-jihadiste-%C3%A9milie-k%C3%B6nig",
+     "media": "RFI",
+     "date": "2026-11-28T05:44:29.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Intérieur",
+    "origine": "dossier"
+   },
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "BFMTV"
    ],
    "derniere": "2026-11-29T07:54:03.000Z",
@@ -3246,93 +3799,6 @@
     "generique": true
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-11-29T07:54:03.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Gabriel Attal",
-      "photo": "photos/deputes/PA722190.jpg",
-      "photoHd": "photos/deputes/hd/PA722190.jpg",
-      "parti": "EPR",
-      "lien": "#depute-PA722190",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Gabriel Attal",
-     "url": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
-     "media": "BFMTV",
-     "date": "2026-11-29T07:54:03.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Gabriel Attal (Ensemble pour la République) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Gabriel Attal : secrétaire général de Renaissance",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-11-29T07:54:03.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Édouard Philippe",
-      "photo": "photos/personnalites/edouard-philippe.jpg",
-      "photoHd": "photos/personnalites/hd/edouard-philippe.jpg",
-      "parti": "HOR",
-      "credit": "Wasasaq8, CC0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Edouard Philippe",
-     "url": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-     "media": "BFMTV",
-     "date": "2026-11-29T07:54:03.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Édouard Philippe (Horizons) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Édouard Philippe : président d'Horizons",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
   },
   {
    "medias": 1,
@@ -3426,6 +3892,93 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-11-29T07:54:03.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Édouard Philippe",
+      "photo": "photos/personnalites/edouard-philippe.jpg",
+      "photoHd": "photos/personnalites/hd/edouard-philippe.jpg",
+      "parti": "HOR",
+      "credit": "Wasasaq8, CC0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Edouard Philippe",
+     "url": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+     "media": "BFMTV",
+     "date": "2026-11-29T07:54:03.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Édouard Philippe (Horizons) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Édouard Philippe : président d'Horizons",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-11-29T07:54:03.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Gabriel Attal",
+      "photo": "photos/deputes/PA722190.jpg",
+      "photoHd": "photos/deputes/hd/PA722190.jpg",
+      "parti": "EPR",
+      "lien": "#depute-PA722190",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Gabriel Attal",
+     "url": "https://www.bfmtv.com/politique/gabriel-attal_DN-202108310662.html",
+     "media": "BFMTV",
+     "date": "2026-11-29T07:54:03.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Gabriel Attal (Ensemble pour la République) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Gabriel Attal : secrétaire général de Renaissance",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "France Inter"
    ],
    "derniere": "2026-11-29T07:53:20.000Z",
@@ -3510,8 +4063,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
+    "titre": "Gouvernement : ce qu'il faut savoir sur les finances publiques",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Budget",
    "contexte": [
@@ -3721,8 +4275,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
+    "titre": "Finances publiques : ce que disent les médias",
+    "origine": "regles"
    },
    "fait": "L’exécutif sous pression à l’approche du vote du budget 2027",
    "accroche": "L’exécutif sous pression à l’approche du vote du budget 2027",
@@ -4602,426 +5156,6 @@
     "origine": "regles"
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-11-29T05:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "assemblee",
-    "vignette": "assemblee"
-   },
-   "articles": [
-    {
-     "titre": "Rhône. Patrice Verchère : « Je voulais être maire et député mais pas président du Département »",
-     "url": "https://www.leprogres.fr/elections/2026/11/29/patrice-verchere-je-voulais-etre-maire-et-depute-mais-pas-president-du-departement",
-     "media": "Le Progrès",
-     "date": "2026-11-29T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Département : ce qu'il faut savoir sur collectivités locales",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Assemblée nationale"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-11-29T05:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Monts du Lyonnais. Le transport à la demande, pour tous, arrive dans les Monts du Lyonnais",
-     "url": "https://www.leprogres.fr/politique/2026/11/29/le-transport-a-la-demande-pour-tous-arrive-dans-les-monts-du-lyonnais",
-     "media": "Le Progrès",
-     "date": "2026-11-29T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Monts du Lyonnais : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Le transport à la demande, pour tous, arrive dans les Monts du Lyonnais",
-   "accroche": "Le transport à la demande, pour tous, arrive dans les Monts du Lyonnais",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-11-29T05:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Rhône. La caserne de pompiers volontaires de Mions veut s’agrandir : pour relancer le projet, la Ville fait un geste",
-     "url": "https://www.leprogres.fr/faits-divers-justice/2026/11/29/cette-caserne-de-pompiers-volontaires-veut-s-agrandir-pour-relancer-le-projet-la-ville-fait-un-geste",
-     "media": "Le Progrès",
-     "date": "2026-11-29T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Rhône : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "La caserne de pompiers volontaires de Mions veut s’agrandir",
-   "accroche": "La caserne de pompiers volontaires de Mions veut s’agrandir",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-11-29T05:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Lyon. La rue Grenette bientôt rouverte, un passage piéton de la discorde, des bus relais du métro C...Les six actus qu’il ne fallait pas manquer cette semaine",
-     "url": "https://www.leprogres.fr/societe/2026/11/29/la-rue-grenette-bientot-rouverte-un-passage-pieton-des-la-discorde-des-bus-relais-du-metro-c-les-six-actus-qu-il-ne-fallait-pas-manquer-cette-semaine",
-     "media": "Le Progrès",
-     "date": "2026-11-29T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Lyon : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-11-29T05:00:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Benjamin Huin",
-      "parti": "RDPI",
-      "lien": "#senateur-21662Y"
-     }
-    ],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Alsace. Transparence budgétaire : le sénateur Benjamin Huin veut soumettre les parlementaires",
-     "url": "https://www.dna.fr/politique/2026/11/29/le-senateur-huin-veut-soumettre-les-parlementaires-a-la-transparence-budgetaire",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-11-29T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
-   },
-   "fait": "Le sénateur Benjamin Huin veut soumettre les parlementaires",
-   "accroche": "Le sénateur Benjamin Huin veut soumettre les parlementaires",
-   "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-11-29T05:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "senat",
-    "vignette": "senat"
-   },
-   "articles": [
-    {
-     "titre": "Alsace. Missions locales : le sénateur Klinger se fait renvoyer dans les cordes par la Région",
-     "url": "https://www.dna.fr/politique/2026/11/29/missions-locales-le-senateur-klinger-se-fait-renvoyer-dans-les-cordes-par-la-region",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-11-29T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Sénat : ce qu'il faut savoir sur l'organisation des collectivités",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Le sénateur Klinger se fait renvoyer dans les cordes par la Région",
-   "accroche": "Le sénateur Klinger se fait renvoyer dans les cordes par la Région",
-   "rubrique": "Sénat"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-11-29T05:00:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jordan Bardella",
-      "photo": "photos/personnalites/jordan-bardella.jpg",
-      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
-      "parti": "RN",
-      "credit": "European Union, European Parliament, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Alsace. Un procureur au siège du RN : tout à fait normal pour Jordan Bardella",
-     "url": "https://www.dna.fr/politique/2026/11/29/un-procureur-au-siege-du-rn-tout-a-fait-normal-pour-jordan-bardella",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-11-29T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-11-29T05:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "international",
-    "vignette": "international"
-   },
-   "articles": [
-    {
-     "titre": "Grand Est. L’Europe sous toutes ses formes au menu du grand débat des Gracques",
-     "url": "https://www.estrepublicain.fr/elections/2026/11/29/l-europe-sous-toutes-ses-formes-au-menu-du-grand-debat-des-gracques",
-     "media": "L'Est républicain",
-     "date": "2026-11-29T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Grand Est : organisation territoriale",
-    "origine": "regles"
-   },
-   "rubrique": "International"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-11-29T05:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "« L’avenir c’est nous. Vous ne pouvez pas le faire sans nous »",
-     "url": "https://www.estrepublicain.fr/elections/2026/11/29/l-avenir-c-est-nous-vous-ne-pouvez-pas-le-faire-sans-nous-acte",
-     "media": "L'Est républicain",
-     "date": "2026-11-29T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-11-29T04:45:09.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Comment les mots de l’extrême droite ont contaminé peu à peu le reste de l’échiquier politique",
-     "url": "https://www.lemonde.fr/les-decodeurs/article/2026/11/29/comment-les-mots-de-l-extreme-droite-ont-contamine-peu-a-peu-le-reste-de-l-echiquier-politique_6816229_4355770.html",
-     "media": "Le Monde",
-     "date": "2026-11-29T04:45:09.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-11-29T04:30:09.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Marine Le Pen rattrapée par l’antisémitisme de son parti et l’affairisme de ses vieux amis de la « GUD connexion »",
-     "url": "https://www.lemonde.fr/politique/article/2026/11/29/marine-le-pen-rattrapee-par-l-antisemitisme-de-son-parti-et-l-affairisme-de-ses-vieux-amis-de-la-gud-connexion_6816227_823448.html",
-     "media": "Le Monde",
-     "date": "2026-11-29T04:30:09.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-11-29T04:30:09.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "international",
-    "vignette": "international"
-   },
-   "articles": [
-    {
-     "titre": "La Chine, « partenaire magnifique » de Jean-Luc Mélenchon",
-     "url": "https://www.lemonde.fr/politique/article/2026/11/29/la-chine-partenaire-magnifique-de-jean-luc-melenchon_6816228_823448.html",
-     "media": "Le Monde",
-     "date": "2026-11-29T04:30:09.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "International"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-11-29T04:06:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "François Hollande",
-      "photo": "photos/deputes/PA1654.jpg",
-      "photoHd": "photos/deputes/hd/PA1654.jpg",
-      "parti": "SOC",
-      "lien": "#depute-PA1654",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Humour. Le dessin du jour : Hollande se décidera finalement en janvier",
-     "url": "https://www.estrepublicain.fr/actualite/2026/11/29/le-dessin-du-jour-hollande-se-decidera-finalement-en-janvier",
-     "media": "L'Est républicain",
-     "date": "2026-11-29T04:06:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Dessin de presse : regard sur l'actualité du jour",
-    "origine": "regles"
-   },
-   "fait": "Le dessin du jour : Hollande se décidera en janvier",
-   "accroche": "Le dessin du jour : Hollande se décidera en janvier",
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "François Hollande : député SOC (Corrèze)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
   }
  ]
 }
