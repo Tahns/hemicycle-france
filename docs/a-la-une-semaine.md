@@ -1,6 +1,6 @@
 # À la une : à ajouter cette semaine
 
-Semaine 2026-W48 (du 22 novembre 2026 au 29 novembre 2026). Fichier généré par `scripts/suggestions-a-la-une.cjs` ; ne pas modifier à la main.
+Semaine 2026-W48 (du 23 novembre 2026 au 30 novembre 2026). Fichier généré par `scripts/suggestions-a-la-une.cjs` ; ne pas modifier à la main.
 Instagram ne permet pas d'ajouter une story à une une automatiquement : à faire dans l'appli, voir [A-LA-UNE.md](A-LA-UNE.md).
 
 ## À ajouter cette semaine
