@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-29T13:25:31.111Z",
+ "lastUpdated": "2026-11-29T13:30:58.719Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -174,10 +174,9 @@
     "Libération",
     "Public Sénat",
     "Nice-Matin",
-    "France 24",
-    "L'Obs"
+    "France 24"
    ],
-   "mediasDistincts": 14,
+   "mediasDistincts": 13,
    "sources": [
     "La Dépêche",
     "BFMTV",
@@ -191,10 +190,9 @@
     "Libération",
     "Public Sénat",
     "Nice-Matin",
-    "France 24",
-    "L'Obs"
+    "France 24"
    ],
-   "nb": 65,
+   "nb": 64,
    "derniere": "2026-11-29T13:19:20.000Z",
    "articles": [
     {
@@ -205,7 +203,7 @@
     },
     {
      "media": "BFMTV",
-     "titre": "DIRECT. Présidentielle: Sébastien Chenu juge que Jordan Bardella “subit une espèce de chasse à l’homme”",
+     "titre": "DIRECT. Présidentielle: Hervé Morin estime “juste honteux” de présenter David Lisnard comme un potentiel allié de Marine Le Pen",
      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
      "date": "2026-11-29T12:54:21.000Z"
     },
@@ -299,12 +297,6 @@
      "titre": "Présidentielle française : cinq ans après, la guerre en Ukraine ne fait pas recette dans la campagne",
      "url": "https://www.france24.com/fr/france/20261127-presidentielle-fran%C3%A7aise-cinq-ans-apr%C3%A8s-la-guerre-en-ukraine-ne-fait-pas-recette-dans-la-campagne",
      "date": "2026-11-27T16:15:25.000Z"
-    },
-    {
-     "media": "L'Obs",
-     "titre": "Macron tacle « l’arrogance » de Le Pen : pourquoi le budget de l’UE s’invite dans la présidentielle ?",
-     "url": "https://www.nouvelobs.com/monde/20261127.OBS121366/macron-tacle-l-arrogance-de-le-pen-pourquoi-le-budget-de-l-ue-s-invite-dans-la-presidentielle.html",
-     "date": "2026-11-27T13:30:04.000Z"
     }
    ]
   },
@@ -1935,6 +1927,34 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Public Sénat"
+   ],
+   "derniere": "2026-11-29T13:30:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Laetitia Colombani : « Je rêve de la grève mondiale des femmes »",
+     "url": "https://www.publicsenat.fr/actualites/politique/je-reve-de-la-greve-mondiale-des-femmes-laetitia-colombani",
+     "media": "Public Sénat",
+     "date": "2026-11-29T13:30:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Laetitia Colombani : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "La Dépêche"
    ],
    "derniere": "2026-11-29T13:19:20.000Z",
@@ -2036,34 +2056,39 @@
    "illustration": {
     "personnes": [
      {
-      "nom": "Sébastien Chenu",
-      "photo": "photos/deputes/PA720468.jpg",
-      "photoHd": "photos/deputes/hd/PA720468.jpg",
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
       "parti": "RN",
-      "lien": "#depute-PA720468",
+      "lien": "#depute-PA720614",
       "credit": "Assemblée nationale"
      }
     ],
-    "partis": [
-     "RN"
-    ],
+    "partis": [],
     "theme": "politique",
     "vignette": null
    },
    "articles": [
     {
-     "titre": "Sébastien Chenu assure qu'\"il n'y a pas d'antisémites au Rassemblement national\"",
-     "url": "https://www.bfmtv.com/politique/front-national/sebastien-chenu-assure-qu-il-n-y-a-pas-d-antisemites-au-rassemblement-national_AV-202611290260.html",
+     "titre": "Marine Le Pen",
+     "url": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
      "media": "BFMTV",
      "date": "2026-11-29T13:05:13.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
+    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
     "origine": "regles",
     "generique": true
    },
-   "rubrique": "Politique"
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -2118,39 +2143,34 @@
    "illustration": {
     "personnes": [
      {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "nom": "Sébastien Chenu",
+      "photo": "photos/deputes/PA720468.jpg",
+      "photoHd": "photos/deputes/hd/PA720468.jpg",
       "parti": "RN",
-      "lien": "#depute-PA720614",
+      "lien": "#depute-PA720468",
       "credit": "Assemblée nationale"
      }
     ],
-    "partis": [],
+    "partis": [
+     "RN"
+    ],
     "theme": "politique",
     "vignette": null
    },
    "articles": [
     {
-     "titre": "Marine Le Pen",
-     "url": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+     "titre": "Sébastien Chenu assure qu'\"il n'y a pas d'antisémites au Rassemblement national\"",
+     "url": "https://www.bfmtv.com/politique/front-national/sebastien-chenu-assure-qu-il-n-y-a-pas-d-antisemites-au-rassemblement-national_AV-202611290260.html",
      "media": "BFMTV",
      "date": "2026-11-29T13:05:13.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
+    "titre": "Politique : ce que disent les médias",
     "origine": "regles",
     "generique": true
    },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2162,46 +2182,45 @@
    "illustration": {
     "personnes": [
      {
-      "nom": "Sébastien Chenu",
-      "photo": "photos/deputes/PA720468.jpg",
-      "photoHd": "photos/deputes/hd/PA720468.jpg",
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
       "parti": "RN",
-      "lien": "#depute-PA720468",
+      "lien": "#depute-PA720614",
       "credit": "Assemblée nationale"
      },
      {
-      "nom": "Jordan Bardella",
-      "photo": "photos/personnalites/jordan-bardella.jpg",
-      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
-      "parti": "RN",
-      "credit": "European Union, European Parliament, Wikimedia Commons"
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
      }
     ],
     "partis": [],
-    "theme": "justice",
-    "vignette": null
+    "theme": "election",
+    "vignette": "election"
    },
    "articles": [
     {
-     "titre": "DIRECT. Présidentielle: Sébastien Chenu juge que Jordan Bardella “subit une espèce de chasse à l’homme”",
+     "titre": "DIRECT. Présidentielle: Hervé Morin estime “juste honteux” de présenter David Lisnard comme un potentiel allié de Marine Le Pen",
      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-marine-le-pen-a-la-foire-des-herolles-fabien-roussel-invite-du-grand-oral-et-teddy-riner-invite-du-20h_LN-202611290161.html",
      "media": "BFMTV",
      "date": "2026-11-29T12:54:21.000Z"
-    },
-    {
-     "titre": "Accusations d'antisémitisme: Sébastien Chenu juge que \"Jordan Bardella subit une espèce de chasse à l'homme\"",
-     "url": "https://www.bfmtv.com/politique/video-accusations-d-antisemitisme-sebastien-chenu-juge-que-jordan-bardella-subit-une-espece-de-chasse-a-l-homme_VN-202611290246.html",
-     "media": "BFMTV",
-     "date": "2026-11-29T12:29:50.000Z",
-     "video": true
     }
    ],
    "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Présidentielle 2027 : suivi en direct",
+    "origine": "regles"
    },
-   "rubrique": "Justice"
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -2260,6 +2279,51 @@
     "generique": true
    },
    "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-11-29T12:29:50.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Chenu",
+      "photo": "photos/deputes/PA720468.jpg",
+      "photoHd": "photos/deputes/hd/PA720468.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720468",
+      "credit": "Assemblée nationale"
+     },
+     {
+      "nom": "Jordan Bardella",
+      "photo": "photos/personnalites/jordan-bardella.jpg",
+      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
+      "parti": "RN",
+      "credit": "European Union, European Parliament, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "justice",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Accusations d'antisémitisme: Sébastien Chenu juge que \"Jordan Bardella subit une espèce de chasse à l'homme\"",
+     "url": "https://www.bfmtv.com/politique/video-accusations-d-antisemitisme-sebastien-chenu-juge-que-jordan-bardella-subit-une-espece-de-chasse-a-l-homme_VN-202611290246.html",
+     "media": "BFMTV",
+     "date": "2026-11-29T12:29:50.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Justice"
   },
   {
    "medias": 1,
@@ -4435,11 +4499,11 @@
    "illustration": {
     "personnes": [
      {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+      "nom": "Édouard Philippe",
+      "photo": "photos/personnalites/edouard-philippe.jpg",
+      "photoHd": "photos/personnalites/hd/edouard-philippe.jpg",
+      "parti": "HOR",
+      "credit": "Wasasaq8, CC0, Wikimedia Commons"
      }
     ],
     "partis": [],
@@ -4448,18 +4512,25 @@
    },
    "articles": [
     {
-     "titre": "Jean-Luc Mélenchon",
-     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+     "titre": "Edouard Philippe",
+     "url": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
      "media": "BFMTV",
      "date": "2026-11-29T07:54:03.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
+    "titre": "Édouard Philippe (Horizons) : ce que disent les médias",
     "origine": "regles",
     "generique": true
    },
-   "rubrique": "Politique"
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Édouard Philippe : président d'Horizons",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -4515,49 +4586,6 @@
    "illustration": {
     "personnes": [
      {
-      "nom": "Édouard Philippe",
-      "photo": "photos/personnalites/edouard-philippe.jpg",
-      "photoHd": "photos/personnalites/hd/edouard-philippe.jpg",
-      "parti": "HOR",
-      "credit": "Wasasaq8, CC0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Edouard Philippe",
-     "url": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-     "media": "BFMTV",
-     "date": "2026-11-29T07:54:03.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Édouard Philippe (Horizons) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Édouard Philippe : président d'Horizons",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-11-29T07:54:03.000Z",
-   "illustration": {
-    "personnes": [
-     {
       "nom": "Bruno Retailleau",
       "photo": "photos/senateurs/04033B.jpg",
       "photoHd": "photos/senateurs/hd/04033B.jpg",
@@ -4591,6 +4619,42 @@
      "source": "Wikipédia (infobox du parti)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-11-29T07:54:03.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Jean-Luc Mélenchon",
+     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+     "media": "BFMTV",
+     "date": "2026-11-29T07:54:03.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -5123,92 +5187,6 @@
     "origine": "regles"
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le JDD"
-   ],
-   "derniere": "2026-11-29T06:07:45.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sarah Knafo",
-      "photo": "photos/personnalites/sarah-knafo.jpg",
-      "photoHd": "photos/personnalites/hd/sarah-knafo.jpg",
-      "credit": "Anh De France, CC BY-SA 2.0, Wikimedia Commons"
-     },
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Exclusif - Sarah Knafo sonne la charge contre Mélenchon",
-     "url": "https://www.lejdd.fr/sommaire/exclusif-sarah-knafo-sonne-la-charge-contre-melenchon-189966",
-     "media": "Le JDD",
-     "date": "2026-11-29T06:07:45.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Sarah Knafo : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-11-29T06:03:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Serge Papin",
-      "photo": "photos/personnalites/serge-papin.jpg",
-      "photoHd": "photos/personnalites/hd/serge-papin.jpg",
-      "credit": "Bogdan Hoyaux / European Union, 2025 / EC - Audiovisual Service, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Mulhouse. « En roue libre » : un marché de Noël bien classé et un cadeau espéré pour le centre Papin",
-     "url": "https://www.dna.fr/societe/2026/11/29/en-roue-libre-un-marche-de-noel-bien-classe-et-un-cadeau-espere-pour-le-centre-papin",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-11-29T06:03:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Gouvernement : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Un marché de Noël bien classé et un cadeau espéré pour le centre Papin",
-   "accroche": "Un marché de Noël bien classé et un cadeau espéré pour le centre Papin",
-   "rubrique": "Gouvernement",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Serge Papin : ministre des petites et moyennes entreprises, du commerce, de l’artisanat, du tourisme et du pouvoir d’achat",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
   }
  ]
 }
