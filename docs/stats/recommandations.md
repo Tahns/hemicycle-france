@@ -1,12 +1,12 @@
 # Recommandations (suggestions, rien n'est modifié automatiquement)
 
-Calculées le 2026-11-29 à partir de 334 média(s) mesuré(s) (data/instagram-stats.json). Ce sont des pistes à valider par vous ; voir docs/STATS.md.
+Calculées le 2026-11-30 à partir de 334 média(s) mesuré(s) (data/instagram-stats.json). Ce sont des pistes à valider par vous ; voir docs/STATS.md.
 
 ## Stories (295 mesuré(s))
 
-- les stories publiés vers 21 h (heure de Paris) ont 25 % de vues de plus que les autres (3 contre 292 médias, moyenne 10 vues). Piste : en publier davantage.
-- les stories publiés vers 14 h (heure de Paris) ont 49 % de vues de moins que les autres (4 contre 291 médias). Piste : en publier moins ou les repenser.
-- les stories sur le thème « budget » ont 49 % de vues de plus que les autres (4 contre 291 médias, moyenne 12 vues). Piste : en publier davantage.
+- les stories publiés vers 21 h (heure de Paris) ont 24 % de vues de plus que les autres (3 contre 292 médias, moyenne 10 vues). Piste : en publier davantage.
+- les stories publiés vers 14 h (heure de Paris) ont 50 % de vues de moins que les autres (4 contre 291 médias). Piste : en publier moins ou les repenser.
+- les stories sur le thème « budget » ont 47 % de vues de plus que les autres (4 contre 291 médias, moyenne 12 vues). Piste : en publier davantage.
 - les stories sur le thème « energie-ecologie » ont 60 % de vues de moins que les autres (3 contre 292 médias). Piste : en publier moins ou les repenser.
 
 ## Posts (37 mesuré(s))
@@ -26,4 +26,4 @@ Vues moyennes : posts 20 (37) ; stories 8 (295). Attention : une vue de story et
 
 ## Test comparatif des styles de story
 
-- Style gagnant : aucun net. « une-photo » est en tête (9 vues) mais l'écart avec « bleu » (8 vues) est inférieur à 15 %. bleu : 56 stories, 8 vues en moyenne ; une-photo : 80 stories, 9 vues en moyenne ; question : 62 stories, 8 vues en moyenne.
+- Style gagnant : aucun net. « une-photo » est en tête (9 vues) mais l'écart avec « bleu » (9 vues) est inférieur à 15 %. bleu : 56 stories, 9 vues en moyenne ; une-photo : 80 stories, 9 vues en moyenne ; question : 62 stories, 8 vues en moyenne.
