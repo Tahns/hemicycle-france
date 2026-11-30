@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T20:10:40.793Z",
+ "lastUpdated": "2026-11-30T20:15:44.289Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -45,7 +45,7 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "RFI",
@@ -316,12 +316,17 @@
    ]
   },
   {
-   "id": "proces",
-   "titre": "Procès",
+   "id": "financement",
+   "titre": "Financement",
    "motifs": [
-    "procès"
+    "financement",
+    "libyen",
+    "justice"
    ],
    "medias": [
+    "Sud Ouest",
+    "Mediapart",
+    "RFI",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
@@ -330,54 +335,74 @@
     "Le Figaro",
     "Libération",
     "BFMTV",
-    "Sud Ouest",
-    "RFI",
-    "Nice-Matin",
+    "Le JDD",
     "Le Monde",
-    "20 Minutes",
+    "Nice-Matin",
     "L'Obs",
-    "France 24"
+    "20 Minutes",
+    "Public Sénat"
    ],
-   "mediasDistincts": 11,
+   "mediasDistincts": 14,
    "sources": [
+    "Sud Ouest",
+    "Mediapart",
+    "RFI",
     "EBRA",
     "Ouest-France",
     "Le Figaro",
     "Libération",
     "BFMTV",
-    "Sud Ouest",
-    "France Médias Monde",
-    "Nice-Matin",
+    "Le JDD",
     "Le Monde",
+    "Nice-Matin",
+    "L'Obs",
     "20 Minutes",
-    "L'Obs"
+    "Public Sénat"
    ],
-   "nb": 16,
-   "derniere": "2026-11-30T19:30:00.000Z",
+   "nb": 35,
+   "derniere": "2026-11-30T20:09:43.000Z",
    "articles": [
     {
+     "media": "Sud Ouest",
+     "titre": "Finances en Gironde : face à la Chambre régionale des comptes, le Département maintient son cap",
+     "url": "https://www.sudouest.fr/gironde/finances-en-gironde-face-a-la-chambre-regionale-des-comptes-le-departement-maintient-son-cap-31732709.php",
+     "date": "2026-11-30T20:09:43.000Z"
+    },
+    {
+     "media": "Mediapart",
+     "titre": "«Nicolas Sarkozy a conclu un pacte corruptif avec le régime libyen»: la cour d’appel confirme la condamnation de l’ex-président de la République",
+     "url": "https://www.mediapart.fr/journal/france/301126/nicolas-sarkozy-conclu-un-pacte-corruptif-avec-le-regime-libyen-la-cour-d-appel-confirme-la-condamnation-d",
+     "date": "2026-11-30T19:29:34.000Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Financement libyen: ce qu'il faut retenir de la condamnation de Nicolas Sarkozy par la cour d'appel",
+     "url": "https://www.rfi.fr/fr/france/20261130-financement-libyen-ce-qu-il-faut-retenir-de-la-condamnation-de-nicolas-sarkozy-par-la-cour-d-appel",
+     "date": "2026-11-30T19:25:28.000Z"
+    },
+    {
      "media": "Le Progrès",
-     "titre": "Témoignages. « Cette journée fera date » : au procès en appel de Nicolas Sarkozy, le soulagement de victimes du DC-10",
-     "url": "https://www.leprogres.fr/faits-divers-justice/2026/11/30/cette-journee-fera-date-au-proces-en-appel-de-nicolas-sarkozy-le-soulagement-de-victimes-du-dc-10",
-     "date": "2026-11-30T19:30:00.000Z"
+     "titre": "Justice. Financement libyen : un statut de malfaiteur confirmé pour Nicolas Sarkozy, ce que révèle sa condamnation en appel",
+     "url": "https://www.leprogres.fr/faits-divers-justice/2026/11/30/financement-libyen-un-statut-de-malfaiteur-confirme-pour-nicolas-sarkozy-ce-que-revele-sa-condamnation-en-appel",
+     "date": "2026-11-30T19:00:00.000Z"
     },
     {
      "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Témoignages. « Cette journée fera date » : au procès en appel de Nicolas Sarkozy, le soulagement de victimes du DC-10",
-     "url": "https://www.dna.fr/faits-divers-justice/2026/11/30/cette-journee-fera-date-au-proces-en-appel-de-nicolas-sarkozy-le-soulagement-de-victimes-du-dc-10",
-     "date": "2026-11-30T19:30:00.000Z"
+     "titre": "Justice. Financement libyen : un statut de malfaiteur confirmé pour Nicolas Sarkozy, ce que révèle sa condamnation en appel",
+     "url": "https://www.dna.fr/faits-divers-justice/2026/11/30/financement-libyen-un-statut-de-malfaiteur-confirme-pour-nicolas-sarkozy-ce-que-revele-sa-condamnation-en-appel",
+     "date": "2026-11-30T19:00:00.000Z"
     },
     {
      "media": "Le Dauphiné libéré",
-     "titre": "Témoignages. « Cette journée fera date » : au procès en appel de Nicolas Sarkozy, le soulagement de victimes du DC-10",
-     "url": "https://www.ledauphine.com/faits-divers-justice/2026/11/30/cette-journee-fera-date-au-proces-en-appel-de-nicolas-sarkozy-le-soulagement-de-victimes-du-dc-10",
-     "date": "2026-11-30T19:30:00.000Z"
+     "titre": "Justice. Financement libyen : un statut de malfaiteur confirmé pour Nicolas Sarkozy, ce que révèle sa condamnation en appel",
+     "url": "https://www.ledauphine.com/faits-divers-justice/2026/11/30/financement-libyen-un-statut-de-malfaiteur-confirme-pour-nicolas-sarkozy-ce-que-revele-sa-condamnation-en-appel",
+     "date": "2026-11-30T19:00:00.000Z"
     },
     {
      "media": "L'Est républicain",
-     "titre": "Témoignages. « Cette journée fera date » : au procès en appel de Nicolas Sarkozy, le soulagement de victimes du DC-10",
-     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/11/30/cette-journee-fera-date-au-proces-en-appel-de-nicolas-sarkozy-le-soulagement-de-victimes-du-dc-10",
-     "date": "2026-11-30T19:30:00.000Z"
+     "titre": "Justice. Financement libyen : un statut de malfaiteur confirmé pour Nicolas Sarkozy, ce que révèle sa condamnation en appel",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/11/30/financement-libyen-un-statut-de-malfaiteur-confirme-pour-nicolas-sarkozy-ce-que-revele-sa-condamnation-en-appel",
+     "date": "2026-11-30T19:00:00.000Z"
     },
     {
      "media": "Ouest-France",
@@ -405,29 +430,28 @@
      "video": true
     },
     {
-     "media": "Sud Ouest",
-     "titre": "Fin d’ETA. « C’était l’impasse totale ! » : « June » où l’histoire du bouillonnement d’une société et d’un processus de paix entravé",
-     "url": "https://www.sudouest.fr/pyrenees-atlantiques/bayonne/fin-d-eta-c-etait-l-impasse-totale-june-ou-l-histoire-du-bouillonnement-d-une-societe-et-d-un-processus-de-paix-entrave-31679141.php",
-     "date": "2026-11-30T12:00:00.000Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "France: Nicolas Sarkozy fixé sur son sort ce 30 novembre en appel du procès libyen",
-     "url": "https://www.rfi.fr/fr/france/20261130-france-nicolas-sarkozy-fix%C3%A9-sur-son-sort-ce-30-novembre-en-appel-du-proc%C3%A8s-libyen",
-     "date": "2026-11-30T06:05:32.000Z"
-    },
-    {
-     "media": "Nice-Matin",
-     "titre": "Procès en appel du financement libyen : avec la décision attendue ce lundi, Nicolas Sarkozy joue sa liberté et sa postérité",
-     "url": "https://www.nicematin.com/societe/justice/proces-en-appel-du-financement-libyen-avec-la-decision-attendue-ce-lundi-nicolas-sarkozy-joue-sa-liberte-et-sa-posterite-10770160",
-     "date": "2026-11-30T06:00:59.000Z"
+     "media": "Le JDD",
+     "titre": "Affaire du «financement libyen» : Nicolas Sarkozy ne pourra pas voter à l’élection présidentielle",
+     "url": "https://www.lejdd.fr/politique/affaire-du-financement-libyen-nicolas-sarkozy-ne-pourra-pas-voter-a-lelection-presidentielle-190083",
+     "date": "2026-11-30T15:30:37.000Z"
     },
     {
      "media": "Le Monde",
-     "titre": "Procès en appel du financement libyen : qu’est-il reproché à Nicolas Sarkozy ? Comprendre en trois minutes",
-     "url": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/11/30/proces-en-appel-du-financement-libyen-qu-est-il-reproche-a-nicolas-sarkozy-comprendre-en-trois-minutes_6642855_6176283.html",
-     "date": "2026-11-30T04:51:49.000Z",
-     "video": true
+     "titre": "Après quarante-trois jours de grève, les agents des finances publiques encaissent de nouveau les chèques au Trésor",
+     "url": "https://www.lemonde.fr/politique/article/2026/11/30/apres-43-jours-de-greve-les-agents-des-finances-publiques-encaissent-de-nouveau-les-cheques-au-tresor_6816628_823448.html",
+     "date": "2026-11-30T11:33:57.000Z"
+    },
+    {
+     "media": "Nice-Matin",
+     "titre": "Le mentonnais Louis Sarkozy et le reste du clan réunis avant la décision de la Cour d’appel attendue ce lundi pour l’affaire du financement libyen",
+     "url": "https://www.nicematin.com/societe/justice/le-mentonnais-louis-sarkozy-et-le-reste-du-clan-reunis-avant-la-decision-de-la-cour-d-appel-attendue-ce-lundi-pour-l-affaire-du-financement-libyen-10770360",
+     "date": "2026-11-30T09:45:04.000Z"
+    },
+    {
+     "media": "L'Obs",
+     "titre": "Jour du jugement pour Nicolas Sarkozy dans l’affaire libyenne : va-t-il retourner en prison ?",
+     "url": "https://www.nouvelobs.com/justice/20261130.OBS121457/jour-du-jugement-pour-nicolas-sarkozy-dans-l-affaire-libyenne-va-t-il-retourner-en-prison.html",
+     "date": "2026-11-30T05:30:11.000Z"
     },
     {
      "media": "20 Minutes",
@@ -436,209 +460,144 @@
      "date": "2026-11-30T02:24:23.000Z"
     },
     {
-     "media": "L'Obs",
-     "titre": "Nicolas Sarkozy à l’heure du délibéré dans l’affaire libyenne : « Ce procès tend un miroir à notre démocratie »",
-     "url": "https://www.nouvelobs.com/justice/20261129.OBS121452/nicolas-sarkozy-a-l-heure-du-delibere-dans-l-affaire-libyenne-ce-proces-tend-un-miroir-a-notre-democratie.html",
-     "date": "2026-11-29T17:00:04.000Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "À son procès, le récit chaotique d'Emilie König sur son parcours jusqu'en Syrie",
-     "url": "https://www.france24.com/fr/france/20261129-a-son-proc%C3%A8s-le-r%C3%A9cit-chaotique-d-emilie-k%C3%B6nig-sur-son-parcours-jusqu-en-syrie",
-     "date": "2026-11-29T07:14:36.000Z"
+     "media": "Public Sénat",
+     "titre": "Budget : le Sénat adopte la partie recettes du projet de loi de finances",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-le-senat-adopte-la-partie-recettes-du-projet-de-loi-de-finances",
+     "date": "2026-11-29T17:23:42.000Z"
     }
    ]
   },
   {
-   "id": "condamnation",
-   "titre": "Condamnation",
+   "id": "interdiction",
+   "titre": "Interdiction",
    "motifs": [
-    "condamnation",
-    "confirmé"
+    "interdiction",
+    "banquet"
    ],
    "medias": [
-    "L'Obs",
-    "Mediapart",
-    "RFI",
-    "Libération",
-    "Le Figaro",
-    "Le Progrès",
-    "Dernières Nouvelles d'Alsace",
-    "Le Dauphiné libéré",
+    "Sud Ouest",
+    "BFMTV",
     "L'Est républicain",
-    "Sud Ouest",
-    "Le Monde",
-    "France 24",
-    "Nice-Matin"
-   ],
-   "mediasDistincts": 9,
-   "sources": [
-    "L'Obs",
-    "Mediapart",
-    "France Médias Monde",
     "Libération",
-    "Le Figaro",
-    "EBRA",
-    "Sud Ouest",
+    "Public Sénat",
+    "Valeurs actuelles",
+    "Le JDD",
     "Le Monde",
+    "RFI",
     "Nice-Matin"
    ],
-   "nb": 17,
-   "derniere": "2026-11-30T19:37:26.000Z",
+   "mediasDistincts": 10,
+   "sources": [
+    "Sud Ouest",
+    "BFMTV",
+    "L'Est républicain",
+    "Libération",
+    "Public Sénat",
+    "Valeurs actuelles",
+    "Le JDD",
+    "Le Monde",
+    "RFI",
+    "Nice-Matin"
+   ],
+   "nb": 14,
+   "derniere": "2026-11-30T19:50:10.000Z",
    "articles": [
     {
-     "media": "L'Obs",
-     "titre": "« La condamnation en appel d’un ancien président de la République pour association de malfaiteurs constitue un fait inédit et d’une gravité exceptionnelle »",
-     "url": "https://www.nouvelobs.com/justice/20261130.OBS121474/la-condamnation-en-appel-d-un-ancien-president-de-la-republique-pour-association-de-malfaiteurs-constitue-un-fait-inedit-et-d-une-gravite-exceptionnelle.html",
-     "date": "2026-11-30T19:37:26.000Z"
+     "media": "Sud Ouest",
+     "titre": "Banquet du Canon français à Biarritz : tags, coups de pression et rassemblements d’opposants… Chronologie d’un chaos annoncé",
+     "url": "https://www.sudouest.fr/pyrenees-atlantiques/biarritz/banquet-du-canon-francais-a-biarritz-tags-coups-de-pression-et-rassemblements-d-opposants-chronologie-d-un-chaos-annonce-31734047.php",
+     "date": "2026-11-30T19:50:10.000Z"
     },
     {
-     "media": "Mediapart",
-     "titre": "«Nicolas Sarkozy a conclu un pacte corruptif avec le régime libyen»: la cour d’appel confirme la condamnation de l’ex-président de la République",
-     "url": "https://www.mediapart.fr/journal/france/301126/nicolas-sarkozy-conclu-un-pacte-corruptif-avec-le-regime-libyen-la-cour-d-appel-confirme-la-condamnation-d",
-     "date": "2026-11-30T19:29:34.000Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "Financement libyen: ce qu'il faut retenir de la condamnation de Nicolas Sarkozy par la cour d'appel",
-     "url": "https://www.rfi.fr/fr/france/20261130-financement-libyen-ce-qu-il-faut-retenir-de-la-condamnation-de-nicolas-sarkozy-par-la-cour-d-appel",
-     "date": "2026-11-30T19:25:28.000Z"
-    },
-    {
-     "media": "Libération",
-     "titre": "Nicolas Sarkozy : une condamnation qui écorne la fonction présidentielle et l’image de la politique",
-     "url": "https://www.liberation.fr/idees-et-debats/editorial/nicolas-sarkozy-une-condamnation-qui-ecorne-la-fonction-presidentielle-et-limage-de-la-politique-20261130_IIGSWSV4OJANZO22GPU5MUVDNQ/",
-     "date": "2026-11-30T19:24:43.000Z"
-    },
-    {
-     "media": "Le Figaro",
-     "titre": "Nicolas Sarkozy : une condamnation moins sévère sur le plan pénal mais plus dure sur le plan moral",
-     "url": "https://www.lefigaro.fr/actualite-france/nicolas-sarkozy-une-condamnation-moins-severe-sur-le-plan-penal-mais-intraitable-sur-le-plan-moral-20261130",
-     "date": "2026-11-30T19:20:26.000Z"
-    },
-    {
-     "media": "Mediapart",
-     "titre": "Nicolas Sarkozy condamné: le journalisme est une nécessité",
-     "url": "https://www.mediapart.fr/journal/france/301126/nicolas-sarkozy-condamne-le-journalisme-est-une-necessite",
-     "date": "2026-11-30T19:08:45.000Z"
-    },
-    {
-     "media": "Le Progrès",
-     "titre": "Justice. Financement libyen : un statut de malfaiteur confirmé pour Nicolas Sarkozy, ce que révèle sa condamnation en appel",
-     "url": "https://www.leprogres.fr/faits-divers-justice/2026/11/30/financement-libyen-un-statut-de-malfaiteur-confirme-pour-nicolas-sarkozy-ce-que-revele-sa-condamnation-en-appel",
-     "date": "2026-11-30T19:00:00.000Z"
-    },
-    {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Justice. Financement libyen : un statut de malfaiteur confirmé pour Nicolas Sarkozy, ce que révèle sa condamnation en appel",
-     "url": "https://www.dna.fr/faits-divers-justice/2026/11/30/financement-libyen-un-statut-de-malfaiteur-confirme-pour-nicolas-sarkozy-ce-que-revele-sa-condamnation-en-appel",
-     "date": "2026-11-30T19:00:00.000Z"
-    },
-    {
-     "media": "Le Dauphiné libéré",
-     "titre": "Justice. Financement libyen : un statut de malfaiteur confirmé pour Nicolas Sarkozy, ce que révèle sa condamnation en appel",
-     "url": "https://www.ledauphine.com/faits-divers-justice/2026/11/30/financement-libyen-un-statut-de-malfaiteur-confirme-pour-nicolas-sarkozy-ce-que-revele-sa-condamnation-en-appel",
-     "date": "2026-11-30T19:00:00.000Z"
+     "media": "BFMTV",
+     "titre": "Appel de LFI à interdire le Canon français: \"Une société démocratique doit se demander à quel moment on doit pouvoir interdire les choses\", note Julien Aubert, vice-président de LR",
+     "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-appel-de-lfi-a-interdire-le-canon-francais-une-societe-democratique-doit-se-demander-a-quel-moment-on-doit-pouvoir-interdire-les-choses-note-julien-aubert-vice-president-de-lr_VN-202611300786.html",
+     "date": "2026-11-30T19:01:11.000Z",
+     "video": true
     },
     {
      "media": "L'Est républicain",
-     "titre": "Justice. Financement libyen : un statut de malfaiteur confirmé pour Nicolas Sarkozy, ce que révèle sa condamnation en appel",
-     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/11/30/financement-libyen-un-statut-de-malfaiteur-confirme-pour-nicolas-sarkozy-ce-que-revele-sa-condamnation-en-appel",
-     "date": "2026-11-30T19:00:00.000Z"
+     "titre": "Meuse. Macron à Verdun : Solidaires se désolidarise de l’intersyndicale",
+     "url": "https://www.estrepublicain.fr/politique/2026/11/30/macron-a-verdun-solidaires-se-desolidarise-de-l-intersyndicale",
+     "date": "2026-11-30T18:35:11.000Z"
     },
     {
-     "media": "Sud Ouest",
-     "titre": "Bassin d’Arcachon : la justice confirme la démolition partielle d’une villa de luxe construite en limite de propriété au Cap-Ferret",
-     "url": "https://www.sudouest.fr/gironde/lege-cap-ferret/bassin-d-arcachon-la-justice-confirme-la-demolition-partielle-d-une-villa-de-luxe-construite-en-limite-de-propriete-au-cap-ferret-31651619.php",
-     "date": "2026-11-30T16:20:00.000Z"
+     "media": "Libération",
+     "titre": "Une «véritable provocation politique» : à Vannes, un député écolo demande l’interdiction d’un banquet du Canon français",
+     "url": "https://www.liberation.fr/politique/une-veritable-provocation-politique-a-vannes-un-depute-ecolo-demande-linterdiction-dun-banquet-du-canon-francais-20261130_6NLGPC43CFCCZKER6GE5S25DI4/",
+     "date": "2026-11-30T16:23:03.000Z"
+    },
+    {
+     "media": "Public Sénat",
+     "titre": "Canon français : peut-on interdire ces banquets en raison de troubles à l’ordre public ?",
+     "url": "https://www.publicsenat.fr/actualites/politique/canon-francais-peut-on-interdire-ces-banquets-en-raison-de-troubles-a-lordre-public",
+     "date": "2026-11-30T15:11:16.000Z"
+    },
+    {
+     "media": "Valeurs actuelles",
+     "titre": "« Une valorisation du nazisme » : la députée LFI Mathilde Panot réclame l’interdiction des banquets du Canon Français",
+     "url": "https://www.valeursactuelles.com/societe/une-valorisation-du-nazisme-la-deputee-lfi-mathilde-panot-reclame-linterdiction-des-banquets-du-canon-francais",
+     "date": "2026-11-30T13:04:47.000Z"
+    },
+    {
+     "media": "Le JDD",
+     "titre": "LFI : Mathilde Panot exige l'interdiction des banquets du Canon français",
+     "url": "https://www.lejdd.fr/Societe/lfi-mathilde-panot-exige-linterdiction-des-banquets-du-canon-francais-190071",
+     "date": "2026-11-30T12:08:56.000Z"
     },
     {
      "media": "Le Monde",
-     "titre": "Robert Hirsch, historien : « Le projet d’une coalition autour de Jean-Luc Mélenchon confirme une perte de vigilance à gauche sur l’antisémitisme »",
-     "url": "https://www.lemonde.fr/idees/article/2026/11/30/robert-hirsch-historien-le-projet-d-une-coalition-autour-de-jean-luc-melenchon-confirme-une-perte-de-vigilance-a-gauche-sur-l-antisemitisme_6816627_3232.html",
-     "date": "2026-11-30T11:00:06.000Z"
+     "titre": "Présidentielle 2027 : les candidats interpellés sur 12 mesures pour une « alimentation saine, durable et choisie »",
+     "url": "https://www.lemonde.fr/planete/article/2026/11/30/presidentielle-2027-les-candidats-interpelles-sur-12-mesures-pour-une-alimentation-saine-durable-et-choisie_6816583_3244.html",
+     "date": "2026-11-30T04:00:09.000Z"
     },
     {
-     "media": "France 24",
-     "titre": "Affaire du financement libyen en direct : condamné en appel, Sarkozy va se pourvoir en cassation",
-     "url": "https://www.france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012",
-     "date": "2026-11-30T09:48:16.000Z"
+     "media": "BFMTV",
+     "titre": "Présidentielle, économie: l'interview en intégralité de Jean-Louis Borloo, ancien ministre",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-economie-l-interview-en-integralite-de-jean-louis-borloo-ancien-ministre_VN-202611290444.html",
+     "date": "2026-11-29T22:04:17.000Z",
+     "video": true
+    },
+    {
+     "media": "Libération",
+     "titre": "Au lendemain des incidents à Biarritz, polémiques sur les banquets du Canon français",
+     "url": "https://www.liberation.fr/politique/au-lendemain-des-incidents-a-biarritz-polemiques-sur-les-banquets-du-canon-francais-20261129_Y2SYJJ4CHNFENIAB36FIQWKRXQ/",
+     "date": "2026-11-29T19:10:57.000Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Banquet du Canon français : oui, il faut mettre les pieds dans le plat",
+     "url": "https://www.liberation.fr/idees-et-debats/banquet-du-canon-francais-oui-il-faut-mettre-les-pieds-dans-le-plat-20261129_5S4E7VTYFBCA7NEZRU6SS52ZOY/",
+     "date": "2026-11-29T15:49:25.000Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: des heurts en marge d'un rassemblement du banquet du Canon français près de Biarritz",
+     "url": "https://www.rfi.fr/fr/france/20261129-france-des-heurts-en-marge-d-un-rassemblement-du-banquet-du-canon-fran%C3%A7ais-pr%C3%A8s-de-biarritz",
+     "date": "2026-11-29T15:02:09.000Z"
     },
     {
      "media": "Nice-Matin",
-     "titre": "« Lucéram possède un beau patrimoine, avec une grande ambition mais de petits moyens » : le maire du village, célèbre pour son circuit des crèches, dans l’arrière-pays de Nice, se confie",
-     "url": "https://www.nicematin.com/societe/vie-locale/luceram-possede-un-beau-patrimoine-avec-une-grande-ambition-mais-de-petits-moyens-le-maire-du-village-celebre-pour-son-circuit-des-creches-dans-l-arriere-pays-de-nice-se-confie-10762815",
-     "date": "2026-11-29T10:45:06.000Z"
+     "titre": "Tribune libre. Dr Hervé Caël : « La République a besoin de ses corps intermédiaires »",
+     "url": "https://www.nicematin.com/societe/debat/tribune-libre-dr-herve-cael-la-republique-a-besoin-de-ses-corps-intermediaires-10769826",
+     "date": "2026-11-29T09:00:01.000Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: interrogée par la cour d'assises spéciale, la jihadiste Émilie König livre son récit",
+     "url": "https://www.rfi.fr/fr/france/20261129-france-interrog%C3%A9e-par-la-cour-d-assises-sp%C3%A9ciale-la-jihadiste-%C3%A9milie-k%C3%B6nig-livre-son-r%C3%A9cit",
+     "date": "2026-11-29T08:02:50.000Z"
     }
    ]
   }
  ],
  "sujets": [
   {
-   "medias": 5,
-   "mediasDistincts": 5,
-   "sources": [
-    "Valeurs actuelles",
-    "Le Monde",
-    "20 Minutes",
-    "France 24",
-    "L'Obs"
-   ],
-   "derniere": "2026-11-30T18:01:43.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "EN DIRECT Affaire libyenne : Nicolas Sarkozy condamné en appel à cinq ans de prison, il va se pourvoir en cassation…",
-     "url": "https://www.20minutes.fr/justice/4266817-20261130-direct-nicolas-sarkozy-ex-president-va-retourner-prison-affaire-financement-libyen?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-11-30T10:58:35.000Z"
-    },
-    {
-     "titre": "Affaire libyenne : Nicolas Sarkozy condamné à cinq ans ferme, mais reste libre",
-     "url": "https://www.valeursactuelles.com/politique/affaire-libyenne-nicolas-sarkozy-condamne-a-cinq-ans-ferme-mais-reste-libre",
-     "media": "Valeurs actuelles",
-     "date": "2026-11-30T18:01:43.000Z"
-    },
-    {
-     "titre": "Financement libyen : Nicolas Sarkozy condamné à cinq ans de prison ferme, souhaite se pourvoir en cassation",
-     "url": "https://www.lemonde.fr/politique/video/2026/11/30/financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-ferme-souhaite-se-pourvoir-en-cassation_6816661_823448.html",
-     "media": "Le Monde",
-     "date": "2026-11-30T16:54:53.000Z",
-     "video": true
-    },
-    {
-     "titre": "Affaire du financement libyen en direct : condamné en appel, Sarkozy va se pourvoir en cassation",
-     "url": "https://www.france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012",
-     "media": "France 24",
-     "date": "2026-11-30T09:48:16.000Z"
-    },
-    {
-     "titre": "Jour du jugement pour Nicolas Sarkozy dans l’affaire libyenne : va-t-il retourner en prison ?",
-     "url": "https://www.nouvelobs.com/justice/20261130.OBS121457/jour-du-jugement-pour-nicolas-sarkozy-dans-l-affaire-libyenne-va-t-il-retourner-en-prison.html",
-     "media": "L'Obs",
-     "date": "2026-11-30T05:30:11.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Cinq ans",
-    "origine": "recoupement"
-   },
-   "fait": "Condamné en appel, Sarkozy va se pourvoir en cassation",
-   "accroche": "Condamné en appel, Sarkozy va se pourvoir en cassation",
-   "essentiel": "Condamné en appel, Sarkozy va se pourvoir en cassation. Cinq médias en parlent : 20 Minutes, Valeurs actuelles, Le Monde, France 24 et L'Obs.",
-   "rubrique": "Justice"
-  },
-  {
-   "medias": 7,
+   "medias": 6,
    "mediasDistincts": 4,
    "sources": [
     "Mediapart",
-    "France Médias Monde",
+    "RFI",
     "La Croix / Le JDD",
     "Dernières Nouvelles d'Alsace / Le Monde"
    ],
@@ -685,12 +644,6 @@
      "url": "https://www.lemonde.fr/societe/article/2026/11/30/rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme_6816616_3224.html",
      "media": "Le Monde",
      "date": "2026-11-30T09:57:10.000Z"
-    },
-    {
-     "titre": "Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme",
-     "url": "https://www.france24.com/fr/france/20261129-proc%C3%A8s-de-rima-hassan-pour-apologie-du-terrorisme-d%C3%A9cision-attendue-ce-lundi",
-     "media": "France 24",
-     "date": "2026-11-29T23:25:26.000Z"
     }
    ],
    "titrePropre": {
@@ -701,11 +654,108 @@
   },
   {
    "medias": 4,
+   "mediasDistincts": 4,
+   "sources": [
+    "Ouest-France",
+    "La Croix",
+    "Nice-Matin",
+    "Mediapart"
+   ],
+   "derniere": "2026-11-30T18:16:14.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "Affaire du financement libyen : Nicolas Sarkozy est condamné à cinq ans de prison ferme, à nouveau reconnu coupable d’associations de malfaiteurs lors du procès en appel",
+     "url": "https://www.nicematin.com/societe/justice/affaire-du-financement-libyen-nicolas-sarkozy-est-condamne-a-cinq-ans-de-prison-ferme-a-nouveau-reconnu-coupable-d-associations-de-malfaiteurs-lors-du-proces-en-appel-10770407",
+     "media": "Nice-Matin",
+     "date": "2026-11-30T14:07:49.000Z"
+    },
+    {
+     "titre": "Procès du financement libyen : reconnu coupable en appel, Nicolas Sarkozy ira-t-il en prison ?",
+     "url": "https://www.ouest-france.fr/politique/nicolas-sarkozy/proces-du-financement-libyen-reconnu-coupable-en-appel-nicolas-sarkozy-ira-t-il-en-prison-0e628202-ecda-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "media": "Ouest-France",
+     "date": "2026-11-30T18:16:14.000Z"
+    },
+    {
+     "titre": "Financement libyen : Sarkozy condamné à 5 ans de prison ferme pour association de malfaiteurs",
+     "url": "https://www.la-croix.com/politique/financement-libyen-sarkozy-reconnu-coupable-d-association-de-malfaiteurs-20261130",
+     "media": "La Croix",
+     "date": "2026-11-30T14:58:32.000Z"
+    },
+    {
+     "titre": "En direct: Nicolas Sarkozy condamné à cinq ans de prison pour association de malfaiteurs",
+     "url": "https://www.mediapart.fr/journal/france/301126/en-direct-nicolas-sarkozy-condamne-cinq-ans-de-prison-pour-association-de-malfaiteurs",
+     "media": "Mediapart",
+     "date": "2026-11-30T10:48:33.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Ans de prison",
+    "origine": "recoupement"
+   },
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 4,
+   "mediasDistincts": 4,
+   "sources": [
+    "Valeurs actuelles",
+    "Le Monde",
+    "20 Minutes",
+    "L'Obs"
+   ],
+   "derniere": "2026-11-30T18:01:43.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "EN DIRECT Affaire libyenne : Nicolas Sarkozy condamné en appel à cinq ans de prison, il va se pourvoir en cassation…",
+     "url": "https://www.20minutes.fr/justice/4266817-20261130-direct-nicolas-sarkozy-ex-president-va-retourner-prison-affaire-financement-libyen?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-11-30T10:58:35.000Z"
+    },
+    {
+     "titre": "Affaire libyenne : Nicolas Sarkozy condamné à cinq ans ferme, mais reste libre",
+     "url": "https://www.valeursactuelles.com/politique/affaire-libyenne-nicolas-sarkozy-condamne-a-cinq-ans-ferme-mais-reste-libre",
+     "media": "Valeurs actuelles",
+     "date": "2026-11-30T18:01:43.000Z"
+    },
+    {
+     "titre": "Financement libyen : Nicolas Sarkozy condamné à cinq ans de prison ferme, souhaite se pourvoir en cassation",
+     "url": "https://www.lemonde.fr/politique/video/2026/11/30/financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-ferme-souhaite-se-pourvoir-en-cassation_6816661_823448.html",
+     "media": "Le Monde",
+     "date": "2026-11-30T16:54:53.000Z",
+     "video": true
+    },
+    {
+     "titre": "Jour du jugement pour Nicolas Sarkozy dans l’affaire libyenne : va-t-il retourner en prison ?",
+     "url": "https://www.nouvelobs.com/justice/20261130.OBS121457/jour-du-jugement-pour-nicolas-sarkozy-dans-l-affaire-libyenne-va-t-il-retourner-en-prison.html",
+     "media": "L'Obs",
+     "date": "2026-11-30T05:30:11.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Cinq ans",
+    "origine": "recoupement"
+   },
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 3,
    "mediasDistincts": 3,
    "sources": [
     "Libération",
     "Nice-Matin",
-    "France Médias Monde"
+    "RFI"
    ],
    "derniere": "2026-11-30T17:27:11.000Z",
    "illustration": {
@@ -716,10 +766,10 @@
    },
    "articles": [
     {
-     "titre": "Le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié, 47 ans après sa mort",
-     "url": "https://www.france24.com/fr/france/20261129-corps-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9-47-ans-apr%C3%A8s-sa-mort",
-     "media": "France 24",
-     "date": "2026-11-29T12:38:51.000Z"
+     "titre": "France: le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié",
+     "url": "https://www.rfi.fr/fr/france/20261129-france-le-corps-de-l-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9",
+     "media": "RFI",
+     "date": "2026-11-29T13:08:00.000Z"
     },
     {
      "titre": "Le corps de Robert Boulin exhumé 47 ans après sa mort : «Les analyses permettront de fermer un certain nombre de portes»",
@@ -732,68 +782,21 @@
      "url": "https://www.nicematin.com/societe/affaire-robert-boulin-le-corps-de-l-ancien-ministre-exhume-pour-etre-autopsie-10769950",
      "media": "Nice-Matin",
      "date": "2026-11-29T13:15:59.000Z"
-    },
-    {
-     "titre": "France: le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié",
-     "url": "https://www.rfi.fr/fr/france/20261129-france-le-corps-de-l-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9",
-     "media": "RFI",
-     "date": "2026-11-29T13:08:00.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Gouvernement : ce que disent les médias",
+    "titre": "Politique : ce que disent les médias",
     "origine": "regles",
     "generique": true
    },
    "fait": "Le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié",
    "accroche": "Le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié",
-   "essentiel": "Le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié, 47 ans après sa mort. Quatre médias en parlent : France 24, Libération, Nice-Matin et RFI.",
+   "essentiel": "Le corps de l’ancien ministre exhumé pour être autopsié, 47 ans après son décès. Trois médias en parlent : RFI, Libération et Nice-Matin.",
    "rubrique": "Gouvernement",
    "chiffre": {
     "valeur": "47",
     "unite": "ans"
    }
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 3,
-   "sources": [
-    "Libération",
-    "Le Figaro",
-    "France 24"
-   ],
-   "derniere": "2026-11-30T17:48:51.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Procès en appel du «financement libyen» : Sarkozy, Guéant, Hortefeux, Woerth… le détail du jugement",
-     "url": "https://www.liberation.fr/societe/police-justice/proces-en-appel-du-financement-libyen-sarkozy-gueant-hortefeux-woerth-le-detail-du-jugement-20261130_GRAM5OIX2BGCFDNX62RCFG5DX4/",
-     "media": "Libération",
-     "date": "2026-11-30T17:48:51.000Z"
-    },
-    {
-     "titre": "Sarkozy, Hortefeux, Guéant, Woerth : ce qu’il faut retenir des peines prononcées en appel dans l’affaire du «financement libyen»",
-     "url": "https://www.lefigaro.fr/actualite-france/sarkozy-hortefeux-gueant-woerth-ce-qu-il-faut-retenir-des-peines-prononcees-en-appel-dans-l-affaire-du-financement-libyen-20261130",
-     "media": "Le Figaro",
-     "date": "2026-11-30T16:08:37.000Z"
-    },
-    {
-     "titre": "Financement libyen : Sarkozy, Hortefeux et Guéant coupables d’association de malfaiteurs",
-     "url": "https://www.france24.com/fr/france/20261130-financement-libyen-cour-appel-rend-decision-nicolas-sarkozy-joue-sa-liberte-justice-france-presidentielle-prison-kadhafi",
-     "media": "France 24",
-     "date": "2026-11-30T00:09:04.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Financement libyen",
-    "origine": "recoupement"
-   },
-   "rubrique": "Justice"
   },
   {
    "medias": 3,
@@ -830,59 +833,6 @@
      "url": "https://www.lejdd.fr/politique/des-individus-cagoules-sen-prennent-a-la-convention-des-jeunes-du-rn-12-interpellations-un-policier-blesse-190005",
      "media": "Le JDD",
      "date": "2026-11-29T14:17:23.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 3,
-   "sources": [
-    "France 24",
-    "Nice-Matin",
-    "20 Minutes"
-   ],
-   "derniere": "2026-11-28T15:21:54.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "« Fuites » au profit du RN : le bureau et le domicile de l’ex-directeur de cabinet de Marine Le Pen perquisitionnés",
-     "url": "https://www.nicematin.com/societe/politique/fuites-au-profit-du-rn-le-bureau-et-le-domicile-de-l-ex-directeur-de-cabinet-de-marine-le-pen-perquisitionnes-10769565",
-     "media": "Nice-Matin",
-     "date": "2026-11-28T08:14:55.000Z"
-    },
-    {
-     "titre": "Fuites au ministère de l'Intérieur : l'ancien chef de cabinet de Marine Le Pen perquisitionné",
-     "url": "https://www.france24.com/fr/france/20261128-rassemblement-national-fuites-minist%C3%A8re-int%C3%A9rieur-ancien-chef-cabinet-marine-le-pen-perquisition-rancourt-moutouh",
-     "media": "France 24",
-     "date": "2026-11-28T15:21:54.000Z"
-    },
-    {
-     "titre": "Fuites présumées vers le RN : Le bureau et le domicile de l’ex-directeur de cabinet de Marine Le Pen perquisitionnés",
-     "url": "https://www.20minutes.fr/politique/4266426-20261128-fuites-presumees-vers-rn-bureau-domicile-ex-directeur-cabinet-marine-pen-perquisitionnes?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-11-28T00:02:44.000Z"
     }
    ],
    "titrePropre": {
@@ -939,7 +889,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Condamnation",
+    "titre": "Financement",
     "origine": "dossier"
    },
    "fait": "Financement libyen : un statut de malfaiteur confirmé pour Nicolas Sarkozy",
@@ -1136,10 +1086,10 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "Ouest-France",
-    "Nice-Matin"
+    "Libération",
+    "Le Figaro"
    ],
-   "derniere": "2026-11-30T18:16:14.000Z",
+   "derniere": "2026-11-30T17:48:51.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
@@ -1148,20 +1098,20 @@
    },
    "articles": [
     {
-     "titre": "Procès du financement libyen : reconnu coupable en appel, Nicolas Sarkozy ira-t-il en prison ?",
-     "url": "https://www.ouest-france.fr/politique/nicolas-sarkozy/proces-du-financement-libyen-reconnu-coupable-en-appel-nicolas-sarkozy-ira-t-il-en-prison-0e628202-ecda-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-     "media": "Ouest-France",
-     "date": "2026-11-30T18:16:14.000Z"
+     "titre": "Procès en appel du «financement libyen» : Sarkozy, Guéant, Hortefeux, Woerth… le détail du jugement",
+     "url": "https://www.liberation.fr/societe/police-justice/proces-en-appel-du-financement-libyen-sarkozy-gueant-hortefeux-woerth-le-detail-du-jugement-20261130_GRAM5OIX2BGCFDNX62RCFG5DX4/",
+     "media": "Libération",
+     "date": "2026-11-30T17:48:51.000Z"
     },
     {
-     "titre": "Affaire du financement libyen : Nicolas Sarkozy est condamné à cinq ans de prison ferme, à nouveau reconnu coupable d’associations de malfaiteurs lors du procès en appel",
-     "url": "https://www.nicematin.com/societe/justice/affaire-du-financement-libyen-nicolas-sarkozy-est-condamne-a-cinq-ans-de-prison-ferme-a-nouveau-reconnu-coupable-d-associations-de-malfaiteurs-lors-du-proces-en-appel-10770407",
-     "media": "Nice-Matin",
-     "date": "2026-11-30T14:07:49.000Z"
+     "titre": "Sarkozy, Hortefeux, Guéant, Woerth : ce qu’il faut retenir des peines prononcées en appel dans l’affaire du «financement libyen»",
+     "url": "https://www.lefigaro.fr/actualite-france/sarkozy-hortefeux-gueant-woerth-ce-qu-il-faut-retenir-des-peines-prononcees-en-appel-dans-l-affaire-du-financement-libyen-20261130",
+     "media": "Le Figaro",
+     "date": "2026-11-30T16:08:37.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Procès",
+    "titre": "Financement",
     "origine": "dossier"
    },
    "rubrique": "Justice"
@@ -1337,8 +1287,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Interdiction des banquets",
-    "origine": "recoupement"
+    "titre": "Interdiction",
+    "origine": "dossier"
    },
    "fait": "Mathilde Panot exige l'interdiction des banquets du Canon français",
    "accroche": "Mathilde Panot exige l'interdiction des banquets du Canon français",
@@ -1437,10 +1387,10 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "L'Obs",
-    "France 24"
+    "Nice-Matin",
+    "20 Minutes"
    ],
-   "derniere": "2026-11-27T19:12:07.000Z",
+   "derniere": "2026-11-28T08:14:55.000Z",
    "illustration": {
     "personnes": [
      {
@@ -1450,31 +1400,26 @@
       "parti": "RN",
       "lien": "#depute-PA720614",
       "credit": "Assemblée nationale"
-     },
-     {
-      "nom": "Jordan Bardella",
-      "photo": "photos/personnalites/jordan-bardella.jpg",
-      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
-      "parti": "RN",
-      "credit": "European Union, European Parliament, Wikimedia Commons"
      }
     ],
-    "partis": [],
-    "theme": "justice",
+    "partis": [
+     "RN"
+    ],
+    "theme": "politique",
     "vignette": null
    },
    "articles": [
     {
-     "titre": "En pleine affaire Bardella, Marine Le Pen s’en prend aux journalistes sur le secret des investigations",
-     "url": "https://www.nouvelobs.com/politique/20261127.OBS121391/en-pleine-affaire-bardella-marine-le-pen-s-en-prend-aux-journalistes-et-au-secret-des-investigations.html",
-     "media": "L'Obs",
-     "date": "2026-11-27T19:12:07.000Z"
+     "titre": "« Fuites » au profit du RN : le bureau et le domicile de l’ex-directeur de cabinet de Marine Le Pen perquisitionnés",
+     "url": "https://www.nicematin.com/societe/politique/fuites-au-profit-du-rn-le-bureau-et-le-domicile-de-l-ex-directeur-de-cabinet-de-marine-le-pen-perquisitionnes-10769565",
+     "media": "Nice-Matin",
+     "date": "2026-11-28T08:14:55.000Z"
     },
     {
-     "titre": "Marine Le Pen soutient Bardella et veut obliger les journalistes à respecter le secret des enquêtes",
-     "url": "https://www.france24.com/fr/france/20261127-marine-le-pen-soutient-bardella-et-veut-obliger-les-journalistes-%C3%A0-respecter-le-secret-des-enqu%C3%AAtes",
-     "media": "France 24",
-     "date": "2026-11-27T11:53:26.000Z"
+     "titre": "Fuites présumées vers le RN : Le bureau et le domicile de l’ex-directeur de cabinet de Marine Le Pen perquisitionnés",
+     "url": "https://www.20minutes.fr/politique/4266426-20261128-fuites-presumees-vers-rn-bureau-domicile-ex-directeur-cabinet-marine-pen-perquisitionnes?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-11-28T00:02:44.000Z"
     }
    ],
    "titrePropre": {
@@ -1482,53 +1427,7 @@
     "origine": "regles",
     "generique": true
    },
-   "rubrique": "Justice"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "20 Minutes",
-    "France 24"
-   ],
-   "derniere": "2026-11-27T17:20:01.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : A Berlin, Mélenchon loue Marx ou Beethoven et se défend de toute germanophobie",
-     "url": "https://www.20minutes.fr/politique/4266400-20261127-presidentielle-2027-berlin-melenchon-loue-marx-beethoven-defend-toute-germanophobie?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-11-27T17:20:01.000Z"
-    },
-    {
-     "titre": "\"Disciple de Marx\" et \"amateur\" de Beethoven : à Berlin, Mélenchon se défend d'être germanophobe",
-     "url": "https://www.france24.com/fr/france/20261127-allemagne-disciple-marx-amateur-beethoven-visite-berlin-m%C3%A9lenchon-livre-se-d%C3%A9fend-germanophobe",
-     "media": "France 24",
-     "date": "2026-11-27T16:48:40.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "A Berlin, Mélenchon loue Marx ou Beethoven et se défend de toute germanophobie",
-   "accroche": "A Berlin, Mélenchon loue Marx ou Beethoven et se défend de toute germanophobie",
-   "essentiel": "Pour la présidentielle 2027, a Berlin, Mélenchon loue Marx ou Beethoven et se défend de toute germanophobie. Deux médias en parlent : 20 Minutes et France 24.",
-   "rubrique": "Élysée 2027"
+   "rubrique": "Politique"
   },
   {
    "medias": 2,
@@ -1608,62 +1507,6 @@
     "origine": "recoupement"
    },
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "France 24",
-    "Nice-Matin"
-   ],
-   "derniere": "2026-11-27T11:26:17.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     },
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "France : Emmanuel Macron critique la “drôle d’arrogance” de Marine Le Pen",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261127-france-emmanuel-macron-critique-la-dr%C3%B4le-d-arrogance-de-marine-le-pen",
-     "media": "France 24",
-     "date": "2026-11-27T11:26:17.000Z"
-    },
-    {
-     "titre": "« Jusqu’à preuve du contraire, elle n’a pas été élue » : Emmanuel Macron critique la « drôle d’arrogance » de Marine Le Pen",
-     "url": "https://www.nicematin.com/societe/politique/jusqu-a-preuve-du-contraire-elle-n-a-pas-ete-elue-emmanuel-macron-critique-la-drole-d-arrogance-de-marine-le-pen-10768961",
-     "media": "Nice-Matin",
-     "date": "2026-11-26T20:52:13.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Drôle d arrogance",
-    "origine": "recoupement"
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
   },
   {
    "medias": 2,
@@ -1782,8 +1625,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Procès",
-    "origine": "dossier"
+    "titre": "Témoignages : actualité de la justice",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Justice"
   },
@@ -1843,6 +1687,88 @@
    "accroche": "Teddy Riner moqué sur les réseaux sociaux, Cyril Hanouna en fait un t-shirt",
    "essentiel": "Teddy Riner moqué sur les réseaux sociaux, Cyril Hanouna en fait un t-shirt. Quatre médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace, Le Dauphiné libéré et L'Est républicain.",
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-11-30T20:10:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Santé. Grâce à sa modernisation, l’hôpital de Romans-sur-Isère entre dans une nouvelle ère",
+     "url": "https://www.ledauphine.com/sante/2026/11/30/grace-a-sa-modernisation-l-hopital-de-romans-sur-isere-entre-dans-une-nouvelle-ere",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-11-30T20:10:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Santé : santé publique",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Sud Ouest"
+   ],
+   "derniere": "2026-11-30T20:09:43.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "region"
+   },
+   "articles": [
+    {
+     "titre": "Finances en Gironde : face à la Chambre régionale des comptes, le Département maintient son cap",
+     "url": "https://www.sudouest.fr/gironde/finances-en-gironde-face-a-la-chambre-regionale-des-comptes-le-departement-maintient-son-cap-31732709.php",
+     "media": "Sud Ouest",
+     "date": "2026-11-30T20:09:43.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Financement",
+    "origine": "dossier"
+   },
+   "rubrique": "Budget"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Sud Ouest"
+   ],
+   "derniere": "2026-11-30T20:01:59.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "Éditorial. Nicolas Sarkozy condamné en appel : la sanction d’un État de droit",
+     "url": "https://www.sudouest.fr/redaction/editorial/editorial-nicolas-sarkozy-condamne-en-appel-la-sanction-d-un-etat-de-droit-31735272.php",
+     "media": "Sud Ouest",
+     "date": "2026-11-30T20:01:59.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Justice : actualité de la justice",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Justice"
   },
   {
    "medias": 1,
@@ -2186,8 +2112,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Condamnation",
-    "origine": "dossier"
+    "titre": "Social : actualité de la justice",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Justice"
   },
@@ -2299,8 +2226,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Condamnation",
-    "origine": "dossier"
+    "titre": "Justice : actualité de la justice",
+    "origine": "regles",
+    "generique": true
    },
    "fait": "La cour d’appel confirme la condamnation de l’ex-président de la République",
    "accroche": "La cour d’appel confirme la condamnation de l’ex-président de la République",
@@ -2411,8 +2339,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Condamnation",
-    "origine": "dossier"
+    "titre": "Nicolas Sarkozy : actualité de la justice",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Justice"
   },
@@ -2503,8 +2432,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Condamnation",
-    "origine": "dossier"
+    "titre": "Nicolas Sarkozy : actualité de la justice",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Justice"
   },
@@ -2595,8 +2525,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Condamnation",
-    "origine": "dossier"
+    "titre": "Justice : actualité de la justice",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Justice"
   },
@@ -2710,9 +2641,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "La France insoumise et Les Républicains : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Interdiction",
+    "origine": "dossier"
    },
    "fait": "Appel de La France insoumise à interdire le Canon français",
    "accroche": "Appel de La France insoumise à interdire le Canon français",
@@ -3167,9 +3097,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Emmanuel Macron : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Interdiction",
+    "origine": "dossier"
    },
    "rubrique": "Politique"
   },
@@ -3909,8 +3838,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Procès",
-    "origine": "dossier"
+    "titre": "Justice : actualité de la justice",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Justice"
   },
@@ -4354,34 +4284,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "France 24"
-   ],
-   "derniere": "2026-11-30T17:30:40.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "N.Sarkozy : un verdict historique ?",
-     "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261130-n-sarkozy-un-verdict-historique",
-     "media": "France 24",
-     "date": "2026-11-30T17:30:40.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Le Dauphiné libéré"
    ],
    "derniere": "2026-11-30T17:30:16.000Z",
@@ -4615,34 +4517,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-11-30T17:28:53.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Lavilledieu. La tradition respectée avec la plantation du pibou",
-     "url": "https://www.ledauphine.com/politique/2026/11/30/la-tradition-respectee-avec-la-plantation-du-pibou",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-11-30T17:28:53.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Lavilledieu : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "L'Est républicain"
    ],
    "derniere": "2026-11-30T17:23:29.000Z",
@@ -4667,6 +4541,60 @@
    "fait": "Les nouveaux arrivants accueillis en mairie",
    "accroche": "Les nouveaux arrivants accueillis en mairie",
    "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-11-30T17:23:29.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Montcey. Les finances de la commune en questions",
+     "url": "https://www.estrepublicain.fr/politique/2026/11/30/les-finances-de-la-commune-en-questions",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T17:23:29.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Montcey : finances locales",
+    "origine": "regles"
+   },
+   "rubrique": "Budget"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-11-30T17:23:29.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Colombier. Travaux et maintien à domicile : les décisions du conseil municipal",
+     "url": "https://www.estrepublicain.fr/politique/2026/11/30/travaux-et-maintien-a-domicile-les-decisions-du-conseil-municipal",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T17:23:29.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Colombier : conseil municipal",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
   }
  ]
 }
