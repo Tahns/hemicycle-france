@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-11-30T12:31:04.039Z",
+ "lastUpdated": "2026-11-30T12:35:33.455Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -45,7 +45,7 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "RFI",
@@ -90,7 +90,7 @@
   {
    "nom": "L'Est républicain",
    "site": "https://www.estrepublicain.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Nice-Matin",
@@ -172,6 +172,7 @@
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
+    "L'Est républicain",
     "Sud Ouest",
     "20 Minutes",
     "RFI",
@@ -196,7 +197,7 @@
     "Ouest-France",
     "L'Obs"
    ],
-   "nb": 63,
+   "nb": 64,
    "derniere": "2026-11-30T12:28:35.000Z",
    "articles": [
     {
@@ -278,6 +279,12 @@
      "date": "2026-11-30T06:32:00.000Z"
     },
     {
+     "media": "L'Est républicain",
+     "titre": "Présidentielle 2027. Premier JT en tant que candidat : Teddy Riner dit qu'il compte aller « au bout »",
+     "url": "https://www.estrepublicain.fr/elections/2026/11/30/teddy-riner-compte-aller-au-bout-de-sa-candidature",
+     "date": "2026-11-30T06:32:00.000Z"
+    },
+    {
      "media": "Sud Ouest",
      "titre": "Présidentielle 2027 : Gérard Larcher réunit ce lundi Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau pour tenter de sortir de l’impasse",
      "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-gerard-larcher-reunit-ce-lundi-gabriel-attal-david-lisnard-edouard-philippe-et-bruno-retailleau-pour-tenter-de-sortir-de-l-impasse-31727680.php",
@@ -313,13 +320,17 @@
    "id": "affaire",
    "titre": "Affaire",
    "motifs": [
-    "affaire"
+    "affaire",
+    "association"
    ],
    "medias": [
     "La Dépêche",
     "Le Figaro",
     "Mediapart",
+    "L'Est républicain",
+    "France 24",
     "Nice-Matin",
+    "Sud Ouest",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
@@ -328,31 +339,33 @@
     "Europe 1",
     "Le JDD"
    ],
-   "mediasDistincts": 8,
+   "mediasDistincts": 10,
    "sources": [
     "La Dépêche",
     "Le Figaro",
     "Mediapart",
-    "Nice-Matin",
     "EBRA",
+    "France 24",
+    "Nice-Matin",
+    "Sud Ouest",
     "L'Obs",
     "L'Humanité",
     "Groupe Bolloré"
    ],
-   "nb": 13,
-   "derniere": "2026-11-30T12:19:25.000Z",
+   "nb": 18,
+   "derniere": "2026-11-30T12:30:20.000Z",
    "articles": [
     {
      "media": "La Dépêche",
      "titre": "DIRECT. Nicolas Sarkozy va-t-il retourner en prison ? L'ancien président vient d'arriver au tribunal, la décision dans l'affaire du financement libyen est imminente",
      "url": "https://www.ladepeche.fr/2026/11/30/direct-nicolas-sarkozy-la-decision-en-appel-dans-le-proces-du-financement-libyen-rendue-ce-lundi-apres-midi-va-t-il-retourner-en-prison-sil-est-13678427.php",
-     "date": "2026-11-30T12:19:25.000Z"
+     "date": "2026-11-30T12:30:20.000Z"
     },
     {
      "media": "Le Figaro",
-     "titre": "Relaxe, aggravation de la peine, retour en prison… Quelles issues possibles pour Nicolas Sarkozy après deux procès sur l’affaire libyenne ?",
+     "titre": "Quelles issues possibles pour Nicolas Sarkozy dans l’affaire du «financement libyen» ?",
      "url": "https://www.lefigaro.fr/politique/relaxe-aggravation-de-la-peine-retour-en-prison-quelles-issues-possibles-pour-nicolas-sarkozy-apres-deux-proces-sur-l-affaire-libyenne-20261130",
-     "date": "2026-11-30T11:50:00.000Z"
+     "date": "2026-11-30T12:28:26.000Z"
     },
     {
      "media": "Mediapart",
@@ -361,10 +374,28 @@
      "date": "2026-11-30T10:48:33.000Z"
     },
     {
+     "media": "L'Est républicain",
+     "titre": "Nancy. Cette association a reçu toutes les notes de frais du maire et les factures qu’elle demandait",
+     "url": "https://www.estrepublicain.fr/politique/2026/11/30/cette-association-a-recu-toutes-les-notes-de-frais-du-maire-et-les-factures-qu-elle-demandait",
+     "date": "2026-11-30T10:30:00.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "En direct : Nicolas Sarkozy bientôt fixé dans l'affaire du financement libyen de sa campagne de 2007",
+     "url": "https://www.france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012",
+     "date": "2026-11-30T09:48:16.000Z"
+    },
+    {
      "media": "Nice-Matin",
      "titre": "Le mentonnais Louis Sarkozy et le reste du clan réunis avant la décision de la Cour d’appel attendue ce lundi pour l’affaire du financement libyen",
      "url": "https://www.nicematin.com/societe/justice/le-mentonnais-louis-sarkozy-et-le-reste-du-clan-reunis-avant-la-decision-de-la-cour-d-appel-attendue-ce-lundi-pour-l-affaire-du-financement-libyen-10770360",
      "date": "2026-11-30T09:45:04.000Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Des centaines de scientifiques et d’associations appellent à une alimentation « saine et durable » et demandent à en faire une priorité politique",
+     "url": "https://www.sudouest.fr/economie/alimentation/des-centaines-de-scientifiques-et-d-associations-appellent-a-une-alimentation-saine-et-durable-et-demandent-a-en-faire-une-priorite-politique-31727866.php",
+     "date": "2026-11-30T07:12:28.000Z"
     },
     {
      "media": "Le Progrès",
@@ -397,12 +428,6 @@
      "date": "2026-11-29T17:35:03.000Z"
     },
     {
-     "media": "L'Obs",
-     "titre": "Nicolas Sarkozy à l’heure du délibéré dans l’affaire libyenne : « Ce procès tend un miroir à notre démocratie »",
-     "url": "https://www.nouvelobs.com/justice/20261129.OBS121452/nicolas-sarkozy-a-l-heure-du-delibere-dans-l-affaire-libyenne-ce-proces-tend-un-miroir-a-notre-democratie.html",
-     "date": "2026-11-29T17:00:04.000Z"
-    },
-    {
      "media": "Europe 1",
      "titre": "Affaire Robert Boulin : le corps de l'ancien ministre a été exhumé pour être autopsié",
      "url": "https://www.europe1.fr/police-justice/affaire-robert-boulin-le-corps-de-lancien-ministre-a-ete-exhume-pour-etre-autopsie-1247110?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
@@ -413,288 +438,139 @@
      "titre": "Monaco : soupçons d’espionnage, guerre de clans autour d’Albert II… L’affaire qui remonte jusqu’à l’Élysée",
      "url": "https://www.lejdd.fr/International/monaco-soupcons-despionnage-guerre-de-clans-autour-dalbert-ii-laffaire-qui-remonte-jusqua-lelysee-189870",
      "date": "2026-11-29T11:19:03.000Z"
-    },
-    {
-     "media": "Le JDD",
-     "titre": "Affaires du RN : le soupçon d'un maccarthysme d'État",
-     "url": "https://www.lejdd.fr/politique/affaires-du-rn-le-soupcon-dun-maccarthysme-detat-189972",
-     "date": "2026-11-29T06:33:49.000Z"
     }
    ]
   },
   {
-   "id": "budget",
-   "titre": "Budget",
+   "id": "ancien",
+   "titre": "Ancien",
    "motifs": [
-    "budget",
-    "partie"
+    "ancien",
+    "craint"
    ],
    "medias": [
-    "Libération",
-    "Le Monde",
-    "BFMTV",
-    "Europe 1",
-    "Public Sénat",
-    "Ouest-France",
+    "La Dépêche",
+    "L'Est républicain",
+    "Le Dauphiné libéré",
+    "Le JDD",
+    "Le Progrès",
     "Dernières Nouvelles d'Alsace",
-    "Le JDD"
-   ],
-   "mediasDistincts": 7,
-   "sources": [
-    "Libération",
-    "Le Monde",
     "BFMTV",
-    "Groupe Bolloré",
-    "Public Sénat",
-    "Ouest-France",
-    "Dernières Nouvelles d'Alsace"
+    "L'Humanité",
+    "RFI",
+    "Europe 1",
+    "France 24"
    ],
-   "nb": 18,
-   "derniere": "2026-11-30T12:24:41.000Z",
+   "mediasDistincts": 6,
+   "sources": [
+    "La Dépêche",
+    "EBRA",
+    "Groupe Bolloré",
+    "BFMTV",
+    "L'Humanité",
+    "France Médias Monde"
+   ],
+   "nb": 15,
+   "derniere": "2026-11-30T12:30:20.000Z",
    "articles": [
     {
-     "media": "Libération",
-     "titre": "EN DIRECT – Soupçons de financement libyen : Nicolas Sarkozy est arrivé au palais de justice, la décision attendue à partir de 13h30",
-     "url": "https://www.liberation.fr/societe/police-justice/en-direct-soupcons-de-financement-libyen-nicolas-sarkozy-saura-ce-lundi-sil-retourne-en-prison-20261130_KDHONKVQVVAGVBWACZAJCXP32U/",
-     "date": "2026-11-30T12:24:41.000Z"
+     "media": "La Dépêche",
+     "titre": "DIRECT. Nicolas Sarkozy va-t-il retourner en prison ? L'ancien président vient d'arriver au tribunal, la décision dans l'affaire du financement libyen est imminente",
+     "url": "https://www.ladepeche.fr/2026/11/30/direct-nicolas-sarkozy-la-decision-en-appel-dans-le-proces-du-financement-libyen-rendue-ce-lundi-apres-midi-va-t-il-retourner-en-prison-sil-est-13678427.php",
+     "date": "2026-11-30T12:30:20.000Z"
     },
     {
-     "media": "Le Monde",
-     "titre": "Budget 2027 : avant une réunion à Matignon, Olivier Faure affirme qu’« en l’état », le PS censurera un « projet de budget régressif »",
-     "url": "https://www.lemonde.fr/politique/article/2026/11/30/budget-2027-avant-une-reunion-a-matignon-olivier-faure-affirme-qu-en-l-etat-le-ps-censurera-un-projet-de-budget-regressif_6816622_823448.html",
-     "date": "2026-11-30T10:46:24.000Z"
+     "media": "L'Est républicain",
+     "titre": "Thierville-sur-Meuse. Le rez-de-chaussée de l’ancien presbytère loué à l’association des maires de Meuse",
+     "url": "https://www.estrepublicain.fr/politique/2026/11/30/le-rez-de-chaussee-de-l-ancien-presbytere-loue-a-l-association-des-maires-de-meuse",
+     "date": "2026-11-30T10:30:00.000Z"
     },
     {
-     "media": "BFMTV",
-     "titre": "Jean-Pierre Farandou: \"Ce budget doit nous permettre de montrer aux Français que nous savons être efficaces avec l'argent des contribuables\"",
-     "url": "https://www.bfmtv.com/politique/gouvernement/video-jean-pierre-farandou-ce-budget-doit-nous-permettre-de-montrer-aux-francais-que-nous-savons-etre-efficaces-avec-l-argent-des-contribuables_VN-202611300362.html",
-     "date": "2026-11-30T09:57:51.000Z",
-     "video": true
-    },
-    {
-     "media": "Europe 1",
-     "titre": "PIB en recul, impasse sur le budget... La France dans l'inconnu sur le plan économique à cinq mois de la présidentielle",
-     "url": "https://www.europe1.fr/politique/pib-en-recul-impasse-sur-le-budget-la-france-dans-linconnu-sur-le-plan-economique-a-cinq-mois-de-la-presidentielle-1247416?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "date": "2026-11-30T08:20:00.000Z"
-    },
-    {
-     "media": "Public Sénat",
-     "titre": "Budget : que contient la partie recettes adoptée par le Sénat ?",
-     "url": "https://www.publicsenat.fr/actualites/politique/budget-que-contient-la-partie-recettes-adoptee-par-le-senat",
-     "date": "2026-11-29T18:59:22.000Z"
-    },
-    {
-     "media": "Libération",
-     "titre": "Budget : premier feu vert au Sénat, à l’aube d’une semaine de négociations",
-     "url": "https://www.liberation.fr/politique/budget-premier-feu-vert-au-senat-a-laube-dune-semaine-de-negociations-20261129_CFLQ7WWTCZEYLO3H7YC2KNSOOQ/",
-     "date": "2026-11-29T18:43:33.000Z"
-    },
-    {
-     "media": "Ouest-France",
-     "titre": "Budget 2027 : le Sénat adopte la partie recettes avant une semaine de tractations décisives pour le Premier ministre",
-     "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-senat-adopte-la-partie-recettes-avant-une-semaine-de-tractations-decisives-pour-le-premier-ministre-0ce89726-ec1d-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-     "date": "2026-11-29T18:09:24.000Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Budget 2027 : le Sénat adopte la partie « recettes » du PLF, une étape importante à l’aube d’une semaine de négociations cruciales",
-     "url": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-adopte-la-partie-recettes-du-plf-une-etape-importante-a-l-aube-d-une-semaine-de-negociations-cruciales_6816374_823448.html",
-     "date": "2026-11-29T17:53:32.000Z"
-    },
-    {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Économie. Budget 2027 : le Sénat adopte la partie recettes, Lecornu entame une semaine de tractations",
-     "url": "https://www.dna.fr/economie/2026/11/29/budget-2027-le-senat-adopte-la-partie-recettes-lecornu-entame-une-semaine-de-tractations",
-     "date": "2026-11-29T17:40:00.000Z"
-    },
-    {
-     "media": "Public Sénat",
-     "titre": "Budget : le Sénat adopte la partie recettes du projet de loi de finances",
-     "url": "https://www.publicsenat.fr/actualites/politique/budget-le-senat-adopte-la-partie-recettes-du-projet-de-loi-de-finances",
-     "date": "2026-11-29T17:23:42.000Z"
-    },
-    {
-     "media": "Libération",
-     "titre": "Budget : Sébastien Chenu brandit «l’esprit de responsabilité» des députés RN si une censure se présentait",
-     "url": "https://www.liberation.fr/politique/budget-sebastien-chenu-brandit-lesprit-de-responsabilite-des-deputes-rn-si-une-censure-se-presentait-20261129_W64WJ5QUSJDXVKW2CZTWB5EMBY/",
-     "date": "2026-11-29T16:49:49.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Dieynaba Diop, porte-parole du PS: \"Si François Hollande voulait être candidat, il aurait dû participer à la primaire\"",
-     "url": "https://www.bfmtv.com/politique/parti-socialiste/video-dieynaba-diop-porte-parole-du-ps-si-francois-hollande-voulait-etre-candidat-il-aurait-du-participer-a-la-primaire_VN-202611290336.html",
-     "date": "2026-11-29T16:45:10.000Z",
-     "video": true
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Budget 2027 : le Sénat fait machine arrière sur la fiscalisation des affections longue durée",
-     "url": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-fait-machine-arriere-sur-la-fiscalisation-des-affections-longue-duree_6816363_823448.html",
-     "date": "2026-11-29T16:28:37.000Z"
+     "media": "Le Dauphiné libéré",
+     "titre": "Chambéry. Face à la crainte de la suppression des aides de la Ville pour les classes de découverte, la mairie va-t-elle arrêter d’aider le privé ?",
+     "url": "https://www.ledauphine.com/education/2026/11/30/face-a-la-crainte-de-la-supression-des-aides-de-la-ville-pour-les-classes-de-decouverte-la-mairie-va-t-elle-arreter-d-aider-le-prive",
+     "date": "2026-11-30T06:05:00.000Z"
     },
     {
      "media": "Le JDD",
-     "titre": "Budget 2027 : «Refuser le compromis, ce serait jouer contre les Français», avertit Mathieu Lefèvre",
-     "url": "https://www.lejdd.fr/politique/budget-2027-refuser-le-compromis-ce-serait-jouer-contre-les-francais-avertit-mathieu-lefevre-189951",
-     "date": "2026-11-29T07:05:04.000Z"
+     "titre": "PMA : pourquoi la légalisation du DPI-A, qui permet de sélectionner les embryons, ravive les craintes d’eugénisme",
+     "url": "https://www.lejdd.fr/Societe/pma-pourquoi-la-legalisation-du-dpi-a-qui-permet-de-selectionner-les-embryons-ravive-les-craintes-deugenisme-189906",
+     "date": "2026-11-30T05:00:06.000Z"
+    },
+    {
+     "media": "Le Progrès",
+     "titre": "Mathieu, 41 ans. Cet ancien gilet jaune craint que l'élection n’accouche d’une « guerre civile plutôt qu’une révolution »",
+     "url": "https://www.leprogres.fr/elections/2026/11/30/cet-ancien-gilet-jaune-craint-que-l-election-n-accouche-d-une-guerre-civile-plutot-qu-une-revolution",
+     "date": "2026-11-30T04:29:00.000Z"
+    },
+    {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Mathieu, 41 ans. Cet ancien gilet jaune craint que l'élection n’accouche d’une « guerre civile plutôt qu’une révolution »",
+     "url": "https://www.dna.fr/elections/2026/11/30/cet-ancien-gilet-jaune-craint-que-l-election-n-accouche-d-une-guerre-civile-plutot-qu-une-revolution",
+     "date": "2026-11-30T04:29:00.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Mathieu, 41 ans. Cet ancien gilet jaune craint que l'élection n’accouche d’une « guerre civile plutôt qu’une révolution »",
+     "url": "https://www.ledauphine.com/elections/2026/11/30/cet-ancien-gilet-jaune-craint-que-l-election-n-accouche-d-une-guerre-civile-plutot-qu-une-revolution",
+     "date": "2026-11-30T04:29:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Mathieu, 41 ans. Cet ancien gilet jaune craint que l'élection n’accouche d’une « guerre civile plutôt qu’une révolution »",
+     "url": "https://www.estrepublicain.fr/politique/2026/11/30/cet-ancien-gilet-jaune-juge-la-colere-legitime-du-peuple",
+     "date": "2026-11-30T04:29:00.000Z"
+    },
+    {
+     "media": "BFMTV",
+     "titre": "Présidentielle, économie: l'interview en intégralité de Jean-Louis Borloo, ancien ministre",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-economie-l-interview-en-integralite-de-jean-louis-borloo-ancien-ministre_VN-202611290444.html",
+     "date": "2026-11-29T22:04:17.000Z",
+     "video": true
+    },
+    {
+     "media": "BFMTV",
+     "titre": "Jean-Louis Borloo, ancien ministre: \"Moi ma conviction c'est qu'il faut embarquer le peuple français\"",
+     "url": "https://www.bfmtv.com/politique/video-jean-louis-borloo-ancien-ministre-moi-ma-conviction-c-est-qu-il-faut-embarquer-le-peuple-francais_VN-202611290415.html",
+     "date": "2026-11-29T21:07:21.000Z",
+     "video": true
+    },
+    {
+     "media": "L'Humanité",
+     "titre": "Affaire Takieddine : l’opération « Sauver Sarko » de Mimi Marchand, énième casserole judiciaire de l’ancien président",
+     "url": "https://www.humanite.fr/politique/bfmtv/affaire-takieddine-loperation-sauver-sarko-de-mimi-marchand-enieme-casserole-judiciaire-de-lancien-president",
+     "date": "2026-11-29T17:35:03.000Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié",
+     "url": "https://www.rfi.fr/fr/france/20261129-france-le-corps-de-l-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9",
+     "date": "2026-11-29T13:08:00.000Z"
+    },
+    {
+     "media": "Europe 1",
+     "titre": "Affaire Robert Boulin : le corps de l'ancien ministre a été exhumé pour être autopsié",
+     "url": "https://www.europe1.fr/police-justice/affaire-robert-boulin-le-corps-de-lancien-ministre-a-ete-exhume-pour-etre-autopsie-1247110?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "date": "2026-11-29T11:57:03.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Fuites au ministère de l'Intérieur : l'ancien chef de cabinet de Marine Le Pen perquisitionné",
+     "url": "https://www.france24.com/fr/france/20261128-rassemblement-national-fuites-minist%C3%A8re-int%C3%A9rieur-ancien-chef-cabinet-marine-le-pen-perquisition-rancourt-moutouh",
+     "date": "2026-11-28T15:21:54.000Z"
     }
    ]
   }
  ],
  "sujets": [
   {
-   "medias": 7,
-   "mediasDistincts": 5,
-   "sources": [
-    "EBRA",
-    "Le Figaro",
-    "RFI",
-    "Nice-Matin",
-    "20 Minutes"
-   ],
-   "derniere": "2026-11-30T12:10:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Justice. Financement libyen : Nicolas Sarkozy de retour en prison ? La cour d'appel va rendre sa décision",
-     "url": "https://www.leprogres.fr/faits-divers-justice/2026/11/30/financement-libyen-nicolas-sarkozy-de-retour-en-prison-la-cour-d-appel-va-rendre-sa-decision",
-     "media": "Le Progrès",
-     "date": "2026-11-30T12:10:00.000Z"
-    },
-    {
-     "titre": "Justice. Financement libyen : Nicolas Sarkozy de retour en prison ? La cour d'appel va rendre sa décision",
-     "url": "https://www.dna.fr/faits-divers-justice/2026/11/30/financement-libyen-nicolas-sarkozy-de-retour-en-prison-la-cour-d-appel-va-rendre-sa-decision",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-11-30T12:10:00.000Z"
-    },
-    {
-     "titre": "Justice. Financement libyen : Nicolas Sarkozy de retour en prison ? La cour d'appel va rendre sa décision",
-     "url": "https://www.ledauphine.com/faits-divers-justice/2026/11/30/financement-libyen-nicolas-sarkozy-de-retour-en-prison-la-cour-d-appel-va-rendre-sa-decision",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-11-30T12:10:00.000Z"
-    },
-    {
-     "titre": "Relaxe, aggravation de la peine, retour en prison… Quelles issues possibles pour Nicolas Sarkozy après deux procès sur l’affaire libyenne ?",
-     "url": "https://www.lefigaro.fr/politique/relaxe-aggravation-de-la-peine-retour-en-prison-quelles-issues-possibles-pour-nicolas-sarkozy-apres-deux-proces-sur-l-affaire-libyenne-20261130",
-     "media": "Le Figaro",
-     "date": "2026-11-30T11:50:00.000Z"
-    },
-    {
-     "titre": "DIRECT - Procès du financement libyen: Nicolas Sarkozy suspendu à la décision de la cour d'appel",
-     "url": "https://www.rfi.fr/fr/france/20261130-direct-proc%C3%A8s-du-financement-libyen-nicolas-sarkozy-suspendu-%C3%A0-la-d%C3%A9cision-de-la-cour-d-appel",
-     "media": "RFI",
-     "date": "2026-11-30T11:09:47.000Z"
-    },
-    {
-     "titre": "Procès en appel du financement libyen : avec la décision attendue ce lundi, Nicolas Sarkozy joue sa liberté et sa postérité",
-     "url": "https://www.nicematin.com/societe/justice/proces-en-appel-du-financement-libyen-avec-la-decision-attendue-ce-lundi-nicolas-sarkozy-joue-sa-liberte-et-sa-posterite-10770160",
-     "media": "Nice-Matin",
-     "date": "2026-11-30T06:00:59.000Z"
-    },
-    {
-     "titre": "Procès du financement libyen : Retour en prison ou relaxe ? Sarkozy joue gros ce lundi devant la justice",
-     "url": "https://www.20minutes.fr/justice/4266638-20261130-proces-financement-libyen-retour-prison-relaxe-sarkozy-joue-gros-lundi-devant-justice?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-11-30T02:24:23.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Financement libyen",
-    "origine": "recoupement"
-   },
-   "rubrique": "Justice"
-  },
-  {
-   "medias": 5,
-   "mediasDistincts": 5,
-   "sources": [
-    "Public Sénat",
-    "Libération",
-    "Ouest-France",
-    "Le Monde",
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-11-29T18:59:22.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget 2027 : le Sénat adopte la partie recettes avant une semaine de tractations décisives pour le Premier ministre",
-     "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-senat-adopte-la-partie-recettes-avant-une-semaine-de-tractations-decisives-pour-le-premier-ministre-0ce89726-ec1d-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-     "media": "Ouest-France",
-     "date": "2026-11-29T18:09:24.000Z"
-    },
-    {
-     "titre": "Budget : que contient la partie recettes adoptée par le Sénat ?",
-     "url": "https://www.publicsenat.fr/actualites/politique/budget-que-contient-la-partie-recettes-adoptee-par-le-senat",
-     "media": "Public Sénat",
-     "date": "2026-11-29T18:59:22.000Z"
-    },
-    {
-     "titre": "Budget : premier feu vert au Sénat, à l’aube d’une semaine de négociations",
-     "url": "https://www.liberation.fr/politique/budget-premier-feu-vert-au-senat-a-laube-dune-semaine-de-negociations-20261129_CFLQ7WWTCZEYLO3H7YC2KNSOOQ/",
-     "media": "Libération",
-     "date": "2026-11-29T18:43:33.000Z"
-    },
-    {
-     "titre": "Budget 2027 : le Sénat adopte la partie « recettes » du PLF, une étape importante à l’aube d’une semaine de négociations cruciales",
-     "url": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-adopte-la-partie-recettes-du-plf-une-etape-importante-a-l-aube-d-une-semaine-de-negociations-cruciales_6816374_823448.html",
-     "media": "Le Monde",
-     "date": "2026-11-29T17:53:32.000Z"
-    },
-    {
-     "titre": "Économie. Budget 2027 : le Sénat adopte la partie recettes, Lecornu entame une semaine de tractations",
-     "url": "https://www.dna.fr/economie/2026/11/29/budget-2027-le-senat-adopte-la-partie-recettes-lecornu-entame-une-semaine-de-tractations",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-11-29T17:40:00.000Z"
-    },
-    {
-     "titre": "Budget : le Sénat adopte la partie recettes du projet de loi de finances",
-     "url": "https://www.publicsenat.fr/actualites/politique/budget-le-senat-adopte-la-partie-recettes-du-projet-de-loi-de-finances",
-     "media": "Public Sénat",
-     "date": "2026-11-29T17:23:42.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
-   },
-   "fait": "Budget 2027 : le Sénat adopte la partie recettes, Lecornu entame une semaine de tractations",
-   "accroche": "Budget 2027 : le Sénat adopte la partie recettes, Lecornu entame une semaine de tractations",
-   "essentiel": "Sur le budget 2027, le Sénat adopte la partie recettes, Lecornu entame une semaine de tractations. Cinq médias en parlent : Ouest-France, Public Sénat, Libération, Le Monde et Dernières Nouvelles d'Alsace.",
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
-  },
-  {
-   "medias": 5,
+   "medias": 6,
    "mediasDistincts": 5,
    "sources": [
     "Ouest-France",
     "La Dépêche",
     "Nice-Matin",
-    "RFI",
+    "France Médias Monde",
     "Europe 1"
    ],
    "derniere": "2026-11-29T15:49:43.000Z",
@@ -734,6 +610,12 @@
      "url": "https://www.rfi.fr/fr/france/20261129-france-le-corps-de-l-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9",
      "media": "RFI",
      "date": "2026-11-29T13:08:00.000Z"
+    },
+    {
+     "titre": "Le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié, 47 ans après sa mort",
+     "url": "https://www.france24.com/fr/france/20261129-corps-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9-47-ans-apr%C3%A8s-sa-mort",
+     "media": "France 24",
+     "date": "2026-11-29T12:38:51.000Z"
     }
    ],
    "titrePropre": {
@@ -742,12 +624,84 @@
    },
    "fait": "Le corps de l'ancien ministre a été exhumé pour être autopsié",
    "accroche": "Le corps de l'ancien ministre a été exhumé pour être autopsié",
-   "essentiel": "Le corps de l’ancien ministre exhumé pour être autopsié, 47 ans après son décès. Le corps de l’ancien ministre exhumé, cinq questions autour d’une mort énigmatique survenue il y a 47 ans. Cinq médias en parlent : Europe 1, Ouest-France, La Dépêche, Nice-Matin et RFI.",
+   "essentiel": "Le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié, 47 ans après sa mort. Le corps de l’ancien ministre exhumé, cinq questions autour d’une mort énigmatique survenue il y a 47 ans. Six médias en parlent.",
    "rubrique": "Gouvernement",
    "chiffre": {
     "valeur": "47",
     "unite": "ans"
    }
+  },
+  {
+   "medias": 5,
+   "mediasDistincts": 5,
+   "sources": [
+    "Libération",
+    "Ouest-France",
+    "Le Monde",
+    "Dernières Nouvelles d'Alsace",
+    "Public Sénat"
+   ],
+   "derniere": "2026-11-29T18:43:33.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Budget 2027 : le Sénat adopte la partie recettes avant une semaine de tractations décisives pour le Premier ministre",
+     "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-senat-adopte-la-partie-recettes-avant-une-semaine-de-tractations-decisives-pour-le-premier-ministre-0ce89726-ec1d-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "media": "Ouest-France",
+     "date": "2026-11-29T18:09:24.000Z"
+    },
+    {
+     "titre": "Budget : premier feu vert au Sénat, à l’aube d’une semaine de négociations",
+     "url": "https://www.liberation.fr/politique/budget-premier-feu-vert-au-senat-a-laube-dune-semaine-de-negociations-20261129_CFLQ7WWTCZEYLO3H7YC2KNSOOQ/",
+     "media": "Libération",
+     "date": "2026-11-29T18:43:33.000Z"
+    },
+    {
+     "titre": "Budget 2027 : le Sénat adopte la partie « recettes » du PLF, une étape importante à l’aube d’une semaine de négociations cruciales",
+     "url": "https://www.lemonde.fr/politique/article/2026/11/29/budget-2027-le-senat-adopte-la-partie-recettes-du-plf-une-etape-importante-a-l-aube-d-une-semaine-de-negociations-cruciales_6816374_823448.html",
+     "media": "Le Monde",
+     "date": "2026-11-29T17:53:32.000Z"
+    },
+    {
+     "titre": "Économie. Budget 2027 : le Sénat adopte la partie recettes, Lecornu entame une semaine de tractations",
+     "url": "https://www.dna.fr/economie/2026/11/29/budget-2027-le-senat-adopte-la-partie-recettes-lecornu-entame-une-semaine-de-tractations",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-11-29T17:40:00.000Z"
+    },
+    {
+     "titre": "Budget : le Sénat adopte la partie recettes du projet de loi de finances",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-le-senat-adopte-la-partie-recettes-du-projet-de-loi-de-finances",
+     "media": "Public Sénat",
+     "date": "2026-11-29T17:23:42.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Sénat : vote sur les finances publiques",
+    "origine": "regles"
+   },
+   "fait": "Budget 2027 : le Sénat adopte la partie recettes, Lecornu entame une semaine de tractations",
+   "accroche": "Budget 2027 : le Sénat adopte la partie recettes, Lecornu entame une semaine de tractations",
+   "essentiel": "Sur le budget 2027, le Sénat adopte la partie recettes, Lecornu entame une semaine de tractations. Cinq médias en parlent : Ouest-France, Libération, Le Monde, Dernières Nouvelles d'Alsace et Public Sénat.",
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
   },
   {
    "medias": 5,
@@ -808,13 +762,13 @@
    "rubrique": "Élysée 2027"
   },
   {
-   "medias": 8,
+   "medias": 10,
    "mediasDistincts": 4,
    "sources": [
     "Sud Ouest",
-    "RFI",
+    "France Médias Monde",
     "La Croix / Le JDD",
-    "Le Progrès / Dernières Nouvelles d'Alsace / Le Dauphiné libéré / Le Monde"
+    "Le Progrès / Dernières Nouvelles d'Alsace / Le Dauphiné libéré / L'Est républicain / Le Monde"
    ],
    "derniere": "2026-11-30T10:39:52.000Z",
    "illustration": {
@@ -875,10 +829,22 @@
      "date": "2026-11-30T10:03:00.000Z"
     },
     {
+     "titre": "Paris. Apologie du terrorisme : Rima Hassan condamnée à six mois de prison avec sursis, sans peine d'inéligibilité",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/11/30/apologie-du-terrorisme-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-sans-peine-d-ineligibilite",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T10:03:00.000Z"
+    },
+    {
      "titre": "Apologie du terrorisme : Rima Hassan condamnée à six mois de prison avec sursis",
      "url": "https://www.lejdd.fr/politique/apologie-du-terrorisme-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-190044",
      "media": "Le JDD",
      "date": "2026-11-30T10:01:09.000Z"
+    },
+    {
+     "titre": "Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme",
+     "url": "https://www.france24.com/fr/france/20261129-proc%C3%A8s-de-rima-hassan-pour-apologie-du-terrorisme-d%C3%A9cision-attendue-ce-lundi",
+     "media": "France 24",
+     "date": "2026-11-29T23:25:26.000Z"
     }
    ],
    "titrePropre": {
@@ -887,11 +853,11 @@
    },
    "fait": "L’eurodéputée La France insoumise condamnée à six mois de prison avec sursis pour apologie du terrorisme",
    "accroche": "L’eurodéputée La France insoumise condamnée à six mois de prison avec sursis pour apologie du terrorisme",
-   "essentiel": "L’eurodéputée La France insoumise condamnée à six mois de prison avec sursis pour apologie du terrorisme, sans peine d’inéligibilité. Huit médias en parlent.",
+   "essentiel": "L’eurodéputée La France insoumise condamnée à six mois de prison avec sursis pour apologie du terrorisme, sans peine d’inéligibilité. Dix médias en parlent.",
    "rubrique": "Justice"
   },
   {
-   "medias": 6,
+   "medias": 7,
    "mediasDistincts": 4,
    "sources": [
     "EBRA",
@@ -934,6 +900,12 @@
      "date": "2026-11-30T06:32:00.000Z"
     },
     {
+     "titre": "Présidentielle 2027. Premier JT en tant que candidat : Teddy Riner dit qu'il compte aller « au bout »",
+     "url": "https://www.estrepublicain.fr/elections/2026/11/30/teddy-riner-compte-aller-au-bout-de-sa-candidature",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T06:32:00.000Z"
+    },
+    {
      "titre": "France : le judoka Teddy Riner veut aller «au bout» de sa candidature à la présidentielle",
      "url": "https://www.rfi.fr/fr/france/20261129-france-le-judoka-teddy-riner-veut-aller-au-bout-de-sa-candidature-%C3%A0-la-pr%C3%A9sidentielle",
      "media": "RFI",
@@ -958,18 +930,18 @@
    },
    "fait": "Pour la présidentielle 2027, Invité sur France 2, Teddy Riner assure qu'il compte bien aller « au bout » de sa candidature",
    "accroche": "Pour la présidentielle 2027, Invité sur France 2, Teddy Riner assure qu'il compte bien aller « au bout » de sa candidature",
-   "essentiel": "Pour la présidentielle 2027, Invité sur France 2, Teddy Riner assure qu'il compte bien aller « au bout » de sa candidature. Teddy Riner assure qu'il ne se retirera pas de la course à la présidentielle. Six médias en parlent.",
+   "essentiel": "Pour la présidentielle 2027, Invité sur France 2, Teddy Riner assure qu'il compte bien aller « au bout » de sa candidature. Teddy Riner assure qu'il ne se retirera pas de la course à la présidentielle. Sept médias en parlent.",
    "rubrique": "Élysée 2027"
   },
   {
-   "medias": 3,
+   "medias": 7,
    "mediasDistincts": 3,
    "sources": [
-    "La Dépêche",
-    "Sud Ouest",
-    "L'Obs"
+    "EBRA",
+    "France Médias Monde",
+    "20 Minutes"
    ],
-   "derniere": "2026-11-30T12:19:25.000Z",
+   "derniere": "2026-11-30T12:10:00.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
@@ -978,28 +950,54 @@
    },
    "articles": [
     {
-     "titre": "Financement libyen : Nicolas Sarkozy peut-il retourner en prison en cas de confirmation de sa condamnation ?",
-     "url": "https://www.sudouest.fr/ile-de-france/paris/financement-libyen-nicolas-sarkozy-peut-il-retourner-en-prison-en-cas-de-confirmation-de-sa-condamnation-31727387.php",
-     "media": "Sud Ouest",
-     "date": "2026-11-30T06:11:22.000Z"
+     "titre": "Justice. Financement libyen : Nicolas Sarkozy de retour en prison ? La cour d'appel va rendre sa décision",
+     "url": "https://www.leprogres.fr/faits-divers-justice/2026/11/30/financement-libyen-nicolas-sarkozy-de-retour-en-prison-la-cour-d-appel-va-rendre-sa-decision",
+     "media": "Le Progrès",
+     "date": "2026-11-30T12:10:00.000Z"
     },
     {
-     "titre": "DIRECT. Nicolas Sarkozy va-t-il retourner en prison ? L'ancien président vient d'arriver au tribunal, la décision dans l'affaire du financement libyen est imminente",
-     "url": "https://www.ladepeche.fr/2026/11/30/direct-nicolas-sarkozy-la-decision-en-appel-dans-le-proces-du-financement-libyen-rendue-ce-lundi-apres-midi-va-t-il-retourner-en-prison-sil-est-13678427.php",
-     "media": "La Dépêche",
-     "date": "2026-11-30T12:19:25.000Z"
+     "titre": "Justice. Financement libyen : Nicolas Sarkozy de retour en prison ? La cour d'appel va rendre sa décision",
+     "url": "https://www.dna.fr/faits-divers-justice/2026/11/30/financement-libyen-nicolas-sarkozy-de-retour-en-prison-la-cour-d-appel-va-rendre-sa-decision",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-11-30T12:10:00.000Z"
     },
     {
-     "titre": "Jour du jugement pour Nicolas Sarkozy dans l’affaire libyenne : va-t-il retourner en prison ?",
-     "url": "https://www.nouvelobs.com/justice/20261130.OBS121457/jour-du-jugement-pour-nicolas-sarkozy-dans-l-affaire-libyenne-va-t-il-retourner-en-prison.html",
-     "media": "L'Obs",
-     "date": "2026-11-30T05:30:11.000Z"
+     "titre": "Justice. Financement libyen : Nicolas Sarkozy de retour en prison ? La cour d'appel va rendre sa décision",
+     "url": "https://www.ledauphine.com/faits-divers-justice/2026/11/30/financement-libyen-nicolas-sarkozy-de-retour-en-prison-la-cour-d-appel-va-rendre-sa-decision",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-11-30T12:10:00.000Z"
+    },
+    {
+     "titre": "Justice. Financement libyen : Nicolas Sarkozy de retour en prison ? La cour d'appel va rendre sa décision",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/11/30/financement-libyen-nicolas-sarkozy-de-retour-en-prison-la-cour-d-appel-va-rendre-sa-decision",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T12:10:00.000Z"
+    },
+    {
+     "titre": "DIRECT - Procès du financement libyen: Nicolas Sarkozy suspendu à la décision de la cour d'appel",
+     "url": "https://www.rfi.fr/fr/france/20261130-direct-proc%C3%A8s-du-financement-libyen-nicolas-sarkozy-suspendu-%C3%A0-la-d%C3%A9cision-de-la-cour-d-appel",
+     "media": "RFI",
+     "date": "2026-11-30T11:09:47.000Z"
+    },
+    {
+     "titre": "Procès du financement libyen : Retour en prison ou relaxe ? Sarkozy joue gros ce lundi devant la justice",
+     "url": "https://www.20minutes.fr/justice/4266638-20261130-proces-financement-libyen-retour-prison-relaxe-sarkozy-joue-gros-lundi-devant-justice?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-11-30T02:24:23.000Z"
+    },
+    {
+     "titre": "Financement libyen : la cour d'appel rend sa décision, Nicolas Sarkozy risque un retour en détention",
+     "url": "https://www.france24.com/fr/france/20261130-financement-libyen-cour-appel-rend-decision-nicolas-sarkozy-joue-sa-liberte-justice-france-presidentielle-prison-kadhafi",
+     "media": "France 24",
+     "date": "2026-11-30T00:09:04.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Affaire",
-    "origine": "dossier"
+    "titre": "Financement libyen",
+    "origine": "recoupement"
    },
+   "fait": "Financement libyen : la cour d'appel rend sa décision",
+   "accroche": "Financement libyen : la cour d'appel rend sa décision",
    "rubrique": "Justice"
   },
   {
@@ -1054,6 +1052,59 @@
    "accroche": "Teddy Riner tente de rectifier le tir",
    "essentiel": "Teddy Riner tente de rectifier le tir. Teddy Riner entend « aller au bout » de sa candidature à la présidentielle. Trois médias en parlent : Europe 1, Libération et Le Monde.",
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
+    "France 24",
+    "Nice-Matin",
+    "20 Minutes"
+   ],
+   "derniere": "2026-11-28T15:21:54.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [
+     "RN"
+    ],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "« Fuites » au profit du RN : le bureau et le domicile de l’ex-directeur de cabinet de Marine Le Pen perquisitionnés",
+     "url": "https://www.nicematin.com/societe/politique/fuites-au-profit-du-rn-le-bureau-et-le-domicile-de-l-ex-directeur-de-cabinet-de-marine-le-pen-perquisitionnes-10769565",
+     "media": "Nice-Matin",
+     "date": "2026-11-28T08:14:55.000Z"
+    },
+    {
+     "titre": "Fuites au ministère de l'Intérieur : l'ancien chef de cabinet de Marine Le Pen perquisitionné",
+     "url": "https://www.france24.com/fr/france/20261128-rassemblement-national-fuites-minist%C3%A8re-int%C3%A9rieur-ancien-chef-cabinet-marine-le-pen-perquisition-rancourt-moutouh",
+     "media": "France 24",
+     "date": "2026-11-28T15:21:54.000Z"
+    },
+    {
+     "titre": "Fuites présumées vers le RN : Le bureau et le domicile de l’ex-directeur de cabinet de Marine Le Pen perquisitionnés",
+     "url": "https://www.20minutes.fr/politique/4266426-20261128-fuites-presumees-vers-rn-bureau-domicile-ex-directeur-cabinet-marine-pen-perquisitionnes?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-11-28T00:02:44.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 3,
@@ -1152,45 +1203,11 @@
    "rubrique": "Assemblée nationale"
   },
   {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "Libération",
-    "Sud Ouest"
-   ],
-   "derniere": "2026-11-30T12:24:41.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "EN DIRECT – Soupçons de financement libyen : Nicolas Sarkozy est arrivé au palais de justice, la décision attendue à partir de 13h30",
-     "url": "https://www.liberation.fr/societe/police-justice/en-direct-soupcons-de-financement-libyen-nicolas-sarkozy-saura-ce-lundi-sil-retourne-en-prison-20261130_KDHONKVQVVAGVBWACZAJCXP32U/",
-     "media": "Libération",
-     "date": "2026-11-30T12:24:41.000Z"
-    },
-    {
-     "titre": "DIRECT. Nicolas Sarkozy et financement libyen : l’ex-président et son épouse Carla Bruni sont arrivés au palais de justice... Suivez les dernières infos ce lundi",
-     "url": "https://www.sudouest.fr/politique/nicolas-sarkozy/direct-financement-libyen-de-la-campagne-de-sarkozy-en-2007-decision-de-la-cour-d-appel-ce-lundi-quels-scenarios-en-cas-de-confirmation-de-la-condamnation-suivez-le-fil-ce-lundi-30-novembre-31727353.php",
-     "media": "Sud Ouest",
-     "date": "2026-11-30T09:07:15.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Palais de justice",
-    "origine": "recoupement"
-   },
-   "rubrique": "Justice"
-  },
-  {
-   "medias": 2,
+   "medias": 3,
    "mediasDistincts": 2,
    "sources": [
     "Mediapart",
-    "RFI"
+    "France Médias Monde"
    ],
    "derniere": "2026-11-30T10:48:33.000Z",
    "illustration": {
@@ -1207,6 +1224,12 @@
      "date": "2026-11-30T10:48:33.000Z"
     },
     {
+     "titre": "En direct : Nicolas Sarkozy bientôt fixé dans l'affaire du financement libyen de sa campagne de 2007",
+     "url": "https://www.france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012",
+     "media": "France 24",
+     "date": "2026-11-30T09:48:16.000Z"
+    },
+    {
      "titre": "France: Nicolas Sarkozy fixé sur son sort ce 30 novembre en appel du procès libyen",
      "url": "https://www.rfi.fr/fr/france/20261130-france-nicolas-sarkozy-fix%C3%A9-sur-son-sort-ce-30-novembre-en-appel-du-proc%C3%A8s-libyen",
      "media": "RFI",
@@ -1216,6 +1239,74 @@
    "titrePropre": {
     "titre": "Affaire",
     "origine": "dossier"
+   },
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "La Dépêche",
+    "Sud Ouest"
+   ],
+   "derniere": "2026-11-30T12:30:20.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "DIRECT. Nicolas Sarkozy va-t-il retourner en prison ? L'ancien président vient d'arriver au tribunal, la décision dans l'affaire du financement libyen est imminente",
+     "url": "https://www.ladepeche.fr/2026/11/30/direct-nicolas-sarkozy-la-decision-en-appel-dans-le-proces-du-financement-libyen-rendue-ce-lundi-apres-midi-va-t-il-retourner-en-prison-sil-est-13678427.php",
+     "media": "La Dépêche",
+     "date": "2026-11-30T12:30:20.000Z"
+    },
+    {
+     "titre": "Financement libyen : Nicolas Sarkozy peut-il retourner en prison en cas de confirmation de sa condamnation ?",
+     "url": "https://www.sudouest.fr/ile-de-france/paris/financement-libyen-nicolas-sarkozy-peut-il-retourner-en-prison-en-cas-de-confirmation-de-sa-condamnation-31727387.php",
+     "media": "Sud Ouest",
+     "date": "2026-11-30T06:11:22.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Affaire",
+    "origine": "dossier"
+   },
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "Libération",
+    "Sud Ouest"
+   ],
+   "derniere": "2026-11-30T12:29:26.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "EN DIRECT – Soupçons de financement libyen : Nicolas Sarkozy est arrivé au palais de justice, la décision attendue à partir de 13h30",
+     "url": "https://www.liberation.fr/societe/police-justice/en-direct-soupcons-de-financement-libyen-nicolas-sarkozy-saura-ce-lundi-sil-retourne-en-prison-20261130_KDHONKVQVVAGVBWACZAJCXP32U/",
+     "media": "Libération",
+     "date": "2026-11-30T12:29:26.000Z"
+    },
+    {
+     "titre": "DIRECT. Nicolas Sarkozy et financement libyen : l’ex-président et son épouse Carla Bruni sont arrivés au palais de justice... Suivez les dernières infos ce lundi",
+     "url": "https://www.sudouest.fr/politique/nicolas-sarkozy/direct-financement-libyen-de-la-campagne-de-sarkozy-en-2007-decision-de-la-cour-d-appel-ce-lundi-quels-scenarios-en-cas-de-confirmation-de-la-condamnation-suivez-le-fil-ce-lundi-30-novembre-31727353.php",
+     "media": "Sud Ouest",
+     "date": "2026-11-30T09:07:15.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Palais de justice",
+    "origine": "recoupement"
    },
    "rubrique": "Justice"
   },
@@ -1248,8 +1339,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
+    "titre": "Longue durée",
+    "origine": "recoupement"
    },
    "fait": "Le Sénat fait machine arrière sur la fiscalisation des affections longue durée",
    "accroche": "Le Sénat fait machine arrière sur la fiscalisation des affections longue durée",
@@ -1297,10 +1388,10 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "Nice-Matin",
-    "20 Minutes"
+    "L'Obs",
+    "France 24"
    ],
-   "derniere": "2026-11-28T08:14:55.000Z",
+   "derniere": "2026-11-27T19:12:07.000Z",
    "illustration": {
     "personnes": [
      {
@@ -1310,26 +1401,31 @@
       "parti": "RN",
       "lien": "#depute-PA720614",
       "credit": "Assemblée nationale"
+     },
+     {
+      "nom": "Jordan Bardella",
+      "photo": "photos/personnalites/jordan-bardella.jpg",
+      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
+      "parti": "RN",
+      "credit": "European Union, European Parliament, Wikimedia Commons"
      }
     ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "politique",
+    "partis": [],
+    "theme": "justice",
     "vignette": null
    },
    "articles": [
     {
-     "titre": "« Fuites » au profit du RN : le bureau et le domicile de l’ex-directeur de cabinet de Marine Le Pen perquisitionnés",
-     "url": "https://www.nicematin.com/societe/politique/fuites-au-profit-du-rn-le-bureau-et-le-domicile-de-l-ex-directeur-de-cabinet-de-marine-le-pen-perquisitionnes-10769565",
-     "media": "Nice-Matin",
-     "date": "2026-11-28T08:14:55.000Z"
+     "titre": "En pleine affaire Bardella, Marine Le Pen s’en prend aux journalistes sur le secret des investigations",
+     "url": "https://www.nouvelobs.com/politique/20261127.OBS121391/en-pleine-affaire-bardella-marine-le-pen-s-en-prend-aux-journalistes-et-au-secret-des-investigations.html",
+     "media": "L'Obs",
+     "date": "2026-11-27T19:12:07.000Z"
     },
     {
-     "titre": "Fuites présumées vers le RN : Le bureau et le domicile de l’ex-directeur de cabinet de Marine Le Pen perquisitionnés",
-     "url": "https://www.20minutes.fr/politique/4266426-20261128-fuites-presumees-vers-rn-bureau-domicile-ex-directeur-cabinet-marine-pen-perquisitionnes?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-11-28T00:02:44.000Z"
+     "titre": "Marine Le Pen soutient Bardella et veut obliger les journalistes à respecter le secret des enquêtes",
+     "url": "https://www.france24.com/fr/france/20261127-marine-le-pen-soutient-bardella-et-veut-obliger-les-journalistes-%C3%A0-respecter-le-secret-des-enqu%C3%AAtes",
+     "media": "France 24",
+     "date": "2026-11-27T11:53:26.000Z"
     }
    ],
    "titrePropre": {
@@ -1337,7 +1433,53 @@
     "origine": "regles",
     "generique": true
    },
-   "rubrique": "Politique"
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "20 Minutes",
+    "France 24"
+   ],
+   "derniere": "2026-11-27T17:20:01.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : A Berlin, Mélenchon loue Marx ou Beethoven et se défend de toute germanophobie",
+     "url": "https://www.20minutes.fr/politique/4266400-20261127-presidentielle-2027-berlin-melenchon-loue-marx-beethoven-defend-toute-germanophobie?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-11-27T17:20:01.000Z"
+    },
+    {
+     "titre": "\"Disciple de Marx\" et \"amateur\" de Beethoven : à Berlin, Mélenchon se défend d'être germanophobe",
+     "url": "https://www.france24.com/fr/france/20261127-allemagne-disciple-marx-amateur-beethoven-visite-berlin-m%C3%A9lenchon-livre-se-d%C3%A9fend-germanophobe",
+     "media": "France 24",
+     "date": "2026-11-27T16:48:40.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "A Berlin, Mélenchon loue Marx ou Beethoven et se défend de toute germanophobie",
+   "accroche": "A Berlin, Mélenchon loue Marx ou Beethoven et se défend de toute germanophobie",
+   "essentiel": "Pour la présidentielle 2027, a Berlin, Mélenchon loue Marx ou Beethoven et se défend de toute germanophobie. Deux médias en parlent : 20 Minutes et France 24.",
+   "rubrique": "Élysée 2027"
   },
   {
    "medias": 2,
@@ -1437,6 +1579,62 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
+    "France 24",
+    "Nice-Matin"
+   ],
+   "derniere": "2026-11-27T11:26:17.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     },
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "France : Emmanuel Macron critique la “drôle d’arrogance” de Marine Le Pen",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261127-france-emmanuel-macron-critique-la-dr%C3%B4le-d-arrogance-de-marine-le-pen",
+     "media": "France 24",
+     "date": "2026-11-27T11:26:17.000Z"
+    },
+    {
+     "titre": "« Jusqu’à preuve du contraire, elle n’a pas été élue » : Emmanuel Macron critique la « drôle d’arrogance » de Marine Le Pen",
+     "url": "https://www.nicematin.com/societe/politique/jusqu-a-preuve-du-contraire-elle-n-a-pas-ete-elue-emmanuel-macron-critique-la-drole-d-arrogance-de-marine-le-pen-10768961",
+     "media": "Nice-Matin",
+     "date": "2026-11-26T20:52:13.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Drôle d arrogance",
+    "origine": "recoupement"
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
     "Le Figaro",
     "RFI"
    ],
@@ -1511,7 +1709,52 @@
    "rubrique": "Élysée 2027"
   },
   {
-   "medias": 3,
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "Libération",
+    "France 24"
+   ],
+   "derniere": "2026-11-26T19:49:04.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jordan Bardella",
+      "photo": "photos/personnalites/jordan-bardella.jpg",
+      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
+      "parti": "RN",
+      "credit": "European Union, European Parliament, Wikimedia Commons"
+     }
+    ],
+    "partis": [
+     "RN"
+    ],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Ecrits antisémites de Bardella : le RN coincé entre dénégation du passé et dédiabolisation",
+     "url": "https://www.liberation.fr/politique/elections/ecrits-antisemites-de-bardella-le-rn-coince-entre-denegation-du-passe-et-dediabolisation-20261126_CEQ53D6KRVDD7OOTTKN5CXNBKY/",
+     "media": "Libération",
+     "date": "2026-11-26T19:49:04.000Z"
+    },
+    {
+     "titre": "Bardella, Lavalette… la dédiabolisation du RN à l’épreuve des affaires d’antisémitisme",
+     "url": "https://www.france24.com/fr/france/20261126-france-jordan-bardella-laure-lavalette-dediabolisation-rassemblement-national-epreuve-affaires-antisemitisme",
+     "media": "France 24",
+     "date": "2026-11-26T18:29:20.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1545,6 +1788,12 @@
      "date": "2026-11-30T11:38:00.000Z"
     },
     {
+     "titre": "Espagne. Législatives : Pedro Sanchez démissionne du PS, Alberto Nuñez Feijoo probable nouveau Premier ministre",
+     "url": "https://www.estrepublicain.fr/politique/2026/11/30/legislatives-pedro-sanchez-demissionne-du-ps-alberto-nunez-feijoo-probable-nouveau-premier-ministre",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T11:38:00.000Z"
+    },
+    {
      "titre": "Espagne. « Homme gris », papa à 55 ans... Qui est Alberto Núñez Feijóo, le futur Premier ministre espagnol ?",
      "url": "https://www.leprogres.fr/politique/2026/11/30/homme-gris-papa-a-55-ans-qui-est-alberto-nunez-feijoo-le-futur-premier-ministre-espagnol",
      "media": "Le Progrès",
@@ -1561,6 +1810,12 @@
      "url": "https://www.ledauphine.com/politique/2026/11/30/homme-gris-papa-a-55-ans-qui-est-alberto-nunez-feijoo-le-futur-premier-ministre-espagnol",
      "media": "Le Dauphiné libéré",
      "date": "2026-11-30T09:55:00.000Z"
+    },
+    {
+     "titre": "Espagne. « Homme gris », papa à 55 ans... qui est Alberto Núñez Feijóo, le futur Premier ministre espagnol ?",
+     "url": "https://www.estrepublicain.fr/politique/2026/11/30/homme-gris-papa-a-55-ans-qui-est-alberto-nunez-feijoo-le-futur-premier-ministre-espagnol",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T09:55:00.000Z"
     }
    ],
    "titrePropre": {
@@ -1574,7 +1829,7 @@
    }
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1604,6 +1859,12 @@
      "url": "https://www.ledauphine.com/faits-divers-justice/2026/11/30/proces-sarkozy-l-affaire-anticorruption-du-siecle-selon-l-avocat-d-une-association",
      "media": "Le Dauphiné libéré",
      "date": "2026-11-30T06:00:00.000Z"
+    },
+    {
+     "titre": "Justice. Procès Sarkozy : « L’affaire anticorruption du siècle », selon l'avocat d'une association",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/11/30/proces-sarkozy-l-affaire-anticorruption-du-siecle-selon-l-avocat-d-une-association",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T06:00:00.000Z"
     }
    ],
    "titrePropre": {
@@ -1613,7 +1874,7 @@
    "rubrique": "Justice"
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1631,6 +1892,12 @@
     "vignette": null
    },
    "articles": [
+    {
+     "titre": "Mathieu, 60 ans. Le mantra de ce maraîcher bio : « Faire du beau, du bon pour la Terre et les hommes »",
+     "url": "https://www.estrepublicain.fr/elections/2026/11/30/le-mantra-de-ce-maraicher-bio-faire-du-beau-du-bon-pour-la-terre-et-les-hommes",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T05:27:00.000Z"
+    },
     {
      "titre": "Mathieu, 60 ans. Le mantra de ce maraîcher bio : « Faire du beau, du bon pour la Terre et les hommes »",
      "url": "https://www.leprogres.fr/elections/2026/11/30/le-mantra-de-ce-maraicher-bio-faire-du-beau-du-bon-pour-la-terre-et-les-hommes",
@@ -1662,7 +1929,7 @@
    }
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1692,6 +1959,12 @@
      "url": "https://www.ledauphine.com/elections/2026/11/30/pour-ce-jeune-commercial-le-pouvoir-d-achat-est-le-probleme-n-1-des-francais",
      "media": "Le Dauphiné libéré",
      "date": "2026-11-30T05:00:00.000Z"
+    },
+    {
+     "titre": "Ilyès, 26 ans. Pour ce jeune commercial, le pouvoir d’achat est « le problème n°1 des Français »",
+     "url": "https://www.estrepublicain.fr/elections/2026/11/30/pour-ce-jeune-commercial-le-pouvoir-d-achat-est-le-probleme-n-1-des-francais",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T05:00:00.000Z"
     }
    ],
    "titrePropre": {
@@ -1705,7 +1978,7 @@
    }
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1735,6 +2008,12 @@
      "url": "https://www.ledauphine.com/elections/2026/11/29/ambre-20-ans-est-ce-que-la-jeunesse-sera-prise-en-compte",
      "media": "Le Dauphiné libéré",
      "date": "2026-11-30T05:00:00.000Z"
+    },
+    {
+     "titre": "Ambre, 20 ans. « J'ai foi en l'humain » : cette étudiante en psychologie veut rester optimiste",
+     "url": "https://www.estrepublicain.fr/elections/2026/11/30/j-ai-foi-en-l-humain-cette-etudiante-en-psychologie-veut-rester-optimiste",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T05:00:00.000Z"
     }
    ],
    "titrePropre": {
@@ -1743,7 +2022,7 @@
    },
    "fait": "Ambre, 20 ans. « J'ai foi en l'humain » : cette étudiante en psychologie veut rester optimiste",
    "accroche": "Ambre, 20 ans. « J'ai foi en l'humain » : cette étudiante en psychologie veut rester optimiste",
-   "essentiel": "Ambre, 20 ans. « J'ai foi en l'humain » : cette étudiante en psychologie veut rester optimiste. Trois médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace et Le Dauphiné libéré.",
+   "essentiel": "Ambre, 20 ans. « J'ai foi en l'humain » : cette étudiante en psychologie veut rester optimiste. Quatre médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace, Le Dauphiné libéré et L'Est républicain.",
    "rubrique": "Politique",
    "chiffre": {
     "valeur": "20",
@@ -1751,7 +2030,7 @@
    }
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1786,12 +2065,17 @@
      "url": "https://www.ledauphine.com/elections/2026/11/30/cet-ancien-gilet-jaune-craint-que-l-election-n-accouche-d-une-guerre-civile-plutot-qu-une-revolution",
      "media": "Le Dauphiné libéré",
      "date": "2026-11-30T04:29:00.000Z"
+    },
+    {
+     "titre": "Mathieu, 41 ans. Cet ancien gilet jaune craint que l'élection n’accouche d’une « guerre civile plutôt qu’une révolution »",
+     "url": "https://www.estrepublicain.fr/politique/2026/11/30/cet-ancien-gilet-jaune-juge-la-colere-legitime-du-peuple",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T04:29:00.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Benoît Mathieu : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Ancien",
+    "origine": "dossier"
    },
    "rubrique": "Élysée 2027",
    "chiffre": {
@@ -1800,7 +2084,7 @@
    }
   },
   {
-   "medias": 2,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1824,6 +2108,12 @@
      "url": "https://www.ledauphine.com/faits-divers-justice/2026/11/30/proces-de-nicolas-sarkozy-le-debut-de-la-fin-et-la-peur-de-la-prison",
      "media": "Le Dauphiné libéré",
      "date": "2026-11-30T05:30:00.000Z"
+    },
+    {
+     "titre": "Justice. Procès de Nicolas Sarkozy : le début de la fin et la peur de la prison",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/11/30/proces-de-nicolas-sarkozy-le-debut-de-la-fin-et-la-peur-de-la-prison",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T05:30:00.000Z"
     }
    ],
    "titrePropre": {
@@ -1832,6 +2122,80 @@
     "generique": true
    },
    "rubrique": "Justice"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "France Médias Monde"
+   ],
+   "derniere": "2026-11-26T13:46:59.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "Gérard Depardieu renvoyé en procès pour une partie des viols dont l'accuse Charlotte Arnould",
+     "url": "https://www.france24.com/fr/france/20261126-gerard-depardieu-renvoy%C3%A9-en-appel-pour-une-partie-des-viols-dont-il-est-accuse-par-charlotte-arnould",
+     "media": "France 24",
+     "date": "2026-11-26T13:46:59.000Z"
+    },
+    {
+     "titre": "Le renvoi en procès de Gérard Depardieu pour une partie des viols dont il est accusé confirmé en appel",
+     "url": "https://www.rfi.fr/fr/france/20261126-le-renvoi-en-proc%C3%A8s-de-g%C3%A9rard-depardieu-pour-une-partie-des-viols-dont-il-est-accus%C3%A9-confirm%C3%A9-en-appel",
+     "media": "RFI",
+     "date": "2026-11-26T13:36:27.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Partie des viols",
+    "origine": "recoupement"
+   },
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "France Inter"
+   ],
+   "derniere": "2026-11-30T12:30:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Philippe Baptiste",
+      "photo": "photos/personnalites/philippe-baptiste.jpg",
+      "photoHd": "photos/personnalites/hd/philippe-baptiste.jpg",
+      "credit": "Bill Ingalls, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "gouvernement",
+    "vignette": "gouvernement"
+   },
+   "articles": [
+    {
+     "titre": "Philippe Baptiste, Ministre de l’Enseignement supérieur, de la Recherche et de l’Espace",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-du-13-14/l-invite-du-13-14-du-lundi-30-novembre-2026-1961908",
+     "media": "France Inter",
+     "date": "2026-11-30T12:30:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Gouvernement : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Gouvernement",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Philippe Baptiste : ministre de l’enseignement supérieur, de la recherche et de l’espace",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -1871,6 +2235,33 @@
    "fait": "Plusieurs candidats de droite conviés par le président du Sénat Gérard Larcher ce lundi soir en vue d'une primaire",
    "accroche": "Plusieurs candidats de droite conviés par le président du Sénat Gérard Larcher ce lundi soir en vue d'une primaire",
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Figaro"
+   ],
+   "derniere": "2026-11-30T12:28:26.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Quelles issues possibles pour Nicolas Sarkozy dans l’affaire du «financement libyen» ?",
+     "url": "https://www.lefigaro.fr/politique/relaxe-aggravation-de-la-peine-retour-en-prison-quelles-issues-possibles-pour-nicolas-sarkozy-apres-deux-proces-sur-l-affaire-libyenne-20261130",
+     "media": "Le Figaro",
+     "date": "2026-11-30T12:28:26.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Affaire",
+    "origine": "dossier"
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2229,6 +2620,33 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-11-30T11:38:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Besançon. 53 points à l’ordre du jour pour le dernier conseil municipal de l’année",
+     "url": "https://www.estrepublicain.fr/politique/2026/11/30/53-points-a-l-ordre-du-jour-pour-le-dernier-conseil-municipal-de-l-annee",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T11:38:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Besançon : conseil municipal",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Le Monde"
    ],
    "derniere": "2026-11-30T11:33:58.000Z",
@@ -2580,6 +2998,36 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-11-30T10:46:37.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Saudrupt. Avenir de la pisciculture : un repreneur pourrait déposer une offre en janvier",
+     "url": "https://www.estrepublicain.fr/politique/2026/11/30/avenir-de-la-pisciculture-un-repreneur-pourrait-deposer-une-offre-en-janvier",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T10:46:37.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Saudrupt : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Avenir de la pisciculture : un repreneur pourrait déposer une offre en janvier",
+   "accroche": "Avenir de la pisciculture : un repreneur pourrait déposer une offre en janvier",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Le Monde"
    ],
    "derniere": "2026-11-30T10:46:24.000Z",
@@ -2609,8 +3057,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
+    "titre": "Olivier Faure : déclaration sur les finances publiques",
+    "origine": "regles"
    },
    "rubrique": "Budget",
    "contexte": [
@@ -2647,6 +3095,64 @@
     "origine": "regles"
    },
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-11-30T10:30:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Nancy. Cette association a reçu toutes les notes de frais du maire et les factures qu’elle demandait",
+     "url": "https://www.estrepublicain.fr/politique/2026/11/30/cette-association-a-recu-toutes-les-notes-de-frais-du-maire-et-les-factures-qu-elle-demandait",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T10:30:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Nancy : actualité sociale",
+    "origine": "regles"
+   },
+   "fait": "Cette association a reçu toutes les notes de frais du maire et les factures qu’elle demandait",
+   "accroche": "Cette association a reçu toutes les notes de frais du maire et les factures qu’elle demandait",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-11-30T10:30:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Thierville-sur-Meuse. Le rez-de-chaussée de l’ancien presbytère loué à l’association des maires de Meuse",
+     "url": "https://www.estrepublicain.fr/politique/2026/11/30/le-rez-de-chaussee-de-l-ancien-presbytere-loue-a-l-association-des-maires-de-meuse",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T10:30:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Ancien",
+    "origine": "dossier"
+   },
+   "fait": "Le rez-de-chaussée de l’ancien presbytère loué à l’association des maires de Meuse",
+   "accroche": "Le rez-de-chaussée de l’ancien presbytère loué à l’association des maires de Meuse",
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2976,8 +3482,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
+    "titre": "Gouvernement : ce qu'il faut savoir sur les finances publiques",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Budget",
    "contexte": [
@@ -3294,8 +3801,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
+    "titre": "Finances publiques : ce que disent les médias",
+    "origine": "regles"
    },
    "rubrique": "Budget"
   },
@@ -4127,6 +4634,120 @@
    "illustration": {
     "personnes": [
      {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Emmanuel Macron",
+     "url": "https://www.bfmtv.com/politique/emmanuel-macron_DN-201609010121.html",
+     "media": "BFMTV",
+     "date": "2026-11-30T06:17:28.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-11-30T06:17:28.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Éric Zemmour",
+      "photo": "photos/personnalites/eric-zemmour.jpg",
+      "photoHd": "photos/personnalites/hd/eric-zemmour.jpg",
+      "parti": "REC",
+      "credit": "Anh De France, CC0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Eric Zemmour",
+     "url": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
+     "media": "BFMTV",
+     "date": "2026-11-30T06:17:28.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Éric Zemmour : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-11-30T06:17:28.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Fabien Roussel",
+      "photo": "photos/personnalites/fabien-roussel.jpg",
+      "photoHd": "photos/personnalites/hd/fabien-roussel.jpg",
+      "parti": "GDR",
+      "credit": "Zouhair NAKARA, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Fabien Roussel",
+     "url": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
+     "media": "BFMTV",
+     "date": "2026-11-30T06:17:28.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Fabien Roussel : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Fabien Roussel : secrétaire national du Parti communiste français",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-11-30T06:17:28.000Z",
+   "illustration": {
+    "personnes": [
+     {
       "nom": "François Hollande",
       "photo": "photos/deputes/PA1654.jpg",
       "photoHd": "photos/deputes/hd/PA1654.jpg",
@@ -4370,120 +4991,6 @@
    "sources": [
     "BFMTV"
    ],
-   "derniere": "2026-11-30T06:17:28.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Emmanuel Macron",
-     "url": "https://www.bfmtv.com/politique/emmanuel-macron_DN-201609010121.html",
-     "media": "BFMTV",
-     "date": "2026-11-30T06:17:28.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel Macron : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-11-30T06:17:28.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Éric Zemmour",
-      "photo": "photos/personnalites/eric-zemmour.jpg",
-      "photoHd": "photos/personnalites/hd/eric-zemmour.jpg",
-      "parti": "REC",
-      "credit": "Anh De France, CC0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Eric Zemmour",
-     "url": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-     "media": "BFMTV",
-     "date": "2026-11-30T06:17:28.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Éric Zemmour : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-11-30T06:17:28.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Fabien Roussel",
-      "photo": "photos/personnalites/fabien-roussel.jpg",
-      "photoHd": "photos/personnalites/hd/fabien-roussel.jpg",
-      "parti": "GDR",
-      "credit": "Zouhair NAKARA, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Fabien Roussel",
-     "url": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
-     "media": "BFMTV",
-     "date": "2026-11-30T06:17:28.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Fabien Roussel : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Fabien Roussel : secrétaire national du Parti communiste français",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
    "derniere": "2026-11-30T06:14:05.000Z",
    "illustration": {
     "personnes": [],
@@ -4533,6 +5040,34 @@
     "origine": "regles"
    },
    "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Nice-Matin"
+   ],
+   "derniere": "2026-11-30T06:00:59.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "Procès en appel du financement libyen : avec la décision attendue ce lundi, Nicolas Sarkozy joue sa liberté et sa postérité",
+     "url": "https://www.nicematin.com/societe/justice/proces-en-appel-du-financement-libyen-avec-la-decision-attendue-ce-lundi-nicolas-sarkozy-joue-sa-liberte-et-sa-posterite-10770160",
+     "media": "Nice-Matin",
+     "date": "2026-11-30T06:00:59.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Justice : actualité de la justice",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Justice"
   },
   {
    "medias": 1,
@@ -4595,9 +5130,9 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Dernières Nouvelles d'Alsace"
+    "L'Est républicain"
    ],
-   "derniere": "2026-11-30T05:30:00.000Z",
+   "derniere": "2026-11-30T06:00:00.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
@@ -4606,14 +5141,14 @@
    },
    "articles": [
     {
-     "titre": "Saint-Louis. Un chêne, synonyme de force et de sagesse, pour les 800 ans du sacre de Saint Louis",
-     "url": "https://www.dna.fr/culture-loisirs/2026/11/30/un-chene-synonyme-de-force-et-de-sagesse-pour-les-800-ans-du-sacre-de-saint-louis",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-11-30T05:30:00.000Z"
+     "titre": "Meurthe-et-Moselle. Tensions au Département, eau, missions locales : les indiscrétions politiques de la semaine",
+     "url": "https://www.estrepublicain.fr/elections/2026/11/30/tensions-au-departement-eau-missions-locales-les-indiscretions-politiques-de-la-semaine",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T06:00:00.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Saint-Louis : actualité locale",
+    "titre": "Département : ce qu'il faut savoir sur l'environnement",
     "origine": "regles",
     "generique": true
    },
@@ -4623,37 +5158,9 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Dernières Nouvelles d'Alsace"
+    "L'Est républicain"
    ],
-   "derniere": "2026-11-30T05:30:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Justice. Procès du financement libyen : Nicolas Sarkozy saura ce lundi s'il retourne en prison",
-     "url": "https://www.dna.fr/faits-divers-justice/2026/11/30/proces-de-nicolas-sarkozy-le-debut-de-la-fin-et-la-peur-de-la-prison",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-11-30T05:30:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Justice : actualité de la justice",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Justice"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-11-30T05:29:51.000Z",
+   "derniere": "2026-11-30T06:00:00.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
@@ -4662,372 +5169,16 @@
    },
    "articles": [
     {
-     "titre": "L'armée américaine annonce avoir détruit un drone naval iranien dans le détroit d'Ormuz, qui tentait, selon elle, de placer des mines",
-     "url": "https://www.bfmtv.com/politique/video-l-armee-americaine-annonce-avoir-detruit-un-drone-naval-iranien-dans-le-detroit-d-ormuz-qui-tentait-selon-elle-de-placer-des-mines_VN-202611300095.html",
-     "media": "BFMTV",
-     "date": "2026-11-30T05:29:51.000Z",
-     "video": true
+     "titre": "Villersexel. Végétalisation, circulation, stationnement : le centre-bourg de demain prend forme",
+     "url": "https://www.estrepublicain.fr/environnement/2026/11/30/vegetalisation-circulation-stationnement-le-centre-bourg-de-demain-prend-forme",
+     "media": "L'Est républicain",
+     "date": "2026-11-30T06:00:00.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
+    "titre": "Villersexel : actualité locale",
     "origine": "regles",
     "generique": true
-   },
-   "fait": "L'armée américaine annonce avoir détruit un drone naval iranien dans le détroit d'Ormuz selon elle, de placer des mines",
-   "accroche": "L'armée américaine annonce avoir détruit un drone naval iranien dans le détroit d'Ormuz selon elle, de placer des mines",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "20 Minutes"
-   ],
-   "derniere": "2026-11-30T05:25:22.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Gérard Larcher",
-      "photo": "photos/senateurs/86034E.jpg",
-      "photoHd": "photos/senateurs/hd/86034E.jpg",
-      "parti": "LR",
-      "lien": "#senateur-86034E",
-      "credit": "Sénat"
-     },
-     {
-      "nom": "Gabriel Attal",
-      "photo": "photos/deputes/PA722190.jpg",
-      "photoHd": "photos/deputes/hd/PA722190.jpg",
-      "parti": "EPR",
-      "lien": "#depute-PA722190",
-      "credit": "Assemblée nationale"
-     },
-     {
-      "nom": "Bruno Retailleau",
-      "photo": "photos/senateurs/04033B.jpg",
-      "photoHd": "photos/senateurs/hd/04033B.jpg",
-      "parti": "LR",
-      "lien": "#senateur-04033B",
-      "credit": "Sénat"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "EN DIRECT Présidentielle 2027 : Gérard Larcher va réunir Attal, Lisnard, Philippe et Retailleau…",
-     "url": "https://www.20minutes.fr/politique/4266778-20261130-direct-presidentielle-2027-gerard-larcher-va-reunir-attal-lisnard-philippe-retailleau?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-11-30T05:25:22.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Gérard Larcher : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Gérard Larcher va réunir Attal, Lisnard",
-   "accroche": "Gérard Larcher va réunir Attal, Lisnard",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Gabriel Attal : secrétaire général de Renaissance · Bruno Retailleau : président des Républicains",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Nice-Matin"
-   ],
-   "derniere": "2026-11-30T05:15:02.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Le prince Albert II célèbre à Prague les 30 ans d’une fondation pour l’enfance",
-     "url": "https://www.nicematin.com/societe/politique/le-prince-albert-ii-celebre-a-prague-les-30-ans-d-une-fondation-pour-l-enfance-10769973",
-     "media": "Nice-Matin",
-     "date": "2026-11-30T05:15:02.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Europe 1"
-   ],
-   "derniere": "2026-11-30T05:15:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "LR"
-    ],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : une dizaine de sénateurs LR pourraient prochainement soutenir David Lisnard",
-     "url": "https://www.europe1.fr/politique/presidentielle-2027-une-dizaine-de-senateurs-lr-pourraient-prochainement-soutenir-david-lisnard-1247269?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-11-30T05:15:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Les Républicains : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Présidentielle 2027 : une dizaine de sénateurs Les Républicains pourraient prochainement soutenir David Lisnard",
-   "accroche": "Présidentielle 2027 : une dizaine de sénateurs Les Républicains pourraient prochainement soutenir David Lisnard",
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-11-30T05:05:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Billet. La politique peut tuer",
-     "url": "https://www.ledauphine.com/societe/2026/11/30/la-politique-peut-tuer",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-11-30T05:05:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Billet d'humeur : regard sur l'actualité du jour",
-    "origine": "regles"
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-11-30T05:00:17.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "IA : l’essor exponentiel des data centers en Ile-de-France devient un enjeu énergétique et environnemental majeur",
-     "url": "https://www.lemonde.fr/economie/article/2026/11/30/ia-comment-l-essor-exponentiel-des-data-centers-en-ile-de-france-devient-un-enjeu-energetique-et-environnemental-majeur_6816599_3234.html",
-     "media": "Le Monde",
-     "date": "2026-11-30T05:00:17.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Intelligence artificielle : ce que disent les médias",
-    "origine": "regles"
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le JDD"
-   ],
-   "derniere": "2026-11-30T05:00:06.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "PMA : pourquoi la légalisation du DPI-A, qui permet de sélectionner les embryons, ravive les craintes d’eugénisme",
-     "url": "https://www.lejdd.fr/Societe/pma-pourquoi-la-legalisation-du-dpi-a-qui-permet-de-selectionner-les-embryons-ravive-les-craintes-deugenisme-189906",
-     "media": "Le JDD",
-     "date": "2026-11-30T05:00:06.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "PMA : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-11-30T05:00:05.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Hébergement d’urgence à Paris : la politique à marche forcée d’Emmanuel Grégoire",
-     "url": "https://www.lemonde.fr/politique/article/2026/11/30/hebergement-d-urgence-a-paris-la-politique-a-marche-forcee-d-emmanuel-gregoire_6816596_823448.html",
-     "media": "Le Monde",
-     "date": "2026-11-30T05:00:05.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-11-30T05:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Loire. Présidentielle : ce Ligérien a créé une appli qui compile les sondages",
-     "url": "https://www.leprogres.fr/politique/2026/11/30/presidentielle-ce-ligerien-a-cree-une-appli-qui-compile-les-sondages-offiiels",
-     "media": "Le Progrès",
-     "date": "2026-11-30T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Loire : présidentielle",
-    "origine": "regles"
-   },
-   "fait": "Ce Ligérien a créé une appli qui compile les sondages",
-   "accroche": "Ce Ligérien a créé une appli qui compile les sondages",
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-11-30T05:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Firminy. Mise à disposition d’un local aux groupes d’opposition : une histoire qui n’en finit plus",
-     "url": "https://www.leprogres.fr/politique/2026/11/30/mise-a-disposition-d-un-local-aux-groupes-d-opposition-une-histoire-qui-n-en-finit-plus",
-     "media": "Le Progrès",
-     "date": "2026-11-30T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Firminy : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-11-30T05:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "securite",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Métropole de Lyon. Violences urbaines à Rillieux-la-Pape : près de 250 000 € pour réparer l’éclairage public dégradé",
-     "url": "https://www.leprogres.fr/politique/2026/11/30/c-est-l-argent-des-rilliards-pres-de-250-000-pour-reparer-l-eclairage-degrade-cette-annee",
-     "media": "Le Progrès",
-     "date": "2026-11-30T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Métropole de Lyon : organisation territoriale",
-    "origine": "regles"
-   },
-   "fait": "Près de 250 000 € pour réparer l’éclairage public dégradé",
-   "accroche": "Près de 250 000 € pour réparer l’éclairage public dégradé",
-   "rubrique": "Sécurité"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-11-30T05:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": "education"
-   },
-   "articles": [
-    {
-     "titre": "Rhône. Pourquoi Villefranche-sur-Saône va devoir verser 210 000 euros à une école privée",
-     "url": "https://www.leprogres.fr/politique/2026/11/30/pourquoi-la-commune-va-devoir-verser-210-000-euros-au-cours-perrier-ecole-privee-de-villefranche",
-     "media": "Le Progrès",
-     "date": "2026-11-30T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Rhône : actualité scolaire",
-    "origine": "regles"
    },
    "rubrique": "Politique"
   }
