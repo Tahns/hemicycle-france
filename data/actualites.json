@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-01T16:10:42.207Z",
+ "lastUpdated": "2026-12-01T16:15:53.798Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -45,7 +45,7 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "RFI",
@@ -150,15 +150,16 @@
  ],
  "dossiers": [
   {
-   "id": "condamne",
-   "titre": "Condamné",
+   "id": "condamnation",
+   "titre": "Condamnation",
    "motifs": [
-    "condamné",
+    "condamnation",
     "robert",
     "amende",
     "inéligibilité"
    ],
    "medias": [
+    "Public Sénat",
     "Le Progrès",
     "Le Monde",
     "Le Figaro",
@@ -172,11 +173,11 @@
     "L'Obs",
     "La Dépêche",
     "RFI",
-    "Libération",
-    "France 24"
+    "Libération"
    ],
-   "mediasDistincts": 10,
+   "mediasDistincts": 11,
    "sources": [
+    "Public Sénat",
     "EBRA",
     "Le Monde",
     "Le Figaro",
@@ -185,12 +186,18 @@
     "BFMTV",
     "L'Obs",
     "La Dépêche",
-    "France Médias Monde",
+    "RFI",
     "Libération"
    ],
    "nb": 24,
-   "derniere": "2026-12-01T15:20:00.000Z",
+   "derniere": "2026-12-01T16:11:05.000Z",
    "articles": [
+    {
+     "media": "Public Sénat",
+     "titre": "Condamnation de Robert Ménard : « Je suis très en colère contre le gouvernement », affirme Stéphane Demilly, auteur du texte visant à interdire les mariages entre Français et étrangers illégaux",
+     "url": "https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-je-suis-tres-en-colere-contre-le-gouvernement-affirme-stephane-demilly-auteur-du-texte-visant-a-interdire-les-mariages-entre-francais-et-etrangers-illeg",
+     "date": "2026-12-01T16:11:05.000Z"
+    },
     {
      "media": "Le Progrès",
      "titre": "Plateau d'Hauteville. La minorité fait adopter une condamnation officielle des actes racistes de Trappes",
@@ -275,12 +282,6 @@
      "titre": "Nicolas Sarkozy : une condamnation qui écorne la fonction présidentielle et l’image de la politique",
      "url": "https://www.liberation.fr/idees-et-debats/editorial/nicolas-sarkozy-une-condamnation-qui-ecorne-la-fonction-presidentielle-et-limage-de-la-politique-20261130_IIGSWSV4OJANZO22GPU5MUVDNQ/",
      "date": "2026-11-30T19:24:43.000Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Affaire du financement libyen : condamné en appel, Sarkozy va se pourvoir en cassation",
-     "url": "https://www.france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012",
-     "date": "2026-11-30T09:48:16.000Z"
     }
    ]
   },
@@ -300,7 +301,6 @@
     "Public Sénat",
     "Libération",
     "Le JDD",
-    "France 24",
     "Nice-Matin",
     "L'Obs",
     "20 Minutes"
@@ -308,7 +308,7 @@
    "mediasDistincts": 10,
    "sources": [
     "EBRA",
-    "France Médias Monde",
+    "RFI",
     "Le Figaro",
     "Ouest-France",
     "Public Sénat",
@@ -318,7 +318,7 @@
     "L'Obs",
     "20 Minutes"
    ],
-   "nb": 23,
+   "nb": 21,
    "derniere": "2026-12-01T15:46:00.000Z",
    "articles": [
     {
@@ -370,6 +370,12 @@
      "date": "2026-11-30T21:42:34.000Z"
     },
     {
+     "media": "RFI",
+     "titre": "Financement libyen: ce qu'il faut retenir de la condamnation de Nicolas Sarkozy par la cour d'appel",
+     "url": "https://www.rfi.fr/fr/france/20261130-financement-libyen-ce-qu-il-faut-retenir-de-la-condamnation-de-nicolas-sarkozy-par-la-cour-d-appel",
+     "date": "2026-11-30T19:25:28.000Z"
+    },
+    {
      "media": "Libération",
      "titre": "Procès en appel du «financement libyen» : Sarkozy, Guéant, Hortefeux, Woerth… le détail du jugement",
      "url": "https://www.liberation.fr/societe/police-justice/proces-en-appel-du-financement-libyen-sarkozy-gueant-hortefeux-woerth-le-detail-du-jugement-20261130_GRAM5OIX2BGCFDNX62RCFG5DX4/",
@@ -380,12 +386,6 @@
      "titre": "Affaire du «financement libyen» : Nicolas Sarkozy ne pourra pas voter à l’élection présidentielle",
      "url": "https://www.lejdd.fr/politique/affaire-du-financement-libyen-nicolas-sarkozy-ne-pourra-pas-voter-a-lelection-presidentielle-190083",
      "date": "2026-11-30T15:30:37.000Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Affaire du financement libyen : condamné en appel, Sarkozy va se pourvoir en cassation",
-     "url": "https://www.france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012",
-     "date": "2026-11-30T09:48:16.000Z"
     },
     {
      "media": "Nice-Matin",
@@ -415,33 +415,38 @@
     "partie"
    ],
    "medias": [
+    "Le Dauphiné libéré",
     "Dernières Nouvelles d'Alsace",
     "Public Sénat",
     "France Inter",
     "L'Humanité",
     "La Dépêche",
     "Le Monde",
-    "BFMTV",
     "Sud Ouest",
     "Nice-Matin",
     "Libération"
    ],
-   "mediasDistincts": 10,
+   "mediasDistincts": 9,
    "sources": [
-    "Dernières Nouvelles d'Alsace",
+    "EBRA",
     "Public Sénat",
     "France Inter",
     "L'Humanité",
     "La Dépêche",
     "Le Monde",
-    "BFMTV",
     "Sud Ouest",
     "Nice-Matin",
     "Libération"
    ],
    "nb": 20,
-   "derniere": "2026-12-01T15:46:00.000Z",
+   "derniere": "2026-12-01T15:59:00.000Z",
    "articles": [
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Vif. Un premier budget « sans hausse d’impôts », pour la nouvelle majorité ?",
+     "url": "https://www.ledauphine.com/politique/2026/12/01/un-premier-budget-sans-hausse-d-impots-pour-la-nouvelle-majorite",
+     "date": "2026-12-01T15:59:00.000Z"
+    },
     {
      "media": "Dernières Nouvelles d'Alsace",
      "titre": "Dessenheim. Salle polyvalente : une participation financière demandée aux associations",
@@ -483,13 +488,6 @@
      "titre": "Revalorisation du smic, augmentation du prix du gaz, prime de Noël… Des changements au 1er décembre sur le budget des ménages",
      "url": "https://www.publicsenat.fr/actualites/economie/revalorisation-du-smic-augmentation-du-prix-du-gaz-prime-de-noel-des-changements-au-1er-decembre-sur-le-budget-des-menages",
      "date": "2026-12-01T11:01:46.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Budget 2027: \"Le gouvernement s'entête à vouloir proposer les mêmes recettes qui mèneront aux mêmes désastres\", dénonce Mathilde Panot",
-     "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-budget-2027-le-gouvernement-s-entete-a-vouloir-proposer-les-memes-recettes-qui-meneront-aux-memes-desastres-denonce-mathilde-panot_VN-202612010408.html",
-     "date": "2026-12-01T10:20:10.000Z",
-     "video": true
     },
     {
      "media": "Sud Ouest",
@@ -606,7 +604,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Condamné",
+    "titre": "Condamnation",
     "origine": "dossier"
    },
    "rubrique": "Justice",
@@ -616,13 +614,12 @@
    }
   },
   {
-   "medias": 7,
-   "mediasDistincts": 5,
+   "medias": 6,
+   "mediasDistincts": 4,
    "sources": [
     "L'Est républicain",
     "Nice-Matin / Public Sénat / Le JDD",
     "20 Minutes",
-    "France 24",
     "L'Obs"
    ],
    "derniere": "2026-11-30T21:25:00.000Z",
@@ -664,12 +661,6 @@
      "date": "2026-11-30T10:58:35.000Z"
     },
     {
-     "titre": "Affaire du financement libyen : condamné en appel, Sarkozy va se pourvoir en cassation",
-     "url": "https://www.france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012",
-     "media": "France 24",
-     "date": "2026-11-30T09:48:16.000Z"
-    },
-    {
      "titre": "Jour du jugement pour Nicolas Sarkozy dans l’affaire libyenne : va-t-il retourner en prison ?",
      "url": "https://www.nouvelobs.com/justice/20261130.OBS121457/jour-du-jugement-pour-nicolas-sarkozy-dans-l-affaire-libyenne-va-t-il-retourner-en-prison.html",
      "media": "L'Obs",
@@ -677,21 +668,65 @@
     }
    ],
    "titrePropre": {
-    "titre": "Justice : actualité de la justice",
-    "origine": "regles",
-    "generique": true
+    "titre": "Cinq ans de prison",
+    "origine": "recoupement"
    },
-   "fait": "Condamné en appel, Sarkozy va se pourvoir en cassation",
-   "accroche": "Condamné en appel, Sarkozy va se pourvoir en cassation",
    "rubrique": "Justice"
   },
   {
-   "medias": 7,
+   "medias": 4,
    "mediasDistincts": 4,
+   "sources": [
+    "RFI",
+    "Ouest-France",
+    "La Croix",
+    "Nice-Matin"
+   ],
+   "derniere": "2026-12-01T14:50:02.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "Affaire du financement libyen : Nicolas Sarkozy est condamné à cinq ans de prison ferme, à nouveau reconnu coupable d’associations de malfaiteurs lors du procès en appel",
+     "url": "https://www.nicematin.com/societe/justice/affaire-du-financement-libyen-nicolas-sarkozy-est-condamne-a-cinq-ans-de-prison-ferme-a-nouveau-reconnu-coupable-d-associations-de-malfaiteurs-lors-du-proces-en-appel-10770407",
+     "media": "Nice-Matin",
+     "date": "2026-11-30T14:07:49.000Z"
+    },
+    {
+     "titre": "Financement libyen: Nicolas Sarkozy «est l'unique bénéficiaire de l'association de malfaiteurs»",
+     "url": "https://www.rfi.fr/fr/france/20261201-financement-libyen-nicolas-sarkozy-est-l-unique-b%C3%A9n%C3%A9ficiaire-de-l-association-de-malfaiteurs",
+     "media": "RFI",
+     "date": "2026-12-01T14:50:02.000Z"
+    },
+    {
+     "titre": "Procès du financement libyen : reconnu coupable en appel, Nicolas Sarkozy retournera-t-il en prison ?",
+     "url": "https://www.ouest-france.fr/politique/nicolas-sarkozy/proces-du-financement-libyen-reconnu-coupable-en-appel-nicolas-sarkozy-ira-t-il-en-prison-0e628202-ecda-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "media": "Ouest-France",
+     "date": "2026-12-01T07:51:01.000Z"
+    },
+    {
+     "titre": "Financement libyen : Sarkozy condamné à 5 ans de prison ferme pour association de malfaiteurs",
+     "url": "https://www.la-croix.com/politique/financement-libyen-sarkozy-reconnu-coupable-d-association-de-malfaiteurs-20261130",
+     "media": "La Croix",
+     "date": "2026-11-30T14:58:32.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Financement",
+    "origine": "dossier"
+   },
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 6,
+   "mediasDistincts": 3,
    "sources": [
     "EBRA",
     "Nice-Matin",
-    "France 24",
     "20 Minutes"
    ],
    "derniere": "2026-12-01T09:36:00.000Z",
@@ -742,12 +777,6 @@
      "date": "2026-12-01T06:42:24.000Z"
     },
     {
-     "titre": "Primaire du centre et de la droite : \"les divergences demeurent\", déplore Gérard Larcher",
-     "url": "https://www.france24.com/fr/france/20261201-primaire-du-centre-et-de-la-droite-les-divergences-demeurent-d%C3%A9plore-g%C3%A9rard-larcher",
-     "media": "France 24",
-     "date": "2026-12-01T00:17:26.000Z"
-    },
-    {
      "titre": "Présidentielle 2027 : Larcher réclame des débats publics entre les quatre candidats de la droite et du centre",
      "url": "https://www.20minutes.fr/politique/4266778-20261130-direct-presidentielle-2027-gerard-larcher-va-reunir-attal-lisnard-philippe-retailleau?at_medium=display&at_campaign=149",
      "media": "20 Minutes",
@@ -760,69 +789,8 @@
    },
    "fait": "Dans la primaire droite-centre, le dîner organisé par Gérard Larcher fait pschitt",
    "accroche": "Dans la primaire droite-centre, le dîner organisé par Gérard Larcher fait pschitt",
-   "essentiel": "Dans la primaire droite-centre, le dîner organisé par Gérard Larcher fait pschitt. Présidentielle 2027 : Larcher réclame des débats publics entre les quatre candidats de la droite et du centre. Sept médias en parlent.",
+   "essentiel": "Dans la primaire droite-centre, le dîner organisé par Gérard Larcher fait pschitt. Présidentielle 2027 : Larcher réclame des débats publics entre les quatre candidats de la droite et du centre. Six médias en parlent.",
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 4,
-   "mediasDistincts": 4,
-   "sources": [
-    "Nice-Matin",
-    "Libération",
-    "Le Figaro",
-    "France 24"
-   ],
-   "derniere": "2026-12-01T07:38:11.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Sarkozy, Hortefeux, Guéant, Woerth : ce qu’il faut retenir des peines prononcées en appel dans l’affaire du «financement libyen»",
-     "url": "https://www.lefigaro.fr/actualite-france/sarkozy-hortefeux-gueant-woerth-ce-qu-il-faut-retenir-des-peines-prononcees-en-appel-dans-l-affaire-du-financement-libyen-20261130",
-     "media": "Le Figaro",
-     "date": "2026-11-30T16:08:37.000Z"
-    },
-    {
-     "titre": "Nicolas Sarkozy condamné à 5 ans de prison ferme dans l’affaire du financement libyen : quelles peines ont été prononcées contre les six autres prévenus ?",
-     "url": "https://www.nicematin.com/societe/justice/nicolas-sarkozy-condamne-a-5-ans-de-prison-ferme-dans-l-affaire-du-financement-libyen-quelles-peines-ont-ete-prononcees-contre-les-six-autres-prevenus-10770722",
-     "media": "Nice-Matin",
-     "date": "2026-12-01T07:38:11.000Z"
-    },
-    {
-     "titre": "Procès du financement libyen : Nicolas Sarkozy écope d’une peine de prison de 5 ans ferme sans incarcération immédiate",
-     "url": "https://www.liberation.fr/societe/police-justice/en-direct-soupcons-de-financement-libyen-nicolas-sarkozy-saura-ce-lundi-sil-retourne-en-prison-20261130_KDHONKVQVVAGVBWACZAJCXP32U/",
-     "media": "Libération",
-     "date": "2026-11-30T20:24:57.000Z"
-    },
-    {
-     "titre": "Procès en appel du «financement libyen» : Sarkozy, Guéant, Hortefeux, Woerth… le détail du jugement",
-     "url": "https://www.liberation.fr/societe/police-justice/proces-en-appel-du-financement-libyen-sarkozy-gueant-hortefeux-woerth-le-detail-du-jugement-20261130_GRAM5OIX2BGCFDNX62RCFG5DX4/",
-     "media": "Libération",
-     "date": "2026-11-30T17:48:51.000Z"
-    },
-    {
-     "titre": "Financement libyen : Sarkozy, Hortefeux et Guéant coupables d’association de malfaiteurs",
-     "url": "https://www.france24.com/fr/france/20261130-financement-libyen-cour-appel-rend-decision-nicolas-sarkozy-joue-sa-liberte-justice-france-presidentielle-prison-kadhafi",
-     "media": "France 24",
-     "date": "2026-11-30T00:09:04.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Financement libyen",
-    "origine": "recoupement"
-   },
-   "fait": "Quelles peines ont été prononcées contre les six autres prévenus ?",
-   "accroche": "Quelles peines ont été prononcées contre les six autres prévenus ?",
-   "essentiel": "Quelles peines ont été prononcées contre les six autres prévenus ? Quatre médias en parlent : Le Figaro, Nice-Matin, Libération et France 24.",
-   "rubrique": "Justice",
-   "chiffre": {
-    "valeur": "5",
-    "unite": "ans"
-   }
   },
   {
    "medias": 3,
@@ -880,48 +848,104 @@
    "medias": 3,
    "mediasDistincts": 3,
    "sources": [
-    "20 Minutes",
-    "Public Sénat",
-    "France 24"
+    "Nice-Matin",
+    "Libération",
+    "Le Figaro"
    ],
-   "derniere": "2026-12-01T12:17:49.000Z",
+   "derniere": "2026-12-01T07:38:11.000Z",
    "illustration": {
     "personnes": [],
-    "partis": [
-     "LFI",
-     "ECO"
-    ],
-    "theme": "election",
-    "vignette": "election"
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
    },
    "articles": [
     {
-     "titre": "Présidentielle 2027 : que contient l’accord « historique » conclu entre les Écologistes et LFI ?",
-     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi",
-     "media": "Public Sénat",
-     "date": "2026-12-01T10:32:41.000Z"
+     "titre": "Sarkozy, Hortefeux, Guéant, Woerth : ce qu’il faut retenir des peines prononcées en appel dans l’affaire du «financement libyen»",
+     "url": "https://www.lefigaro.fr/actualite-france/sarkozy-hortefeux-gueant-woerth-ce-qu-il-faut-retenir-des-peines-prononcees-en-appel-dans-l-affaire-du-financement-libyen-20261130",
+     "media": "Le Figaro",
+     "date": "2026-11-30T16:08:37.000Z"
     },
     {
-     "titre": "Guerre en Ukraine : Respect des frontières, aide… Que contient l’accord entre LFI et les Écologistes ?",
-     "url": "https://www.20minutes.fr/politique/4267121-20261201-guerre-ukraine-respect-frontieres-aide-contient-accord-entre-lfi-ecologistes?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-01T12:17:49.000Z"
+     "titre": "Nicolas Sarkozy condamné à 5 ans de prison ferme dans l’affaire du financement libyen : quelles peines ont été prononcées contre les six autres prévenus ?",
+     "url": "https://www.nicematin.com/societe/justice/nicolas-sarkozy-condamne-a-5-ans-de-prison-ferme-dans-l-affaire-du-financement-libyen-quelles-peines-ont-ete-prononcees-contre-les-six-autres-prevenus-10770722",
+     "media": "Nice-Matin",
+     "date": "2026-12-01T07:38:11.000Z"
     },
     {
-     "titre": "Présidentielle française : Les Écologistes annoncent avoir conclu un projet d'accord avec LFI",
-     "url": "https://www.france24.com/fr/france/20261130-presidentielle-fran%C3%A7aise-2027-ecologistes-annoncent-avoir-conclu-projet-accord-avec-france-insoumise-lfi",
-     "media": "France 24",
-     "date": "2026-11-30T21:13:15.000Z"
+     "titre": "Procès du financement libyen : Nicolas Sarkozy écope d’une peine de prison de 5 ans ferme sans incarcération immédiate",
+     "url": "https://www.liberation.fr/societe/police-justice/en-direct-soupcons-de-financement-libyen-nicolas-sarkozy-saura-ce-lundi-sil-retourne-en-prison-20261130_KDHONKVQVVAGVBWACZAJCXP32U/",
+     "media": "Libération",
+     "date": "2026-11-30T20:24:57.000Z"
+    },
+    {
+     "titre": "Procès en appel du «financement libyen» : Sarkozy, Guéant, Hortefeux, Woerth… le détail du jugement",
+     "url": "https://www.liberation.fr/societe/police-justice/proces-en-appel-du-financement-libyen-sarkozy-gueant-hortefeux-woerth-le-detail-du-jugement-20261130_GRAM5OIX2BGCFDNX62RCFG5DX4/",
+     "media": "Libération",
+     "date": "2026-11-30T17:48:51.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Contient l accord",
+    "titre": "Financement libyen",
     "origine": "recoupement"
    },
-   "fait": "Les Écologistes annoncent avoir conclu un projet d'accord avec La France insoumise",
-   "accroche": "Les Écologistes annoncent avoir conclu un projet d'accord avec La France insoumise",
-   "essentiel": "Pour la présidentielle française, les Écologistes annoncent avoir conclu un projet d'accord avec La France insoumise. Trois médias en parlent : Public Sénat, 20 Minutes et France 24.",
-   "rubrique": "Élysée 2027"
+   "fait": "Quelles peines ont été prononcées contre les six autres prévenus ?",
+   "accroche": "Quelles peines ont été prononcées contre les six autres prévenus ?",
+   "essentiel": "Quelles peines ont été prononcées contre les six autres prévenus ? Trois médias en parlent : Le Figaro, Nice-Matin et Libération.",
+   "rubrique": "Justice",
+   "chiffre": {
+    "valeur": "5",
+    "unite": "ans"
+   }
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
+    "Libération",
+    "Nice-Matin",
+    "RFI"
+   ],
+   "derniere": "2026-11-30T17:27:11.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "gouvernement",
+    "vignette": "gouvernement"
+   },
+   "articles": [
+    {
+     "titre": "France: le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié",
+     "url": "https://www.rfi.fr/fr/france/20261129-france-le-corps-de-l-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9",
+     "media": "RFI",
+     "date": "2026-11-29T13:08:00.000Z"
+    },
+    {
+     "titre": "Le corps de Robert Boulin exhumé 47 ans après sa mort : «Les analyses permettront de fermer un certain nombre de portes»",
+     "url": "https://www.liberation.fr/societe/police-justice/le-corps-de-robert-boulin-exhume-47-ans-apres-sa-mort-les-analyses-permettront-de-fermer-un-certain-nombre-de-portes-20261130_REB4CL6EDZALHFYWSH56JC3VX4/",
+     "media": "Libération",
+     "date": "2026-11-30T17:27:11.000Z"
+    },
+    {
+     "titre": "Affaire Robert Boulin : le corps de l’ancien ministre exhumé pour être autopsié, 47 ans après son décès",
+     "url": "https://www.nicematin.com/societe/affaire-robert-boulin-le-corps-de-l-ancien-ministre-exhume-pour-etre-autopsie-10769950",
+     "media": "Nice-Matin",
+     "date": "2026-11-29T13:15:59.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié",
+   "accroche": "Le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié",
+   "essentiel": "Le corps de l’ancien ministre exhumé pour être autopsié, 47 ans après son décès. Trois médias en parlent : RFI, Libération et Nice-Matin.",
+   "rubrique": "Gouvernement",
+   "chiffre": {
+    "valeur": "47",
+    "unite": "ans"
+   }
   },
   {
    "medias": 6,
@@ -1050,10 +1074,10 @@
    "rubrique": "Élysée 2027"
   },
   {
-   "medias": 4,
+   "medias": 3,
    "mediasDistincts": 2,
    "sources": [
-    "France Médias Monde",
+    "RFI",
     "La Croix / Le JDD"
    ],
    "derniere": "2026-11-30T10:15:09.000Z",
@@ -1081,12 +1105,6 @@
      "url": "https://www.lejdd.fr/politique/apologie-du-terrorisme-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-190044",
      "media": "Le JDD",
      "date": "2026-11-30T10:01:09.000Z"
-    },
-    {
-     "titre": "Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme",
-     "url": "https://www.france24.com/fr/france/20261129-proc%C3%A8s-de-rima-hassan-pour-apologie-du-terrorisme-d%C3%A9cision-attendue-ce-lundi",
-     "media": "France 24",
-     "date": "2026-11-29T23:25:26.000Z"
     }
    ],
    "titrePropre": {
@@ -1097,61 +1115,13 @@
    "rubrique": "Justice"
   },
   {
-   "medias": 3,
-   "mediasDistincts": 2,
-   "sources": [
-    "Nice-Matin",
-    "France Médias Monde"
-   ],
-   "derniere": "2026-11-29T13:15:59.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "gouvernement",
-    "vignette": "gouvernement"
-   },
-   "articles": [
-    {
-     "titre": "France: le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié",
-     "url": "https://www.rfi.fr/fr/france/20261129-france-le-corps-de-l-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9",
-     "media": "RFI",
-     "date": "2026-11-29T13:08:00.000Z"
-    },
-    {
-     "titre": "Affaire Robert Boulin : le corps de l’ancien ministre exhumé pour être autopsié, 47 ans après son décès",
-     "url": "https://www.nicematin.com/societe/affaire-robert-boulin-le-corps-de-l-ancien-ministre-exhume-pour-etre-autopsie-10769950",
-     "media": "Nice-Matin",
-     "date": "2026-11-29T13:15:59.000Z"
-    },
-    {
-     "titre": "Le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié, 47 ans après sa mort",
-     "url": "https://www.france24.com/fr/france/20261129-corps-ancien-ministre-robert-boulin-exhum%C3%A9-pour-%C3%AAtre-autopsi%C3%A9-47-ans-apr%C3%A8s-sa-mort",
-     "media": "France 24",
-     "date": "2026-11-29T12:38:51.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Gouvernement : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié",
-   "accroche": "Le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié",
-   "essentiel": "Le corps de l'ancien ministre Robert Boulin exhumé pour être autopsié, 47 ans après sa mort. Trois médias en parlent : RFI, Nice-Matin et France 24.",
-   "rubrique": "Gouvernement",
-   "chiffre": {
-    "valeur": "47",
-    "unite": "ans"
-   }
-  },
-  {
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
     "BFMTV",
     "Libération"
    ],
-   "derniere": "2026-12-01T15:52:04.000Z",
+   "derniere": "2026-12-01T16:14:36.000Z",
    "illustration": {
     "personnes": [
      {
@@ -1181,7 +1151,7 @@
      "titre": "DIRECT. Présidentielle 2027: Jean-Luc Mélenchon salue une \"très belle nouvelle\" après l’accord entre LFI et Les Écologistes",
      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-echec-des-negociations-pour-designer-un-candidat-unique-a-droite-et-au-centre-gerard-larcher-evoque-des-divergences-entre-les-participants_LN-202612010124.html",
      "media": "BFMTV",
-     "date": "2026-12-01T15:52:04.000Z"
+     "date": "2026-12-01T16:14:36.000Z"
     },
     {
      "titre": "Accord entre LFI et Les Écologistes: Jean-Luc Mélenchon salue \"une très bonne nouvelle\"",
@@ -1203,6 +1173,52 @@
     "generique": true
    },
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "BFMTV",
+    "Europe 1"
+   ],
+   "derniere": "2026-12-01T16:09:10.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Emmanuel Macron commémore les 110 ans de la bataille de Verdun",
+     "url": "https://www.bfmtv.com/politique/video-emmanuel-macron-commemore-les-110-ans-de-la-bataille-de-verdun_VN-202612010667.html",
+     "media": "BFMTV",
+     "date": "2026-12-01T16:09:10.000Z",
+     "video": true
+    },
+    {
+     "titre": "«Un symbole du courage et de la résistance des soldats français» : à Verdun, Macron célèbre les 110 ans de la bataille",
+     "url": "https://www.europe1.fr/societe/un-symbole-du-courage-et-de-la-resistance-des-soldats-francais-a-verdun-macron-celebre-les-110-ans-de-la-bataille-1248616?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-01T11:27:30.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Ans de la bataille",
+    "origine": "recoupement"
+   },
+   "rubrique": "Politique",
+   "chiffre": {
+    "valeur": "110",
+    "unite": "ans"
+   }
   },
   {
    "medias": 2,
@@ -1248,6 +1264,46 @@
     "origine": "regles",
     "generique": true
    },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "20 Minutes",
+    "Public Sénat"
+   ],
+   "derniere": "2026-12-01T12:17:49.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "LFI",
+     "ECO"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Guerre en Ukraine : Respect des frontières, aide… Que contient l’accord entre LFI et les Écologistes ?",
+     "url": "https://www.20minutes.fr/politique/4267121-20261201-guerre-ukraine-respect-frontieres-aide-contient-accord-entre-lfi-ecologistes?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-01T12:17:49.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027 : que contient l’accord « historique » conclu entre les Écologistes et LFI ?",
+     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi",
+     "media": "Public Sénat",
+     "date": "2026-12-01T10:32:41.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Contient l accord",
+    "origine": "recoupement"
+   },
+   "fait": "Que contient l’accord « historique » conclu entre les Écologistes et La France insoumise ?",
+   "accroche": "Que contient l’accord « historique » conclu entre les Écologistes et La France insoumise ?",
+   "essentiel": "Que contient l’accord « historique » conclu entre les Écologistes et La France insoumise ? Deux médias en parlent : 20 Minutes et Public Sénat.",
    "rubrique": "Élysée 2027"
   },
   {
@@ -1394,41 +1450,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Condamné",
-    "origine": "dossier"
-   },
-   "rubrique": "Justice"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "Ouest-France",
-    "Nice-Matin"
-   ],
-   "derniere": "2026-12-01T07:51:01.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Procès du financement libyen : reconnu coupable en appel, Nicolas Sarkozy retournera-t-il en prison ?",
-     "url": "https://www.ouest-france.fr/politique/nicolas-sarkozy/proces-du-financement-libyen-reconnu-coupable-en-appel-nicolas-sarkozy-ira-t-il-en-prison-0e628202-ecda-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-     "media": "Ouest-France",
-     "date": "2026-12-01T07:51:01.000Z"
-    },
-    {
-     "titre": "Affaire du financement libyen : Nicolas Sarkozy est condamné à cinq ans de prison ferme, à nouveau reconnu coupable d’associations de malfaiteurs lors du procès en appel",
-     "url": "https://www.nicematin.com/societe/justice/affaire-du-financement-libyen-nicolas-sarkozy-est-condamne-a-cinq-ans-de-prison-ferme-a-nouveau-reconnu-coupable-d-associations-de-malfaiteurs-lors-du-proces-en-appel-10770407",
-     "media": "Nice-Matin",
-     "date": "2026-11-30T14:07:49.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Financement",
+    "titre": "Condamnation",
     "origine": "dossier"
    },
    "rubrique": "Justice"
@@ -1717,47 +1739,38 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "France 24",
+    "Public Sénat",
     "Nice-Matin"
    ],
-   "derniere": "2026-11-28T15:21:54.000Z",
+   "derniere": "2026-11-28T14:39:16.000Z",
    "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "politique",
-    "vignette": null
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
    },
    "articles": [
     {
-     "titre": "Fuites au ministère de l'Intérieur : l'ancien chef de cabinet de Marine Le Pen perquisitionné",
-     "url": "https://www.france24.com/fr/france/20261128-rassemblement-national-fuites-minist%C3%A8re-int%C3%A9rieur-ancien-chef-cabinet-marine-le-pen-perquisition-rancourt-moutouh",
-     "media": "France 24",
-     "date": "2026-11-28T15:21:54.000Z"
+     "titre": "Le Sénat vote pour une contribution de cinq euros par jour par prisonnier",
+     "url": "https://www.publicsenat.fr/actualites/politique/le-senat-vote-pour-une-contribution-de-cinq-euros-par-jour-par-prisonnier",
+     "media": "Public Sénat",
+     "date": "2026-11-28T14:39:16.000Z"
     },
     {
-     "titre": "« Fuites » au profit du RN : le bureau et le domicile de l’ex-directeur de cabinet de Marine Le Pen perquisitionnés",
-     "url": "https://www.nicematin.com/societe/politique/fuites-au-profit-du-rn-le-bureau-et-le-domicile-de-l-ex-directeur-de-cabinet-de-marine-le-pen-perquisitionnes-10769565",
+     "titre": "« Un message positif pour les victimes » : les détenus vont-ils bientôt devoir payer ? Le Sénat vote en faveur d’une contribution journalière de cinq euros",
+     "url": "https://www.nicematin.com/societe/politique/un-message-positif-pour-les-victimes-les-detenus-vont-ils-bientot-devoir-payer-le-senat-vote-en-faveur-d-une-contribution-journaliere-de-cinq-euros-10769796",
      "media": "Nice-Matin",
-     "date": "2026-11-28T08:14:55.000Z"
+     "date": "2026-11-28T13:50:16.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Sénat vote",
+    "origine": "recoupement"
    },
-   "rubrique": "Politique"
+   "accroche": "Le Sénat vote pour une contribution de cinq euros par jour par prisonnier",
+   "essentiel": "Le Sénat vote pour une contribution de cinq euros par jour par prisonnier. Deux médias en parlent : Public Sénat et Nice-Matin.",
+   "fait": "Le Sénat vote pour une contribution de cinq euros par jour par prisonnier",
+   "rubrique": "Élysée 2027"
   },
   {
    "medias": 4,
@@ -1905,7 +1918,7 @@
    }
   },
   {
-   "medias": 4,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1932,12 +1945,6 @@
     },
     {
      "titre": "Stéphane, 47 ans. À contre-courant des autres, cet éleveur de Haute-Savoie croit en la « décroissance » et veut « voter pour ceux qui s’y préparent »",
-     "url": "https://www.ledauphine.com/elections/2026/11/30/stephane-47-ans-eleveur-on-a-des-problemes-vitaux",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-01T05:05:00.000Z"
-    },
-    {
-     "titre": "Stéphane, 47 ans. À contre-courant des autres, cet éleveur de Haute-Savoie croit en la « décroissance » et veut « voter pour ceux qui s’y préparent »",
      "url": "https://www.estrepublicain.fr/elections/2026/12/01/a-contre-courant-des-autres-cet-eleveur-de-haute-savoie-croit-en-la-decroissance-et-veut-voter-pour-ceux-qui-s-y-preparent",
      "media": "L'Est républicain",
      "date": "2026-12-01T05:05:00.000Z"
@@ -1950,7 +1957,7 @@
    },
    "fait": "Stéphane, 47 ans. À contre-courant des autres",
    "accroche": "Stéphane, 47 ans. À contre-courant des autres",
-   "essentiel": "Stéphane, 47 ans. À contre-courant des autres. Quatre médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace, Le Dauphiné libéré et L'Est républicain.",
+   "essentiel": "Stéphane, 47 ans. À contre-courant des autres. Trois médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace et L'Est républicain.",
    "rubrique": "Politique",
    "chiffre": {
     "valeur": "47",
@@ -2032,40 +2039,66 @@
    }
   },
   {
-   "medias": 2,
+   "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "France Médias Monde"
+    "Le Dauphiné libéré"
    ],
-   "derniere": "2026-11-28T10:53:43.000Z",
+   "derniere": "2026-12-01T16:11:11.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
-    "theme": "securite",
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Habère-Poche. Bilan de l’année et futurs projets au menu du conseil municipal",
+     "url": "https://www.ledauphine.com/politique/2026/12/01/bilan-de-l-annee-et-futurs-projets-au-menu-du-conseil-municipal",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-01T16:11:11.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Habère-Poche : conseil municipal",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Public Sénat"
+   ],
+   "derniere": "2026-12-01T16:11:05.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Stéphane Demilly",
+      "photo": "photos/senateurs/17229F.jpg",
+      "parti": "UCI",
+      "lien": "#senateur-17229F",
+      "credit": "Sénat"
+     }
+    ],
+    "partis": [],
+    "theme": "justice",
     "vignette": null
    },
    "articles": [
     {
-     "titre": "France: près de 45000 personnes ont défilé contre les violences faites aux femmes et la vie chère, selon l'Intérieur",
-     "url": "https://www.rfi.fr/fr/france/20261128-direct-france-journ%C3%A9e-de-mobilisation-pour-un-acte-vii-ralli%C3%A9-par-la-lutte-contre-les-violences-faites-aux-femmes",
-     "media": "RFI",
-     "date": "2026-11-28T10:53:43.000Z"
-    },
-    {
-     "titre": "Partout en France, des rassemblements contre les violences faites aux femmes",
-     "url": "https://www.france24.com/fr/france/20261128-une-nouvelle-journ%C3%A9e-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes",
-     "media": "France 24",
-     "date": "2026-11-28T08:37:06.000Z"
+     "titre": "Condamnation de Robert Ménard : « Je suis très en colère contre le gouvernement », affirme Stéphane Demilly, auteur du texte visant à interdire les mariages entre Français et étrangers illégaux",
+     "url": "https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-je-suis-tres-en-colere-contre-le-gouvernement-affirme-stephane-demilly-auteur-du-texte-visant-a-interdire-les-mariages-entre-francais-et-etrangers-illeg",
+     "media": "Public Sénat",
+     "date": "2026-12-01T16:11:05.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Contre les violences faites",
-    "origine": "recoupement"
+    "titre": "Condamnation",
+    "origine": "dossier"
    },
-   "fait": "Près de 45000 personnes ont défilé contre les violences faites aux femmes et la vie chère, selon l'Intérieur",
-   "accroche": "Près de 45000 personnes ont défilé contre les violences faites aux femmes et la vie chère, selon l'Intérieur",
-   "essentiel": "Près de 45000 personnes ont défilé contre les violences faites aux femmes et la vie chère, selon l'Intérieur. Deux médias en parlent : RFI et France 24.",
-   "rubrique": "Sécurité"
+   "rubrique": "Justice"
   },
   {
    "medias": 1,
@@ -2252,6 +2285,35 @@
     "generique": true
    },
    "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-01T15:59:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Vif. Un premier budget « sans hausse d’impôts », pour la nouvelle majorité ?",
+     "url": "https://www.ledauphine.com/politique/2026/12/01/un-premier-budget-sans-hausse-d-impots-pour-la-nouvelle-majorite",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-01T15:59:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Budget",
+    "origine": "dossier"
+   },
+   "fait": "Un premier budget, pour la nouvelle majorité ?",
+   "accroche": "Un premier budget, pour la nouvelle majorité ?",
+   "rubrique": "Budget"
   },
   {
    "medias": 1,
@@ -3041,7 +3103,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Condamné",
+    "titre": "Condamnation",
     "origine": "dossier"
    },
    "fait": "La minorité fait adopter une condamnation officielle des actes racistes de Trappes",
@@ -3309,7 +3371,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Condamné",
+    "titre": "Condamnation",
     "origine": "dossier"
    },
    "rubrique": "Justice"
@@ -3760,33 +3822,6 @@
    "fait": "Le comité départemental de soutien à la candidature de Natacha Polony à la présidentielle propose trois réunions publiques",
    "accroche": "Le comité départemental de soutien à la candidature de Natacha Polony à la présidentielle propose trois réunions publiques",
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "RFI"
-   ],
-   "derniere": "2026-12-01T14:50:02.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Financement libyen: Nicolas Sarkozy «est l'unique bénéficiaire de l'association de malfaiteurs»",
-     "url": "https://www.rfi.fr/fr/france/20261201-financement-libyen-nicolas-sarkozy-est-l-unique-b%C3%A9n%C3%A9ficiaire-de-l-association-de-malfaiteurs",
-     "media": "RFI",
-     "date": "2026-12-01T14:50:02.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Financement",
-    "origine": "dossier"
-   },
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -5077,84 +5112,6 @@
    "fait": "Les défections se poursuivent dans le camp de Teddy Riner",
    "accroche": "Les défections se poursuivent dans le camp de Teddy Riner",
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Libération"
-   ],
-   "derniere": "2026-12-01T11:31:33.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Tondelier",
-      "photo": "photos/personnalites/marine-tondelier.jpg",
-      "photoHd": "photos/personnalites/hd/marine-tondelier.jpg",
-      "parti": "ECO",
-      "credit": "Greenbox, CC BY-SA 4.0, Wikimedia Commons"
-     },
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Mélenchon - Tondelier : le calice de la paix",
-     "url": "https://www.liberation.fr/politique/melenchon-tondelier-le-calice-de-la-paix-20261201_XXZQRH6LNREDLIVX4RYSIMMWBU/",
-     "media": "Libération",
-     "date": "2026-12-01T11:31:33.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Marine Tondelier : secrétaire nationale des Écologistes",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Sud Ouest"
-   ],
-   "derniere": "2026-12-01T11:30:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Cancer du sein : « On leur doit réparation », la bataille pour sa reconnaissance en maladie professionnelle passe par le Lot-et-Garonne",
-     "url": "https://www.sudouest.fr/sante/cancer/cancer-du-sein/cancer-du-sein-on-leur-doit-reparation-la-bataille-pour-sa-reconnaissance-en-maladie-professionnelle-passe-par-le-lot-et-garonne-31738751.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-01T11:30:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
   }
  ]
 }
