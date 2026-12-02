@@ -1,12 +1,12 @@
 # Recommandations (suggestions, rien n'est modifié automatiquement)
 
-Calculées le 2026-12-01 à partir de 336 média(s) mesuré(s) (data/instagram-stats.json). Ce sont des pistes à valider par vous ; voir docs/STATS.md.
+Calculées le 2026-12-02 à partir de 336 média(s) mesuré(s) (data/instagram-stats.json). Ce sont des pistes à valider par vous ; voir docs/STATS.md.
 
 ## Stories (297 mesuré(s))
 
-- les stories publiés vers 21 h (heure de Paris) ont 25 % de vues de plus que les autres (3 contre 294 médias, moyenne 10 vues). Piste : en publier davantage.
-- les stories publiés vers 14 h (heure de Paris) ont 49 % de vues de moins que les autres (4 contre 293 médias). Piste : en publier moins ou les repenser.
-- les stories sur le thème « budget » ont 48 % de vues de plus que les autres (4 contre 293 médias, moyenne 12 vues). Piste : en publier davantage.
+- les stories publiés vers 21 h (heure de Paris) ont 24 % de vues de plus que les autres (3 contre 294 médias, moyenne 10 vues). Piste : en publier davantage.
+- les stories publiés vers 14 h (heure de Paris) ont 50 % de vues de moins que les autres (4 contre 293 médias). Piste : en publier moins ou les repenser.
+- les stories sur le thème « budget » ont 47 % de vues de plus que les autres (4 contre 293 médias, moyenne 12 vues). Piste : en publier davantage.
 - les stories sur le thème « energie-ecologie » ont 60 % de vues de moins que les autres (3 contre 294 médias). Piste : en publier moins ou les repenser.
 
 ## Posts (37 mesuré(s))
