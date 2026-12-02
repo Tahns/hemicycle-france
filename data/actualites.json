@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-02T11:31:05.817Z",
+ "lastUpdated": "2026-12-02T11:35:33.970Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -80,7 +80,7 @@
   {
    "nom": "Dernières Nouvelles d'Alsace",
    "site": "https://www.dna.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Dauphiné libéré",
@@ -160,6 +160,7 @@
    ],
    "medias": [
     "Le Progrès",
+    "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
     "L'Est républicain",
     "La Dépêche",
@@ -196,13 +197,19 @@
     "L'Express",
     "France 24"
    ],
-   "nb": 34,
+   "nb": 35,
    "derniere": "2026-12-02T10:11:00.000Z",
    "articles": [
     {
      "media": "Le Progrès",
      "titre": "Énergie. Emmanuel Macron va annoncer la construction de huit nouveaux réacteurs nucléaires",
      "url": "https://www.leprogres.fr/economie/2026/12/02/emmanuel-macron-va-annoncer-la-construction-de-huit-nouveaux-reacteurs-nucleaires",
+     "date": "2026-12-02T10:11:00.000Z"
+    },
+    {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Énergie. Emmanuel Macron va annoncer la construction de huit nouveaux réacteurs nucléaires",
+     "url": "https://www.dna.fr/economie/2026/12/02/emmanuel-macron-va-annoncer-la-construction-de-huit-nouveaux-reacteurs-nucleaires",
      "date": "2026-12-02T10:11:00.000Z"
     },
     {
@@ -331,6 +338,7 @@
     "Libération",
     "Sud Ouest",
     "Le Progrès",
+    "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
     "L'Est républicain",
     "La Dépêche",
@@ -353,7 +361,7 @@
     "Le Monde",
     "Nice-Matin"
    ],
-   "nb": 38,
+   "nb": 39,
    "derniere": "2026-12-02T10:48:59.000Z",
    "articles": [
     {
@@ -424,6 +432,12 @@
      "date": "2026-12-02T06:02:00.000Z"
     },
     {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Politique. Budget 2027 : Sébastien Lecornu se dit prêt à utiliser le 49.3",
+     "url": "https://www.dna.fr/politique/2026/12/02/budget-2027-sebastien-lecornu-se-dit-pret-a-utiliser-le-49-3",
+     "date": "2026-12-02T06:02:00.000Z"
+    },
+    {
      "media": "Le Dauphiné libéré",
      "titre": "Politique. Budget 2027 : Sébastien Lecornu se dit prêt à utiliser le 49.3",
      "url": "https://www.ledauphine.com/politique/2026/12/02/budget-2027-sebastien-lecornu-se-dit-pret-a-utiliser-le-49-3",
@@ -456,64 +470,72 @@
    ]
   },
   {
-   "id": "accord",
-   "titre": "Accord",
+   "id": "interdire",
+   "titre": "Interdire",
    "motifs": [
-    "accord",
-    "coalition"
+    "interdire"
    ],
    "medias": [
+    "Le JDD",
+    "20 Minutes",
     "BFMTV",
-    "La Dépêche",
-    "Sud Ouest",
-    "Libération",
+    "Dernières Nouvelles d'Alsace",
     "L'Obs",
     "France 24",
-    "20 Minutes",
-    "Le Monde",
-    "Public Sénat",
-    "RFI",
-    "Le JDD"
-   ],
-   "mediasDistincts": 10,
-   "sources": [
-    "BFMTV",
+    "Le Figaro",
+    "L'Est républicain",
     "La Dépêche",
-    "Sud Ouest",
-    "Libération",
-    "L'Obs",
-    "France Médias Monde",
-    "20 Minutes",
-    "Le Monde",
     "Public Sénat",
-    "Le JDD"
+    "Nice-Matin",
+    "Libération"
    ],
-   "nb": 22,
-   "derniere": "2026-12-02T09:47:28.000Z",
+   "mediasDistincts": 11,
+   "sources": [
+    "Le JDD",
+    "20 Minutes",
+    "BFMTV",
+    "EBRA",
+    "L'Obs",
+    "France 24",
+    "Le Figaro",
+    "La Dépêche",
+    "Public Sénat",
+    "Nice-Matin",
+    "Libération"
+   ],
+   "nb": 17,
+   "derniere": "2026-12-02T11:17:32.000Z",
    "articles": [
     {
+     "media": "Le JDD",
+     "titre": "Présidentielle 2027 : ce qu’il faut retenir de l’interview de David Lisnard sur CNews",
+     "url": "https://www.lejdd.fr/politique/presidentielle-2027-ce-quil-faut-retenir-de-linterview-de-david-lisnard-sur-cnews-190263",
+     "date": "2026-12-02T11:17:32.000Z"
+    },
+    {
+     "media": "20 Minutes",
+     "titre": "Patrick Sébastien l’assure, des membres de LFI ont voulu interdire certains de ses spectacles",
+     "url": "https://www.20minutes.fr/politique/4267316-20261202-patrick-sebastien-assure-membres-lfi-voulu-interdire-certains-spectacles?at_medium=display&at_campaign=149",
+     "date": "2026-12-02T10:48:59.000Z"
+    },
+    {
+     "media": "Le JDD",
+     "titre": "Banquets du Canon français : pour LFI, la droite est devenue un ennemi de l’intérieur",
+     "url": "https://www.lejdd.fr/Societe/banquets-du-canon-francais-pour-lfi-la-droite-est-devenue-un-ennemi-de-linterieur-190239",
+     "date": "2026-12-02T09:29:22.000Z"
+    },
+    {
      "media": "BFMTV",
-     "titre": "Marine Tondelier défend \"le choix de la responsabilité\" après l'accord entre les Écologistes et La France insoumise",
-     "url": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/marine-tondelier-defend-le-choix-de-la-responsabilite-apres-l-accord-entre-les-ecologistes-et-la-france-insoumise_AV-202612020385.html",
-     "date": "2026-12-02T09:47:28.000Z"
+     "titre": "\"Tout ça est antirépublicain\": Damien Girard, député Les Écologistes du Morbihan, demande l'interdiction du banquet du Canon français à Vannes prévu ce samedi",
+     "url": "https://www.bfmtv.com/politique/video-tout-ca-est-antirepublicain-damien-girard-depute-les-ecologistes-du-morbihan-demande-l-interdiction-du-banquet-du-canon-francais-a-vannes-prevu-ce-samedi_VN-202612020379.html",
+     "date": "2026-12-02T09:20:15.000Z",
+     "video": true
     },
     {
-     "media": "La Dépêche",
-     "titre": "Feu vert pour le méthaniseur de Lacapelle-Livron malgré la forte opposition, la préfecture du Tarn-et-Garonne donne son accord",
-     "url": "https://www.ladepeche.fr/2026/12/02/feu-vert-pour-le-methaniseur-de-lacapelle-livron-malgre-la-forte-opposition-la-prefecture-du-tarn-et-garonne-donne-son-accord-13682018.php",
-     "date": "2026-12-02T09:23:36.000Z"
-    },
-    {
-     "media": "Sud Ouest",
-     "titre": "Israël : Gadi Eisenkot affirme être en passe de former un gouvernement après avoir conclu des accords de coalition avec les partis de son camp",
-     "url": "https://www.sudouest.fr/international/moyen-orient/israel/israel-gadi-eisenkot-affirme-etre-en-passe-de-former-un-gouvernement-apres-avoir-conclu-des-accords-de-coalition-avec-les-partis-de-son-camp-31750834.php",
-     "date": "2026-12-02T08:50:28.000Z"
-    },
-    {
-     "media": "Libération",
-     "titre": "Dans les coulisses de l’accord écolos-LFI pour la présidentielle : pas de portes qui claquent, mais des doutes qui restent",
-     "url": "https://www.liberation.fr/politique/elections/dans-les-coulisses-de-laccord-ecolos-lfi-pour-la-presidentielle-pas-de-portes-qui-claquent-mais-des-doutes-qui-restent-20261202_5SISGQVTNZB6XPG7RY3GA7BFNQ/",
-     "date": "2026-12-02T08:20:55.000Z"
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Pays de Niederbronn. L'intercommunalité valide le recours à un emprunt de 4 millions pour le centre de secours",
+     "url": "https://www.dna.fr/economie/2026/12/02/un-emprunt-de-4-millions-pour-financer-la-future-caserne",
+     "date": "2026-12-02T07:00:00.000Z"
     },
     {
      "media": "L'Obs",
@@ -522,65 +544,59 @@
      "date": "2026-12-02T06:30:04.000Z"
     },
     {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Alsace Bossue. L'intercommunalité actionne deux leviers pour renforcer le dynamisme du territoire",
+     "url": "https://www.dna.fr/culture-loisirs/2026/12/02/commerce-local-et-zae-au-menu-de-l-intercommunalite",
+     "date": "2026-12-02T06:00:00.000Z"
+    },
+    {
      "media": "France 24",
      "titre": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
      "url": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
      "date": "2026-12-01T20:02:58.000Z"
     },
     {
-     "media": "20 Minutes",
-     "titre": "« Coalition des démocrates et républicains » : Des députés macronistes créent une association pour organiser la primaire",
-     "url": "https://www.20minutes.fr/politique/4267199-20261201-coalition-democrates-republicains-deputes-macronistes-creent-association-organiser-primaire?at_medium=display&at_campaign=149",
-     "date": "2026-12-01T20:00:08.000Z"
+     "media": "Le Figaro",
+     "titre": "Affaire du «financement libyen» : le mur de la Constitution, la brèche des dommages et intérêts",
+     "url": "https://www.lefigaro.fr/actualite-france/affaire-du-financement-libyen-le-mur-de-la-constitution-la-breche-des-dommages-et-interets-20261201",
+     "date": "2026-12-01T19:35:31.000Z"
     },
     {
-     "media": "Le Monde",
-     "titre": "Le ministre délégué à l’industrie défend l’accord franco-allemand sur l’automobile, sans lequel « BYD n’aurait pas choisi la France »",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/01/sebastien-martin-ministre-delegue-a-l-industrie-sans-l-accord-franco-allemand-sur-l-automobile-byd-n-aurait-pas-choisi-la-france_6817280_3234.html",
-     "date": "2026-12-01T19:15:10.000Z"
+     "media": "L'Est républicain",
+     "titre": "Phaffans. Cimetière intercommunal : les tarifs des concessions augmentent",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/01/cimetiere-intercommunal-les-tarifs-des-concessions-augmentent",
+     "date": "2026-12-01T19:12:51.000Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "Après un mois à sillonner le pays pour faire entendre \"la voix des Français\", l'Ariégeoise Kyria Gay interpellée devant l'Assemblée nationale",
+     "url": "https://www.ladepeche.fr/2026/12/01/apres-un-mois-a-sillonner-le-pays-pour-faire-entendre-la-voix-des-francais-lariegeoise-kyria-gay-interpellee-devant-lassemblee-nationale-13681060.php",
+     "date": "2026-12-01T16:52:56.000Z"
     },
     {
      "media": "Public Sénat",
-     "titre": "« La fracture, Raphaël Glucksmann l’a construite lui-même » … L’accord entre les Écologistes et LFI complique le pari du candidat PS-Place Publique",
-     "url": "https://www.publicsenat.fr/actualites/politique/la-fracture-raphael-glucksmann-la-construite-lui-meme-laccord-entre-les-ecologistes-et-lfi-complique-le-pari-du-candidat-ps-place-publique",
-     "date": "2026-12-01T17:10:35.000Z"
+     "titre": "Condamnation de Robert Ménard : « Je suis très en colère contre le gouvernement », affirme Stéphane Demilly, auteur du texte visant à interdire les mariages entre Français et étrangers illégaux",
+     "url": "https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-je-suis-tres-en-colere-contre-le-gouvernement-affirme-stephane-demilly-auteur-du-texte-visant-a-interdire-les-mariages-entre-francais-et-etrangers-illeg",
+     "date": "2026-12-01T16:11:05.000Z"
     },
     {
-     "media": "RFI",
-     "titre": "Coalition Écologistes-LFI: «Une alliance déshonorante pour les écologistes», fustige Sacha Houlié",
-     "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261201-coalition-%C3%A9cologistes-lfi-une-alliance-d%C3%A9shonorante-pour-les-%C3%A9cologistes-fustige-sacha-houli%C3%A9",
-     "date": "2026-12-01T14:56:10.000Z"
-    },
-    {
-     "media": "L'Obs",
-     "titre": "Ukraine, Otan, Union européenne… Que propose l’accord entre LFI et les Ecologistes sur l’international ?",
-     "url": "https://www.nouvelobs.com/politique/20261201.OBS121492/ukraine-otan-union-europeenne-que-propose-l-accord-entre-lfi-et-les-ecologistes-sur-l-international.html",
-     "date": "2026-12-01T13:58:02.000Z"
-    },
-    {
-     "media": "20 Minutes",
-     "titre": "Guerre en Ukraine : Respect des frontières, aide… Que contient l’accord entre LFI et les Écologistes ?",
-     "url": "https://www.20minutes.fr/politique/4267121-20261201-guerre-ukraine-respect-frontieres-aide-contient-accord-entre-lfi-ecologistes?at_medium=display&at_campaign=149",
-     "date": "2026-12-01T12:17:49.000Z"
+     "media": "Nice-Matin",
+     "titre": "Culture de chanvre de CBD controversée près de Nice : une élue des Alpes-Maritimes interpelle le ministre de la ruralité au Sénat ce mardi 1er décembre",
+     "url": "https://www.nicematin.com/economie/agriculture/culture-de-chanvre-de-cbd-controversee-pres-de-nice-une-elue-des-alpes-maritimes-interpelle-le-ministre-de-la-ruralite-au-senat-ce-mardi-1er-decembre-10770801",
+     "date": "2026-12-01T15:39:08.000Z"
     },
     {
      "media": "Libération",
-     "titre": "Entre LFI et les écolos, vrai accord de fond ou entourloupe électorale ?",
-     "url": "https://www.liberation.fr/politique/elections/entre-lfi-et-les-ecolos-vrai-accord-de-fond-ou-entourloupe-electorale-20261201_HC2LE6J43BAMHPBHKYDRCRMY74/",
-     "date": "2026-12-01T11:08:17.000Z"
-    },
-    {
-     "media": "Le JDD",
-     "titre": "«On va faire campagne de toutes nos forces pour qu’il gagne» : Tondelier annonce un accord avec Mélenchon",
-     "url": "https://www.lejdd.fr/politique/on-va-faire-campagne-de-toutes-nos-forces-pour-quil-gagne-tondelier-annonce-un-accord-avec-melenchon-190107",
-     "date": "2026-12-01T09:56:26.000Z"
+     "titre": "Une «véritable provocation politique» : à Vannes, un député écolo demande l’interdiction d’un banquet du Canon français",
+     "url": "https://www.liberation.fr/politique/une-veritable-provocation-politique-a-vannes-un-depute-ecolo-demande-linterdiction-dun-banquet-du-canon-francais-20261130_6NLGPC43CFCCZKER6GE5S25DI4/",
+     "date": "2026-11-30T16:23:03.000Z"
     }
    ]
   }
  ],
  "sujets": [
   {
-   "medias": 8,
+   "medias": 9,
    "mediasDistincts": 6,
    "sources": [
     "L'Obs",
@@ -634,6 +650,12 @@
      "url": "https://www.sudouest.fr/politique/sebastien-lecornu/budget-2027-sebastien-lecornu-pret-a-utiliser-le-49-3-pour-faire-adopter-les-textes-31749860.php",
      "media": "Sud Ouest",
      "date": "2026-12-02T06:13:02.000Z"
+    },
+    {
+     "titre": "Politique. Budget 2027 : Sébastien Lecornu se dit prêt à utiliser le 49.3",
+     "url": "https://www.dna.fr/politique/2026/12/02/budget-2027-sebastien-lecornu-se-dit-pret-a-utiliser-le-49-3",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-02T06:02:00.000Z"
     },
     {
      "titre": "Politique. Budget 2027 : Sébastien Lecornu se dit prêt à utiliser le 49.3",
@@ -756,7 +778,7 @@
    ]
   },
   {
-   "medias": 6,
+   "medias": 7,
    "mediasDistincts": 4,
    "sources": [
     "EBRA",
@@ -783,6 +805,12 @@
      "titre": "Énergie. Emmanuel Macron va annoncer la construction de huit nouveaux réacteurs nucléaires",
      "url": "https://www.leprogres.fr/economie/2026/12/02/emmanuel-macron-va-annoncer-la-construction-de-huit-nouveaux-reacteurs-nucleaires",
      "media": "Le Progrès",
+     "date": "2026-12-02T10:11:00.000Z"
+    },
+    {
+     "titre": "Énergie. Emmanuel Macron va annoncer la construction de huit nouveaux réacteurs nucléaires",
+     "url": "https://www.dna.fr/economie/2026/12/02/emmanuel-macron-va-annoncer-la-construction-de-huit-nouveaux-reacteurs-nucleaires",
+     "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-02T10:11:00.000Z"
     },
     {
@@ -822,17 +850,16 @@
    },
    "fait": "Emmanuel Macron va annoncer la construction de huit nouveaux réacteurs nucléaires",
    "accroche": "Emmanuel Macron va annoncer la construction de huit nouveaux réacteurs nucléaires",
-   "essentiel": "Nucléaire en France : Emmanuel Macron va annoncer « dans quelques jours » huit nouveaux réacteurs. Six médias en parlent : Le Progrès, Le Dauphiné libéré, L'Est républicain, Europe 1, Sud Ouest et Ouest-France.",
    "rubrique": "Politique"
   },
   {
-   "medias": 4,
+   "medias": 5,
    "mediasDistincts": 4,
    "sources": [
     "Nice-Matin",
     "Libération",
-    "Le Figaro",
-    "France 24"
+    "France Médias Monde",
+    "Le Figaro"
    ],
    "derniere": "2026-12-01T07:38:11.000Z",
    "illustration": {
@@ -861,6 +888,12 @@
      "date": "2026-11-30T20:24:57.000Z"
     },
     {
+     "titre": "Financement libyen: ce qu'il faut retenir de la condamnation de Nicolas Sarkozy par la cour d'appel",
+     "url": "https://www.rfi.fr/fr/france/20261130-financement-libyen-ce-qu-il-faut-retenir-de-la-condamnation-de-nicolas-sarkozy-par-la-cour-d-appel",
+     "media": "RFI",
+     "date": "2026-11-30T19:25:28.000Z"
+    },
+    {
      "titre": "Procès en appel du «financement libyen» : Sarkozy, Guéant, Hortefeux, Woerth… le détail du jugement",
      "url": "https://www.liberation.fr/societe/police-justice/proces-en-appel-du-financement-libyen-sarkozy-gueant-hortefeux-woerth-le-detail-du-jugement-20261130_GRAM5OIX2BGCFDNX62RCFG5DX4/",
      "media": "Libération",
@@ -879,7 +912,7 @@
    },
    "fait": "Quelles peines ont été prononcées contre les six autres prévenus ?",
    "accroche": "Quelles peines ont été prononcées contre les six autres prévenus ?",
-   "essentiel": "Quelles peines ont été prononcées contre les six autres prévenus ? Quatre médias en parlent : Le Figaro, Nice-Matin, Libération et France 24.",
+   "essentiel": "Quelles peines ont été prononcées contre les six autres prévenus ? Cinq médias en parlent : Le Figaro, Nice-Matin, Libération, RFI et France 24.",
    "rubrique": "Justice",
    "chiffre": {
     "valeur": "5",
@@ -887,7 +920,7 @@
    }
   },
   {
-   "medias": 5,
+   "medias": 6,
    "mediasDistincts": 3,
    "sources": [
     "Libération",
@@ -923,6 +956,12 @@
     },
     {
      "titre": "Présidentielle 2027. Emmanuel Macron de nouveau candidat en 2032 ? « Trop tôt pour savoir », assure-t-il",
+     "url": "https://www.dna.fr/politique/2026/12/02/emmanuel-macron-de-nouveau-candidat-en-2032-trop-tot-pour-savoir-assure-t-il",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-02T06:14:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. Emmanuel Macron de nouveau candidat en 2032 ? « Trop tôt pour savoir », assure-t-il",
      "url": "https://www.ledauphine.com/politique/2026/12/02/emmanuel-macron-de-nouveau-candidat-en-2032-trop-tot-pour-savoir-assure-t-il",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-02T06:14:00.000Z"
@@ -946,7 +985,67 @@
    },
    "fait": "Emmanuel Macron ne ferme pas la porte à un retour à l’Elysée",
    "accroche": "Emmanuel Macron ne ferme pas la porte à un retour à l’Elysée",
-   "essentiel": "Emmanuel Macron ne ferme pas la porte à un retour à l’Elysée. Cinq médias en parlent : Le Progrès, Libération, Le Dauphiné libéré, L'Est républicain et Sud Ouest.",
+   "essentiel": "Emmanuel Macron ne ferme pas la porte à un retour à l’Elysée. Six médias en parlent : Le Progrès, Libération, Dernières Nouvelles d'Alsace, Le Dauphiné libéré, L'Est républicain et Sud Ouest.",
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 4,
+   "mediasDistincts": 3,
+   "sources": [
+    "EBRA",
+    "Le Figaro",
+    "L'Obs"
+   ],
+   "derniere": "2026-12-01T19:15:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Gérard Larcher",
+      "photo": "photos/senateurs/86034E.jpg",
+      "photoHd": "photos/senateurs/hd/86034E.jpg",
+      "parti": "LR",
+      "lien": "#senateur-86034E",
+      "credit": "Sénat"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027. Primaire, débats... les coulisses du dîner des candidats de la droite et du centre autour de Gérard Larcher",
+     "url": "https://www.dna.fr/elections/2026/12/01/primaire-debats-les-coulisses-du-diner-des-candidats-de-la-droite-et-du-centre-autour-de-gerard-larcher",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-01T19:15:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. Primaire, débats... les coulisses du dîner des candidats de la droite et du centre autour de Gérard Larcher",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/01/primaire-debats-les-coulisses-du-diner-des-candidats-de-la-droite-et-du-centre-autour-de-gerard-larcher",
+     "media": "L'Est républicain",
+     "date": "2026-12-01T19:15:00.000Z"
+    },
+    {
+     "titre": "« C’est clairement un échec » : après le dîner des candidats de la droite et du centre autour de Gérard Larcher, l’impasse demeure",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/c-est-clairement-un-echec-apres-le-diner-des-candidats-de-la-droite-et-du-centre-autour-de-gerard-larcher-l-impasse-demeure-20261130",
+     "media": "Le Figaro",
+     "date": "2026-12-01T16:43:47.000Z"
+    },
+    {
+     "titre": "Autour de Larcher, un dîner entre les prétendants du centre et de la droite qui n’a fait qu’acter des « divergences »",
+     "url": "https://www.nouvelobs.com/politique/20261201.OBS121493/autour-de-larcher-un-diner-entre-les-pretendants-du-centre-et-de-la-droite-qui-n-a-fait-qu-acter-des-divergences.html",
+     "media": "L'Obs",
+     "date": "2026-12-01T14:01:19.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Primaire : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "accroche": "Autour de Larcher, un dîner entre les prétendants du centre et de la droite qui n’a fait qu’acter des « divergences »",
+   "essentiel": "Autour de Larcher, un dîner entre les prétendants du centre et de la droite qui n’a fait qu’acter des « divergences ». Quatre médias en parlent : Dernières Nouvelles d'Alsace, L'Est républicain, Le Figaro et L'Obs.",
+   "fait": "Autour de Larcher, un dîner entre les prétendants du centre et de la droite qui n’a fait qu’acter des « divergences »",
    "rubrique": "Élysée 2027"
   },
   {
@@ -1010,60 +1109,6 @@
      "source": "Wikipédia (infobox du parti)"
     }
    ]
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 3,
-   "sources": [
-    "L'Est républicain",
-    "Le Figaro",
-    "L'Obs"
-   ],
-   "derniere": "2026-12-01T19:15:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Gérard Larcher",
-      "photo": "photos/senateurs/86034E.jpg",
-      "photoHd": "photos/senateurs/hd/86034E.jpg",
-      "parti": "LR",
-      "lien": "#senateur-86034E",
-      "credit": "Sénat"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "« C’est clairement un échec » : après le dîner des candidats de la droite et du centre autour de Gérard Larcher, l’impasse demeure",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/c-est-clairement-un-echec-apres-le-diner-des-candidats-de-la-droite-et-du-centre-autour-de-gerard-larcher-l-impasse-demeure-20261130",
-     "media": "Le Figaro",
-     "date": "2026-12-01T16:43:47.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027. Primaire, débats... les coulisses du dîner des candidats de la droite et du centre autour de Gérard Larcher",
-     "url": "https://www.estrepublicain.fr/elections/2026/12/01/primaire-debats-les-coulisses-du-diner-des-candidats-de-la-droite-et-du-centre-autour-de-gerard-larcher",
-     "media": "L'Est républicain",
-     "date": "2026-12-01T19:15:00.000Z"
-    },
-    {
-     "titre": "Autour de Larcher, un dîner entre les prétendants du centre et de la droite qui n’a fait qu’acter des « divergences »",
-     "url": "https://www.nouvelobs.com/politique/20261201.OBS121493/autour-de-larcher-un-diner-entre-les-pretendants-du-centre-et-de-la-droite-qui-n-a-fait-qu-acter-des-divergences.html",
-     "media": "L'Obs",
-     "date": "2026-12-01T14:01:19.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "accroche": "Autour de Larcher, un dîner entre les prétendants du centre et de la droite qui n’a fait qu’acter des « divergences »",
-   "essentiel": "Autour de Larcher, un dîner entre les prétendants du centre et de la droite qui n’a fait qu’acter des « divergences ». Trois médias en parlent : Le Figaro, L'Est républicain et L'Obs.",
-   "fait": "Autour de Larcher, un dîner entre les prétendants du centre et de la droite qui n’a fait qu’acter des « divergences »",
-   "rubrique": "Élysée 2027"
   },
   {
    "medias": 3,
@@ -1215,7 +1260,67 @@
    "rubrique": "Élysée 2027"
   },
   {
-   "medias": 4,
+   "medias": 5,
+   "mediasDistincts": 2,
+   "sources": [
+    "EBRA",
+    "Europe 1"
+   ],
+   "derniere": "2026-12-02T11:29:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jordan Bardella",
+      "photo": "photos/personnalites/jordan-bardella.jpg",
+      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
+      "parti": "RN",
+      "credit": "European Union, European Parliament, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "justice",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Justice. Écrits antisémites attribués à Jordan Bardella : une enquête ouverte contre Mediapart",
+     "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/02/ecrits-antisemites-attribues-a-jordan-bardella-une-enquete-ouverte-contre-mediapart",
+     "media": "Le Progrès",
+     "date": "2026-12-02T11:29:00.000Z"
+    },
+    {
+     "titre": "Justice. Écrits antisémites attribués à Jordan Bardella : une enquête ouverte contre Mediapart",
+     "url": "https://www.dna.fr/faits-divers-justice/2026/12/02/ecrits-antisemites-attribues-a-jordan-bardella-une-enquete-ouverte-contre-mediapart",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-02T11:29:00.000Z"
+    },
+    {
+     "titre": "Justice. Écrits antisémites attribués à Jordan Bardella : une enquête ouverte contre Mediapart",
+     "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/02/ecrits-antisemites-attribues-a-jordan-bardella-une-enquete-ouverte-contre-mediapart",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-02T11:29:00.000Z"
+    },
+    {
+     "titre": "Justice. Écrits antisémites attribués à Jordan Bardella : une enquête ouverte contre Mediapart",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/02/ecrits-antisemites-attribues-a-jordan-bardella-une-enquete-ouverte-contre-mediapart",
+     "media": "L'Est républicain",
+     "date": "2026-12-02T11:29:00.000Z"
+    },
+    {
+     "titre": "Écrits antisémites : enquête ouverte pour faux et usage de faux après une plainte de Bardella visant Mediapart",
+     "url": "https://www.europe1.fr/police-justice/ecrits-antisemites-enquete-ouverte-pour-faux-et-usage-de-faux-apres-une-plainte-de-bardella-visant-mediapart-1249481?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-02T11:27:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Écrits antisémites",
+    "origine": "recoupement"
+   },
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 5,
    "mediasDistincts": 2,
    "sources": [
     "EBRA",
@@ -1245,6 +1350,12 @@
     },
     {
      "titre": "Présidentielle 2027. La « lettre ouverte » de Teddy Riner aux Français a-t-elle été écrite par une IA ?",
+     "url": "https://www.dna.fr/elections/2026/12/02/la-lettre-ouverte-de-teddy-riner-aux-francais-a-t-elle-ete-ecrite-par-une-ia",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-02T11:07:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. La « lettre ouverte » de Teddy Riner aux Français a-t-elle été écrite par une IA ?",
      "url": "https://www.ledauphine.com/elections/2026/12/02/la-lettre-ouverte-de-teddy-riner-aux-francais-a-t-elle-ete-ecrite-par-une-ia",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-02T11:07:00.000Z"
@@ -1267,54 +1378,6 @@
     "origine": "recoupement"
    },
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 2,
-   "sources": [
-    "EBRA",
-    "Europe 1"
-   ],
-   "derniere": "2026-12-02T11:29:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jordan Bardella",
-      "photo": "photos/personnalites/jordan-bardella.jpg",
-      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
-      "parti": "RN",
-      "credit": "European Union, European Parliament, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "justice",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Justice. Écrits antisémites attribués à Jordan Bardella : une enquête ouverte contre Mediapart",
-     "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/02/ecrits-antisemites-attribues-a-jordan-bardella-une-enquete-ouverte-contre-mediapart",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-02T11:29:00.000Z"
-    },
-    {
-     "titre": "Justice. Écrits antisémites attribués à Jordan Bardella : une enquête ouverte contre Mediapart",
-     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/02/ecrits-antisemites-attribues-a-jordan-bardella-une-enquete-ouverte-contre-mediapart",
-     "media": "L'Est républicain",
-     "date": "2026-12-02T11:29:00.000Z"
-    },
-    {
-     "titre": "Écrits antisémites : enquête ouverte pour faux et usage de faux après une plainte de Bardella visant Mediapart",
-     "url": "https://www.europe1.fr/police-justice/ecrits-antisemites-enquete-ouverte-pour-faux-et-usage-de-faux-apres-une-plainte-de-bardella-visant-mediapart-1249481?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-02T11:27:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Écrits antisémites",
-    "origine": "recoupement"
-   },
-   "rubrique": "Justice"
   },
   {
    "medias": 3,
@@ -1860,47 +1923,13 @@
     }
    ],
    "titrePropre": {
-    "titre": "Accord",
+    "titre": "Interdire",
     "origine": "dossier"
    },
    "fait": "Accord La France insoumise-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
    "accroche": "Accord La France insoumise-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
    "essentiel": "Accord La France insoumise-Les Écologistes : les concessions sur l’international seront-elles respectées ? Deux médias en parlent : France 24 et L'Obs.",
    "rubrique": "International"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "L'Obs",
-    "RFI"
-   ],
-   "derniere": "2026-12-01T09:59:42.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Condamnation de Nicolas Sarkozy : pourquoi la décision de la cour d’appel est finalement plus sévère",
-     "url": "https://www.nouvelobs.com/justice/20261201.OBS121487/condamnation-de-nicolas-sarkozy-pourquoi-la-decision-de-la-cour-d-appel-est-finalement-plus-severe.html",
-     "media": "L'Obs",
-     "date": "2026-12-01T09:59:42.000Z"
-    },
-    {
-     "titre": "Financement libyen: ce qu'il faut retenir de la condamnation de Nicolas Sarkozy par la cour d'appel",
-     "url": "https://www.rfi.fr/fr/france/20261130-financement-libyen-ce-qu-il-faut-retenir-de-la-condamnation-de-nicolas-sarkozy-par-la-cour-d-appel",
-     "media": "RFI",
-     "date": "2026-11-30T19:25:28.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Cour d appel",
-    "origine": "recoupement"
-   },
-   "rubrique": "Justice"
   },
   {
    "medias": 2,
@@ -2013,7 +2042,7 @@
    "rubrique": "Politique"
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2030,6 +2059,12 @@
      "titre": "Antoine, 39 ans. Gérant de deux commerces : « Pour moi, on peut être patron et éthique »",
      "url": "https://www.leprogres.fr/elections/2026/12/02/gerant-de-deux-commerces-pour-moi-on-peut-etre-patron-et-ethique",
      "media": "Le Progrès",
+     "date": "2026-12-02T05:30:00.000Z"
+    },
+    {
+     "titre": "Antoine, 39 ans. Gérant de deux commerces : « Pour moi, on peut être patron et éthique »",
+     "url": "https://www.dna.fr/elections/2026/12/02/gerant-de-deux-commerces-pour-moi-on-peut-etre-patron-et-ethique",
+     "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-02T05:30:00.000Z"
     },
     {
@@ -2057,7 +2092,7 @@
    }
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2074,6 +2109,12 @@
      "titre": "Joseph, 19 ans. Étudiant en alternance, il trouve que « la campagne électorale ressemble à un cirque »",
      "url": "https://www.leprogres.fr/elections/2026/12/02/etudiant-en-alternance-il-trouve-que-la-campagne-electorale-ressemble-a-un-cirque",
      "media": "Le Progrès",
+     "date": "2026-12-02T05:27:00.000Z"
+    },
+    {
+     "titre": "Joseph, 19 ans. Étudiant en alternance à Mulhouse, il trouve que « la campagne électorale ressemble à un cirque »",
+     "url": "https://www.dna.fr/elections/2026/12/02/etudiant-en-alternance-il-trouve-que-la-campagne-electorale-ressemble-a-un-cirque",
+     "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-02T05:27:00.000Z"
     },
     {
@@ -2100,7 +2141,7 @@
    }
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2115,14 +2156,20 @@
    "articles": [
     {
      "titre": "Rabbi, 48 ans. Persona non grata dans son pays d'origine, ce pasteur est arrivé en France en 2015 : « L’État devrait garantir une vie décente à tout le monde »",
-     "url": "https://www.ledauphine.com/elections/2026/12/02/pasteur-il-estime-que-l-etat-devrait-garantir-une-vie-decente-a-tout-le-monde",
-     "media": "Le Dauphiné libéré",
+     "url": "https://www.dna.fr/elections/2026/12/02/pasteur-il-estime-que-l-etat-devrait-garantir-une-vie-decente-a-tout-le-monde",
+     "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-02T05:10:00.000Z"
     },
     {
      "titre": "Rabbi, 48 ans. Pasteur, il estime que « l’État devrait garantir une vie décente à tout le monde »",
      "url": "https://www.leprogres.fr/elections/2026/12/02/pasteur-il-estime-que-l-etat-devrait-garantir-une-vie-decente-a-tout-le-monde",
      "media": "Le Progrès",
+     "date": "2026-12-02T05:10:00.000Z"
+    },
+    {
+     "titre": "Rabbi, 48 ans. Persona non grata dans son pays d'origine, ce pasteur est arrivé en France en 2015 : « L’État devrait garantir une vie décente à tout le monde »",
+     "url": "https://www.ledauphine.com/elections/2026/12/02/pasteur-il-estime-que-l-etat-devrait-garantir-une-vie-decente-a-tout-le-monde",
+     "media": "Le Dauphiné libéré",
      "date": "2026-12-02T05:10:00.000Z"
     },
     {
@@ -2139,12 +2186,88 @@
    },
    "fait": "Rabbi, 48 ans. Persona non grata dans son pays d'origine, ce pasteur est arrivé en France en 2015",
    "accroche": "Rabbi, 48 ans. Persona non grata dans son pays d'origine, ce pasteur est arrivé en France en 2015",
-   "essentiel": "Rabbi, 48 ans. Persona non grata dans son pays d'origine, ce pasteur est arrivé en France en 2015. Trois médias en parlent : Le Dauphiné libéré, Le Progrès et L'Est républicain.",
+   "essentiel": "Rabbi, 48 ans. Persona non grata dans son pays d'origine, ce pasteur est arrivé en France en 2015. Quatre médias en parlent : Dernières Nouvelles d'Alsace, Le Progrès, Le Dauphiné libéré et L'Est républicain.",
    "rubrique": "Politique",
    "chiffre": {
     "valeur": "48",
     "unite": "ans"
    }
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "EBRA"
+   ],
+   "derniere": "2026-12-02T05:00:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Yves, 74 ans. Ce médecin de campagne soigne les Meusiens depuis un demi-siècle et ne compte pas s’arrêter",
+     "url": "https://www.dna.fr/elections/2026/12/02/ce-medecin-de-campagne-soigne-les-meusiens-depuis-un-demi-siecle-et-ne-compte-pas-s-arreter",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-02T05:00:00.000Z"
+    },
+    {
+     "titre": "Yves, 74 ans. Ce médecin de campagne soigne les Meusiens depuis un demi-siècle et ne compte pas s’arrêter",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/02/ce-medecin-de-campagne-soigne-les-meusiens-depuis-un-demi-siecle-et-ne-compte-pas-s-arreter",
+     "media": "L'Est républicain",
+     "date": "2026-12-02T05:00:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Santé : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Politique",
+   "chiffre": {
+    "valeur": "74",
+    "unite": "ans"
+   }
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Libération"
+   ],
+   "derniere": "2026-12-02T11:28:38.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Philippe Tanguy",
+      "photo": "photos/deputes/PA795778.jpg",
+      "photoHd": "photos/deputes/hd/PA795778.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA795778",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [
+     "RN"
+    ],
+    "theme": "justice",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Note de l’entourage du ministre du Travail sur la réforme des retraites du RN : Jean-Philippe Tanguy annonce saisir la justice",
+     "url": "https://www.liberation.fr/politique/note-de-lentourage-du-ministre-du-travail-sur-la-reforme-des-retraites-du-rn-jean-philippe-tanguy-annonce-saisir-la-justice-20261202_NSS6U3L3OND2PDEMVRQHA2YRZU/",
+     "media": "Libération",
+     "date": "2026-12-02T11:28:38.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Justice"
   },
   {
    "medias": 1,
@@ -2248,9 +2371,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "David Lisnard : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
+    "titre": "Interdire",
+    "origine": "dossier"
    },
    "rubrique": "Élysée 2027"
   },
@@ -3026,6 +3148,33 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "L'Humanité"
+   ],
+   "derniere": "2026-12-02T10:30:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "gouvernement",
+    "vignette": "gouvernement"
+   },
+   "articles": [
+    {
+     "titre": "Ubérisation : à contresens de l’histoire, le gouvernement n’a pas retranscrit la directive européenne imposant une présomption de salariat avant la date limite",
+     "url": "https://www.humanite.fr/social-et-economie/uberisation-du-travail/uberisation-a-contresens-de-lhistoire-le-gouvernement-na-pas-retranscrit-la-directive-europeenne-imposant-une-presomption-de-salariat-avant-la-date-limite",
+     "media": "L'Humanité",
+     "date": "2026-12-02T10:30:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Gouvernement : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Gouvernement"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Europe 1"
    ],
    "derniere": "2026-12-02T10:27:00.000Z",
@@ -3511,49 +3660,6 @@
    "illustration": {
     "personnes": [
      {
-      "nom": "Jordan Bardella",
-      "photo": "photos/personnalites/jordan-bardella.jpg",
-      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
-      "parti": "RN",
-      "credit": "European Union, European Parliament, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Jordan Bardella",
-     "url": "https://www.bfmtv.com/politique/front-national/jordan-bardella_DN-202403060432.html",
-     "media": "BFMTV",
-     "date": "2026-12-02T10:01:24.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jordan Bardella (Rassemblement national) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Jordan Bardella : président du Rassemblement national",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-02T10:01:24.000Z",
-   "illustration": {
-    "personnes": [
-     {
       "nom": "Marine Le Pen",
       "photo": "photos/deputes/PA720614.jpg",
       "photoHd": "photos/deputes/hd/PA720614.jpg",
@@ -3585,6 +3691,49 @@
      "type": "personnes",
      "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
      "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-02T10:01:24.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jordan Bardella",
+      "photo": "photos/personnalites/jordan-bardella.jpg",
+      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
+      "parti": "RN",
+      "credit": "European Union, European Parliament, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Jordan Bardella",
+     "url": "https://www.bfmtv.com/politique/front-national/jordan-bardella_DN-202403060432.html",
+     "media": "BFMTV",
+     "date": "2026-12-02T10:01:24.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jordan Bardella (Rassemblement national) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Jordan Bardella : président du Rassemblement national",
+     "source": "Wikipédia (infobox du parti)"
     }
    ]
   },
@@ -3714,8 +3863,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Accord",
-    "origine": "dossier"
+    "titre": "Marine Tondelier : ce qu'il faut savoir sur l'environnement",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Politique",
    "contexte": [
@@ -3921,9 +4071,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "La France insoumise : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Interdire",
+    "origine": "dossier"
    },
    "fait": "La droite est devenue un ennemi de l’intérieur",
    "accroche": "La droite est devenue un ennemi de l’intérieur",
@@ -3951,8 +4100,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Accord",
-    "origine": "dossier"
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Politique"
   },
@@ -4028,9 +4178,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Damien Girard (Écologistes) : ce qu'il faut savoir sur l'environnement",
-    "origine": "regles",
-    "generique": true
+    "titre": "Interdire",
+    "origine": "dossier"
    },
    "fait": "Damien Girard demande l'interdiction du banquet du Canon français à Vannes prévu",
    "accroche": "Damien Girard demande l'interdiction du banquet du Canon français à Vannes prévu",
@@ -4806,8 +4955,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Accord",
-    "origine": "dossier"
+    "titre": "La France insoumise : ce qu'il faut savoir sur présidentielle 2027",
+    "origine": "regles",
+    "generique": true
    },
    "fait": "Pas de portes qui claquent, mais des doutes qui restent",
    "accroche": "Pas de portes qui claquent, mais des doutes qui restent",
@@ -5244,64 +5394,6 @@
     "generique": true
    },
    "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Sud Ouest"
-   ],
-   "derniere": "2026-12-02T07:34:59.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [
-     "SOC"
-    ],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Gironde : visé par des accusations de harcèlement, le vice-président socialiste Jean-François Égron suspendu de ses fonctions exécutives au Département",
-     "url": "https://www.sudouest.fr/gironde/cenon/gironde-vise-par-des-accusations-de-harcelement-le-vice-president-socialiste-jean-francois-egron-suspendu-de-ses-fonctions-executives-au-departement-31750609.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-02T07:34:59.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Département : ce qu'il faut savoir sur collectivités locales",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "La Dépêche"
-   ],
-   "derniere": "2026-12-02T07:31:02.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Nicolas Sarkozy condamné : \"Appelez mon secrétariat, et puis on ira voir un match ensemble\" : en pleine garde à vue, l’ancien président invite à trois reprises son enquêteur à une rencontre du PSG",
-     "url": "https://www.ladepeche.fr/2026/12/02/nicolas-sarkozy-condamne-appelez-mon-secretariat-et-puis-on-ira-voir-un-match-ensemble-en-pleine-garde-a-vue-lancien-president-invite-a-trois-reprises-13681044.php",
-     "media": "La Dépêche",
-     "date": "2026-12-02T07:31:02.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Justice : actualité de la justice",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Justice"
   }
  ]
 }
