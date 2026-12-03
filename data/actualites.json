@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T14:05:33.673Z",
+ "lastUpdated": "2026-12-03T14:10:40.949Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -407,15 +407,15 @@
    ]
   },
   {
-   "id": "porte",
-   "titre": "Porte",
+   "id": "porte-parole",
+   "titre": "Porte-parole",
    "motifs": [
-    "porte",
+    "porte-parole",
     "ferme"
    ],
    "medias": [
-    "BFMTV",
     "Le Dauphiné libéré",
+    "BFMTV",
     "L'Obs",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
@@ -429,8 +429,8 @@
    ],
    "mediasDistincts": 10,
    "sources": [
-    "BFMTV",
     "EBRA",
+    "BFMTV",
     "L'Obs",
     "Mediapart",
     "Public Sénat",
@@ -440,15 +440,9 @@
     "L'Express",
     "20 Minutes"
    ],
-   "nb": 20,
-   "derniere": "2026-12-03T13:53:18.000Z",
+   "nb": 19,
+   "derniere": "2026-12-03T13:49:00.000Z",
    "articles": [
-    {
-     "media": "BFMTV",
-     "titre": "DIRECT. Présidentielle: David Lisnard affirme que “sa porte est ouverte à tout le monde”",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
-     "date": "2026-12-03T13:53:18.000Z"
-    },
     {
      "media": "Le Dauphiné libéré",
      "titre": "Vallorcine. Fermeture de la piste forestière de la Forêt verte",
@@ -473,6 +467,12 @@
      "titre": "Andréa Kotarac, porte-parole de Marine Le Pen, présent au mariage du néofasciste Frédéric Chatillon",
      "url": "https://www.nouvelobs.com/politique/20261203.OBS124705/andrea-kotarac-porte-parole-de-marine-le-pen-present-au-mariage-du-neofasciste-frederic-chatillon.html",
      "date": "2026-12-03T07:49:25.000Z"
+    },
+    {
+     "media": "L'Obs",
+     "titre": "« Je le soutiens. Mais… » Edouard Philippe mis sous pression par sa porte-parole Christelle Morançais",
+     "url": "https://www.nouvelobs.com/politique/20261202.OBS122629/je-le-soutiens-mais-edouard-philippe-mis-sous-pression-par-sa-porte-parole-christelle-morancais.html",
+     "date": "2026-12-03T07:44:50.000Z"
     },
     {
      "media": "Le Progrès",
@@ -931,7 +931,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Porte",
+    "titre": "Porte-parole",
     "origine": "dossier"
    },
    "accroche": "Le porte-parole de la campagne de Marine Le Pen était présent au mariage du néofasciste Frédéric Chatillon",
@@ -3208,29 +3208,32 @@
      }
     ],
     "partis": [],
-    "theme": "election",
-    "vignette": "election"
+    "theme": "justice",
+    "vignette": null
    },
    "articles": [
     {
-     "titre": "DIRECT. Présidentielle: David Lisnard affirme que “sa porte est ouverte à tout le monde”",
+     "titre": "DIRECT. \"Il faut un changement profond\": David Lisnard estime que \"les dix dernières années sont un échec\"",
      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
      "media": "BFMTV",
      "date": "2026-12-03T13:53:18.000Z"
+    },
+    {
+     "titre": "\"Les 10 dernières années sont un échec\", juge David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle",
+     "url": "https://www.bfmtv.com/politique/video-les-10-dernieres-annees-sont-un-echec-juge-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle_VN-202612030529.html",
+     "media": "BFMTV",
+     "date": "2026-12-03T13:32:39.000Z",
+     "video": true
     }
    ],
    "titrePropre": {
-    "titre": "Porte",
-    "origine": "dossier"
+    "titre": "David Lisnard : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 18-19 novembre 2026, 2 088 personnes, marge d'erreur ±2,1 pts) : Lisnard 11–12 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
+   "fait": "Juge David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle",
+   "accroche": "Juge David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle",
+   "rubrique": "Justice"
   },
   {
    "medias": 1,
@@ -3531,45 +3534,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-03T13:32:39.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "justice",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "\"Les 10 dernières années sont un échec\", juge David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle",
-     "url": "https://www.bfmtv.com/politique/video-les-10-dernieres-annees-sont-un-echec-juge-david-lisnard-candidat-nouvelle-energie-a-l-election-presidentielle_VN-202612030529.html",
-     "media": "BFMTV",
-     "date": "2026-12-03T13:32:39.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Juge David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle",
-   "accroche": "Juge David Lisnard, candidat Nouvelle Énergie à l'élection présidentielle",
-   "rubrique": "Justice"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Le Dauphiné libéré"
    ],
    "derniere": "2026-12-03T13:29:00.000Z",
@@ -3581,7 +3545,7 @@
    },
    "articles": [
     {
-     "titre": "Vaucluse. Insultes racistes, vandalisme... Une élue d'opposition de Morières-lès-Avignon dépose plainte : « Les intimidations ne m’arrêteront pas »",
+     "titre": "Vaucluse. Insultes racistes, vandalisme... Une élue d'opposition de Morières-lès-Avignon dépose plainte",
      "url": "https://www.ledauphine.com/politique/2026/12/03/une-elue-d-opposition-a-depose-plainte-les-intimidations-ne-m-arreteront-pas",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-03T13:29:00.000Z"
@@ -3839,8 +3803,8 @@
    },
    "articles": [
     {
-     "titre": "Marine Le Pen",
-     "url": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+     "titre": "\"L'Allemagne défend ses intérêts\": Marine Le Pen affirme que le couple franco-allemand \"n'existe pas\"",
+     "url": "https://www.bfmtv.com/politique/front-national/l-allemagne-defend-ses-interets-marine-le-pen-affirme-que-le-couple-franco-allemand-n-existe-pas_AD-202612030496.html",
      "media": "BFMTV",
      "date": "2026-12-03T12:33:27.000Z"
     }
@@ -3883,8 +3847,8 @@
    },
    "articles": [
     {
-     "titre": "\"L'Allemagne défend ses intérêts\": Marine Le Pen affirme que le couple franco-allemand \"n'existe pas\"",
-     "url": "https://www.bfmtv.com/politique/front-national/l-allemagne-defend-ses-interets-marine-le-pen-affirme-que-le-couple-franco-allemand-n-existe-pas_AD-202612030496.html",
+     "titre": "Marine Le Pen",
+     "url": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
      "media": "BFMTV",
      "date": "2026-12-03T12:33:27.000Z"
     }
@@ -5646,6 +5610,33 @@
    "titrePropre": {
     "titre": "Fausses",
     "origine": "dossier"
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Monde"
+   ],
+   "derniere": "2026-12-03T09:30:07.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : la dangereuse trumpisation de la campagne",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/03/presidentielle-2027-la-dangereuse-trumpisation-de-la-campagne_6817852_3232.html",
+     "media": "Le Monde",
+     "date": "2026-12-03T09:30:07.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Présidentielle 2027 : ce que disent les médias",
+    "origine": "regles"
    },
    "rubrique": "Élysée 2027"
   }
