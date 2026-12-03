@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-03T14:40:46.189Z",
+ "lastUpdated": "2026-12-03T14:45:41.638Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -45,7 +45,7 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "RFI",
@@ -90,7 +90,7 @@
   {
    "nom": "L'Est républicain",
    "site": "https://www.estrepublicain.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Nice-Matin",
@@ -150,46 +150,169 @@
  ],
  "dossiers": [
   {
+   "id": "emmanuel",
+   "titre": "Emmanuel",
+   "motifs": [
+    "emmanuel",
+    "adoptent"
+   ],
+   "medias": [
+    "La Dépêche",
+    "Le Monde",
+    "Libération",
+    "L'Obs",
+    "BFMTV",
+    "Le Progrès",
+    "Dernières Nouvelles d'Alsace",
+    "Le Dauphiné libéré",
+    "Nice-Matin",
+    "Public Sénat",
+    "Europe 1",
+    "Le JDD",
+    "L'Express",
+    "France 24"
+   ],
+   "mediasDistincts": 11,
+   "sources": [
+    "La Dépêche",
+    "Le Monde",
+    "Libération",
+    "L'Obs",
+    "BFMTV",
+    "EBRA",
+    "Nice-Matin",
+    "Public Sénat",
+    "Groupe Bolloré",
+    "L'Express",
+    "France 24"
+   ],
+   "nb": 28,
+   "derniere": "2026-12-03T14:12:46.000Z",
+   "articles": [
+    {
+     "media": "La Dépêche",
+     "titre": "DIRECT. Présidentielle 2027 : Éric Dupond-Moretti qualifie de \"honte\" les propos d’Édouard Philippe sur le quinquennat d’Emmanuel Macron",
+     "url": "https://www.ladepeche.fr/2026/12/03/direct-presidentielle-2027-je-nai-jamais-renonce-a-un-combat-et-jirai-jusquau-bout-de-cette-campagne-assure-teddy-riner-13682743.php",
+     "date": "2026-12-03T14:12:46.000Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "« France 2050 » : Emmanuel Macron rêve d’un nouveau grand plan d’investissement",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/03/france-2050-emmanuel-macron-reve-d-un-nouveau-grand-plan-d-investissement_6817877_823448.html",
+     "date": "2026-12-03T12:29:07.000Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "A l’Assemblée, les députés adoptent une résolution sur la reconnaissance de l’origine professionnelle du cancer du sein",
+     "url": "https://www.liberation.fr/economie/social/a-lassemblee-les-deputes-adoptent-une-resolution-sur-la-reconnaissance-de-lorigine-professionnelle-du-cancer-du-sein-20261203_YK7S6GN2ARBCBOV72YGOR5V62M/",
+     "date": "2026-12-03T11:07:04.000Z"
+    },
+    {
+     "media": "L'Obs",
+     "titre": "Emmanuel Macron fera un ultime discours devant le Parlement européen début 2027, à trois mois de la présidentielle",
+     "url": "https://www.nouvelobs.com/politique/20261202.OBS123337/emmanuel-macron-fera-un-ultime-discours-devant-le-parlement-europeen-debut-2027-a-trois-mois-de-la-presidentielle.html",
+     "date": "2026-12-03T10:28:35.000Z"
+    },
+    {
+     "media": "BFMTV",
+     "titre": "Sommet Adopt AI: \"Nous devons clairement investir beaucoup plus au niveau européen, plus d'argent public\", assure Emmanuel Macron",
+     "url": "https://www.bfmtv.com/politique/video-sommet-adopt-ai-nous-devons-clairement-investir-beaucoup-plus-au-niveau-europeen-plus-d-argent-public-assure-emmanuel-macron_VN-202612030402.html",
+     "date": "2026-12-03T10:04:21.000Z",
+     "video": true
+    },
+    {
+     "media": "Le Progrès",
+     "titre": "Présidentielle 2027. Le quinquennat « le plus raté de la Ve République » : Édouard Philippe étrille Emmanuel Macron",
+     "url": "https://www.leprogres.fr/elections/2026/12/03/le-quinquennat-le-plus-rate-de-la-ve-republique-edouard-philippe-etrille-emmanuel-macron",
+     "date": "2026-12-03T07:25:00.000Z"
+    },
+    {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Présidentielle 2027. Le quinquennat « le plus raté de la Ve République » : Édouard Philippe étrille Emmanuel Macron",
+     "url": "https://www.dna.fr/elections/2026/12/03/le-quinquennat-le-plus-rate-de-la-ve-republique-edouard-philippe-etrille-emmanuel-macron",
+     "date": "2026-12-03T07:25:00.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Présidentielle 2027. Le quinquennat « le plus raté de la Ve République » : Édouard Philippe étrille Emmanuel Macron",
+     "url": "https://www.ledauphine.com/elections/2026/12/03/le-quinquennat-le-plus-rate-de-la-ve-republique-edouard-philippe-etrille-emmanuel-macron",
+     "date": "2026-12-03T07:25:00.000Z"
+    },
+    {
+     "media": "Nice-Matin",
+     "titre": "« Le deuxième quinquennat d’Emmanuel Macron sera le plus raté de la Ve République » : Édouard Philippe étrille l’exécutif, qu’il taxe de dérive budgétaire",
+     "url": "https://www.nicematin.com/societe/politique/le-deuxieme-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-edouard-philippe-etrille-l-executif-qu-il-taxe-de-derive-budgetaire-10771152",
+     "date": "2026-12-03T06:47:39.000Z"
+    },
+    {
+     "media": "Public Sénat",
+     "titre": "Présidentielle : Emmanuel Macron estime qu’il battrait Marine Le Pen « sans aucun doute » s’il pouvait se présenter en 2027 et ouvre la porte à un retour",
+     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-emmanuel-macron-estime-quil-battrait-marine-le-pen-sans-aucun-doute-sil-pouvait-se-presenter-en-2027-et-ouvre-la-porte-a-un-retour",
+     "date": "2026-12-02T18:20:47.000Z"
+    },
+    {
+     "media": "Europe 1",
+     "titre": "Présidentielle 2027 : Emmanuel Macron affiche une confiance intacte dans un entretien au «Time»",
+     "url": "https://www.europe1.fr/politique/presidentielle-2027-emmanuel-macron-affiche-une-confiance-intacte-dans-un-entretien-au-time-1249703?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "date": "2026-12-02T18:12:00.000Z"
+    },
+    {
+     "media": "Le JDD",
+     "titre": "Emmanuel Macron à Adopt AI, Édouard Philippe à Ajaccio, Henry Nowak... Les 4 infos dont vous allez entendre parler demain",
+     "url": "https://www.lejdd.fr/politique/emmanuel-macron-a-adopt-ai-edouard-philippe-a-ajaccio-henry-nowak-les-4-infos-dont-vous-allez-entendre-parler-demain-190305",
+     "date": "2026-12-02T16:35:04.000Z"
+    },
+    {
+     "media": "L'Express",
+     "titre": "Emmanuel Macron candidat en 2032 ? Toutes ces fois où le président a ouvert la porte à un retour",
+     "url": "https://www.lexpress.fr/politique/emmanuel-macron-candidat-en-2032-toutes-ces-fois-ou-le-president-a-ouvert-la-porte-a-un-retour-B4C5PV5N2NG4VFDJP6EPRWNGBA/",
+     "date": "2026-12-02T12:40:00.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Emmanuel Macron est sûr qu'il battrait Marine Le Pen s'il pouvait se représenter",
+     "url": "https://www.france24.com/fr/france/20261202-emmanuel-macron-certain-de-battre-marine-le-pen-s-il-pouvait-se-repr%C3%A9senter",
+     "date": "2026-12-02T00:13:31.000Z"
+    }
+   ]
+  },
+  {
    "id": "inter",
    "titre": "Inter",
    "motifs": [
     "inter",
-    "fermement",
-    "comparé",
-    "rappelée"
+    "comparé"
    ],
    "medias": [
     "Le JDD",
-    "Europe 1",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
-    "L'Est républicain",
     "BFMTV",
     "Le Monde",
     "Libération",
-    "Sud Ouest",
-    "L'Obs",
     "20 Minutes",
     "Nice-Matin",
+    "L'Obs",
+    "France 24",
     "Le Figaro",
     "Public Sénat"
    ],
    "mediasDistincts": 11,
    "sources": [
-    "Groupe Bolloré",
+    "Le JDD",
     "EBRA",
     "BFMTV",
     "Le Monde",
     "Libération",
-    "Sud Ouest",
-    "L'Obs",
     "20 Minutes",
     "Nice-Matin",
+    "L'Obs",
+    "France 24",
     "Le Figaro",
     "Public Sénat"
    ],
-   "nb": 28,
+   "nb": 21,
    "derniere": "2026-12-03T14:31:57.000Z",
    "articles": [
     {
@@ -197,12 +320,6 @@
      "titre": "Conférence antifa interdite à Nanterre : les Insoumis ciblent Laurent Nuñez et le préfet des Hauts-de-Seine",
      "url": "https://www.lejdd.fr/Societe/conference-antifa-interdite-a-nanterre-les-insoumis-ciblent-laurent-nunez-et-le-prefet-des-hauts-de-seine-190368",
      "date": "2026-12-03T14:31:57.000Z"
-    },
-    {
-     "media": "Europe 1",
-     "titre": "Propos de Mathilde Panot sur le chantage au vote : « Elle avait déjà dit la même chose en juin », rappelle Gabrielle Cluzel",
-     "url": "https://www.europe1.fr/politique/propos-de-mathilde-panot-sur-le-chantage-au-vote-elle-avait-deja-dit-la-meme-chose-en-juin-rappelle-gabrielle-cluzel-1250327?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "date": "2026-12-03T14:31:21.000Z"
     },
     {
      "media": "Le Progrès",
@@ -223,16 +340,16 @@
      "date": "2026-12-03T14:17:00.000Z"
     },
     {
-     "media": "L'Est républicain",
-     "titre": "Médias. Jean-Philippe Tanguy comparé à un « rat » : France inter « fermement » rappelée à l'ordre",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/03/jean-philippe-tanguy-compare-a-un-rat-france-inter-fermement-rappelee-a-l-ordre",
-     "date": "2026-12-03T14:17:00.000Z"
-    },
-    {
      "media": "BFMTV",
      "titre": "\"L'Allemagne défend ses intérêts\": Marine Le Pen affirme que le couple franco-allemand \"n'existe pas\"",
      "url": "https://www.bfmtv.com/politique/front-national/l-allemagne-defend-ses-interets-marine-le-pen-affirme-que-le-couple-franco-allemand-n-existe-pas_AD-202612030496.html",
      "date": "2026-12-03T12:33:27.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Interview. Bernard Accoyer : « Le nucléaire est notre meilleur allié contre le réchauffement climatique »",
+     "url": "https://www.ledauphine.com/environnement/2026/12/03/bernard-accoyer-le-nucleaire-est-notre-meilleur-allie-contre-le-rechauffement-climatique",
+     "date": "2026-12-03T12:15:00.000Z"
     },
     {
      "media": "Le Monde",
@@ -247,18 +364,6 @@
      "date": "2026-12-03T08:07:42.000Z"
     },
     {
-     "media": "Sud Ouest",
-     "titre": "Lois casseurs-payeurs et légitime défense des forces de l’ordre : la France épinglée pour « de sérieuses questions » au regard des droits fondamentaux",
-     "url": "https://www.sudouest.fr/societe/greves-et-manifestations/lois-casseurs-payeurs-et-legitime-defense-des-forces-de-l-ordre-la-france-epinglee-pour-de-serieuses-questions-au-regard-des-droits-fondamentaux-31764432.php",
-     "date": "2026-12-03T06:53:54.000Z"
-    },
-    {
-     "media": "L'Obs",
-     "titre": "Emmanuel Macron ne ferme pas la porte à un retour à l’Elysée en 2032 (et vante encore son bilan)",
-     "url": "https://www.nouvelobs.com/politique/20261202.OBS121511/emmanuel-macron-ne-ferme-pas-la-porte-a-un-retour-a-l-elysee-en-2032.html",
-     "date": "2026-12-02T14:59:23.000Z"
-    },
-    {
      "media": "20 Minutes",
      "titre": "Patrick Sébastien l’assure, des membres de LFI ont voulu interdire certains de ses spectacles",
      "url": "https://www.20minutes.fr/politique/4267316-20261202-patrick-sebastien-assure-membres-lfi-voulu-interdire-certains-spectacles?at_medium=display&at_campaign=149",
@@ -269,6 +374,18 @@
      "titre": "« Je ne peux pas être plus fier d’elle » : Kylian Mbappé défend sa compagne, l’actrice espagnole Ester Expósito, attaquée par un streameur d’extrême droite",
      "url": "https://www.nicematin.com/culture/people/je-ne-peux-pas-etre-plus-fier-d-elle-kylian-mbappe-defend-sa-compagne-l-actrice-espagnole-ester-exposito-attaquee-par-un-streameur-d-extreme-droite-10770984",
      "date": "2026-12-02T07:17:34.000Z"
+    },
+    {
+     "media": "L'Obs",
+     "titre": "« Ça ne changera pas ce que Mélenchon a dans la tête » : entre les Verts et LFI, un accord « historique » et des interrogations",
+     "url": "https://www.nouvelobs.com/politique/20261202.OBS121508/ca-ne-changera-pas-ce-que-melenchon-a-dans-la-tete-entre-les-verts-et-lfi-un-accord-historique-et-des-interrogations.html",
+     "date": "2026-12-02T06:30:04.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
+     "url": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
+     "date": "2026-12-01T20:02:58.000Z"
     },
     {
      "media": "Le Figaro",
@@ -290,8 +407,8 @@
    "motifs": [
     "fausses",
     "couches",
-    "embryons",
-    "autorise"
+    "autorise",
+    "embryons"
    ],
    "medias": [
     "Le Monde",
@@ -304,19 +421,18 @@
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
-    "L'Est républicain",
     "La Croix",
-    "Ouest-France"
+    "Ouest-France",
+    "France 24"
    ],
-   "mediasDistincts": 9,
+   "mediasDistincts": 8,
    "sources": [
     "Le Monde",
     "L'Obs",
     "L'Humanité",
     "Sud Ouest",
-    "RFI",
+    "RFI / Europe 1 / Ouest-France / France 24",
     "BFMTV",
-    "Europe 1 / Ouest-France",
     "EBRA",
     "La Croix"
    ],
@@ -384,12 +500,6 @@
      "date": "2026-12-03T07:07:00.000Z"
     },
     {
-     "media": "L'Est républicain",
-     "titre": "Politique. PMA : pour éviter les fausses couches, les députés adoptent le dépistage génétique des embryons",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/03/pma-pour-eviter-les-fausses-couches-les-deputes-adoptent-le-depistage-genetique-des-embryons",
-     "date": "2026-12-03T07:07:00.000Z"
-    },
-    {
      "media": "La Croix",
      "titre": "DPI-A : l’Assemblée autorise des tests sur les embryons avant implantation en PMA",
      "url": "https://www.la-croix.com/pma-pour-eviter-des-fausses-couches-l-assemblee-debat-de-l-autorisation-de-tests-sur-les-embryons-20261202",
@@ -406,138 +516,19 @@
      "titre": "PMA : l’Assemblée autorise des tests sur les embryons, pour éviter des fausses couches",
      "url": "https://www.ouest-france.fr/societe/famille/pma/pma-lassemblee-autorise-des-tests-sur-les-embryons-pour-eviter-des-fausses-couches-57ad1ca4-eea3-11f1-a017-cdc15e202018?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
      "date": "2026-12-02T23:05:46.000Z"
-    }
-   ]
-  },
-  {
-   "id": "enquete",
-   "titre": "Enquête",
-   "motifs": [
-    "enquête",
-    "plainte",
-    "ouverte"
-   ],
-   "medias": [
-    "Le Dauphiné libéré",
-    "Mediapart",
-    "Libération",
-    "Le Monde",
-    "Europe 1",
-    "Public Sénat",
-    "L'Obs",
-    "RFI",
-    "L'Express",
-    "Nice-Matin",
-    "La Dépêche",
-    "Le JDD"
-   ],
-   "mediasDistincts": 11,
-   "sources": [
-    "Le Dauphiné libéré",
-    "Mediapart",
-    "Libération",
-    "Le Monde",
-    "Groupe Bolloré",
-    "Public Sénat",
-    "L'Obs",
-    "RFI",
-    "L'Express",
-    "Nice-Matin",
-    "La Dépêche"
-   ],
-   "nb": 15,
-   "derniere": "2026-12-03T13:29:00.000Z",
-   "articles": [
-    {
-     "media": "Le Dauphiné libéré",
-     "titre": "Vaucluse. Insultes racistes, vandalisme... Une élue d'opposition de Morières-lès-Avignon dépose plainte",
-     "url": "https://www.ledauphine.com/politique/2026/12/03/une-elue-d-opposition-a-depose-plainte-les-intimidations-ne-m-arreteront-pas",
-     "date": "2026-12-03T13:29:00.000Z"
     },
     {
-     "media": "Mediapart",
-     "titre": "Saluts nazis et racisme dans une brigade des douanes de Haute-Marne: le parquet ouvre une enquête",
-     "url": "https://www.mediapart.fr/journal/france/031226/saluts-nazis-et-racisme-dans-une-brigade-des-douanes-de-haute-marne-le-parquet-ouvre-une-enquete",
-     "date": "2026-12-03T11:39:02.000Z"
-    },
-    {
-     "media": "Libération",
-     "titre": "Du procureur Christian de Rocquigny à l’avocat de Marine Le Pen, enquête sur le mystérieux cercle Clovis",
-     "url": "https://www.liberation.fr/societe/police-justice/du-procureur-christian-de-rocquigny-a-lavocat-de-marine-le-pen-enquete-sur-le-mysterieux-cercle-clovis-20261203_OVKDXRMW7NFTLBTN352PYTVENI/",
-     "date": "2026-12-03T08:01:19.000Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Magali Lafourcade, secrétaire générale de la CNCDH : « Imposer aux associations une obligation de neutralité politique revient à remettre en cause ce qu’est une démocratie libérale et ouverte »",
-     "url": "https://www.lemonde.fr/idees/article/2026/12/03/magali-lafourcade-secretaire-generale-de-la-cncdh-imposer-aux-associations-une-obligation-de-neutralite-politique-revient-a-remettre-en-cause-ce-qu-est-une-democratie-liberale-et-ouverte_6817822_3232.html",
-     "date": "2026-12-03T05:00:31.000Z"
-    },
-    {
-     "media": "Europe 1",
-     "titre": "Espagne : Pedro Sanchez rattrapé par une enquête sur le Parti socialiste",
-     "url": "https://www.europe1.fr/international/espagne-pedro-sanchez-rattrape-par-une-enquete-sur-le-parti-socialiste-1249838?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "date": "2026-12-02T21:23:00.000Z"
-    },
-    {
-     "media": "Libération",
-     "titre": "Les bureaux de Nicolas Sarkozy perquisitionnés dans l’enquête sur l’attribution du Mondial 2022 au Qatar",
-     "url": "https://www.liberation.fr/sports/football/les-bureaux-de-nicolas-sarkozy-perquisitionnes-dans-lenquete-sur-lattribution-du-mondial-2022-au-qatar-20261202_ORJI5U46JVHBJO6BK42XCRL3OU/",
-     "date": "2026-12-02T19:43:52.000Z"
-    },
-    {
-     "media": "Libération",
-     "titre": "L’ex-ministre de l’Economie Bruno Le Maire visé par une plainte pour avoir dissimulé le désastre budgétaire français",
-     "url": "https://www.liberation.fr/societe/police-justice/lex-ministre-de-leconomie-bruno-le-maire-vise-par-une-plainte-pour-avoir-dissimule-le-desastre-budgetaire-francais-20261202_BF2RKEJZLNGE5NK3RA2REKHKZI/",
-     "date": "2026-12-02T18:01:36.000Z"
-    },
-    {
-     "media": "Public Sénat",
-     "titre": "Une commission d’enquête sur les certificats d’économies d’énergie pourrait être lancée en 2027 au Sénat",
-     "url": "https://www.publicsenat.fr/actualites/environnement/une-commission-denquete-sur-les-certificats-deconomies-denergie-pourrait-etre-lancee-en-2027-au-senat",
-     "date": "2026-12-02T15:56:01.000Z"
-    },
-    {
-     "media": "L'Obs",
-     "titre": "Ecrits antisémites attribués à Bardella : enquête ouverte pour faux, après une plainte du président du RN",
-     "url": "https://www.nouvelobs.com/justice/20261202.OBS123325/ecrits-antisemites-attribues-a-bardella-enquete-ouverte-pour-faux-apres-une-plainte-du-president-du-rn.html",
-     "date": "2026-12-02T15:20:18.000Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "Écrits antisémites attribués à Jordan Bardella : enquête ouverte pour «faux et usage de faux»",
-     "url": "https://www.rfi.fr/fr/france/20261202-%C3%A9crits-antis%C3%A9mites-attribu%C3%A9s-%C3%A0-jordan-bardella-enqu%C3%AAte-ouverte-pour-faux-et-usage-de-faux",
-     "date": "2026-12-02T14:44:24.000Z"
-    },
-    {
-     "media": "L'Express",
-     "titre": "Emmanuel Macron candidat en 2032 ? Toutes ces fois où le président a ouvert la porte à un retour",
-     "url": "https://www.lexpress.fr/politique/emmanuel-macron-candidat-en-2032-toutes-ces-fois-ou-le-president-a-ouvert-la-porte-a-un-retour-B4C5PV5N2NG4VFDJP6EPRWNGBA/",
-     "date": "2026-12-02T12:40:00.000Z"
-    },
-    {
-     "media": "Nice-Matin",
-     "titre": "Ecrits antisémites : la justice ouvre une enquête pour faux et usage de faux après une plainte de Bardella visant Mediapart",
-     "url": "https://www.nicematin.com/societe/justice/ecrits-antisemites-la-justice-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-de-bardella-visant-mediapart-10771025",
-     "date": "2026-12-02T12:10:09.000Z"
-    },
-    {
-     "media": "La Dépêche",
-     "titre": "Affaire Bardella : une enquête ouverte pour faux et usage de faux après la plainte déposée contre Mediapart par le président du RN",
-     "url": "https://www.ladepeche.fr/2026/12/02/affaire-bardella-une-enquete-ouverte-pour-faux-et-usage-de-faux-apres-la-plainte-deposee-contre-mediapart-par-le-president-du-rn-13682476.php",
-     "date": "2026-12-02T11:55:19.000Z"
-    },
-    {
-     "media": "Le JDD",
-     "titre": "Plainte de Jordan Bardella contre Mediapart : une enquête pour faux et usage de faux ouverte",
-     "url": "https://www.lejdd.fr/politique/plainte-de-jordan-bardella-contre-mediapart-une-enquete-pour-faux-et-usage-de-faux-ouverte-190272",
-     "date": "2026-12-02T11:48:17.000Z"
+     "media": "France 24",
+     "titre": "PMA : l'Assemblée autorise des tests sur les embryons pour éviter des fausses couches",
+     "url": "https://www.france24.com/fr/france/20261202-pma-l-assembl%C3%A9e-autorise-des-tests-sur-les-embryons-pour-%C3%A9viter-des-fausses-couches",
+     "date": "2026-12-02T12:37:34.000Z"
     }
    ]
   }
  ],
  "sujets": [
   {
-   "medias": 9,
+   "medias": 8,
    "mediasDistincts": 6,
    "sources": [
     "Libération",
@@ -565,10 +556,10 @@
    },
    "articles": [
     {
-     "titre": "Présidentielle 2027. « État du Hamas » : Marine Le Pen promet de revenir sur la reconnaissance de l'État palestinien",
-     "url": "https://www.leprogres.fr/elections/2026/12/03/etat-du-hamas-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-de-l-etat-palestinien",
-     "media": "Le Progrès",
-     "date": "2026-12-03T10:40:00.000Z"
+     "titre": "Présidentielle 2027 : Marine Le Pen dénoncera la reconnaissance de l’État de Palestine si elle est élue",
+     "url": "https://www.sudouest.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-denoncera-la-reconnaissance-de-l-etat-de-palestine-si-elle-est-elue-31766415.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-03T10:41:03.000Z"
     },
     {
      "titre": "Marine Le Pen dénoncera la reconnaissance d’un Etat de Palestine si elle est élue présidente",
@@ -589,10 +580,10 @@
      "date": "2026-12-03T11:01:55.000Z"
     },
     {
-     "titre": "Présidentielle 2027 : Marine Le Pen dénoncera la reconnaissance de l’État de Palestine si elle est élue",
-     "url": "https://www.sudouest.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-denoncera-la-reconnaissance-de-l-etat-de-palestine-si-elle-est-elue-31766415.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-03T10:41:03.000Z"
+     "titre": "Présidentielle 2027. « État du Hamas » : Marine Le Pen promet de revenir sur la reconnaissance de l'État palestinien",
+     "url": "https://www.leprogres.fr/elections/2026/12/03/etat-du-hamas-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-de-l-etat-palestinien",
+     "media": "Le Progrès",
+     "date": "2026-12-03T10:40:00.000Z"
     },
     {
      "titre": "Présidentielle 2027. « État du Hamas » : Marine Le Pen promet de revenir sur la reconnaissance de l'État palestinien",
@@ -607,12 +598,6 @@
      "date": "2026-12-03T10:40:00.000Z"
     },
     {
-     "titre": "Présidentielle 2027. « État du Hamas » : Marine Le Pen promet de revenir sur la reconnaissance de l'État palestinien",
-     "url": "https://www.estrepublicain.fr/elections/2026/12/03/etat-du-hamas-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-de-l-etat-palestinien",
-     "media": "L'Est républicain",
-     "date": "2026-12-03T10:40:00.000Z"
-    },
-    {
      "titre": "\"Un État terroriste\": Marine Le Pen assure qu’elle dénoncera la reconnaissance d’un État de Palestine si elle est élue présidente en 2027",
      "url": "https://www.bfmtv.com/politique/elections/presidentielle/un-etat-terroriste-marine-le-pen-assure-qu-elle-denoncera-la-reconnaissance-d-un-etat-de-palestine-si-elle-est-elue-presidente-en-2027_AD-202612030421.html",
      "media": "BFMTV",
@@ -620,7 +605,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Présidentielle 2027 : annonces sur la présidentielle de 2027",
+    "titre": "Marine Le Pen : déclaration sur la présidentielle de 2027",
     "origine": "regles"
    },
    "fait": "Marine Le Pen promet de revenir sur la reconnaissance de l'État palestinien",
@@ -706,8 +691,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Enquête",
-    "origine": "dossier"
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "fait": "Enquête ouverte pour faux, après une plainte du président du Rassemblement national",
    "accroche": "Enquête ouverte pour faux, après une plainte du président du Rassemblement national",
@@ -783,10 +769,10 @@
    "rubrique": "Justice"
   },
   {
-   "medias": 8,
+   "medias": 7,
    "mediasDistincts": 4,
    "sources": [
-    "La Dépêche / Le Progrès / Dernières Nouvelles d'Alsace / Le Dauphiné libéré / L'Est républicain",
+    "La Dépêche / Le Progrès / Dernières Nouvelles d'Alsace / Le Dauphiné libéré",
     "Le Monde",
     "Nice-Matin",
     "20 Minutes"
@@ -838,12 +824,6 @@
      "date": "2026-12-03T07:25:00.000Z"
     },
     {
-     "titre": "Présidentielle 2027. Le quinquennat « le plus raté de la Ve République » : Édouard Philippe étrille Emmanuel Macron",
-     "url": "https://www.estrepublicain.fr/elections/2026/12/03/le-quinquennat-le-plus-rate-de-la-ve-republique-edouard-philippe-etrille-emmanuel-macron",
-     "media": "L'Est républicain",
-     "date": "2026-12-03T07:25:00.000Z"
-    },
-    {
      "titre": "Le deuxième quinquennat d’Emmanuel Macron « sera le plus raté de la Vᵉ République », juge Edouard Philippe",
      "url": "https://www.lemonde.fr/politique/article/2026/12/03/le-deuxieme-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-v-republique-juge-edouard-philippe_6817835_823448.html",
      "media": "Le Monde",
@@ -863,9 +843,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Édouard Philippe : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
+    "titre": "Emmanuel",
+    "origine": "dossier"
    },
    "rubrique": "Justice",
    "contexte": [
@@ -875,63 +854,6 @@
      "source": "Wikipédia (infobox du parti)"
     }
    ]
-  },
-  {
-   "medias": 5,
-   "mediasDistincts": 4,
-   "sources": [
-    "Sud Ouest",
-    "RFI",
-    "Europe 1 / Ouest-France",
-    "La Croix"
-   ],
-   "derniere": "2026-12-03T08:23:35.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "assemblee",
-    "vignette": "assemblee"
-   },
-   "articles": [
-    {
-     "titre": "PMA : l’Assemblée autorise des tests sur les embryons, pour éviter des fausses couches",
-     "url": "https://www.ouest-france.fr/societe/famille/pma/pma-lassemblee-autorise-des-tests-sur-les-embryons-pour-eviter-des-fausses-couches-57ad1ca4-eea3-11f1-a017-cdc15e202018?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-     "media": "Ouest-France",
-     "date": "2026-12-02T23:05:46.000Z"
-    },
-    {
-     "titre": "PMA : pour éviter des fausses couches, l’Assemblée autorise les tests DPI-A, qui permettent de détecter des anomalies chromosomiques sur les embryons",
-     "url": "https://www.sudouest.fr/sante/recherche-medicale/pma-pour-eviter-des-fausses-couches-l-assemblee-autorise-les-tests-dpi-a-qui-permettent-de-detecter-des-anomalies-chromosomiques-sur-les-embryons-31764884.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-03T08:23:35.000Z"
-    },
-    {
-     "titre": "France: l'Assemblée autorise les tests sur les embryons pour limiter les fausses couches lors des PMA",
-     "url": "https://www.rfi.fr/fr/france/20261203-france-l-assembl%C3%A9e-autorise-les-tests-sur-les-embryons-pour-limiter-les-fausses-couches-lors-des-pma",
-     "media": "RFI",
-     "date": "2026-12-03T08:10:34.000Z"
-    },
-    {
-     "titre": "PMA : l'Assemblée autorise des tests sur les embryons pour éviter des fausses couches",
-     "url": "https://www.europe1.fr/sante/pma-lassemblee-autorise-des-tests-sur-les-embryons-pour-eviter-des-fausses-couches-1250048?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-03T07:26:00.000Z"
-    },
-    {
-     "titre": "DPI-A : l’Assemblée autorise des tests sur les embryons avant implantation en PMA",
-     "url": "https://www.la-croix.com/pma-pour-eviter-des-fausses-couches-l-assemblee-debat-de-l-autorisation-de-tests-sur-les-embryons-20261202",
-     "media": "La Croix",
-     "date": "2026-12-03T05:46:02.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Fausses",
-    "origine": "dossier"
-   },
-   "fait": "L'Assemblée autorise des tests sur les embryons pour éviter des fausses couches",
-   "accroche": "L'Assemblée autorise des tests sur les embryons pour éviter des fausses couches",
-   "essentiel": "L'Assemblée autorise des tests sur les embryons pour éviter des fausses couches. Cinq médias en parlent : Ouest-France, Sud Ouest, RFI, Europe 1 et La Croix.",
-   "rubrique": "Assemblée nationale"
   },
   {
    "medias": 4,
@@ -1122,71 +1044,69 @@
    ]
   },
   {
-   "medias": 4,
-   "mediasDistincts": 4,
+   "medias": 6,
+   "mediasDistincts": 3,
    "sources": [
-    "RFI",
-    "L'Obs",
-    "Nice-Matin",
+    "Sud Ouest",
+    "RFI / Europe 1 / Ouest-France / France 24",
     "La Croix"
    ],
-   "derniere": "2026-12-01T14:50:02.000Z",
+   "derniere": "2026-12-03T08:23:35.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
+    "theme": "assemblee",
+    "vignette": "assemblee"
    },
    "articles": [
     {
-     "titre": "Financement libyen : Sarkozy condamné à 5 ans de prison ferme pour association de malfaiteurs",
-     "url": "https://www.la-croix.com/politique/financement-libyen-sarkozy-reconnu-coupable-d-association-de-malfaiteurs-20261130",
+     "titre": "PMA : l'Assemblée autorise des tests sur les embryons pour éviter des fausses couches",
+     "url": "https://www.europe1.fr/sante/pma-lassemblee-autorise-des-tests-sur-les-embryons-pour-eviter-des-fausses-couches-1250048?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-03T07:26:00.000Z"
+    },
+    {
+     "titre": "PMA : pour éviter des fausses couches, l’Assemblée autorise les tests DPI-A, qui permettent de détecter des anomalies chromosomiques sur les embryons",
+     "url": "https://www.sudouest.fr/sante/recherche-medicale/pma-pour-eviter-des-fausses-couches-l-assemblee-autorise-les-tests-dpi-a-qui-permettent-de-detecter-des-anomalies-chromosomiques-sur-les-embryons-31764884.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-03T08:23:35.000Z"
+    },
+    {
+     "titre": "France: l'Assemblée autorise les tests sur les embryons pour limiter les fausses couches lors des PMA",
+     "url": "https://www.rfi.fr/fr/france/20261203-france-l-assembl%C3%A9e-autorise-les-tests-sur-les-embryons-pour-limiter-les-fausses-couches-lors-des-pma",
+     "media": "RFI",
+     "date": "2026-12-03T08:10:34.000Z"
+    },
+    {
+     "titre": "DPI-A : l’Assemblée autorise des tests sur les embryons avant implantation en PMA",
+     "url": "https://www.la-croix.com/pma-pour-eviter-des-fausses-couches-l-assemblee-debat-de-l-autorisation-de-tests-sur-les-embryons-20261202",
      "media": "La Croix",
-     "date": "2026-11-30T14:58:32.000Z"
+     "date": "2026-12-03T05:46:02.000Z"
     },
     {
-     "titre": "Financement libyen: Nicolas Sarkozy «est l'unique bénéficiaire de l'association de malfaiteurs»",
-     "url": "https://www.rfi.fr/fr/france/20261201-financement-libyen-nicolas-sarkozy-est-l-unique-b%C3%A9n%C3%A9ficiaire-de-l-association-de-malfaiteurs",
-     "media": "RFI",
-     "date": "2026-12-01T14:50:02.000Z"
+     "titre": "PMA : l’Assemblée autorise des tests sur les embryons, pour éviter des fausses couches",
+     "url": "https://www.ouest-france.fr/societe/famille/pma/pma-lassemblee-autorise-des-tests-sur-les-embryons-pour-eviter-des-fausses-couches-57ad1ca4-eea3-11f1-a017-cdc15e202018?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "media": "Ouest-France",
+     "date": "2026-12-02T23:05:46.000Z"
     },
     {
-     "titre": "Nicolas Sarkozy condamné à cinq ans de prison ferme en appel dans l’affaire du financement libyen",
-     "url": "https://www.nouvelobs.com/justice/20261130.OBS121465/nicolas-sarkozy-condamne-a-cinq-ans-de-prison-ferme-en-appel-dans-l-affaire-du-financement-libyen.html",
-     "media": "L'Obs",
-     "date": "2026-11-30T17:41:32.000Z"
-    },
-    {
-     "titre": "Affaire du financement libyen : condamné à cinq ans de prison ferme, Nicolas Sarkozy se pourvoit en cassation",
-     "url": "https://www.nicematin.com/societe/politique/affaire-du-financement-libyen-condamne-a-cinq-ans-de-prison-ferme-nicolas-sarkozy-se-pourvoit-en-cassation-10770433",
-     "media": "Nice-Matin",
-     "date": "2026-11-30T15:10:16.000Z"
-    },
-    {
-     "titre": "Affaire du financement libyen : Nicolas Sarkozy est condamné à cinq ans de prison ferme, à nouveau reconnu coupable d’associations de malfaiteurs lors du procès en appel",
-     "url": "https://www.nicematin.com/societe/justice/affaire-du-financement-libyen-nicolas-sarkozy-est-condamne-a-cinq-ans-de-prison-ferme-a-nouveau-reconnu-coupable-d-associations-de-malfaiteurs-lors-du-proces-en-appel-10770407",
-     "media": "Nice-Matin",
-     "date": "2026-11-30T14:07:49.000Z"
-    },
-    {
-     "titre": "Procès du financement libyen: Nicolas Sarkozy condamné à 5 ans de prison ferme",
-     "url": "https://www.rfi.fr/fr/france/20261130-direct-proc%C3%A8s-du-financement-libyen-nicolas-sarkozy-suspendu-%C3%A0-la-d%C3%A9cision-de-la-cour-d-appel",
-     "media": "RFI",
-     "date": "2026-11-30T11:09:47.000Z"
+     "titre": "PMA : l'Assemblée autorise des tests sur les embryons pour éviter des fausses couches",
+     "url": "https://www.france24.com/fr/france/20261202-pma-l-assembl%C3%A9e-autorise-des-tests-sur-les-embryons-pour-%C3%A9viter-des-fausses-couches",
+     "media": "France 24",
+     "date": "2026-12-02T12:37:34.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Financement libyen",
-    "origine": "recoupement"
+    "titre": "Fausses",
+    "origine": "dossier"
    },
-   "rubrique": "Justice",
-   "chiffre": {
-    "valeur": "5",
-    "unite": "ans"
-   }
+   "fait": "L'Assemblée autorise des tests sur les embryons pour éviter des fausses couches",
+   "accroche": "L'Assemblée autorise des tests sur les embryons pour éviter des fausses couches",
+   "essentiel": "L'Assemblée autorise des tests sur les embryons pour éviter des fausses couches. Six médias en parlent : Europe 1, Sud Ouest, RFI, La Croix, Ouest-France et France 24.",
+   "rubrique": "Assemblée nationale"
   },
   {
-   "medias": 5,
+   "medias": 4,
    "mediasDistincts": 3,
    "sources": [
     "EBRA",
@@ -1214,12 +1134,6 @@
      "date": "2026-12-03T07:59:00.000Z"
     },
     {
-     "titre": "Politique. « Casseurs-payeurs », légitime défense des policiers : le Conseil de l'Europe met en garde la France",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/03/casseurs-payeurs-legitime-defense-des-policiers-le-conseil-de-l-europe-met-en-garde-la-france",
-     "media": "L'Est républicain",
-     "date": "2026-12-03T07:59:00.000Z"
-    },
-    {
      "titre": "Lois « casseurs-payeurs », légitime défense des forces de l’ordre, violences policières… : le conseil de l’Europe met en garde la France sur une dérive répressive",
      "url": "https://www.nicematin.com/societe/securite/lois-casseurs-payeurs-legitime-defense-des-forces-de-l-ordre-violences-policieres-le-conseil-de-l-europe-met-en-garde-la-france-sur-une-derive-repressive-10771155",
      "media": "Nice-Matin",
@@ -1238,8 +1152,76 @@
    },
    "fait": "La France épinglée pour « de sérieuses questions » au regard des droits fondamentaux",
    "accroche": "La France épinglée pour « de sérieuses questions » au regard des droits fondamentaux",
-   "essentiel": "Lois casseurs-payeurs et légitime défense des forces de l’ordre : la France épinglée pour « de sérieuses questions » au regard des droits fondamentaux. Cinq médias en parlent : Le Progrès, Le Dauphiné libéré, L'Est républicain, Nice-Matin et Sud Ouest.",
+   "essentiel": "Lois casseurs-payeurs et légitime défense des forces de l’ordre : la France épinglée pour « de sérieuses questions » au regard des droits fondamentaux. Quatre médias en parlent : Le Progrès, Le Dauphiné libéré, Nice-Matin et Sud Ouest.",
    "rubrique": "International"
+  },
+  {
+   "medias": 4,
+   "mediasDistincts": 3,
+   "sources": [
+    "France Médias Monde",
+    "L'Obs",
+    "Nice-Matin"
+   ],
+   "derniere": "2026-11-30T22:17:56.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "Nicolas Sarkozy condamné à cinq ans de prison ferme en appel dans l’affaire du financement libyen",
+     "url": "https://www.nouvelobs.com/justice/20261130.OBS121465/nicolas-sarkozy-condamne-a-cinq-ans-de-prison-ferme-en-appel-dans-l-affaire-du-financement-libyen.html",
+     "media": "L'Obs",
+     "date": "2026-11-30T17:41:32.000Z"
+    },
+    {
+     "titre": "Nicolas Sarkozy en appel : cinq ans ferme, mais toujours libre. Pourquoi ?",
+     "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261130-sarkozy-en-appel-5-ans-ferme-mais-toujours-libre-pourquoi",
+     "media": "France 24",
+     "date": "2026-11-30T22:17:56.000Z"
+    },
+    {
+     "titre": "Affaire du financement libyen : condamné à cinq ans de prison ferme, Nicolas Sarkozy se pourvoit en cassation",
+     "url": "https://www.nicematin.com/societe/politique/affaire-du-financement-libyen-condamne-a-cinq-ans-de-prison-ferme-nicolas-sarkozy-se-pourvoit-en-cassation-10770433",
+     "media": "Nice-Matin",
+     "date": "2026-11-30T15:10:16.000Z"
+    },
+    {
+     "titre": "Nicolas Sarkozy condamné à cinq ans de prison ferme pour association de malfaiteurs en appel",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261130-nicolas-sarkozy-condamn%C3%A9-%C3%A0-cinq-ans-de-prison-ferme-pour-association-de-malfaiteurs-en-appel",
+     "media": "France 24",
+     "date": "2026-11-30T14:27:36.000Z"
+    },
+    {
+     "titre": "Affaire du financement libyen : Nicolas Sarkozy est condamné à cinq ans de prison ferme, à nouveau reconnu coupable d’associations de malfaiteurs lors du procès en appel",
+     "url": "https://www.nicematin.com/societe/justice/affaire-du-financement-libyen-nicolas-sarkozy-est-condamne-a-cinq-ans-de-prison-ferme-a-nouveau-reconnu-coupable-d-associations-de-malfaiteurs-lors-du-proces-en-appel-10770407",
+     "media": "Nice-Matin",
+     "date": "2026-11-30T14:07:49.000Z"
+    },
+    {
+     "titre": "Procès du financement libyen: Nicolas Sarkozy condamné à 5 ans de prison ferme",
+     "url": "https://www.rfi.fr/fr/france/20261130-direct-proc%C3%A8s-du-financement-libyen-nicolas-sarkozy-suspendu-%C3%A0-la-d%C3%A9cision-de-la-cour-d-appel",
+     "media": "RFI",
+     "date": "2026-11-30T11:09:47.000Z"
+    },
+    {
+     "titre": "Affaire du financement libyen : condamné en appel, Sarkozy va se pourvoir en cassation",
+     "url": "https://www.france24.com/fr/france/20261130-france-en-direct-nicolas-sarkozy-fixe-cour-appel-paris-dans-affaire-du-financement-libyen-de-sa-campagne-presidentielle-de-2012",
+     "media": "France 24",
+     "date": "2026-11-30T09:48:16.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Ans de prison ferme",
+    "origine": "recoupement"
+   },
+   "fait": "Condamné en appel, Sarkozy va se pourvoir en cassation",
+   "accroche": "Condamné en appel, Sarkozy va se pourvoir en cassation",
+   "essentiel": "Affaire du financement libyen : condamné en appel, Sarkozy va se pourvoir en cassation. Quatre médias en parlent : L'Obs, France 24, Nice-Matin et RFI.",
+   "rubrique": "Justice"
   },
   {
    "medias": 3,
@@ -1467,6 +1449,77 @@
    "medias": 3,
    "mediasDistincts": 3,
    "sources": [
+    "Public Sénat",
+    "Nice-Matin",
+    "France 24"
+   ],
+   "derniere": "2026-12-02T18:20:47.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     },
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "« Sans aucun doute » : Emmanuel Macron assure qu’il battrait Marine Le Pen s’il pouvait se représenter à l’élection présidentielle de 2027",
+     "url": "https://www.nicematin.com/societe/politique/sans-aucun-doute-emmanuel-macron-assure-qu-il-battrait-marine-le-pen-s-il-pouvait-se-representer-a-l-election-presidentielle-de-2027-10771108",
+     "media": "Nice-Matin",
+     "date": "2026-12-02T16:50:40.000Z"
+    },
+    {
+     "titre": "Présidentielle : Emmanuel Macron estime qu’il battrait Marine Le Pen « sans aucun doute » s’il pouvait se présenter en 2027 et ouvre la porte à un retour",
+     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-emmanuel-macron-estime-quil-battrait-marine-le-pen-sans-aucun-doute-sil-pouvait-se-presenter-en-2027-et-ouvre-la-porte-a-un-retour",
+     "media": "Public Sénat",
+     "date": "2026-12-02T18:20:47.000Z"
+    },
+    {
+     "titre": "Emmanuel Macron est sûr qu'il battrait Marine Le Pen s'il pouvait se représenter",
+     "url": "https://www.france24.com/fr/france/20261202-emmanuel-macron-certain-de-battre-marine-le-pen-s-il-pouvait-se-repr%C3%A9senter",
+     "media": "France 24",
+     "date": "2026-12-02T00:13:31.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel",
+    "origine": "dossier"
+   },
+   "fait": "Emmanuel Macron assure qu’il battrait Marine Le Pen s’il pouvait se représenter",
+   "accroche": "Emmanuel Macron assure qu’il battrait Marine Le Pen s’il pouvait se représenter",
+   "essentiel": "Emmanuel Macron assure qu’il battrait Marine Le Pen s’il pouvait se représenter à l’élection présidentielle de 2027. Trois médias en parlent : Nice-Matin, Public Sénat et France 24.",
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 18-19 novembre 2026, 2 088 personnes, marge d'erreur ±2,1 pts) : Pen 30–31 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
     "L'Obs",
     "Libération",
     "Nice-Matin"
@@ -1515,7 +1568,51 @@
    "rubrique": "Gouvernement"
   },
   {
-   "medias": 5,
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
+    "Nice-Matin",
+    "Le Figaro",
+    "France 24"
+   ],
+   "derniere": "2026-12-01T07:38:11.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "Sarkozy, Hortefeux, Guéant, Woerth : ce qu’il faut retenir des peines prononcées en appel dans l’affaire du «financement libyen»",
+     "url": "https://www.lefigaro.fr/actualite-france/sarkozy-hortefeux-gueant-woerth-ce-qu-il-faut-retenir-des-peines-prononcees-en-appel-dans-l-affaire-du-financement-libyen-20261130",
+     "media": "Le Figaro",
+     "date": "2026-11-30T16:08:37.000Z"
+    },
+    {
+     "titre": "Nicolas Sarkozy condamné à 5 ans de prison ferme dans l’affaire du financement libyen : quelles peines ont été prononcées contre les six autres prévenus ?",
+     "url": "https://www.nicematin.com/societe/justice/nicolas-sarkozy-condamne-a-5-ans-de-prison-ferme-dans-l-affaire-du-financement-libyen-quelles-peines-ont-ete-prononcees-contre-les-six-autres-prevenus-10770722",
+     "media": "Nice-Matin",
+     "date": "2026-12-01T07:38:11.000Z"
+    },
+    {
+     "titre": "Financement libyen : Sarkozy, Hortefeux et Guéant coupables d’association de malfaiteurs",
+     "url": "https://www.france24.com/fr/france/20261130-financement-libyen-cour-appel-rend-decision-nicolas-sarkozy-joue-sa-liberte-justice-france-presidentielle-prison-kadhafi",
+     "media": "France 24",
+     "date": "2026-11-30T00:09:04.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Financement libyen",
+    "origine": "recoupement"
+   },
+   "fait": "Quelles peines ont été prononcées contre les six autres prévenus ?",
+   "accroche": "Quelles peines ont été prononcées contre les six autres prévenus ?",
+   "essentiel": "Quelles peines ont été prononcées contre les six autres prévenus ? Trois médias en parlent : Le Figaro, Nice-Matin et France 24.",
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 4,
    "mediasDistincts": 2,
    "sources": [
     "EBRA",
@@ -1557,12 +1654,6 @@
      "date": "2026-12-03T14:17:00.000Z"
     },
     {
-     "titre": "Médias. Jean-Philippe Tanguy comparé à un « rat » : France inter « fermement » rappelée à l'ordre",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/03/jean-philippe-tanguy-compare-a-un-rat-france-inter-fermement-rappelee-a-l-ordre",
-     "media": "L'Est républicain",
-     "date": "2026-12-03T14:17:00.000Z"
-    },
-    {
      "titre": "Jean-Philippe Tanguy comparé à un rat : France Inter rappelée à l’ordre par l’Arcom",
      "url": "https://www.lemonde.fr/actualite-medias/article/2026/12/03/jean-philippe-tanguy-compare-a-un-rat-france-inter-rappelee-a-l-ordre-par-l-arcom_6817868_3236.html",
      "media": "Le Monde",
@@ -1575,7 +1666,7 @@
    },
    "fait": "Jean-Philippe Tanguy comparé à un « rat » : France inter « fermement » rappelée à l'ordre",
    "accroche": "Jean-Philippe Tanguy comparé à un « rat » : France inter « fermement » rappelée à l'ordre",
-   "essentiel": "Jean-Philippe Tanguy comparé à un « rat » : France inter « fermement » rappelée à l'ordre. Cinq médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace, Le Dauphiné libéré, L'Est républicain et Le Monde.",
+   "essentiel": "Jean-Philippe Tanguy comparé à un « rat » : France inter « fermement » rappelée à l'ordre. Quatre médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace, Le Dauphiné libéré et Le Monde.",
    "rubrique": "Politique",
    "contexte": [
     {
@@ -1586,7 +1677,7 @@
    ]
   },
   {
-   "medias": 5,
+   "medias": 4,
    "mediasDistincts": 2,
    "sources": [
     "L'Humanité",
@@ -1623,12 +1714,6 @@
      "url": "https://www.ledauphine.com/politique/2026/12/03/pma-pour-eviter-les-fausses-couches-les-deputes-adoptent-le-depistage-genetique-des-embryons",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-03T07:07:00.000Z"
-    },
-    {
-     "titre": "Politique. PMA : pour éviter les fausses couches, les députés adoptent le dépistage génétique des embryons",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/03/pma-pour-eviter-les-fausses-couches-les-deputes-adoptent-le-depistage-genetique-des-embryons",
-     "media": "L'Est républicain",
-     "date": "2026-12-03T07:07:00.000Z"
     }
    ],
    "titrePropre": {
@@ -1637,7 +1722,7 @@
    },
    "fait": "Les députés adoptent le dépistage génétique des embryons",
    "accroche": "Les députés adoptent le dépistage génétique des embryons",
-   "essentiel": "Les députés adoptent le dépistage génétique des embryons. Cinq médias en parlent : Le Progrès, L'Humanité, Dernières Nouvelles d'Alsace, Le Dauphiné libéré et L'Est républicain.",
+   "essentiel": "Les députés adoptent le dépistage génétique des embryons. Quatre médias en parlent : Le Progrès, L'Humanité, Dernières Nouvelles d'Alsace et Le Dauphiné libéré.",
    "rubrique": "Assemblée nationale"
   },
   {
@@ -2123,70 +2208,6 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "Public Sénat",
-    "Nice-Matin"
-   ],
-   "derniere": "2026-12-02T18:20:47.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     },
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle : Emmanuel Macron estime qu’il battrait Marine Le Pen « sans aucun doute » s’il pouvait se présenter en 2027 et ouvre la porte à un retour",
-     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-emmanuel-macron-estime-quil-battrait-marine-le-pen-sans-aucun-doute-sil-pouvait-se-presenter-en-2027-et-ouvre-la-porte-a-un-retour",
-     "media": "Public Sénat",
-     "date": "2026-12-02T18:20:47.000Z"
-    },
-    {
-     "titre": "« Sans aucun doute » : Emmanuel Macron assure qu’il battrait Marine Le Pen s’il pouvait se représenter à l’élection présidentielle de 2027",
-     "url": "https://www.nicematin.com/societe/politique/sans-aucun-doute-emmanuel-macron-assure-qu-il-battrait-marine-le-pen-s-il-pouvait-se-representer-a-l-election-presidentielle-de-2027-10771108",
-     "media": "Nice-Matin",
-     "date": "2026-12-02T16:50:40.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel Macron : annonces sur la présidentielle de 2027",
-    "origine": "regles"
-   },
-   "fait": "Emmanuel Macron assure qu’il battrait Marine Le Pen s’il pouvait se représenter à l’élection présidentielle de 2027",
-   "accroche": "Emmanuel Macron assure qu’il battrait Marine Le Pen s’il pouvait se représenter à l’élection présidentielle de 2027",
-   "essentiel": "Emmanuel Macron assure qu’il battrait Marine Le Pen s’il pouvait se représenter à l’élection présidentielle de 2027. Deux médias en parlent : Public Sénat et Nice-Matin.",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 18-19 novembre 2026, 2 088 personnes, marge d'erreur ±2,1 pts) : Pen 30–31 %",
-     "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
     "L'Obs",
     "Libération"
    ],
@@ -2344,6 +2365,46 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
+    "France 24",
+    "L'Obs"
+   ],
+   "derniere": "2026-12-01T20:02:58.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "LFI",
+     "ECO"
+    ],
+    "theme": "international",
+    "vignette": "international"
+   },
+   "articles": [
+    {
+     "titre": "Accord LFI-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
+     "url": "https://www.france24.com/fr/france/20261201-presidentielle-2027-accord-la-france-insoumise-les-ecologistes-doutes-concessions-jean-luc-melenchon-personnellement-engage-marine-tondelier",
+     "media": "France 24",
+     "date": "2026-12-01T20:02:58.000Z"
+    },
+    {
+     "titre": "Ukraine, Otan, Union européenne… Que propose l’accord entre LFI et les Ecologistes sur l’international ?",
+     "url": "https://www.nouvelobs.com/politique/20261201.OBS121492/ukraine-otan-union-europeenne-que-propose-l-accord-entre-lfi-et-les-ecologistes-sur-l-international.html",
+     "media": "L'Obs",
+     "date": "2026-12-01T13:58:02.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Inter",
+    "origine": "dossier"
+   },
+   "fait": "Accord La France insoumise-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
+   "accroche": "Accord La France insoumise-Les Écologistes : les concessions sur l’international seront-elles respectées ?",
+   "essentiel": "Accord La France insoumise-Les Écologistes : les concessions sur l’international seront-elles respectées ? Deux médias en parlent : France 24 et L'Obs.",
+   "rubrique": "International"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
     "Le Figaro",
     "L'Obs"
    ],
@@ -2426,9 +2487,52 @@
    "mediasDistincts": 2,
    "sources": [
     "Nice-Matin",
-    "Le Figaro"
+    "France 24"
    ],
-   "derniere": "2026-12-01T07:38:11.000Z",
+   "derniere": "2026-12-01T06:42:24.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Gérard Larcher",
+      "photo": "photos/senateurs/86034E.jpg",
+      "photoHd": "photos/senateurs/hd/86034E.jpg",
+      "parti": "LR",
+      "lien": "#senateur-86034E",
+      "credit": "Sénat"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : pas de primaire ni débats entre les candidats de la droite et du centre, « les divergences demeurent » déplore Gérard Larcher",
+     "url": "https://www.nicematin.com/societe/politique/presidentielle-2027-pas-de-primaire-ni-debats-entre-les-candidats-de-la-droite-et-du-centre-les-divergences-demeurent-deplore-gerard-larcher-10770654",
+     "media": "Nice-Matin",
+     "date": "2026-12-01T06:42:24.000Z"
+    },
+    {
+     "titre": "Primaire du centre et de la droite : \"les divergences demeurent\", déplore Gérard Larcher",
+     "url": "https://www.france24.com/fr/france/20261201-primaire-du-centre-et-de-la-droite-les-divergences-demeurent-d%C3%A9plore-g%C3%A9rard-larcher",
+     "media": "France 24",
+     "date": "2026-12-01T00:17:26.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Divergences demeurent",
+    "origine": "recoupement"
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "La Croix",
+    "France 24"
+   ],
+   "derniere": "2026-11-30T10:12:40.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
@@ -2437,29 +2541,85 @@
    },
    "articles": [
     {
-     "titre": "Nicolas Sarkozy condamné à 5 ans de prison ferme dans l’affaire du financement libyen : quelles peines ont été prononcées contre les six autres prévenus ?",
-     "url": "https://www.nicematin.com/societe/justice/nicolas-sarkozy-condamne-a-5-ans-de-prison-ferme-dans-l-affaire-du-financement-libyen-quelles-peines-ont-ete-prononcees-contre-les-six-autres-prevenus-10770722",
-     "media": "Nice-Matin",
-     "date": "2026-12-01T07:38:11.000Z"
+     "titre": "Apologie du terrorisme : Rima Hassan condamnée à six mois de prison avec sursis",
+     "url": "https://www.la-croix.com/politique/apologie-du-terrorisme-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-20261130",
+     "media": "La Croix",
+     "date": "2026-11-30T10:12:40.000Z"
     },
     {
-     "titre": "Sarkozy, Hortefeux, Guéant, Woerth : ce qu’il faut retenir des peines prononcées en appel dans l’affaire du «financement libyen»",
-     "url": "https://www.lefigaro.fr/actualite-france/sarkozy-hortefeux-gueant-woerth-ce-qu-il-faut-retenir-des-peines-prononcees-en-appel-dans-l-affaire-du-financement-libyen-20261130",
-     "media": "Le Figaro",
-     "date": "2026-11-30T16:08:37.000Z"
+     "titre": "Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme",
+     "url": "https://www.france24.com/fr/france/20261129-proc%C3%A8s-de-rima-hassan-pour-apologie-du-terrorisme-d%C3%A9cision-attendue-ce-lundi",
+     "media": "France 24",
+     "date": "2026-11-29T23:25:26.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Financement libyen",
-    "origine": "recoupement"
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
-   "fait": "Quelles peines ont été prononcées contre les six autres prévenus ?",
-   "accroche": "Quelles peines ont été prononcées contre les six autres prévenus ?",
-   "essentiel": "Quelles peines ont été prononcées contre les six autres prévenus ? Deux médias en parlent : Nice-Matin et Le Figaro.",
    "rubrique": "Justice"
   },
   {
-   "medias": 4,
+   "medias": 3,
+   "mediasDistincts": 1,
+   "sources": [
+    "EBRA"
+   ],
+   "derniere": "2026-12-03T14:39:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027. Du « terrain » et un gros travail d'« explication » : David Lisnard ouvre une « nouvelle étape » de sa campagne",
+     "url": "https://www.leprogres.fr/elections/2026/12/03/du-terrain-et-un-gros-travail-d-explication-david-lisnard-ouvre-une-nouvelle-etape-de-sa-campagne",
+     "media": "Le Progrès",
+     "date": "2026-12-03T14:39:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. Du « terrain » et un gros travail d'« explication » : David Lisnard ouvre une « nouvelle étape » de sa campagne",
+     "url": "https://www.dna.fr/elections/2026/12/03/du-terrain-et-un-gros-travail-d-explication-david-lisnard-ouvre-une-nouvelle-etape-de-sa-campagne",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-03T14:39:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. Du « terrain » et un gros travail d'« explication » : David Lisnard ouvre une « nouvelle étape » de sa campagne",
+     "url": "https://www.ledauphine.com/elections/2026/12/03/du-terrain-et-un-gros-travail-d-explication-david-lisnard-ouvre-une-nouvelle-etape-de-sa-campagne",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-03T14:39:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "David Lisnard : ce qu'il faut savoir sur l'aménagement du territoire",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Du « terrain » et un gros travail d'« explication » : David Lisnard ouvre une « nouvelle étape » de sa campagne",
+   "accroche": "Du « terrain » et un gros travail d'« explication » : David Lisnard ouvre une « nouvelle étape » de sa campagne",
+   "essentiel": "Du « terrain » et un gros travail d'« explication » : David Lisnard ouvre une « nouvelle étape » de sa campagne. Trois médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace et Le Dauphiné libéré.",
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 18-19 novembre 2026, 2 088 personnes, marge d'erreur ±2,1 pts) : Lisnard 11–12 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ]
+  },
+  {
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2500,12 +2660,6 @@
      "url": "https://www.ledauphine.com/elections/2026/12/03/chantage-affectif-la-methode-de-mathilde-panot-pour-inciter-les-aines-a-voter-lfi-fait-polemique",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-03T14:30:00.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027. « Chantage affectif » : la méthode de Mathilde Panot pour inciter les aînés à voter LFI fait polémique",
-     "url": "https://www.estrepublicain.fr/elections/2026/12/03/chantage-affectif-la-methode-de-mathilde-panot-pour-inciter-les-aines-a-voter-lfi-fait-polemique",
-     "media": "L'Est républicain",
-     "date": "2026-12-03T14:30:00.000Z"
     }
    ],
    "titrePropre": {
@@ -2523,7 +2677,7 @@
    ]
   },
   {
-   "medias": 4,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2555,12 +2709,6 @@
      "url": "https://www.ledauphine.com/societe/2026/12/03/l-ancien-senateur-lr-du-var-michel-bonnus-a-succombe-a-un-cancer",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-03T13:47:00.000Z"
-    },
-    {
-     "titre": "Disparition. L'ancien sénateur LR du Var, Michel Bonnus, a succombé à un cancer",
-     "url": "https://www.estrepublicain.fr/societe/2026/12/03/l-ancien-senateur-lr-du-var-michel-bonnus-a-succombe-a-un-cancer",
-     "media": "L'Est républicain",
-     "date": "2026-12-03T13:47:00.000Z"
     }
    ],
    "titrePropre": {
@@ -2569,11 +2717,11 @@
    },
    "fait": "L'ancien sénateur Les Républicains du Var Michel Bonnus a succombé à un cancer",
    "accroche": "L'ancien sénateur Les Républicains du Var Michel Bonnus a succombé à un cancer",
-   "essentiel": "L'ancien sénateur Les Républicains du Var Michel Bonnus a succombé à un cancer. Quatre médias en parlent : Dernières Nouvelles d'Alsace, Le Progrès, Le Dauphiné libéré et L'Est républicain.",
+   "essentiel": "L'ancien sénateur Les Républicains du Var Michel Bonnus a succombé à un cancer. Trois médias en parlent : Dernières Nouvelles d'Alsace, Le Progrès et Le Dauphiné libéré.",
    "rubrique": "Sénat"
   },
   {
-   "medias": 4,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2605,12 +2753,6 @@
      "url": "https://www.ledauphine.com/politique/2026/12/03/ecrits-antisemites-affaire-moutouh-mariage-de-chatillon-le-rn-cerne-par-les-revelations-compromettantes",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-03T12:46:00.000Z"
-    },
-    {
-     "titre": "Politique. Écrits antisémites, affaire Moutouh, mariage de Chatillon... le RN cerné par les révélations compromettantes",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/03/ecrits-antisemites-affaire-moutouh-mariage-de-chatillon-le-rn-cerne-par-les-revelations-compromettantes",
-     "media": "L'Est républicain",
-     "date": "2026-12-03T12:46:00.000Z"
     }
    ],
    "titrePropre": {
@@ -2621,7 +2763,7 @@
    "rubrique": "Justice"
   },
   {
-   "medias": 4,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2651,12 +2793,6 @@
      "url": "https://www.ledauphine.com/economie/2026/12/03/la-francaise-laurence-boone-bientot-nommee-a-la-bce-quel-sera-son-role",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-03T08:30:00.000Z"
-    },
-    {
-     "titre": "Économie. La Française Laurence Boone bientôt nommée à la BCE : quel sera son rôle ?",
-     "url": "https://www.estrepublicain.fr/economie/2026/12/03/la-francaise-laurence-boone-bientot-nommee-a-la-bce-quel-sera-son-role",
-     "media": "L'Est républicain",
-     "date": "2026-12-03T08:30:00.000Z"
     }
    ],
    "titrePropre": {
@@ -2667,7 +2803,7 @@
    "rubrique": "Budget"
   },
   {
-   "medias": 4,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2711,12 +2847,6 @@
      "url": "https://www.ledauphine.com/elections/2026/12/03/karim-bouamrane-renonce-a-sa-candidature-et-se-range-derriere-raphael-glucksmann",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-03T08:11:00.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027. Karim Bouamrane renonce à sa candidature et se range derrière Raphaël Glucksmann",
-     "url": "https://www.estrepublicain.fr/elections/2026/12/03/karim-bouamrane-renonce-a-sa-candidature-et-se-range-derriere-raphael-glucksmann",
-     "media": "L'Est républicain",
-     "date": "2026-12-03T08:11:00.000Z"
     }
    ],
    "titrePropre": {
@@ -2726,7 +2856,7 @@
    },
    "fait": "Karim Bouamrane renonce à sa candidature et se range derrière Raphaël Glucksmann",
    "accroche": "Karim Bouamrane renonce à sa candidature et se range derrière Raphaël Glucksmann",
-   "essentiel": "Karim Bouamrane renonce à sa candidature et se range derrière Raphaël Glucksmann. Quatre médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace, Le Dauphiné libéré et L'Est républicain.",
+   "essentiel": "Karim Bouamrane renonce à sa candidature et se range derrière Raphaël Glucksmann. Trois médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace et Le Dauphiné libéré.",
    "rubrique": "Élysée 2027",
    "contexte": [
     {
@@ -2737,7 +2867,7 @@
    ]
   },
   {
-   "medias": 4,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2775,12 +2905,6 @@
      "url": "https://www.ledauphine.com/elections/2026/12/03/redressement-fiscal-factures-et-loyers-impayees-teddy-riner-encore-rattrape-par-les-affaires",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-03T06:32:00.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027. Redressement fiscal, factures et loyers impayés : Teddy Riner encore rattrapé par les affaires",
-     "url": "https://www.estrepublicain.fr/elections/2026/12/03/redressement-fiscal-factures-et-loyers-impayees-teddy-riner-encore-rattrape-par-les-affaires",
-     "media": "L'Est républicain",
-     "date": "2026-12-03T06:32:00.000Z"
     }
    ],
    "titrePropre": {
@@ -2790,11 +2914,11 @@
    },
    "fait": "Redressement fiscal, factures et loyers impayés : Teddy Riner encore rattrapé par les affaires",
    "accroche": "Redressement fiscal, factures et loyers impayés : Teddy Riner encore rattrapé par les affaires",
-   "essentiel": "Redressement fiscal, factures et loyers impayés : Teddy Riner encore rattrapé par les affaires. Quatre médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace, Le Dauphiné libéré et L'Est républicain.",
+   "essentiel": "Redressement fiscal, factures et loyers impayés : Teddy Riner encore rattrapé par les affaires. Trois médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace et Le Dauphiné libéré.",
    "rubrique": "Budget"
   },
   {
-   "medias": 4,
+   "medias": 2,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2818,18 +2942,6 @@
      "url": "https://www.dna.fr/politique/2026/12/03/vers-une-sortie-de-l-alsace-de-la-region-grand-est-la-querelle-est-toujours-vive",
      "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-03T06:30:00.000Z"
-    },
-    {
-     "titre": "Politique. Vers une sortie de l'Alsace de la région Grand Est ? La querelle est toujours vive",
-     "url": "https://www.ledauphine.com/politique/2026/12/03/vers-une-sortie-de-l-alsace-de-la-region-grand-est-la-querelle-est-toujours-vive",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-03T06:30:00.000Z"
-    },
-    {
-     "titre": "Politique. Vers une sortie de l'Alsace de la région Grand Est ? La querelle est toujours vive",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/03/vers-une-sortie-de-l-alsace-de-la-region-grand-est-la-querelle-est-toujours-vive",
-     "media": "L'Est républicain",
-     "date": "2026-12-03T06:30:00.000Z"
     }
    ],
    "titrePropre": {
@@ -2837,58 +2949,6 @@
     "origine": "recoupement"
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 1,
-   "sources": [
-    "EBRA"
-   ],
-   "derniere": "2026-12-03T14:39:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027. Du « terrain » et un gros travail d'« explication » : David Lisnard ouvre une « nouvelle étape » de sa campagne",
-     "url": "https://www.dna.fr/elections/2026/12/03/du-terrain-et-un-gros-travail-d-explication-david-lisnard-ouvre-une-nouvelle-etape-de-sa-campagne",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-03T14:39:00.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027. Du « terrain » et un gros travail d'« explication » : David Lisnard ouvre une « nouvelle étape » de sa campagne",
-     "url": "https://www.estrepublicain.fr/elections/2026/12/03/du-terrain-et-un-gros-travail-d-explication-david-lisnard-ouvre-une-nouvelle-etape-de-sa-campagne",
-     "media": "L'Est républicain",
-     "date": "2026-12-03T14:39:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : ce qu'il faut savoir sur l'aménagement du territoire",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Du « terrain » et un gros travail d'« explication » : David Lisnard ouvre une « nouvelle étape » de sa campagne",
-   "accroche": "Du « terrain » et un gros travail d'« explication » : David Lisnard ouvre une « nouvelle étape » de sa campagne",
-   "essentiel": "Du « terrain » et un gros travail d'« explication » : David Lisnard ouvre une « nouvelle étape » de sa campagne. Deux médias en parlent : Dernières Nouvelles d'Alsace et L'Est républicain.",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 18-19 novembre 2026, 2 088 personnes, marge d'erreur ±2,1 pts) : Lisnard 11–12 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
   },
   {
    "medias": 2,
@@ -2963,12 +3023,45 @@
    }
   },
   {
-   "medias": 2,
+   "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "EBRA"
+    "BFMTV"
    ],
-   "derniere": "2026-12-03T05:05:00.000Z",
+   "derniere": "2026-12-03T14:42:15.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "ECO"
+    ],
+    "theme": "assemblee",
+    "vignette": "assemblee"
+   },
+   "articles": [
+    {
+     "titre": "\"La main invisible du marché n'est pas une main qui nourrit, c'est une main qui rend malade\": le député écologiste défend l'instauration d'un panier à prix coûtant dans les supermarchés",
+     "url": "https://www.bfmtv.com/politique/gouvernement/video-la-main-invisible-du-marche-n-est-pas-une-main-qui-nourrit-c-est-une-main-qui-rend-malade-le-depute-ecologiste-defend-l-instauration-d-un-panier-a-prix-coutant-dans-les-supermarches_VN-202612030589.html",
+     "media": "BFMTV",
+     "date": "2026-12-03T14:42:15.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Assemblée nationale : ce qu'il faut savoir sur l'environnement",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Le député écologiste défend l'instauration d'un panier à prix coûtant dans les supermarchés",
+   "accroche": "Le député écologiste défend l'instauration d'un panier à prix coûtant dans les supermarchés",
+   "rubrique": "Assemblée nationale"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Nice-Matin"
+   ],
+   "derniere": "2026-12-03T14:40:01.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
@@ -2977,16 +3070,10 @@
    },
    "articles": [
     {
-     "titre": "Anne-Lise, 55 ans.. La libraire affranchie : « Une librairie, c’est un lieu de vie, un lieu de partage »",
-     "url": "https://www.leprogres.fr/elections/2026/12/03/la-libraire-affranchie-une-librairie-c-est-un-lieu-de-vie-un-lieu-de-partage",
-     "media": "Le Progrès",
-     "date": "2026-12-03T05:05:00.000Z"
-    },
-    {
-     "titre": "Anne-Lise, 55 ans.. La libraire affranchie : « Une librairie, c’est un lieu de vie, un lieu de partage »",
-     "url": "https://www.dna.fr/elections/2026/12/03/la-libraire-affranchie-une-librairie-c-est-un-lieu-de-vie-un-lieu-de-partage",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-03T05:05:00.000Z"
+     "titre": "« Il y a malheureusement beaucoup de marchands d’illusions aujourd’hui sur la scène politique française » : l’ancien gouverneur de la Banque de France attendu à Toulon ce mardi",
+     "url": "https://www.nicematin.com/economie/il-y-a-malheureusement-beaucoup-de-marchands-d-illusions-aujourd-hui-sur-la-scene-politique-francaise-l-ancien-gouverneur-de-la-banque-de-france-attendu-a-toulon-ce-mardi-10771063",
+     "media": "Nice-Matin",
+     "date": "2026-12-03T14:40:01.000Z"
     }
    ],
    "titrePropre": {
@@ -2994,11 +3081,7 @@
     "origine": "regles",
     "generique": true
    },
-   "rubrique": "Politique",
-   "chiffre": {
-    "valeur": "55",
-    "unite": "ans"
-   }
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -3280,33 +3363,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-12-03T14:20:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Nos chartes. Présidentielle : l’engagement des rédactions du groupe Ebra",
-     "url": "https://www.estrepublicain.fr/votre-journal-et-vous/2026/12/03/presidentielle-l-engagement-des-redactions-du-groupe-ebra",
-     "media": "L'Est républicain",
-     "date": "2026-12-03T14:20:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Présidentielle 2027 : ce que disent les médias",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Le Progrès"
    ],
    "derniere": "2026-12-03T14:15:32.000Z",
@@ -3404,9 +3460,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Édouard Philippe : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
+    "titre": "Emmanuel",
+    "origine": "dossier"
    },
    "rubrique": "Élysée 2027",
    "contexte": [
@@ -4330,9 +4385,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Emmanuel Macron : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Emmanuel",
+    "origine": "dossier"
    },
    "rubrique": "Politique"
   },
@@ -4413,8 +4467,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Interview : environnement",
-    "origine": "regles"
+    "titre": "Inter",
+    "origine": "dossier"
    },
    "rubrique": "Politique"
   },
@@ -4545,35 +4599,6 @@
    "fait": "Près de 200 000 € débloqués pour financer le futur centre de secours",
    "accroche": "Près de 200 000 € débloqués pour financer le futur centre de secours",
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-12-03T11:55:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Doubs. Les élections municipales annulées pour la seconde fois à L’Hôpital-Saint-Lieffroy",
-     "url": "https://www.estrepublicain.fr/elections/2026/12/03/les-elections-municipales-annulees-pour-la-seconde-fois-a-l-hopital-saint-lieffroy",
-     "media": "L'Est républicain",
-     "date": "2026-12-03T11:55:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Doubs : santé publique",
-    "origine": "regles"
-   },
-   "fait": "Les élections municipales annulées pour la seconde fois à L’Hôpital-Saint-Lieffroy",
-   "accroche": "Les élections municipales annulées pour la seconde fois à L’Hôpital-Saint-Lieffroy",
-   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -4774,8 +4799,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Enquête",
-    "origine": "dossier"
+    "titre": "Justice : actualité de la justice",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Justice"
   },
@@ -5390,9 +5416,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Emmanuel Macron : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
+    "titre": "Emmanuel",
+    "origine": "dossier"
    },
    "fait": "Emmanuel Macron fera un ultime discours devant le Parlement européen début 2027",
    "accroche": "Emmanuel Macron fera un ultime discours devant le Parlement européen début 2027",
@@ -5603,100 +5628,12 @@
     }
    ],
    "titrePropre": {
-    "titre": "Sommet Adopt AI : actualité locale",
-    "origine": "regles",
-    "generique": true
+    "titre": "Emmanuel",
+    "origine": "dossier"
    },
    "fait": "Emmanuel Macron assure : « Nous devons clairement investir beaucoup plus au niveau européen, plus d'argent public »",
    "accroche": "Emmanuel Macron assure : « Nous devons clairement investir beaucoup plus au niveau européen, plus d'argent public »",
    "rubrique": "International"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "La Dépêche"
-   ],
-   "derniere": "2026-12-03T10:03:37.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Laure Lavalette",
-      "photo": "photos/deputes/PA795912.jpg",
-      "photoHd": "photos/deputes/hd/PA795912.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA795912",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "assemblee",
-    "vignette": "assemblee"
-   },
-   "articles": [
-    {
-     "titre": "\"On a fait la fête sur le pognon des contribuables\" : la députée RN Laure Lavalette visée par un signalement après avoir réglé un dîner avec ses fonds parlementaires",
-     "url": "https://www.ladepeche.fr/2026/12/03/on-a-fait-la-fete-sur-le-pognon-des-contribuables-la-deputee-rn-laure-lavalette-visee-par-un-signalement-apres-avoir-regle-un-diner-avec-ses-fonds-13684121.php",
-     "media": "La Dépêche",
-     "date": "2026-12-03T10:03:37.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Assemblée nationale : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Assemblée nationale"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Europe 1"
-   ],
-   "derniere": "2026-12-03T10:02:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Édouard Philippe",
-      "photo": "photos/personnalites/edouard-philippe.jpg",
-      "photoHd": "photos/personnalites/hd/edouard-philippe.jpg",
-      "parti": "HOR",
-      "credit": "Wasasaq8, CC0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Candidature d'Edouard Philippe : une «lente descente aux enfers» selon Yoann Usaï",
-     "url": "https://www.europe1.fr/politique/candidature-dedouard-philippe-une-lente-descente-aux-enfers-selon-yoann-usai-1250156?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-03T10:02:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Édouard Philippe (Horizons) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 18-19 novembre 2026, 2 088 personnes, marge d'erreur ±2,1 pts) : Philippe 9–10 %",
-     "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Édouard Philippe : président d'Horizons",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
   }
  ]
 }
