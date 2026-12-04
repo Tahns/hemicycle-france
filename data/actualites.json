@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-04T09:40:51.161Z",
+ "lastUpdated": "2026-12-04T09:45:42.896Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -85,7 +85,7 @@
   {
    "nom": "Le Dauphiné libéré",
    "site": "https://www.ledauphine.com/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "L'Est républicain",
@@ -156,9 +156,10 @@
     "présidentielle",
     "candidat",
     "sondages",
-    "guet-apens"
+    "soutiens"
    ],
    "medias": [
+    "Libération",
     "La Dépêche",
     "BFMTV",
     "Le Monde",
@@ -166,13 +167,11 @@
     "L'Est républicain",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
-    "Le Dauphiné libéré",
     "Sud Ouest",
     "20 Minutes",
     "Valeurs actuelles",
     "Nice-Matin",
     "L'Humanité",
-    "Libération",
     "Le Figaro",
     "France 24",
     "Public Sénat",
@@ -183,6 +182,7 @@
    ],
    "mediasDistincts": 17,
    "sources": [
+    "Libération",
     "La Dépêche",
     "BFMTV",
     "Le Monde",
@@ -193,7 +193,6 @@
     "Valeurs actuelles",
     "Nice-Matin",
     "L'Humanité",
-    "Libération",
     "Le Figaro",
     "France 24",
     "Public Sénat",
@@ -202,8 +201,14 @@
     "L'Obs"
    ],
    "nb": 105,
-   "derniere": "2026-12-04T09:13:49.000Z",
+   "derniere": "2026-12-04T09:41:04.000Z",
    "articles": [
+    {
+     "media": "Libération",
+     "titre": "Bilan de Macron : Edouard Philippe contredit par les ministres qui le soutiennent",
+     "url": "https://www.liberation.fr/politique/bilan-de-macron-edouard-philippe-contredit-par-les-ministres-qui-le-soutiennent-20261204_5CE7ISLYR5GODP3RQ7MFH36P5Y/",
+     "date": "2026-12-04T09:41:04.000Z"
+    },
     {
      "media": "La Dépêche",
      "titre": "DIRECT. Présidentielle 2027 : comme LFI, Dominique de Villepin se dit favorable au droit de vote à 16 ans",
@@ -248,12 +253,6 @@
      "date": "2026-12-04T07:48:00.000Z"
     },
     {
-     "media": "Le Dauphiné libéré",
-     "titre": "Présidentielle 2027. « On ne veut pas de vous ici » : Jordan Bardella « encerclé » en Guadeloupe, le RN dénonce un « guet-apens »",
-     "url": "https://www.ledauphine.com/elections/2026/12/04/on-ne-veut-pas-de-vous-ici-jordan-bardella-chahute-en-guadeloupe-sur-le-chemin-d-un-plateau-tele",
-     "date": "2026-12-04T07:48:00.000Z"
-    },
-    {
      "media": "Sud Ouest",
      "titre": "Présidentielle 2027 : l’accord entre Les Écologistes et LFI acte la rupture avec Raphaël Glucksmann et le PS",
      "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-l-accord-entre-les-ecologistes-et-lfi-acte-la-rupture-avec-raphael-glucksmann-et-le-ps-31778318.php",
@@ -282,12 +281,6 @@
      "titre": "Présidentielle 2027 : pourquoi le scénario pour la gauche est loin d’être écrit",
      "url": "https://www.humanite.fr/politique/fabien-roussel/presidentielle-2027-pourquoi-le-scenario-pour-la-gauche-est-loin-detre-ecrit",
      "date": "2026-12-03T19:07:06.000Z"
-    },
-    {
-     "media": "Libération",
-     "titre": "Présidentielle 2027 : à droite, la retraite par capitalisation n’épargne personne",
-     "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-a-droite-la-retraite-par-capitalisation-nepargne-personne-20261203_7OI3T7SJI5DBFG2KPKPUVQAIPM/",
-     "date": "2026-12-03T18:09:27.000Z"
     },
     {
      "media": "Le Figaro",
@@ -334,208 +327,81 @@
    ]
   },
   {
-   "id": "jordan",
-   "titre": "Jordan",
+   "id": "enquetes",
+   "titre": "Enquêtes",
    "motifs": [
-    "jordan",
-    "chahuté"
+    "enquêtes",
+    "ouvertes",
+    "usage",
+    "justice"
    ],
    "medias": [
-    "BFMTV",
+    "Libération",
+    "La Dépêche",
     "Le Progrès",
+    "Sud Ouest",
+    "20 Minutes",
+    "BFMTV",
     "Dernières Nouvelles d'Alsace",
-    "Le Dauphiné libéré",
     "L'Est républicain",
     "Europe 1",
-    "Libération",
-    "La Dépêche",
-    "20 Minutes",
-    "Nice-Matin",
-    "Sud Ouest",
     "Le Monde",
-    "RFI"
+    "L'Humanité",
+    "Public Sénat",
+    "L'Obs",
+    "RFI",
+    "L'Express",
+    "Nice-Matin"
    ],
-   "mediasDistincts": 10,
+   "mediasDistincts": 14,
    "sources": [
-    "BFMTV",
-    "EBRA",
-    "Europe 1",
     "Libération",
     "La Dépêche",
-    "20 Minutes",
-    "Nice-Matin",
+    "EBRA",
     "Sud Ouest",
+    "20 Minutes",
+    "BFMTV",
+    "Europe 1",
     "Le Monde",
-    "RFI"
+    "L'Humanité",
+    "Public Sénat",
+    "L'Obs",
+    "RFI",
+    "L'Express",
+    "Nice-Matin"
    ],
-   "nb": 20,
-   "derniere": "2026-12-04T08:44:59.000Z",
+   "nb": 29,
+   "derniere": "2026-12-04T09:30:07.000Z",
    "articles": [
     {
-     "media": "BFMTV",
-     "titre": "Jordan Bardella chahuté en Guadeloupe: Jean-Noël Barrot, ministre des Affaires étrangères, \"condamne\" ces comportements mais n'est pas étonné des \"réactions de répulsion\" face à des propos \"qui séparent, qui divisent\"",
-     "url": "https://www.bfmtv.com/politique/front-national/video-jordan-bardella-chahute-en-guadeloupe-jean-noel-barrot-ministre-des-affaires-etrangeres-condamne-ces-comportements-mais-n-est-pas-etonne-des-reactions-de-repulsion-face-a-des-propos-qui-separent-qui-divisent_VN-202612040341.html",
-     "date": "2026-12-04T08:44:59.000Z",
-     "video": true
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Le véhicule de Jordan Bardella chahuté par des opposants en Guadeloupe",
-     "url": "https://www.bfmtv.com/politique/video-le-vehicule-de-jordan-bardella-chahute-par-des-opposants-en-guadeloupe_VN-202612040324.html",
-     "date": "2026-12-04T08:28:20.000Z",
-     "video": true
-    },
-    {
-     "media": "Le Progrès",
-     "titre": "Présidentielle 2027. « On ne veut pas de vous ici » : Jordan Bardella « encerclé » en Guadeloupe, le RN dénonce un « guet-apens »",
-     "url": "https://www.leprogres.fr/elections/2026/12/04/on-ne-veut-pas-de-vous-ici-jordan-bardella-chahute-en-guadeloupe-sur-le-chemin-d-un-plateau-tele",
-     "date": "2026-12-04T07:48:00.000Z"
-    },
-    {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Présidentielle 2027. « On ne veut pas de vous ici » : Jordan Bardella « encerclé » en Guadeloupe, le RN dénonce un « guet-apens »",
-     "url": "https://www.dna.fr/elections/2026/12/04/on-ne-veut-pas-de-vous-ici-jordan-bardella-chahute-en-guadeloupe-sur-le-chemin-d-un-plateau-tele",
-     "date": "2026-12-04T07:48:00.000Z"
-    },
-    {
-     "media": "Le Dauphiné libéré",
-     "titre": "Présidentielle 2027. « On ne veut pas de vous ici » : Jordan Bardella « encerclé » en Guadeloupe, le RN dénonce un « guet-apens »",
-     "url": "https://www.ledauphine.com/elections/2026/12/04/on-ne-veut-pas-de-vous-ici-jordan-bardella-chahute-en-guadeloupe-sur-le-chemin-d-un-plateau-tele",
-     "date": "2026-12-04T07:48:00.000Z"
-    },
-    {
-     "media": "L'Est républicain",
-     "titre": "Présidentielle 2027. « On ne veut pas de vous ici » : Jordan Bardella « encerclé » en Guadeloupe, le RN dénonce un « guet-apens »",
-     "url": "https://www.estrepublicain.fr/elections/2026/12/04/on-ne-veut-pas-de-vous-ici-jordan-bardella-chahute-en-guadeloupe-sur-le-chemin-d-un-plateau-tele",
-     "date": "2026-12-04T07:48:00.000Z"
-    },
-    {
-     "media": "Europe 1",
-     "titre": "Jordan Bardella pris à partie en Guadeloupe : «Ce qui arrive aux uns arrivera aux autres demain», prévient Charles Rodwell",
-     "url": "https://www.europe1.fr/politique/jordan-bardella-pris-a-partie-en-guadeloupe-ce-qui-arrive-aux-uns-arrivera-aux-autres-demain-previent-charles-rodwell-1250942?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "date": "2026-12-04T07:21:57.000Z"
-    },
-    {
      "media": "Libération",
-     "titre": "«Bardella n’est pas le bienvenu ici» : le président du RN chahuté en Guadeloupe sur le chemin d’un plateau télé",
-     "url": "https://www.liberation.fr/politique/bardella-nest-pas-le-bienvenu-ici-le-president-du-rn-chahute-en-guadeloupe-sur-le-chemin-dun-plateau-tele-20261204_344B5EHZEVHYVC2K7GGPFP5QAI/",
-     "date": "2026-12-04T07:11:46.000Z"
+     "titre": "Dans le Nord, deux enquêtes ouvertes concernant le président du groupe RN à l’Assemblée nationale Sébastien Chenu",
+     "url": "https://www.liberation.fr/politique/dans-le-nord-deux-enquetes-ouvertes-concernant-le-president-du-groupe-rn-a-lassemblee-nationale-sebastien-chenu-20261204_MOC6I37MKNFMTMR2F7I66LHKKM/",
+     "date": "2026-12-04T09:30:07.000Z"
     },
     {
      "media": "La Dépêche",
-     "titre": "Jordan Bardella : son convoi encerclé par des militants d'extrême-gauche en Guadeloupe, il dénonce \"un guet-apens\", un élu RN pris à partie",
-     "url": "https://www.ladepeche.fr/2026/12/04/jordan-bardella-son-convoi-encercle-par-des-militants-dextreme-gauche-en-guadeloupe-un-elu-rn-pris-a-partie-le-president-du-rassemblement-national-13685829.php",
-     "date": "2026-12-04T06:54:00.000Z"
-    },
-    {
-     "media": "20 Minutes",
-     "titre": "Toute l’info en 2 minutes : Hommage aux victimes de Trappes, tensions avec Moscou et Bardella chahuté",
-     "url": "https://www.20minutes.fr/societe/4267780-20261204-toute-info-2-minutes-hommage-victimes-trappes-tensions-moscou-bardella-chahute?at_medium=display&at_campaign=149",
-     "date": "2026-12-04T06:46:38.000Z"
-    },
-    {
-     "media": "Nice-Matin",
-     "titre": "« Il n’est pas le bienvenu ici » : le patron du RN, Jordan Bardella, vivement chahuté en Guadeloupe sur le chemin d’un plateau télé",
-     "url": "https://www.nicematin.com/societe/politique/il-n-est-pas-le-bienvenu-ici-le-patron-du-rn-jordan-bardella-vivement-chahute-en-guadeloupe-sur-le-chemin-d-un-plateau-tele-10771380",
-     "date": "2026-12-04T06:30:44.000Z"
-    },
-    {
-     "media": "Sud Ouest",
-     "titre": "Vidéo. Guadeloupe : Jordan Bardella chahuté par des manifestants sur le chemin d’une interview télévisée",
-     "url": "https://www.sudouest.fr/politique/jordan-bardella/video-guadeloupe-jordan-bardella-chahute-par-des-manifestants-sur-le-chemin-d-une-interview-televisee-31777398.php",
-     "date": "2026-12-04T06:08:12.000Z",
-     "video": true
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Jordan Bardella pris à partie par des manifestants en Guadeloupe",
-     "url": "https://www.lemonde.fr/outre-mer/article/2026/12/04/guadeloupe-des-manifestants-tentent-d-empecher-jordan-bardella-de-se-rendre-sur-un-plateau-de-television_6818178_1840826.html",
-     "date": "2026-12-04T04:41:21.000Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "Écrits antisémites attribués à Jordan Bardella : enquête ouverte pour «faux et usage de faux»",
-     "url": "https://www.rfi.fr/fr/france/20261202-%C3%A9crits-antis%C3%A9mites-attribu%C3%A9s-%C3%A0-jordan-bardella-enqu%C3%AAte-ouverte-pour-faux-et-usage-de-faux",
-     "date": "2026-12-02T14:44:24.000Z"
-    }
-   ]
-  },
-  {
-   "id": "denonce",
-   "titre": "Dénonce",
-   "motifs": [
-    "dénonce"
-   ],
-   "medias": [
-    "Ouest-France",
-    "L'Obs",
-    "Le Progrès",
-    "Dernières Nouvelles d'Alsace",
-    "Le Dauphiné libéré",
-    "L'Est républicain",
-    "BFMTV",
-    "La Dépêche",
-    "L'Humanité",
-    "Europe 1",
-    "Le JDD",
-    "Libération"
-   ],
-   "mediasDistincts": 8,
-   "sources": [
-    "Ouest-France",
-    "L'Obs",
-    "EBRA",
-    "BFMTV",
-    "La Dépêche",
-    "L'Humanité",
-    "Groupe Bolloré",
-    "Libération"
-   ],
-   "nb": 16,
-   "derniere": "2026-12-04T09:33:06.000Z",
-   "articles": [
-    {
-     "media": "Ouest-France",
-     "titre": "Échange entre Emmanuel Macron et Andy Burnham dénoncé comme « faux grossier » par la France : Paris convoque le chargé d’affaires russe",
-     "url": "https://www.ouest-france.fr/europe/russie/echange-macron-burnham-denonce-comme-faux-par-la-france-paris-convoque-le-charge-daffaires-russe-8c67b1c8-efbd-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-     "date": "2026-12-04T09:33:06.000Z"
-    },
-    {
-     "media": "L'Obs",
-     "titre": "Présence du RN à l’hommage de Trappes : Yassine Bouzrou dénonce « une insulte aux familles et victimes »",
-     "url": "https://www.nouvelobs.com/justice/20261203.OBS128925/hommage-national-aux-victimes-de-trappes-des-familles-denoncent-la-presence-du-rn.html",
-     "date": "2026-12-04T09:11:49.000Z"
+     "titre": "Le député RN Sébastien Chenu visé par deux enquêtes notamment pour \"détournement de fonds publics\" et \"faux et usage de faux\"",
+     "url": "https://www.ladepeche.fr/2026/12/04/le-depute-rn-sebastien-chenu-vise-par-deux-enquetes-notamment-pour-detournement-de-fonds-publics-et-faux-et-usage-de-faux-13685987.php",
+     "date": "2026-12-04T08:53:14.000Z"
     },
     {
      "media": "Le Progrès",
-     "titre": "Présidentielle 2027. « On ne veut pas de vous ici » : Jordan Bardella « encerclé » en Guadeloupe, le RN dénonce un « guet-apens »",
-     "url": "https://www.leprogres.fr/elections/2026/12/04/on-ne-veut-pas-de-vous-ici-jordan-bardella-chahute-en-guadeloupe-sur-le-chemin-d-un-plateau-tele",
-     "date": "2026-12-04T07:48:00.000Z"
+     "titre": "Rhône. « Leur plancher ressemble à un plafond » : sur la ligne Lyon - Sathonay, la future hausse des prix surprend les usagers",
+     "url": "https://www.leprogres.fr/economie/2026/12/04/leur-plancher-ressemble-a-un-plafond-sur-la-ligne-lyon-sathonay-la-future-hausse-des-prix-surprend-les-usagers",
+     "date": "2026-12-04T08:00:00.000Z"
     },
     {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Présidentielle 2027. « On ne veut pas de vous ici » : Jordan Bardella « encerclé » en Guadeloupe, le RN dénonce un « guet-apens »",
-     "url": "https://www.dna.fr/elections/2026/12/04/on-ne-veut-pas-de-vous-ici-jordan-bardella-chahute-en-guadeloupe-sur-le-chemin-d-un-plateau-tele",
-     "date": "2026-12-04T07:48:00.000Z"
+     "media": "Sud Ouest",
+     "titre": "RN : deux enquêtes visant le député Sébastien Chenu ouvertes, notamment pour « détournement de fonds publics » et « faux et usage de faux »",
+     "url": "https://www.sudouest.fr/politique/rn-deux-enquetes-visant-le-depute-sebastien-chenu-ouvertes-notamment-pour-detournement-de-fonds-publics-et-faux-et-usage-de-faux-31778441.php",
+     "date": "2026-12-04T07:46:25.000Z"
     },
     {
-     "media": "Le Dauphiné libéré",
-     "titre": "Présidentielle 2027. « On ne veut pas de vous ici » : Jordan Bardella « encerclé » en Guadeloupe, le RN dénonce un « guet-apens »",
-     "url": "https://www.ledauphine.com/elections/2026/12/04/on-ne-veut-pas-de-vous-ici-jordan-bardella-chahute-en-guadeloupe-sur-le-chemin-d-un-plateau-tele",
-     "date": "2026-12-04T07:48:00.000Z"
-    },
-    {
-     "media": "L'Est républicain",
-     "titre": "Présidentielle 2027. « On ne veut pas de vous ici » : Jordan Bardella « encerclé » en Guadeloupe, le RN dénonce un « guet-apens »",
-     "url": "https://www.estrepublicain.fr/elections/2026/12/04/on-ne-veut-pas-de-vous-ici-jordan-bardella-chahute-en-guadeloupe-sur-le-chemin-d-un-plateau-tele",
-     "date": "2026-12-04T07:48:00.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Frappes russes sur Kiev: \"C'est irresponsable\", dénonce Jean-Noël Barrot, ministre des Affaires étrangères",
-     "url": "https://www.bfmtv.com/politique/video-frappes-russes-sur-kiev-c-est-irresponsable-denonce-jean-noel-barrot-ministre-des-affaires-etrangeres_VN-202612040273.html",
-     "date": "2026-12-04T07:47:52.000Z",
-     "video": true
+     "media": "20 Minutes",
+     "titre": "Sébastien Chenu : Détournement de fonds publics, usage de faux… Deux enquêtes ouvertes concernant le député du Nord",
+     "url": "https://www.20minutes.fr/politique/assemblee_nationale/4267789-20261204-detournement-fonds-publics-usage-faux-deux-enquetes-ouvertes-concernant-depute-nord-sebastien-chenu?at_medium=display&at_campaign=149",
+     "date": "2026-12-04T07:31:23.000Z"
     },
     {
      "media": "BFMTV",
@@ -544,48 +410,197 @@
      "date": "2026-12-04T07:30:43.000Z"
     },
     {
-     "media": "La Dépêche",
-     "titre": "Jordan Bardella : son convoi encerclé par des militants d'extrême-gauche en Guadeloupe, il dénonce \"un guet-apens\", un élu RN pris à partie",
-     "url": "https://www.ladepeche.fr/2026/12/04/jordan-bardella-son-convoi-encercle-par-des-militants-dextreme-gauche-en-guadeloupe-un-elu-rn-pris-a-partie-le-president-du-rassemblement-national-13685829.php",
-     "date": "2026-12-04T06:54:00.000Z"
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Justice. Détournement de fonds publics : deux enquêtes ouvertes contre le vice-président du RN Sébastien Chenu",
+     "url": "https://www.dna.fr/faits-divers-justice/2026/12/04/detournement-de-fonds-publics-deux-enquetes-ouvertes-contre-le-vice-president-du-rn-sebastien-chenu",
+     "date": "2026-12-04T07:20:00.000Z"
     },
     {
-     "media": "BFMTV",
-     "titre": "Chahuté en Guadeloupe, Jordan Bardella dénonce un \"guet-apens\" et annonce déposer des plaintes",
-     "url": "https://www.bfmtv.com/politique/video-chahute-en-guadeloupe-jordan-bardella-denonce-un-guet-apens-et-annonce-deposer-des-plaintes_VN-202612040188.html",
-     "date": "2026-12-04T06:32:57.000Z",
-     "video": true
-    },
-    {
-     "media": "L'Humanité",
-     "titre": "« Les ménages modestes vont trinquer » : l’élu parisien au logement dénonce la baisse du budget de l’État pour la rénovation des bâtiments",
-     "url": "https://www.humanite.fr/environnement/aide-au-logement/les-menages-modestes-vont-trinquer-lelu-parisien-au-logement-denonce-la-baisse-du-budget-de-letat-pour-la-renovation-des-batiments",
-     "date": "2026-12-03T19:12:00.000Z"
+     "media": "L'Est républicain",
+     "titre": "Justice. Détournement de fonds publics : deux enquêtes ouvertes contre le vice-président du RN Sébastien Chenu",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/04/detournement-de-fonds-publics-deux-enquetes-ouvertes-contre-le-vice-president-du-rn-sebastien-chenu",
+     "date": "2026-12-04T07:20:00.000Z"
     },
     {
      "media": "Europe 1",
-     "titre": "Robert Ménard : dans une tribune, plusieurs maires autour de Lyon dénoncent la condamnation prononcée contre l'édile de Béziers",
-     "url": "https://www.europe1.fr/politique/robert-menard-dans-une-tribune-plusieurs-maires-autour-de-lyon-denoncent-la-condamnation-prononcee-contre-ledile-de-beziers-1250615?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "date": "2026-12-03T18:02:11.000Z"
+     "titre": "Municipales à Saint-Denis : enquête ouverte sur les liens entre l'entourage de Bally Bagayoko et des narcotrafiquants",
+     "url": "https://www.europe1.fr/police-justice/municipales-a-saint-denis-enquete-ouverte-sur-les-liens-entre-lentourage-de-bally-bagayoko-et-des-narcotrafiquants-1250552?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "date": "2026-12-04T05:28:00.000Z"
     },
     {
-     "media": "Le JDD",
-     "titre": "Présidentielle : Marine Le Pen dénoncera la reconnaissance de l’État palestinien en cas de victoire",
-     "url": "https://www.lejdd.fr/politique/presidentielle-marine-le-pen-denoncera-la-reconnaissance-de-letat-palestinien-en-cas-de-victoire-190371",
-     "date": "2026-12-03T15:18:55.000Z"
+     "media": "Le Monde",
+     "titre": "Deux enquêtes ouvertes concernant Sébastien Chenu, président du groupe RN à l’Assemblée nationale",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/04/deux-enquetes-ouvertes-concernant-sebastien-chenu-president-du-groupe-rn-a-l-assemblee-nationale_6817969_823448.html",
+     "date": "2026-12-03T23:38:20.000Z"
+    },
+    {
+     "media": "L'Humanité",
+     "titre": "Présidentielle 2027 : pourquoi le scénario pour la gauche est loin d’être écrit",
+     "url": "https://www.humanite.fr/politique/fabien-roussel/presidentielle-2027-pourquoi-le-scenario-pour-la-gauche-est-loin-detre-ecrit",
+     "date": "2026-12-03T19:07:06.000Z"
+    },
+    {
+     "media": "Public Sénat",
+     "titre": "Audition au Sénat de la Coalition féministe et enfantiste : « Nous ne doutons pas des compétences de la justice mais il y a aujourd’hui trop de classements sans suite »",
+     "url": "https://www.publicsenat.fr/actualites/politique/audition-au-senat-de-la-coalition-feministe-et-enfantiste-nous-ne-doutons-pas-des-competences-de-la-justice-mais-il-y-a-aujourdhui-trop-de-classements-sans-suite",
+     "date": "2026-12-03T10:59:11.000Z"
+    },
+    {
+     "media": "L'Obs",
+     "titre": "Ecrits antisémites attribués à Bardella : enquête ouverte pour faux, après une plainte du président du RN",
+     "url": "https://www.nouvelobs.com/justice/20261202.OBS123325/ecrits-antisemites-attribues-a-bardella-enquete-ouverte-pour-faux-apres-une-plainte-du-president-du-rn.html",
+     "date": "2026-12-02T15:20:18.000Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Écrits antisémites attribués à Jordan Bardella : enquête ouverte pour «faux et usage de faux»",
+     "url": "https://www.rfi.fr/fr/france/20261202-%C3%A9crits-antis%C3%A9mites-attribu%C3%A9s-%C3%A0-jordan-bardella-enqu%C3%AAte-ouverte-pour-faux-et-usage-de-faux",
+     "date": "2026-12-02T14:44:24.000Z"
+    },
+    {
+     "media": "L'Express",
+     "titre": "Emmanuel Macron candidat en 2032 ? Toutes ces fois où le président a ouvert la porte à un retour",
+     "url": "https://www.lexpress.fr/politique/emmanuel-macron-candidat-en-2032-toutes-ces-fois-ou-le-president-a-ouvert-la-porte-a-un-retour-B4C5PV5N2NG4VFDJP6EPRWNGBA/",
+     "date": "2026-12-02T12:40:00.000Z"
+    },
+    {
+     "media": "Nice-Matin",
+     "titre": "Ecrits antisémites : la justice ouvre une enquête pour faux et usage de faux après une plainte de Bardella visant Mediapart",
+     "url": "https://www.nicematin.com/societe/justice/ecrits-antisemites-la-justice-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-de-bardella-visant-mediapart-10771025",
+     "date": "2026-12-02T12:10:09.000Z"
+    }
+   ]
+  },
+  {
+   "id": "budget",
+   "titre": "Budget",
+   "motifs": [
+    "budget",
+    "millions",
+    "promet",
+    "étudiants"
+   ],
+   "medias": [
+    "BFMTV",
+    "Le Monde",
+    "Le Progrès",
+    "Dernières Nouvelles d'Alsace",
+    "L'Est républicain",
+    "Ouest-France",
+    "Europe 1",
+    "L'Humanité",
+    "Libération",
+    "Public Sénat",
+    "Nice-Matin",
+    "Le JDD",
+    "La Dépêche"
+   ],
+   "mediasDistincts": 10,
+   "sources": [
+    "BFMTV",
+    "Le Monde",
+    "EBRA",
+    "Ouest-France",
+    "Groupe Bolloré",
+    "L'Humanité",
+    "Libération",
+    "Public Sénat",
+    "Nice-Matin",
+    "La Dépêche"
+   ],
+   "nb": 29,
+   "derniere": "2026-12-04T09:42:23.000Z",
+   "articles": [
+    {
+     "media": "BFMTV",
+     "titre": "DIRECT. Budget 2027: des annonces importantes concernant les lycéens et les étudiants dévoilées lundi par le Premier ministre",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
+     "date": "2026-12-04T09:42:23.000Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Budget 2027 : Sébastien Lecornu promet des « annonces importantes », lundi, pour répondre à la colère des lycéens et des étudiants",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/04/budget-2027-sebastien-lecornu-promet-des-annonces-importantes-lundi-pour-repondre-a-la-colere-des-lyceens-et-etudiants_6818206_3224.html",
+     "date": "2026-12-04T09:22:45.000Z"
+    },
+    {
+     "media": "Le Progrès",
+     "titre": "Politique. Budget 2027 : Sébastien Lecornu promet des « annonces importantes » pour les lycéens et les étudiants",
+     "url": "https://www.leprogres.fr/politique/2026/12/04/budget-2027-sebastien-lecornu-promet-des-annonces-importantes-pour-les-lyceens-et-les-etudiants",
+     "date": "2026-12-04T08:34:00.000Z"
+    },
+    {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Politique. Budget 2027 : Sébastien Lecornu promet des « annonces importantes » pour les lycéens et les étudiants",
+     "url": "https://www.dna.fr/politique/2026/12/04/budget-2027-sebastien-lecornu-promet-des-annonces-importantes-pour-les-lyceens-et-les-etudiants",
+     "date": "2026-12-04T08:34:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Politique. Budget 2027 : Sébastien Lecornu promet des « annonces importantes » pour les lycéens et les étudiants",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/04/budget-2027-sebastien-lecornu-promet-des-annonces-importantes-pour-les-lyceens-et-les-etudiants",
+     "date": "2026-12-04T08:34:00.000Z"
+    },
+    {
+     "media": "Ouest-France",
+     "titre": "Colère des lycéens et des étudiants : le Premier ministre Sébastien Lecornu fera des « annonces importantes » lundi 7 décembre",
+     "url": "https://www.ouest-france.fr/education/ecole/colere-des-lyceens-et-des-etudiants-le-premier-ministre-sebastien-lecornu-fera-des-annonces-importantes-lundi-220af716-efb5-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "date": "2026-12-04T08:18:48.000Z"
+    },
+    {
+     "media": "Europe 1",
+     "titre": "Lycées, universités : Sébastien Lecornu tiendra une conférence de presse lundi et promet des «annonces importantes»",
+     "url": "https://www.europe1.fr/politique/lycees-universites-sebastien-lecornu-tiendra-une-conference-de-presse-lundi-et-promet-des-annonces-importantes-1250957?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "date": "2026-12-04T08:10:00.000Z"
+    },
+    {
+     "media": "L'Humanité",
+     "titre": "Pic de tension entre la Russie et l’Europe, un budget pour le Giec mais pas de calendrier, le patron de Nvidia secoué par le Sénat… Notre récap de l’actualité internationale",
+     "url": "https://www.humanite.fr/monde/etats-unis/pic-de-tension-entre-la-russie-et-leurope-un-budget-pour-le-giec-mais-pas-de-calendrier-le-patron-de-nvidia-secoue-par-le-senat-notre-recap-de-lactualite-internationale",
+     "date": "2026-12-04T07:50:43.000Z"
     },
     {
      "media": "Libération",
-     "titre": "Marine Le Pen dénoncera la reconnaissance d’un Etat de Palestine si elle est élue présidente",
-     "url": "https://www.liberation.fr/politique/elections/marine-le-pen-denoncera-la-reconnaissance-dun-etat-de-palestine-si-elle-est-elue-presidente-20261203_CTOFJM5H6NDRHMOWBFBR544NAQ/",
-     "date": "2026-12-03T11:07:18.000Z"
+     "titre": "Budget 2027 : la majorité sénatoriale s’entend avec le RN pour restreindre l’aide médicale d’Etat",
+     "url": "https://www.liberation.fr/economie/budget-2027-la-majorite-senatoriale-sentend-avec-le-rn-pour-restreindre-laide-medicale-detat-20261204_ZE2ZATKIZJGYBL2ENNWL6IDGCU/",
+     "date": "2026-12-04T07:45:24.000Z"
+    },
+    {
+     "media": "Le Progrès",
+     "titre": "Politique. Budget 2027 : le Sénat réduit de 400 millions d'euros les crédits de l'aide médicale d'État",
+     "url": "https://www.leprogres.fr/politique/2026/12/04/budget-2027-le-senat-reduit-de-400-millions-d-euros-les-credits-de-l-aide-medicale-d-etat",
+     "date": "2026-12-04T07:05:00.000Z"
+    },
+    {
+     "media": "Public Sénat",
+     "titre": "Dans une lettre au Premier ministre, les sénateurs socialistes enjoignent le gouvernement à « renouer avec la promesse républicaine d’égalité des chances »",
+     "url": "https://www.publicsenat.fr/actualites/politique/dans-une-lettre-au-premier-ministre-les-senateurs-socialistes-enjoignent-le-gouvernement-a-renouer-avec-la-promesse-republicaine-degalite-des-chances",
+     "date": "2026-12-04T06:30:00.000Z"
+    },
+    {
+     "media": "Nice-Matin",
+     "titre": "« La rigueur budgétaire ne signifie pas l’immobilisme » : la Métropole Nice Côte d’Azur a adopté son budget pour 2027",
+     "url": "https://www.nicematin.com/societe/vie-locale/la-rigueur-budgetaire-ne-signifie-pas-l-immobilisme-la-metropole-nice-cote-d-azur-a-adopte-son-budget-pour-2027-10771208",
+     "date": "2026-12-03T18:45:03.000Z"
+    },
+    {
+     "media": "Le JDD",
+     "titre": "287 millions d'euros : la facture de la présidentielle 2027 s'envole",
+     "url": "https://www.lejdd.fr/politique/287-millions-deuros-la-facture-de-la-presidentielle-2027-senvole-190383",
+     "date": "2026-12-03T16:52:59.000Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "Calendrier, dette, cofinancements... Les cinq questions relevées par Arnaud Hilion sur les orientations budgétaires annoncées par le Grand Montauban et les réponses de la majorité",
+     "url": "https://www.ladepeche.fr/2026/12/03/calendrier-dette-cofinancements-les-cinq-questions-relevees-par-arnaud-hilion-sur-les-orientations-budgetaires-annoncees-par-le-grand-montauban-et-les-13684527.php",
+     "date": "2026-12-03T15:01:02.000Z"
     }
    ]
   }
  ],
  "sujets": [
   {
-   "medias": 10,
+   "medias": 9,
    "mediasDistincts": 7,
    "sources": [
     "Libération",
@@ -654,12 +669,6 @@
     },
     {
      "titre": "Justice. Détournement de fonds publics : deux enquêtes ouvertes contre le vice-président du RN Sébastien Chenu",
-     "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/04/detournement-de-fonds-publics-deux-enquetes-ouvertes-contre-le-vice-president-du-rn-sebastien-chenu",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-04T07:20:00.000Z"
-    },
-    {
-     "titre": "Justice. Détournement de fonds publics : deux enquêtes ouvertes contre le vice-président du RN Sébastien Chenu",
      "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/04/detournement-de-fonds-publics-deux-enquetes-ouvertes-contre-le-vice-president-du-rn-sebastien-chenu",
      "media": "L'Est républicain",
      "date": "2026-12-04T07:20:00.000Z"
@@ -678,13 +687,13 @@
     }
    ],
    "titrePropre": {
-    "titre": "Deux enquêtes",
-    "origine": "recoupement"
+    "titre": "Enquêtes",
+    "origine": "dossier"
    },
    "rubrique": "Justice"
   },
   {
-   "medias": 8,
+   "medias": 7,
    "mediasDistincts": 5,
    "sources": [
     "BFMTV",
@@ -693,7 +702,7 @@
     "Ouest-France",
     "Europe 1"
    ],
-   "derniere": "2026-12-04T09:28:23.000Z",
+   "derniere": "2026-12-04T09:42:23.000Z",
    "illustration": {
     "personnes": [
      {
@@ -718,10 +727,10 @@
      "titre": "DIRECT. Budget 2027: des annonces importantes concernant les lycéens et les étudiants dévoilées lundi par le Premier ministre",
      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
      "media": "BFMTV",
-     "date": "2026-12-04T09:28:23.000Z"
+     "date": "2026-12-04T09:42:23.000Z"
     },
     {
-     "titre": "Budget 2027 : Sébastien Lecornu promet des « annonces importantes », lundi, pour répondre à la colère des lycéens et étudiants",
+     "titre": "Budget 2027 : Sébastien Lecornu promet des « annonces importantes », lundi, pour répondre à la colère des lycéens et des étudiants",
      "url": "https://www.lemonde.fr/societe/article/2026/12/04/budget-2027-sebastien-lecornu-promet-des-annonces-importantes-lundi-pour-repondre-a-la-colere-des-lyceens-et-etudiants_6818206_3224.html",
      "media": "Le Monde",
      "date": "2026-12-04T09:22:45.000Z"
@@ -730,12 +739,6 @@
      "titre": "Politique. Budget 2027 : Sébastien Lecornu promet des « annonces importantes » pour les lycéens et les étudiants",
      "url": "https://www.dna.fr/politique/2026/12/04/budget-2027-sebastien-lecornu-promet-des-annonces-importantes-pour-les-lyceens-et-les-etudiants",
      "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-04T08:34:00.000Z"
-    },
-    {
-     "titre": "Politique. Budget 2027 : Sébastien Lecornu promet des « annonces importantes » pour les lycéens et les étudiants",
-     "url": "https://www.ledauphine.com/politique/2026/12/04/budget-2027-sebastien-lecornu-promet-des-annonces-importantes-pour-les-lyceens-et-les-etudiants",
-     "media": "Le Dauphiné libéré",
      "date": "2026-12-04T08:34:00.000Z"
     },
     {
@@ -758,12 +761,12 @@
     }
    ],
    "titrePropre": {
-    "titre": "Premier ministre : annonces sur la mobilisation lycéenne",
-    "origine": "regles"
+    "titre": "Budget",
+    "origine": "dossier"
    },
    "fait": "Sébastien Lecornu promet des « annonces importantes » pour les lycéens et les étudiants",
    "accroche": "Sébastien Lecornu promet des « annonces importantes » pour les lycéens et les étudiants",
-   "essentiel": "Sur le budget 2027, Sébastien Lecornu promet des,, pour répondre à la colère des lycéens et étudiants. Huit médias en parlent.",
+   "essentiel": "Sur le budget 2027, Sébastien Lecornu promet des,, pour répondre à la colère des lycéens et des étudiants. Sept médias en parlent.",
    "rubrique": "Budget",
    "contexte": [
     {
@@ -774,7 +777,7 @@
    ]
   },
   {
-   "medias": 7,
+   "medias": 6,
    "mediasDistincts": 4,
    "sources": [
     "L'Obs",
@@ -820,12 +823,6 @@
     },
     {
      "titre": "Présidentielle 2027. « On ne veut pas de vous ici » : Jordan Bardella « encerclé » en Guadeloupe, le RN dénonce un « guet-apens »",
-     "url": "https://www.ledauphine.com/elections/2026/12/04/on-ne-veut-pas-de-vous-ici-jordan-bardella-chahute-en-guadeloupe-sur-le-chemin-d-un-plateau-tele",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-04T07:48:00.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027. « On ne veut pas de vous ici » : Jordan Bardella « encerclé » en Guadeloupe, le RN dénonce un « guet-apens »",
      "url": "https://www.estrepublicain.fr/elections/2026/12/04/on-ne-veut-pas-de-vous-ici-jordan-bardella-chahute-en-guadeloupe-sur-le-chemin-d-un-plateau-tele",
      "media": "L'Est républicain",
      "date": "2026-12-04T07:48:00.000Z"
@@ -851,13 +848,14 @@
     }
    ],
    "titrePropre": {
-    "titre": "Jordan",
-    "origine": "dossier"
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Justice"
   },
   {
-   "medias": 7,
+   "medias": 6,
    "mediasDistincts": 4,
    "sources": [
     "Libération",
@@ -895,12 +893,6 @@
     },
     {
      "titre": "Politique. Budget 2027 : le Sénat réduit de 400 millions d'euros les crédits de l'aide médicale d'État",
-     "url": "https://www.ledauphine.com/politique/2026/12/04/budget-2027-le-senat-reduit-de-400-millions-d-euros-les-credits-de-l-aide-medicale-d-etat",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-04T07:05:00.000Z"
-    },
-    {
-     "titre": "Politique. Budget 2027 : le Sénat réduit de 400 millions d'euros les crédits de l'aide médicale d'État",
      "url": "https://www.estrepublicain.fr/politique/2026/12/04/budget-2027-le-senat-reduit-de-400-millions-d-euros-les-credits-de-l-aide-medicale-d-etat",
      "media": "L'Est républicain",
      "date": "2026-12-04T07:05:00.000Z"
@@ -924,7 +916,7 @@
    },
    "fait": "La majorité sénatoriale vote une coupe de 400 millions d’euros dans les crédits de l’aide médicale d’Etat",
    "accroche": "La majorité sénatoriale vote une coupe de 400 millions d’euros dans les crédits de l’aide médicale d’Etat",
-   "essentiel": "Sur le budget, la majorité sénatoriale vote une coupe de 400 millions d’euros dans les crédits de l’aide médicale d’Etat. Budget 2027 : la majorité sénatoriale s’entend avec le Rassemblement national pour restreindre l’aide médicale d’Etat. Sept médias en parlent.",
+   "essentiel": "Sur le budget, la majorité sénatoriale vote une coupe de 400 millions d’euros dans les crédits de l’aide médicale d’Etat. Budget 2027 : la majorité sénatoriale s’entend avec le Rassemblement national pour restreindre l’aide médicale d’Etat. Six médias en parlent.",
    "rubrique": "Budget",
    "chiffre": {
     "valeur": "400",
@@ -1056,8 +1048,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Ecrits antisémites",
-    "origine": "recoupement"
+    "titre": "Enquêtes",
+    "origine": "dossier"
    },
    "fait": "Enquête ouverte pour faux, après une plainte du président du Rassemblement national",
    "accroche": "Enquête ouverte pour faux, après une plainte du président du Rassemblement national",
@@ -1120,74 +1112,6 @@
    }
   },
   {
-   "medias": 7,
-   "mediasDistincts": 3,
-   "sources": [
-    "Sud Ouest",
-    "France Médias Monde",
-    "EBRA"
-   ],
-   "derniere": "2026-12-04T09:10:28.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "securite",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Terrorisme. Attentat de Trappes : suivez l'hommage national aux victimes qui se déroule aux Invalides",
-     "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/04/attentat-de-trappes-l-hommage-national-aux-victimes-rendu-ce-vendredi-aux-invalides",
-     "media": "Le Progrès",
-     "date": "2026-12-04T08:51:00.000Z"
-    },
-    {
-     "titre": "DIRECT. Attentat raciste dans les Yvelines : suivez l’hommage national aux victimes aux Invalides",
-     "url": "https://www.sudouest.fr/societe/direct-attentat-raciste-dans-les-yvelines-suivez-l-hommage-national-aux-victimes-aux-invalides-31779163.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-04T09:10:28.000Z"
-    },
-    {
-     "titre": "Attentat raciste en France: suivez en direct la cérémonie d'hommage aux victimes",
-     "url": "https://www.rfi.fr/fr/france/20261204-attentat-raciste-en-france-suivez-en-direct-la-c%C3%A9r%C3%A9monie-d-hommage-aux-victimes",
-     "media": "RFI",
-     "date": "2026-12-04T08:52:07.000Z"
-    },
-    {
-     "titre": "Terrorisme. Attentat de Trappes : suivez l'hommage national aux victimes qui se déroule aux Invalides",
-     "url": "https://www.dna.fr/faits-divers-justice/2026/12/04/attentat-de-trappes-l-hommage-national-aux-victimes-rendu-ce-vendredi-aux-invalides",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-04T08:51:00.000Z"
-    },
-    {
-     "titre": "Terrorisme. Attentat de Trappes : suivez l'hommage national aux victimes qui se déroule aux Invalides",
-     "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/04/attentat-de-trappes-l-hommage-national-aux-victimes-rendu-ce-vendredi-aux-invalides",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-04T08:51:00.000Z"
-    },
-    {
-     "titre": "Terrorisme. Attentat de Trappes : suivez l'hommage national aux victimes qui se déroule aux Invalides",
-     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/04/attentat-de-trappes-l-hommage-national-aux-victimes-rendu-ce-vendredi-aux-invalides",
-     "media": "L'Est républicain",
-     "date": "2026-12-04T08:51:00.000Z"
-    },
-    {
-     "titre": "Attentat raciste dans les Yvelines : un hommage national aux victimes organisé aux Invalides",
-     "url": "https://www.france24.com/fr/france/20261204-attentat-raciste-dans-yvelines-hommage-national-victimes-organis%C3%A9-invalides-s%C3%A9bastien-lecornu-trappes",
-     "media": "France 24",
-     "date": "2026-12-04T07:53:55.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Un hommage national aux victimes organisé aux Invalides",
-   "accroche": "Un hommage national aux victimes organisé aux Invalides",
-   "rubrique": "Sécurité"
-  },
-  {
    "medias": 3,
    "mediasDistincts": 3,
    "sources": [
@@ -1233,8 +1157,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Jordan",
-    "origine": "dossier"
+    "titre": "Plateau télé",
+    "origine": "recoupement"
    },
    "fait": "Jordan Bardella chahuté en Guadeloupe sur la route d’un plateau télé",
    "accroche": "Jordan Bardella chahuté en Guadeloupe sur la route d’un plateau télé",
@@ -1573,70 +1497,49 @@
    "mediasDistincts": 2,
    "sources": [
     "EBRA",
-    "20 Minutes"
+    "France 24"
    ],
-   "derniere": "2026-12-03T19:30:00.000Z",
+   "derniere": "2026-12-04T08:51:00.000Z",
    "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
+    "personnes": [],
     "partis": [],
-    "theme": "election",
-    "vignette": "election"
+    "theme": "securite",
+    "vignette": null
    },
    "articles": [
     {
-     "titre": "Politique. Qu'est-ce que le « principe de précaution » que Marine Le Pen veut supprimer de la Constitution ?",
-     "url": "https://www.leprogres.fr/politique/2026/12/03/qu-est-ce-que-le-principe-de-precaution-que-marine-le-pen-veut-supprimer-de-la-constitution",
+     "titre": "Terrorisme. Attentat de Trappes : suivez l'hommage national aux victimes qui se déroule aux Invalides",
+     "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/04/attentat-de-trappes-l-hommage-national-aux-victimes-rendu-ce-vendredi-aux-invalides",
      "media": "Le Progrès",
-     "date": "2026-12-03T19:30:00.000Z"
+     "date": "2026-12-04T08:51:00.000Z"
     },
     {
-     "titre": "Décryptage. Qu'est-ce que le « principe de précaution » que Marine Le Pen veut supprimer de la Constitution ?",
-     "url": "https://www.ledauphine.com/politique/2026/12/03/qu-est-ce-que-le-principe-de-precaution-que-marine-le-pen-veut-supprimer-de-la-constitution",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-03T19:30:00.000Z"
+     "titre": "Terrorisme. Attentat de Trappes : suivez l'hommage national aux victimes qui se déroule aux Invalides",
+     "url": "https://www.dna.fr/faits-divers-justice/2026/12/04/attentat-de-trappes-l-hommage-national-aux-victimes-rendu-ce-vendredi-aux-invalides",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-04T08:51:00.000Z"
     },
     {
-     "titre": "Décryptage. Qu'est-ce que le « principe de précaution » que Marine Le Pen veut supprimer de la Constitution ?",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/03/qu-est-ce-que-le-principe-de-precaution-que-marine-le-pen-veut-supprimer-de-la-constitution",
+     "titre": "Terrorisme. Attentat de Trappes : suivez l'hommage national aux victimes qui se déroule aux Invalides",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/04/attentat-de-trappes-l-hommage-national-aux-victimes-rendu-ce-vendredi-aux-invalides",
      "media": "L'Est républicain",
-     "date": "2026-12-03T19:30:00.000Z"
+     "date": "2026-12-04T08:51:00.000Z"
     },
     {
-     "titre": "Présidentielle 2027 : Sur l’environnement, Marine Le Pen veut un référendum pour supprimer le « principe de précaution »",
-     "url": "https://www.20minutes.fr/politique/4267357-20261202-presidentielle-2027-environnement-marine-pen-veut-referendum-supprimer-principe-precaution?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-02T14:27:22.000Z"
+     "titre": "Attentat raciste dans les Yvelines : un hommage national aux victimes organisé aux Invalides",
+     "url": "https://www.france24.com/fr/france/20261204-attentat-raciste-dans-yvelines-hommage-national-victimes-organis%C3%A9-invalides-s%C3%A9bastien-lecornu-trappes",
+     "media": "France 24",
+     "date": "2026-12-04T07:53:55.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Principe de précaution",
+    "titre": "Hommage national aux victimes",
     "origine": "recoupement"
    },
-   "accroche": "Marine Le Pen veut supprimer de la Constitution ?",
-   "essentiel": "Marine Le Pen veut supprimer de la Constitution ? Quatre médias en parlent : Le Progrès, Le Dauphiné libéré, L'Est républicain et 20 Minutes.",
-   "fait": "Marine Le Pen veut supprimer de la Constitution ?",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 18-19 novembre 2026, 2 088 personnes, marge d'erreur ±2,1 pts) : Pen 30–31 %",
-     "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
+   "fait": "Un hommage national aux victimes organisé aux Invalides",
+   "accroche": "Un hommage national aux victimes organisé aux Invalides",
+   "essentiel": "Attentat raciste dans les Yvelines : un hommage national aux victimes organisé aux Invalides. Quatre médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace, L'Est républicain et France 24.",
+   "rubrique": "Sécurité"
   },
   {
    "medias": 3,
@@ -1746,6 +1649,48 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
+    "La Croix",
+    "Le Monde"
+   ],
+   "derniere": "2026-12-04T09:43:45.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "securite",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "DIRECT. Hommage national après l’attentat de Trappes : Lecornu appelle « à regarder en face le racisme qui tue »",
+     "url": "https://www.la-croix.com/societe/direct-hommage-national-attentat-trappes-invalides-lecornu-gouvernement-aujourdhui-20261204",
+     "media": "La Croix",
+     "date": "2026-12-04T09:43:45.000Z"
+    },
+    {
+     "titre": "EN DIRECT, hommage aux victimes de l’attentat raciste de Trappes : « Aimer la France oblige à regarder en face le racisme qui tue », déclare Sébastien Lecornu",
+     "url": "https://www.lemonde.fr/societe/live/2026/12/04/en-direct-hommage-aux-victimes-de-l-attentat-raciste-de-trappes-suivez-la-ceremonie-dans-la-cour-des-invalides-a-partir-de-10-heures_6818195_3224.html",
+     "media": "Le Monde",
+     "date": "2026-12-04T07:04:10.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Sécurité"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
     "Le JDD",
     "La Dépêche"
    ],
@@ -1830,8 +1775,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Dénonce",
-    "origine": "dossier"
+    "titre": "Affaires russe",
+    "origine": "recoupement"
    },
    "accroche": "Jean-Noël Barrot annonce convoquer le chargé d'affaires russe, après un \"faux\" échange entre Emmanuel Macron et Andy Burnham",
    "essentiel": "Jean-Noël Barrot annonce convoquer le chargé d'affaires russe, après un \"faux\" échange entre Emmanuel Macron et Andy Burnham. Deux médias en parlent : Ouest-France et BFMTV.",
@@ -1883,8 +1828,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Jordan",
-    "origine": "dossier"
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Sécurité"
   },
@@ -1933,8 +1879,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Jordan",
-    "origine": "dossier"
+    "titre": "Jordan Bardella (Rassemblement national) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "fait": "Charles Rodwell prévient : « Ce qui arrive aux uns arrivera aux autres demain »",
    "accroche": "Charles Rodwell prévient : « Ce qui arrive aux uns arrivera aux autres demain »",
@@ -2089,6 +2036,61 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
+    "L'Est républicain",
+    "20 Minutes"
+   ],
+   "derniere": "2026-12-03T19:30:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Décryptage. Qu'est-ce que le « principe de précaution » que Marine Le Pen veut supprimer de la Constitution ?",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/03/qu-est-ce-que-le-principe-de-precaution-que-marine-le-pen-veut-supprimer-de-la-constitution",
+     "media": "L'Est républicain",
+     "date": "2026-12-03T19:30:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027 : Sur l’environnement, Marine Le Pen veut un référendum pour supprimer le « principe de précaution »",
+     "url": "https://www.20minutes.fr/politique/4267357-20261202-presidentielle-2027-environnement-marine-pen-veut-referendum-supprimer-principe-precaution?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-02T14:27:22.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Principe de précaution",
+    "origine": "recoupement"
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 18-19 novembre 2026, 2 088 personnes, marge d'erreur ±2,1 pts) : Pen 30–31 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
     "Nice-Matin",
     "20 Minutes"
    ],
@@ -2160,8 +2162,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Dénonce",
-    "origine": "dossier"
+    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Élysée 2027",
    "contexte": [
@@ -2572,7 +2575,56 @@
    "rubrique": "Élysée 2027"
   },
   {
-   "medias": 4,
+   "medias": 3,
+   "mediasDistincts": 1,
+   "sources": [
+    "EBRA"
+   ],
+   "derniere": "2026-12-04T09:44:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Raphaël Arnault",
+      "photo": "photos/deputes/PA842105.jpg",
+      "photoHd": "photos/deputes/hd/PA842105.jpg",
+      "parti": "LFI",
+      "lien": "#depute-PA842105",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Rhône. « Force en vrai » : les messages de Raphaël Arnault après l'agression mortelle de Quentin Deranque",
+     "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/04/force-en-vrai-les-messages-de-raphael-arnault-apres-l-agression-mortelle-de-quentin-deranque",
+     "media": "Le Progrès",
+     "date": "2026-12-04T09:44:00.000Z"
+    },
+    {
+     "titre": "Rhône. « Force en vrai » : les messages de Raphaël Arnault après l'agression mortelle de Quentin Deranque",
+     "url": "https://www.dna.fr/faits-divers-justice/2026/12/04/force-en-vrai-les-messages-de-raphael-arnault-apres-l-agression-mortelle-de-quentin-deranque",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-04T09:44:00.000Z"
+    },
+    {
+     "titre": "Rhône. « Force en vrai » : les messages de Raphaël Arnault après l'agression mortelle de Quentin Deranque",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/04/force-en-vrai-les-messages-de-raphael-arnault-apres-l-agression-mortelle-de-quentin-deranque",
+     "media": "L'Est républicain",
+     "date": "2026-12-04T09:44:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2599,12 +2651,6 @@
     },
     {
      "titre": "Morbihan. Canon français : un important dispositif de sécurité prévu samedi, 3 000 participants attendus",
-     "url": "https://www.ledauphine.com/societe/2026/12/04/canon-francais-un-important-dispositif-de-securite-prevu-samedi-3-000-participants-attendus",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-04T09:02:00.000Z"
-    },
-    {
-     "titre": "Morbihan. Canon français : un important dispositif de sécurité prévu samedi, 3 000 participants attendus",
      "url": "https://www.estrepublicain.fr/societe/2026/12/04/canon-francais-un-important-dispositif-de-securite-prevu-samedi-3-000-participants-attendus",
      "media": "L'Est républicain",
      "date": "2026-12-04T09:02:00.000Z"
@@ -2616,11 +2662,11 @@
    },
    "fait": "Canon français : un important dispositif de sécurité prévu, 3 000 participants attendus",
    "accroche": "Canon français : un important dispositif de sécurité prévu, 3 000 participants attendus",
-   "essentiel": "Canon français : un important dispositif de sécurité prévu, 3 000 participants attendus. Quatre médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace, Le Dauphiné libéré et L'Est républicain.",
+   "essentiel": "Canon français : un important dispositif de sécurité prévu, 3 000 participants attendus. Trois médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace et L'Est républicain.",
    "rubrique": "Sécurité"
   },
   {
-   "medias": 4,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2655,12 +2701,6 @@
     },
     {
      "titre": "Présidentielle 2027. À domicile, Fabien Roussel va tenter de relancer une campagne qui peine à décoller",
-     "url": "https://www.ledauphine.com/elections/2026/12/04/a-domicile-fabien-roussel-va-tenter-de-relancer-une-campagne-qui-peine-a-decoller",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-04T07:38:00.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027. À domicile, Fabien Roussel va tenter de relancer une campagne qui peine à décoller",
      "url": "https://www.estrepublicain.fr/elections/2026/12/04/a-domicile-fabien-roussel-va-tenter-de-relancer-une-campagne-qui-peine-a-decoller",
      "media": "L'Est républicain",
      "date": "2026-12-04T07:38:00.000Z"
@@ -2673,7 +2713,7 @@
    },
    "fait": "À domicile, Fabien Roussel va tenter de relancer une campagne qui peine à décoller",
    "accroche": "À domicile, Fabien Roussel va tenter de relancer une campagne qui peine à décoller",
-   "essentiel": "À domicile, Fabien Roussel va tenter de relancer une campagne qui peine à décoller. Quatre médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace, Le Dauphiné libéré et L'Est républicain.",
+   "essentiel": "À domicile, Fabien Roussel va tenter de relancer une campagne qui peine à décoller. Trois médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace et L'Est républicain.",
    "rubrique": "Élysée 2027",
    "contexte": [
     {
@@ -2689,7 +2729,7 @@
    ]
   },
   {
-   "medias": 4,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2716,12 +2756,6 @@
     },
     {
      "titre": "Nicolas, 55 ans. « La culture est le moyen de faire que nos esprits soient libres », estime ce directeur de Scène nationale",
-     "url": "https://www.ledauphine.com/elections/2026/12/04/la-culture-est-le-moyen-de-faire-que-nos-esprits-soient-libres-estime-ce-directeur-de-scene-nationale",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-04T05:30:00.000Z"
-    },
-    {
-     "titre": "Nicolas, 55 ans. « La culture est le moyen de faire que nos esprits soient libres », estime ce directeur de Scène nationale",
      "url": "https://www.estrepublicain.fr/elections/2026/12/04/la-culture-est-le-moyen-de-faire-que-nos-esprits-soient-libres-estime-ce-directeur-de-scene-nationale",
      "media": "L'Est républicain",
      "date": "2026-12-04T05:30:00.000Z"
@@ -2733,7 +2767,7 @@
    },
    "fait": "Nicolas, 55 ans. La culture est le moyen de rendre",
    "accroche": "Nicolas, 55 ans. La culture est le moyen de rendre",
-   "essentiel": "Nicolas, 55 ans. La culture est le moyen de rendre. Quatre médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace, Le Dauphiné libéré et L'Est républicain.",
+   "essentiel": "Nicolas, 55 ans. La culture est le moyen de rendre. Trois médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace et L'Est républicain.",
    "rubrique": "Politique",
    "chiffre": {
     "valeur": "55",
@@ -2741,7 +2775,7 @@
    }
   },
   {
-   "medias": 4,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2768,12 +2802,6 @@
     },
     {
      "titre": "Anne, 51 ans. Historienne craignant les extrêmes, elle s’inquiète de la vie politique actuellement « violente »",
-     "url": "https://www.ledauphine.com/elections/2026/12/04/historienne-craignant-les-extremes-elle-s-inquiete-de-la-vie-politique-actuellement-violente",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-04T05:20:00.000Z"
-    },
-    {
-     "titre": "Anne, 51 ans. Historienne craignant les extrêmes, elle s’inquiète de la vie politique actuellement « violente »",
      "url": "https://www.estrepublicain.fr/elections/2026/12/04/historienne-craignant-les-extremes-elle-s-inquiete-de-la-vie-politique-actuellement-violente",
      "media": "L'Est républicain",
      "date": "2026-12-04T05:20:00.000Z"
@@ -2791,7 +2819,7 @@
    }
   },
   {
-   "medias": 4,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2817,12 +2845,6 @@
      "date": "2026-12-04T05:00:00.000Z"
     },
     {
-     "titre": "Bernard,65 ans. « Les investisseurs ne sont plus soutenus dans le système locatif » : Bernard Maia, homme d’affaires en France et au Luxembourg",
-     "url": "https://www.ledauphine.com/elections/2026/12/04/les-investisseurs-ne-sont-plus-soutenus-dans-le-systeme-locatif-bernard-maia-homme-d-affaires-en-france-et-au-luxembourg",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-04T05:00:00.000Z"
-    },
-    {
      "titre": "Bernard, 65 ans. « Les investisseurs ne sont plus soutenus dans le système locatif » : Bernard Maia, homme d’affaires en France et au Luxembourg",
      "url": "https://www.estrepublicain.fr/elections/2026/12/04/les-investisseurs-ne-sont-plus-soutenus-dans-le-systeme-locatif-bernard-maia-homme-d-affaires-en-france-et-au-luxembourg",
      "media": "L'Est républicain",
@@ -2841,7 +2863,7 @@
    }
   },
   {
-   "medias": 4,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2866,12 +2888,6 @@
      "titre": "Nicole, 65 ans. Militante et écologiste, elle est « effrayée de ce qu'est devenue la démocratie »",
      "url": "https://www.dna.fr/elections/2026/12/04/militante-et-ecologiste-elle-est-effrayee-de-ce-qu-est-devenue-la-democratie",
      "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-04T05:00:00.000Z"
-    },
-    {
-     "titre": "Nicole, 65 ans. Militante et écologiste, elle est « effrayée de ce qu'est devenue la démocratie »",
-     "url": "https://www.ledauphine.com/politique/2026/12/03/nicole-65-ans-un-modele-qui-donne-envie-respectueux-solidaire",
-     "media": "Le Dauphiné libéré",
      "date": "2026-12-04T05:00:00.000Z"
     },
     {
@@ -2936,7 +2952,7 @@
    "sources": [
     "Libération"
    ],
-   "derniere": "2026-12-04T09:28:45.000Z",
+   "derniere": "2026-12-04T09:44:59.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
@@ -2948,7 +2964,7 @@
      "titre": "EN DIRECT – Hommage à Pengo Bossio Wangi : «Pourquoi certains Français doivent-ils encore avoir peur à cause de leur couleur de peau ?» dit sa mère",
      "url": "https://www.liberation.fr/politique/en-direct-attentat-raciste-dans-les-yvelines-lhommage-national-aux-invalides-debute-a-10-heures-20261204_KC4EQYCMUVH2BGPWOLZCH4V3AE/",
      "media": "Libération",
-     "date": "2026-12-04T09:28:45.000Z"
+     "date": "2026-12-04T09:44:59.000Z"
     }
    ],
    "titrePropre": {
@@ -2957,6 +2973,119 @@
     "generique": true
    },
    "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Libération"
+   ],
+   "derniere": "2026-12-04T09:41:04.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Édouard Philippe",
+      "photo": "photos/personnalites/edouard-philippe.jpg",
+      "photoHd": "photos/personnalites/hd/edouard-philippe.jpg",
+      "parti": "HOR",
+      "credit": "Wasasaq8, CC0, Wikimedia Commons"
+     },
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "gouvernement",
+    "vignette": "gouvernement"
+   },
+   "articles": [
+    {
+     "titre": "Bilan de Macron : Edouard Philippe contredit par les ministres qui le soutiennent",
+     "url": "https://www.liberation.fr/politique/bilan-de-macron-edouard-philippe-contredit-par-les-ministres-qui-le-soutiennent-20261204_5CE7ISLYR5GODP3RQ7MFH36P5Y/",
+     "media": "Libération",
+     "date": "2026-12-04T09:41:04.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Gouvernement",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Édouard Philippe : président d'Horizons",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-04T09:38:50.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "securite",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Sébastien Lecornu adresse \"les condoléances de la Nation\" aux proches de Pengo Bossio Wengi, tué dans l'attentat raciste de Trappes",
+     "url": "https://www.bfmtv.com/politique/video-sebastien-lecornu-adresse-les-condoleances-de-la-nation-aux-proches-de-pengo-bossio-wengi-tue-dans-l-attentat-raciste-de-trappes_VN-202612040379.html",
+     "media": "BFMTV",
+     "date": "2026-12-04T09:38:50.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Sécurité"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-04T09:36:50.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "Pays basque : Alain Lamassoure dénonce « le combat d’arrière-garde mené par certains juges et représentants politiques contre les langues régionales »",
+     "url": "https://www.sudouest.fr/pyrenees-atlantiques/pays-basque/pays-basque-alain-lamassoure-denonce-le-combat-d-arriere-garde-mene-par-certains-juges-et-representants-politiques-contre-les-langues-regionales-31755155.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-04T09:36:50.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Collectivités locales : actualité de la justice",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Justice"
   },
   {
    "medias": 1,
@@ -3146,8 +3275,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Dénonce",
-    "origine": "dossier"
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Politique"
   },
@@ -3188,6 +3318,34 @@
    "fait": "À Salon-de-Provence, le peuple de droite en pleine «Lisnard mania»",
    "accroche": "À Salon-de-Provence, le peuple de droite en pleine «Lisnard mania»",
    "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-04T09:10:28.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "securite",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "DIRECT. Attentat raciste dans les Yvelines : “Je refuse que la haine raciale devienne une réalité que nous finirions par accepter”, exprime la mère de Pengo Bossio Wangi... suivez l’hommage national aux victimes aux Invalides",
+     "url": "https://www.sudouest.fr/societe/direct-attentat-raciste-dans-les-yvelines-suivez-l-hommage-national-aux-victimes-aux-invalides-31779163.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-04T09:10:28.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Sécurité"
   },
   {
    "medias": 1,
@@ -3442,6 +3600,34 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "RFI"
+   ],
+   "derniere": "2026-12-04T08:52:07.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "securite",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Attentat raciste en France: suivez en direct la cérémonie d'hommage aux victimes",
+     "url": "https://www.rfi.fr/fr/france/20261204-attentat-raciste-en-france-suivez-en-direct-la-c%C3%A9r%C3%A9monie-d-hommage-aux-victimes",
+     "media": "RFI",
+     "date": "2026-12-04T08:52:07.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Sécurité"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Europe 1"
    ],
    "derniere": "2026-12-04T08:45:56.000Z",
@@ -3523,8 +3709,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Jordan",
-    "origine": "dossier"
+    "titre": "International : actualité de la justice",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Justice"
   },
@@ -4035,9 +4222,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Sénat : ce qu'il faut savoir sur les finances publiques",
-    "origine": "regles",
-    "generique": true
+    "titre": "Budget",
+    "origine": "dossier"
    },
    "fait": "Pic de tension entre la Russie et l’Europe, un budget pour le Giec mais pas de calendrier",
    "accroche": "Pic de tension entre la Russie et l’Europe, un budget pour le Giec mais pas de calendrier",
@@ -4307,41 +4493,6 @@
      "source": "Commission des sondages (notice Harris)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-12-04T07:04:10.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "securite",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "EN DIRECT, hommage aux victimes de l’attentat raciste de Trappes : « Aimer la France oblige à regarder en face le racisme qui tue », déclare Sébastien Lecornu",
-     "url": "https://www.lemonde.fr/societe/live/2026/12/04/en-direct-hommage-aux-victimes-de-l-attentat-raciste-de-trappes-suivez-la-ceremonie-dans-la-cour-des-invalides-a-partir-de-10-heures_6818195_3224.html",
-     "media": "Le Monde",
-     "date": "2026-12-04T07:04:10.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Sécurité"
   },
   {
    "medias": 1,
@@ -4927,6 +5078,42 @@
    "illustration": {
     "personnes": [
      {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Jean-Luc Mélenchon",
+     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+     "media": "BFMTV",
+     "date": "2026-12-04T06:32:48.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-04T06:32:48.000Z",
+   "illustration": {
+    "personnes": [
+     {
       "nom": "Raphaël Glucksmann",
       "photo": "photos/personnalites/raphael-glucksmann.jpg",
       "photoHd": "photos/personnalites/hd/raphael-glucksmann.jpg",
@@ -4995,42 +5182,6 @@
      "source": "Wikipédia (infobox du parti)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-04T06:32:48.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Jean-Luc Mélenchon",
-     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-     "media": "BFMTV",
-     "date": "2026-12-04T06:32:48.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -5177,8 +5328,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Jordan",
-    "origine": "dossier"
+    "titre": "Jordan Bardella (Rassemblement national) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "fait": "Jordan Bardella chahuté par des manifestants sur le chemin d’une interview télévisée",
    "accroche": "Jordan Bardella chahuté par des manifestants sur le chemin d’une interview télévisée",
@@ -5545,196 +5697,6 @@
    "fait": "Les salariés veulent un « chantier exemplaire » en cas d’attribution de réacteurs EPR2",
    "accroche": "Les salariés veulent un « chantier exemplaire » en cas d’attribution de réacteurs EPR2",
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-04T05:44:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Saint-Louis et son agglo. Des idées et des actions pour valoriser les fruits des vergers non récoltés",
-     "url": "https://www.dna.fr/economie/2026/12/04/des-idees-et-des-actions-pour-valoriser-les-fruits-des-vergers-non-recoltes",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-04T05:44:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-04T05:42:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "securite",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "40 jours après l'attentat de Trappes et de La Verrière, pourquoi l'hommage national rendu aux victimes crispe",
-     "url": "https://www.bfmtv.com/politique/40-jours-apres-l-attentat-de-trappes-et-de-la-verriere-pourquoi-l-hommage-national-rendu-aux-victimes-crispe_AN-202612040062.html",
-     "media": "BFMTV",
-     "date": "2026-12-04T05:42:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Sécurité"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-04T05:40:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Eguisheim. Zones de silence au marché de Noël : « Comment interdire aux gens de s’extasier ? »",
-     "url": "https://www.dna.fr/culture-loisirs/2026/12/04/zones-de-silence-au-marche-de-noel-comment-interdire-aux-gens-de-s-extasier",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-04T05:40:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Eguisheim : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Zones de silence au marché de Noël",
-   "accroche": "Zones de silence au marché de Noël",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-04T05:30:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Nouveaux élus du Sundgau. À Aspach, Gilles Claude préfère « essayer et échouer que ne rien tenter »",
-     "url": "https://www.dna.fr/economie/2026/12/04/a-aspach-gilles-claude-prefere-essayer-et-echouer-que-ne-rien-tenter-et-regretter",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-04T05:30:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Vie locale : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Nouveaux élus du Sundgau. À Aspach, Gilles Claude préfère",
-   "accroche": "Nouveaux élus du Sundgau. À Aspach, Gilles Claude préfère",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Europe 1"
-   ],
-   "derniere": "2026-12-04T05:28:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Municipales à Saint-Denis : enquête ouverte sur les liens entre l'entourage de Bally Bagayoko et des narcotrafiquants",
-     "url": "https://www.europe1.fr/police-justice/municipales-a-saint-denis-enquete-ouverte-sur-les-liens-entre-lentourage-de-bally-bagayoko-et-des-narcotrafiquants-1250552?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-04T05:28:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Vie locale : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Justice"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Figaro"
-   ],
-   "derniere": "2026-12-04T05:15:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "« Il faut parler à tout le monde, même aux méchants » : à l’international, Marine Le Pen veut renverser la table",
-     "url": "https://www.lefigaro.fr/politique/il-faut-parler-a-tout-le-monde-meme-aux-mechants-a-l-international-marine-le-pen-veut-renverser-la-table-20261204",
-     "media": "Le Figaro",
-     "date": "2026-12-04T05:15:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Marine Le Pen : ce qu'il faut savoir sur une affaire internationale",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "À l’international, Marine Le Pen veut renverser la table",
-   "accroche": "À l’international, Marine Le Pen veut renverser la table",
-   "rubrique": "International",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
   }
  ]
 }
