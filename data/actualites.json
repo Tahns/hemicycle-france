@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-07T07:05:37.826Z",
+ "lastUpdated": "2026-12-07T07:10:42.055Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -80,7 +80,7 @@
   {
    "nom": "Dernières Nouvelles d'Alsace",
    "site": "https://www.dna.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Dauphiné libéré",
@@ -150,17 +150,200 @@
  ],
  "dossiers": [
   {
+   "id": "presidentielle",
+   "titre": "Présidentielle",
+   "motifs": [
+    "présidentielle",
+    "candidats",
+    "alliance",
+    "exclut"
+   ],
+   "medias": [
+    "Nice-Matin",
+    "La Dépêche",
+    "Le Monde",
+    "20 Minutes",
+    "France Inter",
+    "Le Progrès",
+    "Libération",
+    "RFI",
+    "France 24",
+    "BFMTV",
+    "Le Dauphiné libéré",
+    "L'Est républicain",
+    "Sud Ouest",
+    "Europe 1",
+    "L'Humanité",
+    "Valeurs actuelles",
+    "Le JDD",
+    "Ouest-France",
+    "Le Figaro",
+    "L'Obs",
+    "Hugo Décrypte"
+   ],
+   "mediasDistincts": 17,
+   "sources": [
+    "Nice-Matin",
+    "La Dépêche",
+    "Le Monde",
+    "20 Minutes",
+    "France Inter",
+    "EBRA",
+    "Libération",
+    "France Médias Monde",
+    "BFMTV",
+    "Sud Ouest",
+    "Groupe Bolloré",
+    "L'Humanité",
+    "Valeurs actuelles",
+    "Ouest-France",
+    "Le Figaro",
+    "L'Obs",
+    "Hugo Décrypte"
+   ],
+   "nb": 105,
+   "derniere": "2026-12-07T06:53:58.000Z",
+   "articles": [
+    {
+     "media": "Nice-Matin",
+     "titre": "Rapport à la presse et liberté d’informer : l’heure du grand oral pour huit candidats à l’Élysée",
+     "url": "https://www.nicematin.com/societe/politique/rapport-a-la-presse-et-liberte-d-informer-l-heure-du-grand-oral-pour-huit-candidats-a-l-elysee-10772601",
+     "date": "2026-12-07T06:53:58.000Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "DIRECT. Election présidentielle 2027 : David Lisnard talonne Jean-Luc Mélenchon, Ségolène Royal attaque Raphaël Glucksmann... suivez les dernières infos",
+     "url": "https://www.ladepeche.fr/2026/12/07/direct-election-presidentielle-2027-david-lisnard-talonne-jean-luc-melenchon-segolene-royal-sen-prend-a-raphael-glucksmann-suivez-les-dernieres-infos-13690255.php",
+     "date": "2026-12-07T06:52:07.000Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : le clivage de genre se déplace du RN vers la gauche radicale",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/07/presidentielle-2027-le-clivage-de-genre-se-deplace-du-rn-vers-la-gauche-radicale_6819079_823448.html",
+     "date": "2026-12-07T06:41:18.000Z"
+    },
+    {
+     "media": "20 Minutes",
+     "titre": "Budget 2027 : Le gouverneur de la Banque de France exhorte les parlementaires à faire un choix « qui réduise le déficit »",
+     "url": "https://www.20minutes.fr/politique/4268326-20261207-budget-2027-gouverneur-banque-france-exhorte-parlementaires-faire-choix-reduise-deficit?at_medium=display&at_campaign=149",
+     "date": "2026-12-07T06:38:29.000Z"
+    },
+    {
+     "media": "France Inter",
+     "titre": "\"Plus ça avance, moins on sait\" : Thomas Longo, jeune éleveur dans les Vosges encore indécis pour la présidentielle",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/le-grand-reportage-de-france-inter/le-grand-reportage-du-lundi-07-decembre-2026-3968404",
+     "date": "2026-12-07T06:16:35.000Z"
+    },
+    {
+     "media": "Le Progrès",
+     "titre": "Ain. Présidentielle 2027 : Olga Givernet cosigne une tribune pour une primaire de la droite et du centre",
+     "url": "https://www.leprogres.fr/elections/2026/12/07/presidentielle-olga-givernet-cosigne-une-tribune-pour-une-primaire-de-la-droite-et-du-centre",
+     "date": "2026-12-07T05:30:00.000Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Présidentielle : Raphaël Glucksmann, un candidat pas très «jupitérien»",
+     "url": "https://www.liberation.fr/politique/presidentielle-raphael-glucksmann-un-candidat-pas-tres-jupiterien-20261207_OWYU4HNRTJF7RIDTCQFFYOCSBY/",
+     "date": "2026-12-07T05:00:01.000Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Présidentielle 2027: à Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l'UE",
+     "url": "https://www.rfi.fr/fr/france/20261206-pr%C3%A9sidentielle-2027-%C3%A0-rome-marine-le-pen-se-cherche-une-alliance-france-italie-espagne-pour-une-r%C3%A9forme-de-l-ue",
+     "date": "2026-12-06T23:09:23.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "BrixHub : trois mises en examen dans l'enquête sur le moteur de recherche de données piratées",
+     "url": "https://www.france24.com/fr/france/20261206-france-brixhub-trois-hommes-mis-en-examen-enquete-moteur-de-recherche-donnees-piratees",
+     "date": "2026-12-06T23:00:31.000Z"
+    },
+    {
+     "media": "BFMTV",
+     "titre": "Présidentielle: Natacha Polony estime que les candidats de la droite et du centre représentent “50 nuances de macronisme”",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-raphael-glucksmann-en-meeting-a-paris-marine-le-pen-rencontre-giorgia-meloni-en-italie_LN-202612060083.html",
+     "date": "2026-12-06T22:59:04.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Présidentielle 2027. « Je ne suis pas à vendre » : Natacha Polony exclut de rejoindre un gouvernement RN",
+     "url": "https://www.ledauphine.com/elections/2026/12/06/je-ne-suis-pas-a-vendre-natacha-polony-exclut-de-rejoindre-un-gouvernement-rn",
+     "date": "2026-12-06T22:07:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Présidentielle 2027. « Je ne suis pas à vendre » : Natacha Polony exclut de rejoindre un gouvernement RN",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/06/je-ne-suis-pas-a-vendre-natacha-polony-exclut-de-rejoindre-un-gouvernement-rn",
+     "date": "2026-12-06T22:07:00.000Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Présidentielle 2027 : Natacha Polony exclut tout ralliement à un gouvernement du Rassemblement national",
+     "url": "https://www.sudouest.fr/politique/presidentielle-2027-natacha-polony-exclut-tout-ralliement-a-un-gouvernement-du-rassemblement-national-31817815.php",
+     "date": "2026-12-06T21:47:21.000Z"
+    },
+    {
+     "media": "Europe 1",
+     "titre": "«Lisnard ? Je serais plus pour Retailleau» : quelles sont les intentions de vote des Parisiens à la présidentielle ?",
+     "url": "https://www.europe1.fr/societe/lisnard-je-serais-plus-pour-retailleau-quelles-sont-les-intentions-de-vote-des-parisiens-a-la-presidentielle-1252262?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "date": "2026-12-06T21:00:57.000Z"
+    },
+    {
+     "media": "L'Humanité",
+     "titre": "Présidentielle 2027 : à Avion, Fabien Roussel réaffirme sa candidature pour « une gauche qui sache rassembler et dialoguer »",
+     "url": "https://www.humanite.fr/politique/fabien-roussel/presidentielle-2027-a-avion-fabien-roussel-reaffirme-sa-candidature-pour-une-gauche-qui-sache-rassembler-et-dialoguer",
+     "date": "2026-12-06T18:33:15.000Z"
+    },
+    {
+     "media": "Valeurs actuelles",
+     "titre": "Présidentielle 2027 : À la Villette, Glucksmann s’offre un sursis",
+     "url": "https://www.valeursactuelles.com/clubvaleurs/politique/presidentielle-2027-a-la-villette-glucksmann-soffre-un-sursis",
+     "date": "2026-12-06T17:01:59.000Z"
+    },
+    {
+     "media": "Le JDD",
+     "titre": "Présidentielle 2027 : Lisnard et Le Pen au coude-à-coude au second tour, selon un nouveau sondage",
+     "url": "https://www.lejdd.fr/politique/presidentielle-2027-lisnard-et-le-pen-au-coude-a-coude-au-second-tour-selon-un-nouveau-sondage-190665",
+     "date": "2026-12-06T16:44:40.000Z"
+    },
+    {
+     "media": "Ouest-France",
+     "titre": "EXCLUSIF. « Cela peut fragiliser toute une filière » : le président de l’Agence Bio réagit à la volonté du Sénat de supprimer l’organisme",
+     "url": "https://www.ouest-france.fr/economie/agriculture/agriculture-biologique/exclusif-cela-peut-fragiliser-toute-une-filiere-le-president-de-lagence-bio-reagit-a-la-volonte-du-senat-de-supprimer-lorganisme-ba5dd504-f156-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "date": "2026-12-06T13:29:49.000Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Présidentielle : Moscovici appelle à «laisser sa chance» à Glucksmann, face au doute d’une candidature Hollande",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-moscovici-appelle-a-laisser-sa-chance-a-glucksmann-face-au-doute-d-une-candidature-hollande-20261206",
+     "date": "2026-12-06T10:31:51.000Z"
+    },
+    {
+     "media": "L'Obs",
+     "titre": "Exclusif : le classement des intellectuels qui influencent le plus les politiques",
+     "url": "https://www.nouvelobs.com/politique/20261206.OBS154407/exclusif-le-classement-des-intellectuels-qui-influencent-le-plus-les-politiques.html",
+     "date": "2026-12-06T08:07:03.000Z"
+    },
+    {
+     "media": "Hugo Décrypte",
+     "titre": "Un candidat avoue avoir triché et entraîne la démission du ministre de l’Éducation en Corée du Sud",
+     "url": "https://www.youtube.com/shorts/NXRuLQQRR9M",
+     "date": "2026-12-05T12:17:04.000Z",
+     "video": true
+    }
+   ]
+  },
+  {
    "id": "emmanuel",
    "titre": "Emmanuel",
    "motifs": [
     "emmanuel",
     "vitraux",
-    "inaugurer",
-    "contemporains"
+    "contemporains",
+    "inaugurer"
    ],
    "medias": [
     "Le Progrès",
-    "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
     "L'Est républicain",
     "Le Monde",
@@ -187,19 +370,13 @@
     "Ouest-France",
     "Nice-Matin"
    ],
-   "nb": 18,
+   "nb": 16,
    "derniere": "2026-12-07T06:34:00.000Z",
    "articles": [
     {
      "media": "Le Progrès",
      "titre": "Paris. Emmanuel Macron à Notre-Dame ce lundi matin pour inaugurer six nouveaux vitraux contemporains",
      "url": "https://www.leprogres.fr/culture-loisirs/2026/12/07/emmanuel-macron-a-notre-dame-ce-lundi-matin-pour-inaugurer-six-nouveaux-vitraux-contemporains",
-     "date": "2026-12-07T06:34:00.000Z"
-    },
-    {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Paris. Emmanuel Macron à Notre-Dame ce lundi matin pour inaugurer six nouveaux vitraux contemporains",
-     "url": "https://www.dna.fr/culture-loisirs/2026/12/07/emmanuel-macron-a-notre-dame-ce-lundi-matin-pour-inaugurer-six-nouveaux-vitraux-contemporains",
      "date": "2026-12-07T06:34:00.000Z"
     },
     {
@@ -251,6 +428,13 @@
      "date": "2026-12-07T05:05:00.000Z"
     },
     {
+     "media": "BFMTV",
+     "titre": "\"La droite, le centre et le bloc central d'Emmanuel Macron sont en train de s'effondrer\", observe Henri Guaino, ancien conseiller de Nicolas Sarkozy",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-droite-le-centre-et-le-bloc-central-d-emmanuel-macron-sont-en-train-de-s-effondrer-observe-henri-guaino-ancien-conseiller-de-nicolas-sarkozy_VN-202612060448.html",
+     "date": "2026-12-06T22:10:14.000Z",
+     "video": true
+    },
+    {
      "media": "Le Figaro",
      "titre": "Retraités, entreprises, familles : ce que pourrait contenir le budget de l’État en cas de recours au 49.3",
      "url": "https://www.lefigaro.fr/conjoncture/retraites-entreprises-familles-ce-que-pourrait-contenir-le-budget-de-l-etat-en-cas-de-recours-au-49-3-20261206",
@@ -281,24 +465,24 @@
    "titre": "Mobiliser",
    "motifs": [
     "mobiliser",
-    "milliards",
-    "caniculaire"
+    "milliards"
    ],
    "medias": [
+    "Sud Ouest",
     "Libération",
     "RFI",
     "France 24",
     "France Inter",
     "Le Progrès",
-    "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
     "L'Est républicain",
     "L'Humanité",
     "Nice-Matin",
     "Public Sénat"
    ],
-   "mediasDistincts": 7,
+   "mediasDistincts": 8,
    "sources": [
+    "Sud Ouest",
     "Libération",
     "France Médias Monde",
     "France Inter",
@@ -308,8 +492,14 @@
     "Public Sénat"
    ],
    "nb": 13,
-   "derniere": "2026-12-07T06:48:53.000Z",
+   "derniere": "2026-12-07T07:00:00.000Z",
    "articles": [
+    {
+     "media": "Sud Ouest",
+     "titre": "« Ça les fait connaître autre chose que le foyer, c’est important pour eux » : en Gironde, une classe mobile pour les enfants en rupture scolaire et familiale",
+     "url": "https://www.sudouest.fr/gironde/ca-les-fait-connaitre-autre-chose-que-le-foyer-c-est-important-pour-eux-en-gironde-une-classe-mobile-pour-les-enfants-en-rupture-scolaire-et-familiale-31734982.php",
+     "date": "2026-12-07T07:00:00.000Z"
+    },
     {
      "media": "Libération",
      "titre": "EN DIRECT – Mobilisation de la jeunesse : suivez les annonces de Sébastien Lecornu pour les lycéens et les étudiants",
@@ -353,12 +543,6 @@
      "date": "2026-12-06T17:55:00.000Z"
     },
     {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Environnement. Réchauffement climatique : après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros",
-     "url": "https://www.dna.fr/environnement/2026/12/06/rechauffement-climatique-apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros",
-     "date": "2026-12-06T17:55:00.000Z"
-    },
-    {
      "media": "Le Dauphiné libéré",
      "titre": "Environnement. Réchauffement climatique : après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros",
      "url": "https://www.ledauphine.com/environnement/2026/12/06/rechauffement-climatique-apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros",
@@ -389,113 +573,11 @@
      "date": "2026-12-05T18:22:08.000Z"
     }
    ]
-  },
-  {
-   "id": "place",
-   "titre": "Place",
-   "motifs": [
-    "place",
-    "refuse"
-   ],
-   "medias": [
-    "Nice-Matin",
-    "Le Progrès",
-    "Dernières Nouvelles d'Alsace",
-    "Le Dauphiné libéré",
-    "L'Est républicain",
-    "BFMTV",
-    "20 Minutes",
-    "Sud Ouest",
-    "Public Sénat",
-    "La Dépêche",
-    "Le JDD"
-   ],
-   "mediasDistincts": 7,
-   "sources": [
-    "Nice-Matin",
-    "EBRA",
-    "BFMTV",
-    "20 Minutes / Sud Ouest",
-    "Public Sénat",
-    "La Dépêche",
-    "Le JDD"
-   ],
-   "nb": 11,
-   "derniere": "2026-12-07T06:31:33.000Z",
-   "articles": [
-    {
-     "media": "Nice-Matin",
-     "titre": "Parcoursup, places supplémentaires, classes surchargées : face à la grogne des lycéens et étudiants, des « annonces importantes » du gouvernement attendues ce lundi",
-     "url": "https://www.nicematin.com/societe/blocage-des-lycees/parcoursup-places-supplementaires-classes-surchargees-face-a-la-grogne-des-lyceens-et-etudiants-des-annonces-importantes-du-gouvernement-attendues-ce-lundi-10772536",
-     "date": "2026-12-07T06:31:33.000Z"
-    },
-    {
-     "media": "Le Progrès",
-     "titre": "Umut, 57 ans. Patron de bar et enfant d’immigrés, il refuse de voter pour un parti qui « réfléchit à [sa] place »",
-     "url": "https://www.leprogres.fr/elections/2026/12/07/patron-de-bar-et-enfant-d-immigres-il-refuse-de-voter-pour-un-parti-qui-reflechit-a-sa-place",
-     "date": "2026-12-07T05:27:00.000Z"
-    },
-    {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Umut, 57 ans. Patron de bar à Strasbourg et enfant d’immigrés, il refuse de voter pour un parti qui « réfléchit à [sa] place »",
-     "url": "https://www.dna.fr/elections/2026/12/07/patron-de-bar-et-enfant-d-immigres-il-refuse-de-voter-pour-un-parti-qui-reflechit-a-sa-place",
-     "date": "2026-12-07T05:27:00.000Z"
-    },
-    {
-     "media": "Le Dauphiné libéré",
-     "titre": "Umut, 57 ans. Patron de bar et enfant d’immigrés, il refuse de voter pour un parti qui « réfléchit à [sa] place »",
-     "url": "https://www.ledauphine.com/elections/2026/12/07/patron-de-bar-et-enfant-d-immigres-il-refuse-de-voter-pour-un-parti-qui-reflechit-a-sa-place",
-     "date": "2026-12-07T05:27:00.000Z"
-    },
-    {
-     "media": "L'Est républicain",
-     "titre": "Umut, 57 ans. Patron de bar et enfant d’immigrés, il refuse de voter pour un parti qui « réfléchit à [sa] place »",
-     "url": "https://www.estrepublicain.fr/elections/2026/12/07/patron-de-bar-et-enfant-d-immigres-il-refuse-de-voter-pour-un-parti-qui-reflechit-a-sa-place",
-     "date": "2026-12-07T05:27:00.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Affaire Quentin Deranque: \"Il appartient à Monsieur Arnault de tirer lui-même les conséquences de la position dans laquelle il est placé\", estime Mathieu Lefèvre, porte-parole du gouvernement",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-affaire-quentin-deranque-il-appartient-a-monsieur-arnault-de-tirer-lui-meme-les-consequences-de-la-position-dans-laquelle-il-est-place-estime-mathieu-lefevre-porte-parole-du-gouvernement_VN-202612060451.html",
-     "date": "2026-12-06T22:12:20.000Z",
-     "video": true
-    },
-    {
-     "media": "20 Minutes",
-     "titre": "« Un système que je refuse de cautionner »… Le maire de Toulouse refuse de recevoir l’ambassadeur des États-Unis",
-     "url": "https://www.20minutes.fr/politique/4268178-20261206-systeme-refuse-cautionner-maire-toulouse-refuse-recevoir-ambassadeur-etats-unis?at_medium=display&at_campaign=149",
-     "date": "2026-12-06T20:58:10.000Z"
-    },
-    {
-     "media": "Sud Ouest",
-     "titre": "« Un système que je refuse de cautionner » : pourquoi le maire de Toulouse refuse de recevoir l’ambassadeur des États-Unis",
-     "url": "https://www.sudouest.fr/politique/un-systeme-que-je-refuse-de-cautionner-pourquoi-le-maire-de-toulouse-refuse-de-recevoir-l-ambassadeur-des-etats-unis-31817127.php",
-     "date": "2026-12-06T20:21:44.000Z"
-    },
-    {
-     "media": "Public Sénat",
-     "titre": "« Jupiter c’est fini, place au collectif ! » : très offensif, Raphaël Glucksmann réussit son premier grand meeting de campagne",
-     "url": "https://www.publicsenat.fr/actualites/politique/jupiter-cest-fini-place-au-collectif-tres-offensif-raphael-glucksmann-reussit-son-premier-grand-meeting-de-campagne",
-     "date": "2026-12-06T19:00:47.000Z"
-    },
-    {
-     "media": "La Dépêche",
-     "titre": "\"C'est un système politique que je refuse de cautionner\" : Jean-Luc Moudenc refuse de recevoir l'ambassadeur des États-Unis au Capitole ce lundi et dénonce la gouvernance Trump",
-     "url": "https://www.ladepeche.fr/2026/12/06/cest-un-systeme-politique-que-je-refuse-de-cautionner-jean-luc-moudenc-refuse-de-recevoir-lambassadeur-des-etats-unis-au-capitole-ce-lundi-et-denonce-13689534.php",
-     "date": "2026-12-06T18:22:11.000Z"
-    },
-    {
-     "media": "Le JDD",
-     "titre": "Procès Sarkozy : le livre du commandant de police Frédéric Vidal secoue la place Beauvau",
-     "url": "https://www.lejdd.fr/politique/proces-sarkozy-le-livre-du-commandant-de-police-frederic-vidal-secoue-la-place-beauvau-190572",
-     "date": "2026-12-06T05:00:08.000Z"
-    }
-   ]
   }
  ],
  "sujets": [
   {
-   "medias": 8,
+   "medias": 7,
    "mediasDistincts": 5,
    "sources": [
     "EBRA",
@@ -523,12 +605,6 @@
      "titre": "Paris. Emmanuel Macron à Notre-Dame ce lundi matin pour inaugurer six nouveaux vitraux contemporains",
      "url": "https://www.leprogres.fr/culture-loisirs/2026/12/07/emmanuel-macron-a-notre-dame-ce-lundi-matin-pour-inaugurer-six-nouveaux-vitraux-contemporains",
      "media": "Le Progrès",
-     "date": "2026-12-07T06:34:00.000Z"
-    },
-    {
-     "titre": "Paris. Emmanuel Macron à Notre-Dame ce lundi matin pour inaugurer six nouveaux vitraux contemporains",
-     "url": "https://www.dna.fr/culture-loisirs/2026/12/07/emmanuel-macron-a-notre-dame-ce-lundi-matin-pour-inaugurer-six-nouveaux-vitraux-contemporains",
-     "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-07T06:34:00.000Z"
     },
     {
@@ -574,11 +650,11 @@
    },
    "fait": "Emmanuel Macron à Notre-Dame ce lundi matin pour inaugurer six nouveaux vitraux contemporains",
    "accroche": "Emmanuel Macron à Notre-Dame ce lundi matin pour inaugurer six nouveaux vitraux contemporains",
-   "essentiel": "Notre-Dame de Paris : avec les nouveaux vitraux de la cathédrale, Emmanuel Macron veut laisser sa trace dans l’histoire. Huit médias en parlent.",
+   "essentiel": "Notre-Dame de Paris : avec les nouveaux vitraux de la cathédrale, Emmanuel Macron veut laisser sa trace dans l’histoire. Sept médias en parlent.",
    "rubrique": "Politique"
   },
   {
-   "medias": 7,
+   "medias": 6,
    "mediasDistincts": 4,
    "sources": [
     "RFI",
@@ -629,12 +705,6 @@
     },
     {
      "titre": "Présidentielle 2027. Le Pen veut une alliance France-Italie-Espagne pour combattre « les ennemis de l'Europe »",
-     "url": "https://www.dna.fr/elections/2026/12/06/le-pen-veut-une-alliance-france-italie-espagne-pour-combattre-les-ennemis-de-l-europe",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-06T18:16:00.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027. Le Pen veut une alliance France-Italie-Espagne pour combattre « les ennemis de l'Europe »",
      "url": "https://www.ledauphine.com/elections/2026/12/06/le-pen-veut-une-alliance-france-italie-espagne-pour-combattre-les-ennemis-de-l-europe",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-06T18:16:00.000Z"
@@ -652,7 +722,7 @@
    },
    "fait": "À Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l'UE",
    "accroche": "À Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l'UE",
-   "essentiel": "À Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l'UE. Sept médias en parlent.",
+   "essentiel": "À Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l'UE. Six médias en parlent : Le Progrès, RFI, BFMTV, Sud Ouest, Le Dauphiné libéré et L'Est républicain.",
    "rubrique": "Élysée 2027",
    "contexte": [
     {
@@ -668,7 +738,7 @@
    ]
   },
   {
-   "medias": 6,
+   "medias": 5,
    "mediasDistincts": 3,
    "sources": [
     "EBRA",
@@ -687,12 +757,6 @@
      "titre": "Présidentielle 2027. Primaire de la droite : 187 parlementaires réclament un débat, trois des quatre candidats ont accepté",
      "url": "https://www.leprogres.fr/politique/2026/12/06/187-parlementaires-reclament-un-grand-debat-entre-les-quatre-candidats-trois-ont-accepte",
      "media": "Le Progrès",
-     "date": "2026-12-06T19:13:00.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027. Primaire de la droite : 187 parlementaires réclament un débat, trois des quatre candidats ont accepté",
-     "url": "https://www.dna.fr/politique/2026/12/06/187-parlementaires-reclament-un-grand-debat-entre-les-quatre-candidats-trois-ont-accepte",
-     "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-06T19:13:00.000Z"
     },
     {
@@ -725,9 +789,9 @@
     "origine": "regles",
     "generique": true
    },
-   "fait": "187 parlementaires réclament un débat, trois des quatre candidats ont accepté",
-   "accroche": "187 parlementaires réclament un débat, trois des quatre candidats ont accepté",
-   "essentiel": "Primaire de la droite : 187 parlementaires réclament un débat, trois des quatre candidats ont accepté. Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre pour défendre leurs projets. Six médias en parlent.",
+   "fait": "Primaire de la droite : 187 parlementaires réclament un débat, trois des quatre candidats ont accepté",
+   "accroche": "Primaire de la droite : 187 parlementaires réclament un débat, trois des quatre candidats ont accepté",
+   "essentiel": "Primaire de la droite : 187 parlementaires réclament un débat, trois des quatre candidats ont accepté. Présidentielle 2027 : 187 parlementaires appellent à un débat entre les candidats de la droite et du centre pour défendre leurs projets. Cinq médias en parlent.",
    "rubrique": "Élysée 2027"
   },
   {
@@ -1017,7 +1081,7 @@
    ]
   },
   {
-   "medias": 5,
+   "medias": 4,
    "mediasDistincts": 2,
    "sources": [
     "RFI",
@@ -1045,12 +1109,6 @@
     },
     {
      "titre": "Environnement. Réchauffement climatique : après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros",
-     "url": "https://www.dna.fr/environnement/2026/12/06/rechauffement-climatique-apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-06T17:55:00.000Z"
-    },
-    {
-     "titre": "Environnement. Réchauffement climatique : après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros",
      "url": "https://www.ledauphine.com/environnement/2026/12/06/rechauffement-climatique-apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-06T17:55:00.000Z"
@@ -1068,7 +1126,7 @@
    },
    "fait": "Réchauffement climatique : après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros",
    "accroche": "Réchauffement climatique : après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros",
-   "essentiel": "Réchauffement climatique : après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros. Cinq médias en parlent : Le Progrès, RFI, Dernières Nouvelles d'Alsace, Le Dauphiné libéré et L'Est républicain.",
+   "essentiel": "Réchauffement climatique : après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros. Quatre médias en parlent : Le Progrès, RFI, Le Dauphiné libéré et L'Est républicain.",
    "rubrique": "Gouvernement",
    "chiffre": {
     "valeur": "50",
@@ -1076,7 +1134,7 @@
    }
   },
   {
-   "medias": 5,
+   "medias": 4,
    "mediasDistincts": 2,
    "sources": [
     "EBRA",
@@ -1105,12 +1163,6 @@
     },
     {
      "titre": "Education. Sébastien Lecornu fait ce lundi « des annonces importantes concernant les lycéens et étudiants »",
-     "url": "https://www.dna.fr/education/2026/12/07/sebastien-lecornu-fait-ce-lundi-des-annonces-importantes-concernant-les-lyceens-et-etudiants",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-07T06:30:00.000Z"
-    },
-    {
-     "titre": "Education. Sébastien Lecornu fait ce lundi « des annonces importantes concernant les lycéens et étudiants »",
      "url": "https://www.ledauphine.com/education/2026/12/07/sebastien-lecornu-fait-ce-lundi-des-annonces-importantes-concernant-les-lyceens-et-etudiants",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-07T06:30:00.000Z"
@@ -1134,7 +1186,7 @@
    },
    "fait": "Colère des lycéens et des étudiants : le Premier ministre Sébastien Lecornu fera des « annonces importantes » après-midi",
    "accroche": "Colère des lycéens et des étudiants : le Premier ministre Sébastien Lecornu fera des « annonces importantes » après-midi",
-   "essentiel": "Pendant la colère des lycéens et des étudiants, le Premier ministre Sébastien Lecornu fera des « annonces importantes » après-midi. Cinq médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace, Le Dauphiné libéré, L'Est républicain et Ouest-France.",
+   "essentiel": "Pendant la colère des lycéens et des étudiants, le Premier ministre Sébastien Lecornu fera des « annonces importantes » après-midi. Quatre médias en parlent : Le Progrès, Le Dauphiné libéré, L'Est républicain et Ouest-France.",
    "rubrique": "Gouvernement",
    "contexte": [
     {
@@ -1145,7 +1197,7 @@
    ]
   },
   {
-   "medias": 5,
+   "medias": 4,
    "mediasDistincts": 2,
    "sources": [
     "EBRA",
@@ -1176,12 +1228,6 @@
     },
     {
      "titre": "Présidentielle 2027. « Je ne suis pas à vendre » : Natacha Polony exclut de rejoindre un gouvernement RN",
-     "url": "https://www.dna.fr/elections/2026/12/06/je-ne-suis-pas-a-vendre-natacha-polony-exclut-de-rejoindre-un-gouvernement-rn",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-06T22:07:00.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027. « Je ne suis pas à vendre » : Natacha Polony exclut de rejoindre un gouvernement RN",
      "url": "https://www.ledauphine.com/elections/2026/12/06/je-ne-suis-pas-a-vendre-natacha-polony-exclut-de-rejoindre-un-gouvernement-rn",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-06T22:07:00.000Z"
@@ -1205,7 +1251,7 @@
    },
    "fait": "Natacha Polony exclut de rejoindre un gouvernement Rassemblement national",
    "accroche": "Natacha Polony exclut de rejoindre un gouvernement Rassemblement national",
-   "essentiel": "Natacha Polony exclut de rejoindre un gouvernement Rassemblement national. Cinq médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace, Le Dauphiné libéré, L'Est républicain et BFMTV.",
+   "essentiel": "Natacha Polony exclut de rejoindre un gouvernement Rassemblement national. Quatre médias en parlent : Le Progrès, Le Dauphiné libéré, L'Est républicain et BFMTV.",
    "rubrique": "Élysée 2027"
   },
   {
@@ -1237,72 +1283,10 @@
     }
    ],
    "titrePropre": {
-    "titre": "Place",
-    "origine": "dossier"
+    "titre": "Gouvernement : réponse sur la mobilisation lycéenne",
+    "origine": "regles"
    },
    "rubrique": "Gouvernement"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "BFMTV",
-    "Sud Ouest"
-   ],
-   "derniere": "2026-12-07T06:16:52.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     },
-     {
-      "nom": "Édouard Philippe",
-      "photo": "photos/personnalites/edouard-philippe.jpg",
-      "photoHd": "photos/personnalites/hd/edouard-philippe.jpg",
-      "parti": "HOR",
-      "credit": "Wasasaq8, CC0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "L'ÉDITO POLITIQUE DE GUILLAUME DARET - David Lisnard, le troisième homme qui bouscule tout à droite",
-     "url": "https://www.bfmtv.com/politique/video-l-edito-politique-de-guillaume-daret-david-lisnard-le-troisieme-homme-qui-bouscule-tout-a-droite_VN-202612070136.html",
-     "media": "BFMTV",
-     "date": "2026-12-07T06:16:52.000Z",
-     "video": true
-    },
-    {
-     "titre": "Présidentielle 2027 : un nouveau sondage bouscule la droite, David Lisnard s’impose en troisième homme devant Édouard Philippe",
-     "url": "https://www.sudouest.fr/politique/presidentielle-2027-un-nouveau-sondage-bouscule-la-droite-david-lisnard-s-impose-en-troisieme-homme-devant-edouard-philippe-31814269.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-06T17:19:33.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Troisième homme",
-    "origine": "recoupement"
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 18-19 novembre 2026, 2 088 personnes, marge d'erreur ±2,1 pts) : Lisnard 11–12 %, Philippe 9–10 %",
-     "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Édouard Philippe : président d'Horizons",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
   },
   {
    "medias": 2,
@@ -1758,59 +1742,6 @@
    "mediasDistincts": 2,
    "sources": [
     "Libération",
-    "20 Minutes"
-   ],
-   "derniere": "2026-12-05T17:09:37.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Éric Zemmour",
-      "photo": "photos/personnalites/eric-zemmour.jpg",
-      "photoHd": "photos/personnalites/hd/eric-zemmour.jpg",
-      "parti": "REC",
-      "credit": "Anh De France, CC0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Eric Zemmour, chahuté à Amiens, trouve refuge dans la cathédrale",
-     "url": "https://www.liberation.fr/politique/elections/eric-zemmour-chahute-a-amiens-trouve-refuge-dans-la-cathedrale-20261205_BGOYFSQ63RDKFMDP5JFXNP53MY/",
-     "media": "Libération",
-     "date": "2026-12-05T17:09:37.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027 : Le candidat d’extrême droite Éric Zemmour, chahuté au marché de Noël d’Amiens, écourte sa visite",
-     "url": "https://www.20minutes.fr/politique/4268071-20261205-presidentielle-2027-candidat-extreme-droite-eric-zemmour-chahute-marche-noel-amiens-ecourte-visite?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-05T16:51:43.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Éric Zemmour : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "accroche": "Eric Zemmour, chahuté à Amiens, trouve refuge dans la cathédrale",
-   "essentiel": "Eric Zemmour, chahuté à Amiens, trouve refuge dans la cathédrale. Deux médias en parlent : Libération et 20 Minutes.",
-   "fait": "Eric Zemmour, chahuté à Amiens, trouve refuge dans la cathédrale",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 18-19 novembre 2026, 2 088 personnes, marge d'erreur ±2,1 pts) : Zemmour 3–4 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "Libération",
     "La Croix"
    ],
    "derniere": "2026-12-05T14:55:34.000Z",
@@ -1935,59 +1866,6 @@
     {
      "type": "personnes",
      "texte": "Bruno Retailleau : président des Républicains",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "20 Minutes",
-    "Libération"
-   ],
-   "derniere": "2026-12-04T20:22:08.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jordan Bardella",
-      "photo": "photos/personnalites/jordan-bardella.jpg",
-      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
-      "parti": "RN",
-      "credit": "European Union, European Parliament, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Malmené en Guadeloupe, Bardella renvoie la faute sur la préfecture et pointe des « manquements »",
-     "url": "https://www.20minutes.fr/politique/4267990-20261204-malmene-guadeloupe-bardella-renvoie-faute-prefecture-pointe-manquements?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-04T20:22:08.000Z"
-    },
-    {
-     "titre": "Chahuté en Guadeloupe, Jordan Bardella dénonce un «guet-apens» et des «manquements» de l’Etat",
-     "url": "https://www.liberation.fr/politique/bardella-nest-pas-le-bienvenu-ici-le-president-du-rn-chahute-en-guadeloupe-sur-le-chemin-dun-plateau-tele-20261204_344B5EHZEVHYVC2K7GGPFP5QAI/",
-     "media": "Libération",
-     "date": "2026-12-04T19:41:18.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jordan Bardella (Rassemblement national) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "accroche": "Malmené en Guadeloupe, Bardella renvoie la faute sur la préfecture et pointe des « manquements »",
-   "essentiel": "Malmené en Guadeloupe, Bardella renvoie la faute sur la préfecture et pointe des « manquements ». Deux médias en parlent : 20 Minutes et Libération.",
-   "fait": "Malmené en Guadeloupe, Bardella renvoie la faute sur la préfecture et pointe des « manquements »",
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Jordan Bardella : président du Rassemblement national",
      "source": "Wikipédia (infobox du parti)"
     }
    ]
@@ -2146,7 +2024,7 @@
    "rubrique": "Justice"
   },
   {
-   "medias": 4,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2166,12 +2044,6 @@
      "date": "2026-12-07T05:27:00.000Z"
     },
     {
-     "titre": "Umut, 57 ans. Patron de bar à Strasbourg et enfant d’immigrés, il refuse de voter pour un parti qui « réfléchit à [sa] place »",
-     "url": "https://www.dna.fr/elections/2026/12/07/patron-de-bar-et-enfant-d-immigres-il-refuse-de-voter-pour-un-parti-qui-reflechit-a-sa-place",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-07T05:27:00.000Z"
-    },
-    {
      "titre": "Umut, 57 ans. Patron de bar et enfant d’immigrés, il refuse de voter pour un parti qui « réfléchit à [sa] place »",
      "url": "https://www.ledauphine.com/elections/2026/12/07/patron-de-bar-et-enfant-d-immigres-il-refuse-de-voter-pour-un-parti-qui-reflechit-a-sa-place",
      "media": "Le Dauphiné libéré",
@@ -2185,8 +2057,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Place",
-    "origine": "dossier"
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Politique",
    "chiffre": {
@@ -2195,7 +2068,7 @@
    }
   },
   {
-   "medias": 4,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2220,12 +2093,6 @@
      "titre": "Présidentielle 2027. « J'y serai jusqu'au bout » : dans le Pas-de-Calais, Fabien Roussel balaye toute idée d'alliance",
      "url": "https://www.leprogres.fr/elections/2026/12/06/j-y-serai-jusqu-au-bout-dans-le-pas-de-calais-fabien-roussel-balaye-toute-idee-d-alliance",
      "media": "Le Progrès",
-     "date": "2026-12-06T18:51:00.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027. « J'y serai jusqu'au bout » : dans le Pas-de-Calais, Fabien Roussel balaye toute idée d'alliance",
-     "url": "https://www.dna.fr/elections/2026/12/06/j-y-serai-jusqu-au-bout-dans-le-pas-de-calais-fabien-roussel-balaye-toute-idee-d-alliance",
-     "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-06T18:51:00.000Z"
     },
     {
@@ -2261,50 +2128,6 @@
    ]
   },
   {
-   "medias": 3,
-   "mediasDistincts": 1,
-   "sources": [
-    "EBRA"
-   ],
-   "derniere": "2026-12-07T05:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Christophe, 54 ans. « C’est très décevant, on n’arrive pas à se dégager plus de salaire » que le Smic : cet agriculteur a repris la ferme de ses beaux-parents",
-     "url": "https://www.leprogres.fr/elections/2026/12/07/c-est-tres-decevant-on-n-arrive-pas-a-se-degager-plus-de-salaire-que-le-smic-cet-agriculteur-a-repris-la-ferme-de-ses-beaux-parents",
-     "media": "Le Progrès",
-     "date": "2026-12-07T05:00:00.000Z"
-    },
-    {
-     "titre": "Christophe, 54 ans. « C’est très décevant, on n’arrive pas à se dégager plus de salaire » que le Smic : cet agriculteur a repris la ferme de ses beaux-parents",
-     "url": "https://www.dna.fr/elections/2026/12/07/c-est-tres-decevant-on-n-arrive-pas-a-se-degager-plus-de-salaire-que-le-smic-cet-agriculteur-a-repris-la-ferme-de-ses-beaux-parents",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-07T05:00:00.000Z"
-    },
-    {
-     "titre": "Christophe, 54 ans. « C’est très décevant, on n’arrive pas à se dégager plus de salaire » que le Smic : cet agriculteur a repris la ferme de ses beaux-parents",
-     "url": "https://www.estrepublicain.fr/elections/2026/12/07/c-est-tres-decevant-on-n-arrive-pas-a-se-degager-plus-de-salaire-que-le-smic-cet-agriculteur-a-repris-la-ferme-de-ses-beaux-parents",
-     "media": "L'Est républicain",
-     "date": "2026-12-07T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "chiffre": {
-    "valeur": "54",
-    "unite": "ans"
-   }
-  },
-  {
    "medias": 2,
    "mediasDistincts": 1,
    "sources": [
@@ -2337,6 +2160,44 @@
     "generique": true
    },
    "rubrique": "Justice"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "EBRA"
+   ],
+   "derniere": "2026-12-07T05:00:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Christophe, 54 ans. « C’est très décevant, on n’arrive pas à se dégager plus de salaire » que le Smic : cet agriculteur a repris la ferme de ses beaux-parents",
+     "url": "https://www.leprogres.fr/elections/2026/12/07/c-est-tres-decevant-on-n-arrive-pas-a-se-degager-plus-de-salaire-que-le-smic-cet-agriculteur-a-repris-la-ferme-de-ses-beaux-parents",
+     "media": "Le Progrès",
+     "date": "2026-12-07T05:00:00.000Z"
+    },
+    {
+     "titre": "Christophe, 54 ans. « C’est très décevant, on n’arrive pas à se dégager plus de salaire » que le Smic : cet agriculteur a repris la ferme de ses beaux-parents",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/07/c-est-tres-decevant-on-n-arrive-pas-a-se-degager-plus-de-salaire-que-le-smic-cet-agriculteur-a-repris-la-ferme-de-ses-beaux-parents",
+     "media": "L'Est républicain",
+     "date": "2026-12-07T05:00:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique",
+   "chiffre": {
+    "valeur": "54",
+    "unite": "ans"
+   }
   },
   {
    "medias": 2,
@@ -2397,56 +2258,76 @@
    ]
   },
   {
-   "medias": 2,
+   "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "EBRA"
+    "BFMTV"
    ],
-   "derniere": "2026-12-06T17:49:00.000Z",
+   "derniere": "2026-12-07T07:10:03.000Z",
    "illustration": {
     "personnes": [
      {
-      "nom": "Raphaël Glucksmann",
-      "photo": "photos/personnalites/raphael-glucksmann.jpg",
-      "photoHd": "photos/personnalites/hd/raphael-glucksmann.jpg",
-      "parti": "PP",
-      "credit": "Librairie Mollat, CC BY-SA 4.0, Wikimedia Commons"
+      "nom": "Guillaume Kasbarian",
+      "photo": "photos/deputes/PA719372.jpg",
+      "photoHd": "photos/deputes/hd/PA719372.jpg",
+      "parti": "EPR",
+      "lien": "#depute-PA719372",
+      "credit": "Assemblée nationale"
      }
     ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
+    "partis": [
+     "SOC"
+    ],
+    "theme": "politique",
+    "vignette": "education"
    },
    "articles": [
     {
-     "titre": "Présidentielle 2027. « La République, c’est nous ! » : face à 12 000 personnes, Raphaël Glucksmann montre sa gauche",
-     "url": "https://www.dna.fr/elections/2026/12/06/si-la-france-tombe-a-l-extreme-droite-toute-l-europe-tombera-avertit-glucksmann",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-06T17:49:00.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027. « La République, c’est nous ! » : face à 12 000 personnes, Raphaël Glucksmann montre sa gauche",
-     "url": "https://www.ledauphine.com/elections/2026/12/06/si-la-france-tombe-a-l-extreme-droite-toute-l-europe-tombera-avertit-glucksmann",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-06T17:49:00.000Z"
+     "titre": "DIRECT. Colère des lycéens: Guillaume Kasbarian dénonce des annonces faites pour \"éviter la censure des socialistes\"",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
+     "media": "BFMTV",
+     "date": "2026-12-07T07:10:03.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Présidentielle 2027 : réponse sur la présidentielle de 2027",
+    "titre": "Guillaume Kasbarian : annonces sur la mobilisation lycéenne",
     "origine": "regles"
    },
-   "rubrique": "Élysée 2027",
+   "rubrique": "Politique",
    "contexte": [
     {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 18-19 novembre 2026, 2 088 personnes, marge d'erreur ±2,1 pts) : Glucksmann 11 %",
-     "source": "Commission des sondages (notice Harris)"
+     "type": "personnes",
+     "texte": "Guillaume Kasbarian : député EPR (Eure-et-Loir)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-07T07:00:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "« Ça les fait connaître autre chose que le foyer, c’est important pour eux » : en Gironde, une classe mobile pour les enfants en rupture scolaire et familiale",
+     "url": "https://www.sudouest.fr/gironde/ca-les-fait-connaitre-autre-chose-que-le-foyer-c-est-important-pour-eux-en-gironde-une-classe-mobile-pour-les-enfants-en-rupture-scolaire-et-familiale-31734982.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-07T07:00:00.000Z"
     }
    ],
-   "chiffre": {
-    "valeur": "12 000",
-    "unite": "personnes"
-   }
+   "titrePropre": {
+    "titre": "Mobiliser",
+    "origine": "dossier"
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2598,51 +2479,6 @@
      "type": "sondage",
      "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 18-19 novembre 2026, 2 088 personnes, marge d'erreur ±2,1 pts) : Mélenchon 18–19 %, Lisnard 11–12 %, Glucksmann 11 %",
      "source": "Commission des sondages (notice Harris)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-07T06:49:54.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Guillaume Kasbarian",
-      "photo": "photos/deputes/PA719372.jpg",
-      "photoHd": "photos/deputes/hd/PA719372.jpg",
-      "parti": "EPR",
-      "lien": "#depute-PA719372",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "SOC"
-    ],
-    "theme": "politique",
-    "vignette": "education"
-   },
-   "articles": [
-    {
-     "titre": "DIRECT. Colère des lycéens: Guillaume Kasbarian dénonce des annonces faites pour \"éviter la censure des socialistes\"",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-fabien-roussel-exclut-toujours-de-se-retirer-au-profit-d-un-autre-candidat-de-gauche-david-lisnard-poursuit-sa-percee-a-droite_LN-202612070079.html",
-     "media": "BFMTV",
-     "date": "2026-12-07T06:49:54.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Guillaume Kasbarian : annonces sur la mobilisation lycéenne",
-    "origine": "regles"
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Guillaume Kasbarian : député EPR (Eure-et-Loir)",
-     "source": "Assemblée nationale (open data)"
     }
    ]
   },
@@ -2871,6 +2707,43 @@
    "titrePropre": {
     "titre": "Emmanuel",
     "origine": "dossier"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-07T06:16:52.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "L'ÉDITO POLITIQUE DE GUILLAUME DARET - David Lisnard, le troisième homme qui bouscule tout à droite",
+     "url": "https://www.bfmtv.com/politique/video-l-edito-politique-de-guillaume-daret-david-lisnard-le-troisieme-homme-qui-bouscule-tout-a-droite_VN-202612070136.html",
+     "media": "BFMTV",
+     "date": "2026-12-07T06:16:52.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "David Lisnard : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Politique"
   },
@@ -3141,33 +3014,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-07T06:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "international",
-    "vignette": "international"
-   },
-   "articles": [
-    {
-     "titre": "Europe. Pourquoi la nouvelle législation européenne sur les médicaments intéresse particulièrement l’Alsace",
-     "url": "https://www.dna.fr/economie/2026/12/07/les-nouvelles-regles-europeennes-pour-le-secteur-pharmaceutique-strategique-en-alsace",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-07T06:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Europe : organisation territoriale",
-    "origine": "regles"
-   },
-   "rubrique": "International"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "L'Est républicain"
    ],
    "derniere": "2026-12-07T06:00:00.000Z",
@@ -3384,34 +3230,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-07T05:30:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Altkirch. Du french cancan pour la fête de Noël des aînés",
-     "url": "https://www.dna.fr/culture-loisirs/2026/12/07/du-french-cancan-pour-la-fete-de-noel-des-aines",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-07T05:30:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Altkirch : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "L'Est républicain"
    ],
    "derniere": "2026-12-07T05:30:00.000Z",
@@ -3435,199 +3253,6 @@
     "generique": true
    },
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-07T05:29:03.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Jean-Luc Mélenchon",
-     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-     "media": "BFMTV",
-     "date": "2026-12-07T05:29:03.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-07T05:29:03.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Raphaël Glucksmann",
-      "photo": "photos/personnalites/raphael-glucksmann.jpg",
-      "photoHd": "photos/personnalites/hd/raphael-glucksmann.jpg",
-      "parti": "PP",
-      "credit": "Librairie Mollat, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Raphaël Glucksmann",
-     "url": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-     "media": "BFMTV",
-     "date": "2026-12-07T05:29:03.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Raphaël Glucksmann : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-07T05:29:03.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Éric Zemmour",
-      "photo": "photos/personnalites/eric-zemmour.jpg",
-      "photoHd": "photos/personnalites/hd/eric-zemmour.jpg",
-      "parti": "REC",
-      "credit": "Anh De France, CC0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Eric Zemmour",
-     "url": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-     "media": "BFMTV",
-     "date": "2026-12-07T05:29:03.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Éric Zemmour : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-07T05:29:03.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "gouvernement",
-    "vignette": "gouvernement"
-   },
-   "articles": [
-    {
-     "titre": "Sébastien Lecornu Premier ministre",
-     "url": "https://www.bfmtv.com/politique/gouvernement/sebastien-lecornu-premier-ministre_DN-202509100375.html",
-     "media": "BFMTV",
-     "date": "2026-12-07T05:29:03.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Premier ministre : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Gouvernement",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-07T05:29:03.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Fabien Roussel",
-      "photo": "photos/personnalites/fabien-roussel.jpg",
-      "photoHd": "photos/personnalites/hd/fabien-roussel.jpg",
-      "parti": "GDR",
-      "credit": "Zouhair NAKARA, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Fabien Roussel",
-     "url": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
-     "media": "BFMTV",
-     "date": "2026-12-07T05:29:03.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Fabien Roussel : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Fabien Roussel : secrétaire national du Parti communiste français",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
   },
   {
    "medias": 1,
@@ -3799,6 +3424,199 @@
     {
      "type": "personnes",
      "texte": "Édouard Philippe : président d'Horizons",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-07T05:29:03.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Raphaël Glucksmann",
+      "photo": "photos/personnalites/raphael-glucksmann.jpg",
+      "photoHd": "photos/personnalites/hd/raphael-glucksmann.jpg",
+      "parti": "PP",
+      "credit": "Librairie Mollat, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Raphaël Glucksmann",
+     "url": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+     "media": "BFMTV",
+     "date": "2026-12-07T05:29:03.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Raphaël Glucksmann : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-07T05:29:03.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Jean-Luc Mélenchon",
+     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+     "media": "BFMTV",
+     "date": "2026-12-07T05:29:03.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-07T05:29:03.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Éric Zemmour",
+      "photo": "photos/personnalites/eric-zemmour.jpg",
+      "photoHd": "photos/personnalites/hd/eric-zemmour.jpg",
+      "parti": "REC",
+      "credit": "Anh De France, CC0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Eric Zemmour",
+     "url": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
+     "media": "BFMTV",
+     "date": "2026-12-07T05:29:03.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Éric Zemmour : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-07T05:29:03.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "gouvernement",
+    "vignette": "gouvernement"
+   },
+   "articles": [
+    {
+     "titre": "Sébastien Lecornu Premier ministre",
+     "url": "https://www.bfmtv.com/politique/gouvernement/sebastien-lecornu-premier-ministre_DN-202509100375.html",
+     "media": "BFMTV",
+     "date": "2026-12-07T05:29:03.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Premier ministre : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Gouvernement",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-07T05:29:03.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Fabien Roussel",
+      "photo": "photos/personnalites/fabien-roussel.jpg",
+      "photoHd": "photos/personnalites/hd/fabien-roussel.jpg",
+      "parti": "GDR",
+      "credit": "Zouhair NAKARA, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Fabien Roussel",
+     "url": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
+     "media": "BFMTV",
+     "date": "2026-12-07T05:29:03.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Fabien Roussel : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Fabien Roussel : secrétaire national du Parti communiste français",
      "source": "Wikipédia (infobox du parti)"
     }
    ]
@@ -4062,33 +3880,6 @@
    },
    "fait": "Conseil communautaire du Haut-Pays-du-Velay : il reste encore du chemin avant la parité",
    "accroche": "Conseil communautaire du Haut-Pays-du-Velay : il reste encore du chemin avant la parité",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-07T05:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "L’éditorial. De l’usage du service public",
-     "url": "https://www.dna.fr/politique/2026/12/07/de-l-usage-du-service-public",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-07T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : opinion d'un média",
-    "origine": "regles"
-   },
    "rubrique": "Politique"
   },
   {
@@ -4725,8 +4516,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Place",
-    "origine": "dossier"
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Gouvernement"
   },
@@ -4857,9 +4649,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Emmanuel",
+    "origine": "dossier"
    },
    "rubrique": "Politique"
   },
@@ -5516,6 +5307,172 @@
      "source": "Assemblée nationale (open data)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Libération"
+   ],
+   "derniere": "2026-12-06T20:07:45.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "Procès de Bolloré pour corruption : en Afrique, le milliardaire est loin d’avoir perdu sa mainmise",
+     "url": "https://www.liberation.fr/idees-et-debats/editorial/proces-de-bollore-pour-corruption-en-afrique-le-milliardaire-est-loin-davoir-perdu-sa-mainmise-20261206_7X3FOJYOG5FN7AXOJBRSKI7ZMY/",
+     "media": "Libération",
+     "date": "2026-12-06T20:07:45.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Justice : actualité de la justice",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Procès de Bolloré pour corruption : en Afrique",
+   "accroche": "Procès de Bolloré pour corruption : en Afrique",
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Obs"
+   ],
+   "derniere": "2026-12-06T19:32:35.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Raphaël Glucksmann",
+      "photo": "photos/personnalites/raphael-glucksmann.jpg",
+      "photoHd": "photos/personnalites/hd/raphael-glucksmann.jpg",
+      "parti": "PP",
+      "credit": "Librairie Mollat, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Pour son premier grand meeting, Raphaël Glucksmann se pose en défenseur de « la France Libre »",
+     "url": "https://www.nouvelobs.com/politique/20261206.OBS159087/pour-son-premier-grand-meeting-raphael-glucksmann-se-pose-en-defenseur-de-la-france-libre.html",
+     "media": "L'Obs",
+     "date": "2026-12-06T19:32:35.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Raphaël Glucksmann : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-06T19:25:59.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Les Fontenelles. Le bureau du Parc naturel régional du Doubs Horloger est au travail",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/06/le-bureau-du-parc-naturel-regional-du-doubs-horloger-est-au-travail",
+     "media": "L'Est républicain",
+     "date": "2026-12-06T19:25:59.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Les Fontenelles : organisation territoriale",
+    "origine": "regles"
+   },
+   "fait": "Le bureau du Parc naturel régional du Doubs Horloger est au travail",
+   "accroche": "Le bureau du Parc naturel régional du Doubs Horloger est au travail",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Monde"
+   ],
+   "derniere": "2026-12-06T19:24:33.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Entre Marine Le Pen et Giorgia Meloni, un rapprochement sans effusions",
+     "url": "https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html",
+     "media": "Le Monde",
+     "date": "2026-12-06T19:24:33.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-06T19:24:17.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Élections en Dordogne : les quatre sièges vacants du Conseil municipal de Vézac pourvus dès le premier tour",
+     "url": "https://www.sudouest.fr/dordogne/elections-en-dordogne-les-quatre-sieges-vacants-du-conseil-municipal-de-vezac-pourvus-des-le-premier-tour-31815927.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-06T19:24:17.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Élections en Dordogne : conseil municipal",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
   }
  ]
 }
