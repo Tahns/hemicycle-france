@@ -1,8 +1,44 @@
 {
- "lastUpdated": "2026-12-03T11:47:03.058Z",
+ "lastUpdated": "2026-12-08T14:06:34.680Z",
  "source": "Commission des sondages — notices déposées",
  "sourceUrl": "https://www.commission-des-sondages.fr/notices/",
  "enquetes": [
+  {
+   "institut": "Odoxa",
+   "media": null,
+   "terrain": {
+    "debut": "2026-12-02",
+    "fin": "2026-12-03"
+   },
+   "echantillon": null,
+   "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2447",
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+   "integre": false
+  },
+  {
+   "institut": "Ipsos",
+   "media": "Enquete électorale",
+   "terrain": {
+    "debut": "2026-11-26",
+    "fin": "2026-12-03"
+   },
+   "echantillon": 12490,
+   "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2444",
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf",
+   "integre": false
+  },
+  {
+   "institut": "Harris",
+   "media": "M6 , RTL et L’Express",
+   "terrain": {
+    "debut": "2026-12-02",
+    "fin": "2026-12-03"
+   },
+   "echantillon": 2103,
+   "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2443",
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+   "integre": true
+  },
   {
    "institut": "Ifop",
    "media": "1er decembre",
@@ -158,57 +194,273 @@
    "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2376",
    "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10351-pres-iv-ifop-lci-3-novembre.pdf",
    "integre": true
-  },
-  {
-   "institut": "Cluster17",
-   "media": "Politico",
-   "terrain": {
-    "debut": "2026-10-19",
-    "fin": "2026-10-22"
-   },
-   "echantillon": 2817,
-   "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2361",
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf",
-   "integre": true
-  },
-  {
-   "institut": "Ipsos",
-   "media": "Fiche méthodologique Ce rapport a été élaboré dans",
-   "terrain": {
-    "debut": "2026-10-21",
-    "fin": "2026-10-22"
-   },
-   "echantillon": 1069,
-   "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2357",
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf",
-   "integre": true
-  },
-  {
-   "institut": "OpinionWay",
-   "media": "Cnews",
-   "terrain": {
-    "debut": "2026-10-21",
-    "fin": "2026-10-22"
-   },
-   "echantillon": 1033,
-   "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2352",
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf",
-   "integre": true
-  },
-  {
-   "institut": "Harris",
-   "media": "M6 et RTL",
-   "terrain": {
-    "debut": "2026-10-19",
-    "fin": "2026-10-21"
-   },
-   "echantillon": 2094,
-   "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2351",
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
-   "integre": true
   }
  ],
  "notices": [
+  {
+   "id": 2447,
+   "titre": "10419 Pres IV ODOXA 8 decembre",
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2447",
+   "iv": true,
+   "terrain": {
+    "debut": "2026-12-02",
+    "fin": "2026-12-03"
+   },
+   "echantillon": null,
+   "commanditaire": null,
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+   "resultats": null,
+   "institut": "Odoxa",
+   "media": null
+  },
+  {
+   "id": 2445,
+   "titre": "10416 Pres rapports PR et presse politique presidentielle IFOP Les Echos 3 décembre",
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2445",
+   "iv": false,
+   "terrain": {
+    "debut": "2026-10-23",
+    "fin": "2026-10-27"
+   },
+   "echantillon": 2000,
+   "commanditaire": null,
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10416-pres-rapports-pr-et-presse-politique-presidentielle-ifop-les-echos-3-decembre.pdf",
+   "institut": "Ifop",
+   "media": "rapports PR et presse politique presidentielle Les Echos"
+  },
+  {
+   "id": 2444,
+   "titre": "10415 Pres Enquete électorale V4 IPSOS BVA 6 décembre",
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2444",
+   "iv": true,
+   "terrain": {
+    "debut": "2026-11-26",
+    "fin": "2026-12-03"
+   },
+   "echantillon": 12490,
+   "commanditaire": null,
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf",
+   "resultats": null,
+   "institut": "Ipsos",
+   "media": "Enquete électorale"
+  },
+  {
+   "id": 2443,
+   "titre": "10414 Pres IV TOLUNA HARRIS INTERACTIVE RTL 6 decembre",
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2443",
+   "iv": true,
+   "terrain": {
+    "debut": "2026-12-02",
+    "fin": "2026-12-03"
+   },
+   "echantillon": 2103,
+   "commanditaire": "M6 , RTL et L’Express",
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf",
+   "resultats": {
+    "hypotheses1T": [
+     {
+      "label": "Gabriel Attal, Édouard Philippe et Marine Tondelier",
+      "scores": {
+       "Nathalie Arthaud": 1,
+       "Jean-Luc Mélenchon": 17,
+       "Fabien Roussel": 1,
+       "Marine Tondelier": 1,
+       "Raphaël Glucksmann": 9,
+       "Gabriel Attal": 5,
+       "Édouard Philippe": 6,
+       "Dominique de Villepin": 2,
+       "David Lisnard": 16,
+       "Bruno Retailleau": 4,
+       "Nicolas Dupont-Aignan": 1,
+       "Marine Le Pen": 31,
+       "Éric Zemmour": 5,
+       "Teddy Riner": 1
+      }
+     },
+     {
+      "label": "Gabriel Attal et Édouard Philippe",
+      "scores": {
+       "Nathalie Arthaud": 1,
+       "Jean-Luc Mélenchon": 17,
+       "Fabien Roussel": 1,
+       "Raphaël Glucksmann": 10,
+       "Gabriel Attal": 5,
+       "Édouard Philippe": 6,
+       "Dominique de Villepin": 2,
+       "David Lisnard": 16,
+       "Bruno Retailleau": 4,
+       "Nicolas Dupont-Aignan": 1,
+       "Marine Le Pen": 31,
+       "Éric Zemmour": 5,
+       "Teddy Riner": 1
+      }
+     },
+     {
+      "label": "Édouard Philippe et Marine Tondelier",
+      "scores": {
+       "Nathalie Arthaud": 1,
+       "Jean-Luc Mélenchon": 18,
+       "Fabien Roussel": 1,
+       "Marine Tondelier": 1,
+       "Raphaël Glucksmann": 10,
+       "Édouard Philippe": 8,
+       "Dominique de Villepin": 2,
+       "David Lisnard": 18,
+       "Bruno Retailleau": 3,
+       "Nicolas Dupont-Aignan": 1,
+       "Marine Le Pen": 32,
+       "Éric Zemmour": 4,
+       "Teddy Riner": 1
+      }
+     },
+     {
+      "label": "Édouard Philippe",
+      "scores": {
+       "Nathalie Arthaud": 1,
+       "Jean-Luc Mélenchon": 18,
+       "Fabien Roussel": 2,
+       "Raphaël Glucksmann": 10,
+       "Édouard Philippe": 8,
+       "Dominique de Villepin": 2,
+       "David Lisnard": 17,
+       "Bruno Retailleau": 4,
+       "Nicolas Dupont-Aignan": 1,
+       "Marine Le Pen": 32,
+       "Éric Zemmour": 4,
+       "Teddy Riner": 1
+      }
+     },
+     {
+      "label": "Gabriel Attal et Marine Tondelier",
+      "scores": {
+       "Nathalie Arthaud": 1,
+       "Jean-Luc Mélenchon": 17,
+       "Fabien Roussel": 2,
+       "Marine Tondelier": 1,
+       "Raphaël Glucksmann": 11,
+       "Gabriel Attal": 6,
+       "Dominique de Villepin": 2,
+       "David Lisnard": 16,
+       "Bruno Retailleau": 5,
+       "Nicolas Dupont-Aignan": 1,
+       "Marine Le Pen": 33,
+       "Éric Zemmour": 4,
+       "Teddy Riner": 1
+      }
+     },
+     {
+      "label": "Gabriel Attal",
+      "scores": {
+       "Nathalie Arthaud": 1,
+       "Jean-Luc Mélenchon": 18,
+       "Fabien Roussel": 2,
+       "Raphaël Glucksmann": 11,
+       "Gabriel Attal": 6,
+       "Dominique de Villepin": 2,
+       "David Lisnard": 17,
+       "Bruno Retailleau": 4,
+       "Nicolas Dupont-Aignan": 1,
+       "Marine Le Pen": 33,
+       "Éric Zemmour": 4,
+       "Teddy Riner": 1
+      }
+     }
+    ],
+    "hypotheses2T": [
+     {
+      "candidats": [
+       "Jean-Luc Mélenchon",
+       "Marine Le Pen"
+      ],
+      "scores": {
+       "Jean-Luc Mélenchon": 31,
+       "Marine Le Pen": 69
+      }
+     },
+     {
+      "candidats": [
+       "David Lisnard",
+       "Marine Le Pen"
+      ],
+      "scores": {
+       "David Lisnard": 50,
+       "Marine Le Pen": 50
+      }
+     }
+    ]
+   },
+   "institut": "Harris",
+   "media": "M6 , RTL et L’Express"
+  },
+  {
+   "id": 2441,
+   "titre": "10413 Pres Pression proches CSA 4 decembre",
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2441",
+   "iv": false,
+   "terrain": null,
+   "echantillon": 1000,
+   "commanditaire": null,
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10413-pres-pression-proches-csa-4-decembre.pdf",
+   "institut": "CSA",
+   "media": "Pression proches"
+  },
+  {
+   "id": 2442,
+   "titre": "10412 Pres Barometre politique YOUGOV Le HuffPost 3 décembre",
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2442",
+   "iv": false,
+   "terrain": {
+    "debut": "2026-11-30",
+    "fin": "2026-12-03"
+   },
+   "echantillon": 1000,
+   "commanditaire": null,
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10412-pres-barometre-politique-yougov-le-huffpost-3-decembre.pdf",
+   "institut": "YouGov",
+   "media": "politique Le HuffPost"
+  },
+  {
+   "id": 2440,
+   "titre": "10411 Pres Observatoire politique ELABE 3 decembre",
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2440",
+   "iv": false,
+   "terrain": {
+    "debut": "2026-12-01",
+    "fin": "2026-12-02"
+   },
+   "echantillon": null,
+   "commanditaire": null,
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10411-pres-observatoire-politique-elabe-3-decembre.pdf",
+   "institut": "Elabe",
+   "media": "Observatoire politique"
+  },
+  {
+   "id": 2448,
+   "titre": "10410 Pres Les Français et la fonction publique ELABE 3 decembre",
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2448",
+   "iv": false,
+   "terrain": {
+    "debut": "2026-12-01",
+    "fin": "2026-12-02"
+   },
+   "echantillon": null,
+   "commanditaire": null,
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10410-pres-les-francais-et-la-fonction-publique-elabe-3-decembre.pdf",
+   "institut": "Elabe",
+   "media": "Les Français et la fonction publique"
+  },
+  {
+   "id": 2438,
+   "titre": "10409 Pres les violences dans la campagne ODOXA 3 decembre",
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2438",
+   "iv": false,
+   "terrain": null,
+   "echantillon": null,
+   "commanditaire": null,
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10409-pres-les-violences-dans-la-campagne-odoxa-3-decembre.pdf",
+   "institut": "Odoxa",
+   "media": "les violences dans la campagne"
+  },
   {
    "id": 2434,
    "titre": "10408 Pres Les Français et les violences dans la campagne électorale et dans les rues ELABE 3 décembre",
@@ -928,21 +1180,6 @@
    "media": "M6 et RTL"
   },
   {
-   "id": 2382,
-   "titre": "10361 Pres Le regard des Français sur l'avenir IFOP 6 novembre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2382",
-   "iv": false,
-   "terrain": {
-    "debut": "2026-10-22",
-    "fin": "2026-10-23"
-   },
-   "echantillon": 1010,
-   "commanditaire": null,
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10361-pres-le-regard-des-francais-sur-l-avenir-ifop-6-novembre.pdf",
-   "institut": "Ifop",
-   "media": "Le regard des Français sur l'avenir"
-  },
-  {
    "id": 2384,
    "titre": "10360 Pres barometre politique YOUGOV Le Huffpost 6 novembre",
    "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2384",
@@ -1085,36 +1322,6 @@
    "media": "dette publique Le Figaro"
   },
   {
-   "id": 2370,
-   "titre": "10348 Pres doublage et IA IFOP Novembre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2370",
-   "iv": false,
-   "terrain": {
-    "debut": "2026-10-22",
-    "fin": "2026-10-23"
-   },
-   "echantillon": 1010,
-   "commanditaire": null,
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10348-pres-doublage-et-ia-ifop-novembre.pdf",
-   "institut": "Ifop",
-   "media": "doublage et IA Novembre"
-  },
-  {
-   "id": 2368,
-   "titre": "10347 Pres accompagnement fin de vie IFOP 2 novembre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2368",
-   "iv": false,
-   "terrain": {
-    "debut": "2026-10-12",
-    "fin": "2026-10-19"
-   },
-   "echantillon": 1004,
-   "commanditaire": null,
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10347-pres-accompagnement-fin-de-vie-ifop-2-novembre.pdf",
-   "institut": "Ifop",
-   "media": "accompagnement fin de vie"
-  },
-  {
    "id": 2366,
    "titre": "10346 Pres autodefense commerçants CSA Cnews 30 octobre",
    "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2366",
@@ -1170,184 +1377,6 @@
    "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10342-pres-revendications-mobilisations-sociales-elabe-28-octobre.pdf",
    "institut": "Elabe",
    "media": "revendications mobilisations sociales"
-  },
-  {
-   "id": 2367,
-   "titre": "10341 Pres niche parlementaire LFI THI 28 octobre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2367",
-   "iv": false,
-   "terrain": {
-    "debut": "2026-10-16",
-    "fin": "2026-10-19"
-   },
-   "echantillon": 1067,
-   "commanditaire": null,
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10341-pres-niche-parlementaire-lfi-thi-28-octobre.pdf",
-   "institut": null,
-   "media": "niche parlementaire LFI THI"
-  },
-  {
-   "id": 2359,
-   "titre": "10340 Pres Barometre politique ODOXA 27 octobre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2359",
-   "iv": false,
-   "terrain": {
-    "debut": "2026-10-21",
-    "fin": "2026-10-22"
-   },
-   "echantillon": null,
-   "commanditaire": null,
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10340-pres-barometre-politique-odoxa-27-octobre.pdf",
-   "institut": "Odoxa",
-   "media": "politique"
-  },
-  {
-   "id": 2361,
-   "titre": "10339 Pres IV CLUSTER17 Politico 26 octobre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2361",
-   "iv": true,
-   "terrain": {
-    "debut": "2026-10-19",
-    "fin": "2026-10-22"
-   },
-   "echantillon": 2817,
-   "commanditaire": null,
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf",
-   "resultats": null,
-   "institut": "Cluster17",
-   "media": "Politico"
-  },
-  {
-   "id": 2357,
-   "titre": "10338 Pres IV IPSOS BVA Le Parisien 24 octobre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2357",
-   "iv": true,
-   "terrain": {
-    "debut": "2026-10-21",
-    "fin": "2026-10-22"
-   },
-   "echantillon": 1069,
-   "commanditaire": "Fiche méthodologique Ce rapport a été élaboré dans",
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf",
-   "resultats": null,
-   "institut": "Ipsos",
-   "media": "Fiche méthodologique Ce rapport a été élaboré dans"
-  },
-  {
-   "id": 2356,
-   "titre": "10337 Pres indices popularite executif CSA JDD 24 octobre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2356",
-   "iv": false,
-   "terrain": null,
-   "echantillon": 1000,
-   "commanditaire": null,
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10337-pres-indices-popularite-executif-csa-jdd-24-octobre.pdf",
-   "institut": "CSA",
-   "media": "indices popularite executif JDD"
-  },
-  {
-   "id": 2355,
-   "titre": "10336 Pres immigration violences urbaines CSA Cnews 22 octobre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2355",
-   "iv": false,
-   "terrain": {
-    "debut": "2026-10-20",
-    "fin": "2026-10-21"
-   },
-   "echantillon": 1000,
-   "commanditaire": null,
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10336-pres-immigration-violences-urbaines-csa-cnews-22-octobre.pdf",
-   "institut": "CSA",
-   "media": "immigration violences urbaines Cnews"
-  },
-  {
-   "id": 2354,
-   "titre": "10335 Pres etat urgence CSA Cnews 22 octobre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2354",
-   "iv": false,
-   "terrain": {
-    "debut": "2026-10-20",
-    "fin": "2026-10-21"
-   },
-   "echantillon": 1000,
-   "commanditaire": null,
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10335-pres-etat-urgence-csa-cnews-22-octobre.pdf",
-   "institut": "CSA",
-   "media": "etat urgence Cnews"
-  },
-  {
-   "id": 2353,
-   "titre": "10334 Pres aides sociales CSA Cnews 22 octobre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2353",
-   "iv": false,
-   "terrain": {
-    "debut": "2026-10-20",
-    "fin": "2026-10-21"
-   },
-   "echantillon": 1000,
-   "commanditaire": null,
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10334-pres-aides-sociales-csa-cnews-22-octobre.pdf",
-   "institut": "CSA",
-   "media": "aides sociales Cnews"
-  },
-  {
-   "id": 2352,
-   "titre": "10333 Pres IV OPINIONWAY Cnews 22 octobre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2352",
-   "iv": true,
-   "terrain": {
-    "debut": "2026-10-21",
-    "fin": "2026-10-22"
-   },
-   "echantillon": 1033,
-   "commanditaire": null,
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf",
-   "resultats": null,
-   "institut": "OpinionWay",
-   "media": "Cnews"
-  },
-  {
-   "id": 2351,
-   "titre": "10332 Pres IV TOLUNA HARRIS INTERACTIVE 23 octobre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2351",
-   "iv": true,
-   "terrain": {
-    "debut": "2026-10-19",
-    "fin": "2026-10-21"
-   },
-   "echantillon": 2094,
-   "commanditaire": "M6 et RTL",
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf",
-   "resultats": null,
-   "institut": "Harris",
-   "media": "M6 et RTL"
-  },
-  {
-   "id": 2348,
-   "titre": "10331 Pres Les violences du 17 octobre ODOXA 22 octobre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2348",
-   "iv": false,
-   "terrain": null,
-   "echantillon": null,
-   "commanditaire": null,
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10331-pres-les-violences-du-17-octobre-odoxa-22-octobre.pdf",
-   "institut": "Odoxa",
-   "media": "Les violences du 17 octobre"
-  },
-  {
-   "id": 2349,
-   "titre": "10329 Pres Manifestations du 17 octobre et violences ELABE 21 octobre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2349",
-   "iv": false,
-   "terrain": {
-    "debut": "2026-10-20",
-    "fin": "2026-10-21"
-   },
-   "echantillon": null,
-   "commanditaire": null,
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/octobre/10329-pres-manifestations-du-17-octobre-et-violences-elabe-21-octobre.pdf",
-   "institut": "Elabe",
-   "media": "Manifestations du 17 octobre et violences"
   }
  ]
 }

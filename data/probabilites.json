@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-08T00:00:53.690Z",
+  "lastUpdated": "2026-12-08T14:06:34.787Z",
   "methode": {
     "instituts": 8,
-    "duels": 5,
+    "duels": 6,
     "tirages": 20000,
     "ecartPremierTour": 4.4,
     "ecartSecondTour": 4.8,
@@ -15,70 +15,63 @@
     {
       "nom": "Marine Le Pen",
       "parti": "RN",
-      "intention": 33.5,
+      "intention": 33.7,
       "secondTour": 100,
       "victoire": 96.2
     },
     {
       "nom": "Jean-Luc Mélenchon",
       "parti": "LFI",
-      "intention": 17.5,
-      "secondTour": 75.6,
+      "intention": 17.4,
+      "secondTour": 75.2,
       "victoire": 0
     },
     {
       "nom": "Édouard Philippe",
       "parti": "HOR",
-      "intention": 12.3,
-      "secondTour": 13,
-      "victoire": 1.9
+      "intention": 12,
+      "secondTour": 12.3,
+      "victoire": 1.8
     },
     {
       "nom": "Raphaël Glucksmann",
       "parti": "PP",
-      "intention": 11.7,
-      "secondTour": 9.7,
-      "victoire": 0.6
+      "intention": 11.6,
+      "secondTour": 10.1,
+      "victoire": 0.8
     },
     {
       "nom": "David Lisnard",
       "parti": "NE",
-      "intention": 8.5,
-      "secondTour": 1.1,
-      "victoire": 0
+      "intention": 9.3,
+      "secondTour": 2,
+      "victoire": 1
     },
     {
       "nom": "Gabriel Attal",
       "parti": "RE",
       "intention": 7.3,
-      "secondTour": 0.4,
+      "secondTour": 0.3,
       "victoire": 0
     },
     {
       "nom": "Bruno Retailleau",
       "parti": "LR",
-      "intention": 6.3,
+      "intention": 6.2,
       "secondTour": 0.1,
       "victoire": 0
     },
     {
       "nom": "Éric Zemmour",
       "parti": "REC",
-      "intention": 3.7,
+      "intention": 3.8,
       "secondTour": 0,
       "victoire": 0
     },
     {
       "nom": "Marine Tondelier",
       "parti": "LE",
-      "intention": 3.1,
-      "secondTour": 0,
-      "victoire": 0
-    },
-    {
-      "nom": "Nicolas Dupont-Aignan",
-      "parti": "DLF",
-      "intention": 1.9,
+      "intention": 3,
       "secondTour": 0,
       "victoire": 0
     },
@@ -90,9 +83,16 @@
       "victoire": 0
     },
     {
+      "nom": "Nicolas Dupont-Aignan",
+      "parti": "DLF",
+      "intention": 1.9,
+      "secondTour": 0,
+      "victoire": 0
+    },
+    {
       "nom": "Dominique de Villepin",
       "parti": "LFH",
-      "intention": 1.6,
+      "intention": 1.7,
       "secondTour": 0,
       "victoire": 0
     },
@@ -104,14 +104,14 @@
       "victoire": 0
     }
   ],
-  "duelNonTeste": 1.2,
+  "duelNonTeste": 0.1,
   "finales": [
     {
       "candidats": [
         "Jean-Luc Mélenchon",
         "Marine Le Pen"
       ],
-      "probabilite": 75.6,
+      "probabilite": 75.2,
       "victoire": {
         "Jean-Luc Mélenchon": 0,
         "Marine Le Pen": 100
@@ -122,10 +122,10 @@
         "Marine Le Pen",
         "Édouard Philippe"
       ],
-      "probabilite": 13,
+      "probabilite": 12.3,
       "victoire": {
-        "Marine Le Pen": 85.2,
-        "Édouard Philippe": 14.8
+        "Marine Le Pen": 85.3,
+        "Édouard Philippe": 14.7
       }
     },
     {
@@ -133,10 +133,10 @@
         "Marine Le Pen",
         "Raphaël Glucksmann"
       ],
-      "probabilite": 9.7,
+      "probabilite": 10,
       "victoire": {
-        "Marine Le Pen": 93.6,
-        "Raphaël Glucksmann": 6.4
+        "Marine Le Pen": 92.2,
+        "Raphaël Glucksmann": 7.8
       }
     },
     {
@@ -144,18 +144,21 @@
         "David Lisnard",
         "Marine Le Pen"
       ],
-      "probabilite": 1.1,
-      "victoire": null
+      "probabilite": 2,
+      "victoire": {
+        "David Lisnard": 51,
+        "Marine Le Pen": 49
+      }
     },
     {
       "candidats": [
         "Gabriel Attal",
         "Marine Le Pen"
       ],
-      "probabilite": 0.4,
+      "probabilite": 0.3,
       "victoire": {
-        "Gabriel Attal": 8,
-        "Marine Le Pen": 92
+        "Gabriel Attal": 6,
+        "Marine Le Pen": 94
       }
     },
     {
