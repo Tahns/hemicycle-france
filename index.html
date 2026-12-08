@@ -110,17 +110,17 @@
      ========================================================= */
   :root{
     color-scheme:light;
-    --bg:#F5F1E8;            /* papier */
-    --bg-elevated:#FBF9F4;   /* encarts */
-    --bg-elevated-2:#EDE7DA; /* aplats */
-    --border:#D3CBBA;        /* filet clair */
-    --border-soft:#E4DDCE;
-    --ink:#1C1B18;           /* filet fort, texte */
-    --text:#1C1B18;
-    --text-soft:#47443D;
-    --text-faint:#625D53;    /* ≥ 4,5:1 sur le papier (WCAG AA) */
+    --bg:#F6F7FB;            /* papier froid, plus clair */
+    --bg-elevated:#FFFFFF;   /* encarts */
+    --bg-elevated-2:#E9EDF7; /* aplats */
+    --border:#CDD3E2;        /* filet clair */
+    --border-soft:#E1E5F0;
+    --ink:#141A33;           /* filet fort, texte */
+    --text:#141A33;
+    --text-soft:#3A4160;
+    --text-faint:#586079;    /* ≥ 4,5:1 sur le papier (WCAG AA) */
     --accent:#1B3A8C;        /* bleu République */
-    --accent-dim:rgba(27,58,140,.08);
+    --accent-dim:rgba(27,58,140,.09);
     --vert:#2E6B3F;
     --vert-dim:rgba(46,107,63,.10);
     --rouge:#B3261E;
@@ -137,15 +137,15 @@
     /* Échelle d'espacement */
     --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px;
     /* Rayons */
-    --r-1:3px; --r-2:6px; --r-3:12px; --r-pill:999px;
+    --r-1:10px; --r-2:12px; --r-3:18px; --r-pill:999px;
     /* Filets : fin, fort (encre), épais (double filet d'en-tête) */
     --filet:1px; --filet-fort:2px; --filet-epais:3px;
     /* Tailles de texte */
-    --fs-xs:12px; --fs-sm:13px; --fs-md:14px; --fs-base:15px; --fs-16:16px; --fs-lg:18px; --fs-h3:20px; --fs-xl:24px; --fs-2xl:32px; --fs-3xl:48px;
+    --fs-xs:12px; --fs-sm:13px; --fs-md:15px; --fs-base:16px; --fs-16:16px; --fs-lg:18px; --fs-h3:20px; --fs-xl:24px; --fs-2xl:32px; --fs-3xl:48px;
     --fs-etiquette:12px; --fs-h2:clamp(26px,3.6vw,36px); --fs-h1:clamp(34px,6vw,58px);
     --ls-etiquette:.1em;
     --voile:rgba(28,27,24,.5);
-    --ombre:3px 3px 0 var(--border);   /* ombre dure, jamais floue */
+    --ombre:0 2px 12px rgba(20,26,51,.09);   /* ombre douce */
     /* Couleurs de données : votes (pour / contre / abstention) et partis, toujours lues ici */
     --vote-pour:var(--vert); --vote-contre:var(--rouge); --vote-abst:var(--ambre);
     /* Séries du graphique des sondages : couleurs des partis, ajustées pour rester distinctes
@@ -941,7 +941,7 @@
   .accueil-hero{display:flex; align-items:center; gap:var(--s5); margin:0 0 var(--s5); padding:var(--s5); background:var(--accent); color:var(--sur-couleur); border-radius:var(--r-1);}
   .accueil-hero-svg{flex:0 0 190px; width:190px; height:auto; fill:none; stroke:#fff; stroke-width:14; stroke-linecap:round;}
   .accueil-hero-svg .a2{stroke:#E5364B;} .accueil-hero-svg .a3{stroke:#fff;} .accueil-hero-svg circle{fill:#fff; stroke:none;}
-  .accueil-hero-titre{font-family:var(--serif, Georgia, serif); font-size:clamp(1.6rem, 4.6vw, 2.6rem); line-height:1.1; margin:0 0 var(--s3); color:inherit;}
+  .accueil-hero-titre{font-family:var(--font-display); font-size:clamp(1.6rem, 4.6vw, 2.6rem); line-height:1.1; margin:0 0 var(--s3); color:inherit;}
   .accueil-hero-texte{margin:0 0 var(--s4); max-width:56ch; font-size:1.05rem; line-height:1.45; color:inherit;}
   .accueil-hero-form{display:flex; gap:var(--s3); flex-wrap:wrap;}
   .accueil-hero-form input{flex:1 1 220px; min-width:0; padding:14px 16px; font-size:1rem; border:2px solid #fff; border-radius:var(--r-1); background:#fff; color:#111216;}
