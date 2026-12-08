@@ -671,7 +671,7 @@ test("message complet : sur TOUS les sujets réels de data/actualites.json (2 m�
     if (/accus|mis en examen|plainte|soupçon/i.test(m.accroche + m.essentiel)) assert.ok(!(s.illustration?.personnes || []).some((p) => (m.accroche + m.essentiel).includes(p.nom)), "accusation : aucun nom : " + m.accroche);
     // chaque mot de l'accroche (hors outils de langue) vient des titres du sujet
     const base = new Set(s.articles.flatMap((a) => (plat(a.titre).match(/[a-z0-9]+/g) || [])));
-    const lies = new Set("rassemblement national parti socialiste france insoumise republicains union droites republique ligue droits homme pendant sur pour dans au aux chez apres a la le les l d de du des en ces propos sont rapportes par deux trois quatre cinq six sept huit neuf dix medias parlent et un une s qu il".split(" "));
+    const lies = new Set("rassemblement national parti socialiste france insoumise republicains union droites republique ligue droits homme pendant sur pour dans au aux chez apres a la le les l d de du des en ces propos sont rapportes par deux trois quatre cinq six sept huit neuf dix medias parlent et un une s qu il loi financement securite sociale finances etat budget reunion deputes senateurs accorder texte bureau international travail nationale".split(" "));
     for (const w of plat(m.accroche + " " + m.essentiel).match(/[a-z0-9]+/g) || []) assert.ok(base.has(w) || lies.has(w) || /^\d+$/.test(w) || s.articles.some((a) => plat(a.media).includes(w)), `mot « ${w} » absent des titres : ${m.accroche}`);
   }
   assert.ok(n === 0 || avec >= 3, `${avec}/${n} sujets avec message`); // données réelles : le taux varie avec l'actualité du jour

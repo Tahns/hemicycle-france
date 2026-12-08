@@ -95,7 +95,7 @@ async function main() {
   const res = await fetchPoli(LISTE, { headers: { "User-Agent": USER_AGENT } });
   if (!res.ok) throw new Error(`liste des notices : HTTP ${res.status}`);
   const html = await res.text();
-  const lignes = [...html.matchAll(/<a href="(\/notices\/medias\/fichiers\/add\/(\d+))"[^>]*>([^<]+)<\/a>/g)]
+  const lignes = [...html.matchAll(/<a href="(\/(?:notices\/)?medias\/fichiers\/add\/(\d+))"[^>]*>([^<]+)<\/a>/g)]
     .map(([, lienRel, id, titre]) => ({ id: +id, url: BASE + lienRel, titre: texte(titre) }))
     .filter((n) => /^\d+\s+Pres\b/i.test(n.titre));
   if (lignes.length < 10) throw new Error(`seulement ${lignes.length} notice(s) « Pres » trouvée(s) : format de la page changé ?`);
