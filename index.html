@@ -965,6 +965,10 @@
   .actu-accueil > .actu-accueil-tete, .actu-accueil > .actu-actions, .actu-accueil > .actu-dossier, .actu-accueil > .actu-toutes{grid-column:1 / -1;}
   .actu-accueil > .actu-sujet{background:var(--bg-elevated); border:1px solid var(--border-soft); border-radius:var(--r-3); padding:var(--s4); box-shadow:var(--ombre); align-content:start;}
   .actu-accueil > .actu-sujet.actu-une{grid-column:1 / -1;}
+  /* Accueil : un dossier ne montre que ses 3 premiers titres (la suite est dans « Toutes les actualités ») */
+  .actu-accueil .actu-dossier-liste li:nth-child(n+4){display:none;}
+  .actu-accueil .actu-dossier{padding-block:var(--s4);}
+  .actu-accueil .actu-dossier-medias{display:none;}
   .accueil-hero{display:flex; align-items:center; gap:var(--s5); margin:0 0 var(--s5); padding:var(--s5); background:var(--accent); color:var(--sur-couleur); border-radius:var(--r-1);}
   .accueil-hero-svg{flex:0 0 190px; width:190px; height:auto; fill:none; stroke:#fff; stroke-width:14; stroke-linecap:round;}
   .accueil-hero-svg .a2{stroke:#E5364B;} .accueil-hero-svg .a3{stroke:#fff;} .accueil-hero-svg circle{fill:#fff; stroke:none;}
