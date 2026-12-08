@@ -28,7 +28,7 @@ import { ecrireSiChange } from "./garde.js";
 import { fetchPoli } from "./http.js";
 import { readFile, writeFile } from "fs/promises";
 import path from "path";
-import { extraireResultats, extraireResultatsGraphiques, elementsPages, construireEntrees, fusionnerNotices, regrouperEntrees, ouvrirPdf, textePages, periodeReserve, cleInstitut } from "./resultats-notice.js";
+import { extraireResultats, extraireResultatsGraphiques, extraireResultatsBarres, elementsPages, construireEntrees, fusionnerNotices, regrouperEntrees, ouvrirPdf, textePages, periodeReserve, cleInstitut } from "./resultats-notice.js";
 
 const DATA_FILE = path.resolve("data/sondages-veille.json");
 const SONDAGES = path.resolve("data/sondages.json");
@@ -60,6 +60,32 @@ async function lirePdf(url) {
   return { t, doc, debut, urlFinale };
 }
 
+/**
+ * Odoxa : la notice officielle ne donne que le questionnaire ; les résultats sont dans le rapport PDF publié sur odoxa.fr.
+ * Le rapport n'est retenu que s'il porte la même taille d'échantillon que la notice (garde-fou : un autre sondage ne passe pas).
+ */
+async function rapportOdoxa(info, candidats, avertir) {
+  if (!(info.echantillon >= 500)) return null;
+  try {
+    const liste = await (await fetchPoli("https://www.odoxa.fr/les-sondages/", { headers: { "User-Agent": USER_AGENT } })).text();
+    const pages = [...new Set([...liste.matchAll(/href="(https:\/\/www\.odoxa\.fr\/sondage\/[^"]+)"/g)].map((m) => m[1]))].slice(0, 12);
+    const motif = String(info.echantillon).replace(/(\d)(?=(\d{3})$)/, "$1[  ]?");
+    for (const page of pages) {
+      const html = await (await fetchPoli(page, { headers: { "User-Agent": USER_AGENT } })).text();
+      const pdf = html.match(/https:\/\/www\.odoxa\.fr\/wp-content\/uploads\/[^"'\s]*Intentions-de-vote[^"'\s]*\.pdf/i)?.[0];
+      if (!pdf) continue;
+      const { doc } = await ouvrirPdf(pdf, fetchPoli, { "User-Agent": USER_AGENT });
+      const debut = (await textePages(doc, 1, 6)).join(" ").replace(/\s+/g, " ");
+      if (!new RegExp(`(?<![\\d,])${motif}(?![\\d])`).test(debut)) continue;
+      const r = extraireResultatsBarres(await elementsPages(doc), { candidats, journal: avertir });
+      if (r) log(`notice ${info.id} : résultats lus dans le rapport Odoxa (${pdf.split("/").pop()}).`);
+      return r;
+    }
+    avertir("aucun rapport Odoxa publié avec le même échantillon que la notice");
+  } catch (e) { avertir(`rapport illisible : ${e.message}`); }
+  return null;
+}
+
 /** Dates de terrain : « du 15 au 16 septembre 2026 », « du 29 août au 1er septembre 2026 », « les 15 et 16 … », « le 15 … ». */
 export function terrain(t) {
   const m1 = t.match(/du (\d{1,2})(?:er)? (\p{L}+)?\s*(\d{4})? ?au (\d{1,2})(?:er)? (\p{L}+) (\d{4})/iu);
@@ -85,9 +111,16 @@ export function commanditaireNotice(t) {
   const m1 = String(t).match(/commanditaire\s*[«"]\s*[^»"]*?\s+pour\s+([^»"]{2,70}?)\s*[»"]/iu);
   if (m1) return propre(m1[1]);
   const m2 = String(t).match(/(?:[eé]tude|enqu[eê]te|sondage)\s+r[eé]alis[eé]e?\s+(?:en ligne\s+)?pour\s+(?:le journal\s+|le quotidien\s+|la chaîne\s+)?(.{2,70}?)(?=\s+(?:par|du|le|en|\d{1,2}\s+\p{L}+\s+\d{4})\b|[.:;,]|\s{2,}|$)/iu);
-  return m2 ? propre(m2[1]) : null;
+  if (m2) return propre(m2[1]);
+  // « ✓ Commanditaire (s) : PUBLIC SENAT, LA PRESSE REGIONALE ET LE NOUVEL OBS ✓ Nombre de personnes… » (saisie en capitales : remise en forme)
+  const m3 = String(t).match(/Commanditaires?\s*(?:\(s\))?\s*:\s*(.{2,120}?)\s*(?=✓|Nombre de personnes|Article\b|$)/u);
+  if (!m3) return null;
+  const c = propre(m3[1]);
+  if (c !== c.toUpperCase()) return c;
+  const ACCENTS = { senat: "Sénat", regionale: "régionale", regional: "régional", echos: "Échos", equipe: "Équipe", figaro: "Figaro" };
+  return c.toLowerCase().split(" ").map((w, k) => (ACCENTS[w.replace(/[,;]$/, "")] ? ACCENTS[w.replace(/[,;]$/, "")] + (w.match(/[,;]$/)?.[0] || "") : null) || (k > 0 && ["et", "la", "le", "les", "de", "du", "des", "pour"].includes(w) ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(" ");
 }
-const echantillon = (t) => { const m = t.match(/échantillon de ([\d  ]{3,7}) personnes/i); return m ? parseInt(m[1].replace(/\D/g, ""), 10) : null; };
+const echantillon = (t) => { const m = t.match(/[eé]chantillon de ([\d  ]{3,7}) (?:personnes|Français)/i); return m ? parseInt(m[1].replace(/\D/g, ""), 10) : null; };
 
 async function main() {
   const ancien = JSON.parse(await readFile(DATA_FILE, "utf-8").catch(() => '{"notices":[]}'));
@@ -111,17 +144,18 @@ async function main() {
   for (const n of lignes.slice(0, 80)) {
     let info = connues.get(n.id);
     // Notices déjà lues avant l'ajout d'un champ (commanditaire, résultats) : relues, quelques-unes par passage
-    if (info && info.iv && recente(info) && (info.commanditaire === undefined || info.resultats === undefined || (!info.resultats && info.lecture !== 2)) && relues < 10) info = undefined;
+    if (info && info.iv && recente(info) && (info.commanditaire === undefined || info.resultats === undefined || (!info.resultats && info.lecture !== 3)) && relues < 10) info = undefined;
     if (!info) {
       try {
         const { t, doc, debut, urlFinale } = await lirePdf(n.url);
         const iv = estIntentionsDeVote(t, n.titre), term = terrain(t);
-        info = { id: n.id, titre: n.titre, url: n.url, iv, terrain: term, echantillon: echantillon(t), commanditaire: commanditaireNotice(t), lecture: 2 };
+        info = { id: n.id, titre: n.titre, url: n.url, iv, terrain: term, echantillon: echantillon(t), commanditaire: commanditaireNotice(t), lecture: 3 };
         if (/\.pdf(?:$|\?)/i.test(urlFinale)) info.pdf = urlFinale.replace(/^http:/i, "https:"); // le site officiel ne se consulte qu'en https
         // Résultats : lus dans TOUTES les pages de la notice, seulement pour une enquête récente d'intentions de vote
         if (iv && term && recente(info)) {
           const pages = [...debut, ...(await textePages(doc, 9))];
           info.resultats = extraireResultats(pages, { candidats: candidatsConnus, journal: (m) => warn(`notice ${n.id} (${n.titre}) : ${m}`) });
+          if (!info.resultats && /ODOXA/i.test(n.titre)) info.resultats = await rapportOdoxa(info, candidatsConnus, (m) => warn(`notice ${n.id} (${n.titre}) rapport : ${m}`));
           if (!info.resultats && doc.numPages > 20) info.resultats = extraireResultatsGraphiques(await elementsPages(doc), { candidats: candidatsConnus, journal: (m) => warn(`notice ${n.id} (${n.titre}) graphique : ${m}`) });
           if (info.resultats) log(`notice ${n.id} : ${info.resultats.hypotheses1T.length} hypothèse(s) de 1er tour et ${info.resultats.hypotheses2T.length} duel(s) de 2nd tour lus.`);
         }
