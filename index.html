@@ -4804,14 +4804,21 @@ function sujetHTML(s, court, une, sup){
 function dossiersActu(){
   return (ACTUALITES?.dossiers || []).filter(d=> d?.titre && Array.isArray(d.articles) && d.articles.length >= 3);
 }
+// Titres de presse identiques (même dépêche reprise par plusieurs médias) : une seule ligne, avec les médias regroupés
+function titresGroupes(articles){
+  const cle = t => String(t || "").toLowerCase().replace(/[^a-z0-9àâçéèêëîïôûùüÿœ]+/g, " ").trim();
+  const m = new Map();
+  for(const x of articles){ const k = cle(x.titre); const g = m.get(k); if(g){ if(!g.medias.includes(x.media)) g.medias.push(x.media); } else m.set(k, { premier:x, medias:[x.media] }); }
+  return [...m.values()];
+}
 function dossierHTML(d, max){
   const medias = [...new Set(d.articles.map(x=>x.media))];
   return `<article class="actu-dossier">
     <span class="actu-recoupe">Dossier</span>
     <h3>${esc(d.titre)}</h3>
     <div class="actu-meta"><span class="actu-nb">${d.articles.length} articles · ${medias.length} médias</span><span class="actu-quand"> · ${esc(ilYA(d.derniere || d.articles[0].date))}</span> <button type="button" class="lien-bouton bouton-story mini" data-story="actualites" data-id="${esc(d.id)}" aria-label="Créer une story de ce dossier" title="Créer une story de ce dossier"></button></div>
-    <ul class="actu-autres actu-dossier-liste">${d.articles.slice(0, max).map(x=>`<li>${pastilleVideo(x)}<a href="${lien(x.url)}" target="_blank" rel="noopener"><b>${esc(x.media)}</b> · ${esc(x.titre)}</a></li>`).join("")}</ul>
-    <p class="actu-dossier-medias"><span>Médias :</span> <span>${esc(medias.join(", "))}</span></p>
+    <ul class="actu-autres actu-dossier-liste">${titresGroupes(d.articles).slice(0, max).map(g=>`<li>${pastilleVideo(g.premier)}<a href="${lien(g.premier.url)}" target="_blank" rel="noopener"><b>${esc(g.medias.slice(0, 2).join(", "))}</b>${g.medias.length > 2 ? ` <small>+${g.medias.length - 2}</small>` : ""} · ${esc(g.premier.titre)}</a></li>`).join("")}</ul>
+    <p class="actu-dossier-medias"><span>Médias :</span> <span>${esc(medias.length > 6 ? `${medias.slice(0, 6).join(", ")} et ${medias.length - 6} autres` : medias.join(", "))}</span></p>
   </article>`;
 }
 // Sujets simples hors dossiers (leurs articles figurent déjà dans le dossier)
@@ -6204,7 +6211,7 @@ function renderAccueil(){
     const jours = Math.round((Date.parse(tour.debut) - Date.parse(aujourdhuiISO())) / 864e5);
     const dateLongue = new Date(tour.debut + "T12:00:00").toLocaleDateString("fr-FR", { weekday:"long", day:"numeric", month:"long", year:"numeric" });
     rebours.innerHTML = jours > 0
-      ? `<span class="n">J-${formatNombre(jours)}</span><span class="t"><b>${esc(tour.titre.replace("Élection présidentielle : ", "Présidentielle, "))}</b>${esc(dateLongue)}</span><span class="fleche">L'agenda →</span>`
+      ? `<span class="n">${formatNombre(jours)}&nbsp;${jours > 1 ? "jours" : "jour"}</span><span class="t"><b>${esc(/^Élection présidentielle : /.test(tour.titre) ? tour.titre.replace("Élection présidentielle : ", "avant la présidentielle, ") : tour.titre)}</b>${esc(dateLongue)}</span><span class="fleche">L'agenda →</span>`
       : `<span class="n">Aujourd'hui</span><span class="t"><b>${esc(tour.titre)}</b>${esc(tour.heure || "")}</span><span class="fleche">L'agenda →</span>`;
     rebours.hidden = false;
   } else rebours.hidden = true;

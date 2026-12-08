@@ -128,7 +128,8 @@ function storyBlancQuand(iso){
 function storyBlancSources(medias){
   const m = [...new Set((medias || []).map(x => String(x || "").replace(/\s+/g, " ").trim()).filter(Boolean))];
   if(!m.length) return "";
-  const liste = m.length > 1 ? `${m.slice(0, -1).join(", ")} et ${m[m.length - 1]}` : m[0];
+  const garde = m.length > 4 ? m.slice(0, 3) : m; // au-delà de 4 médias, trois noms puis « et N autres » : le pied reste court et lisible
+  const liste = m.length > 4 ? `${garde.join(", ")} et ${m.length - 3} autres` : m.length > 1 ? `${m.slice(0, -1).join(", ")} et ${m[m.length - 1]}` : m[0];
   return m.length > 1 ? `${m.length} médias en parlent : ${liste}.` : `Titre publié par ${liste}.`;
 }
 // Bandeau de tête d'une story de presse : marque + date, filet épais, ligne « rubrique rouge (+ heure grise à droite) » ; renvoie l'ordonnée où commence le contenu.
@@ -445,7 +446,7 @@ function storyBlancPiedBas(ctx, source, { bas = BLANC.bas - 10, largeur = ctx.ca
   storyBlancFilet(ctx, haut, { largeur: maxW });
   ctx.fillStyle = BLANC.gris; ctx.textAlign = "left"; ctx.textBaseline = "alphabetic"; ctx.font = `600 ${t}px "Public Sans"`;
   lignes.forEach((s, i) => ctx.fillText(s, m, haut + 20 + t + i * pas));
-  if(handle){ ctx.font = `800 24px "Public Sans"`; ctx.fillStyle = BLANC.encre; ctx.textAlign = "right"; ctx.fillText("@hemicyclefrance", largeur - m, bas - 8); ctx.textAlign = "left"; }
+  if(handle){ ctx.font = `800 24px "Public Sans"`; ctx.fillStyle = BLANC.encre; ctx.textAlign = "right"; ctx.fillText("Votre député ? Lien en bio · @hemicyclefrance", largeur - m, bas - 8); ctx.textAlign = "left"; }
   return haut;
 }
 // Repères de vote vectoriels (jamais la couleur seule) : ✓ pour, ✕ contre, ○ abstention, carré rayé partagé ; centrés en (cx, cy), côté t
