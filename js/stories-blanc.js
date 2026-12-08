@@ -37,6 +37,12 @@ function storyBlancEntete(ctx, { date = "", y = BLANC.haut, largeur = ctx.canvas
   const m = BLANC.marge;
   // bandeau bleu plein cadre (du haut de l'image au filet) : la couleur de la marque, texte blanc (contraste > 10:1), filet rouge dessous
   ctx.fillStyle = BLANC.bleu; ctx.fillRect(0, 0, largeur, y + 74);
+  { // filigrane : les arcs de l'hémicycle de la marque, très discrets, posés sur le bord droit du bandeau (décor seul, aucun texte dessus)
+    ctx.save(); ctx.beginPath(); ctx.rect(0, 0, largeur, y + 74); ctx.clip();
+    ctx.lineCap = "round"; const cx = largeur - 40, cy = y + 74 + 40;
+    [[330, 0.07], [235, 0.09], [140, 0.12]].forEach(([r, a], i) => { ctx.lineWidth = 46; ctx.strokeStyle = i === 1 ? "rgba(255,255,255," + a + ")" : "rgba(255,255,255," + a + ")"; ctx.beginPath(); ctx.arc(cx, cy, r, Math.PI, 2 * Math.PI); ctx.stroke(); });
+    ctx.restore();
+  }
   ctx.fillStyle = BLANC.rouge; ctx.fillRect(0, y + 74, largeur, 12);
   storyBlancMarque(ctx, m, y + 34, { taille: 44, surBleu: true });
   if(date){
