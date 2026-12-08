@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-08T12:40:47.432Z",
+ "lastUpdated": "2026-12-08T12:50:49.306Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -159,6 +159,7 @@
     "second"
    ],
    "medias": [
+    "BFMTV",
     "Sud Ouest",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
@@ -167,7 +168,6 @@
     "Europe 1",
     "La Dépêche",
     "Valeurs actuelles",
-    "BFMTV",
     "Public Sénat",
     "Libération",
     "France Inter",
@@ -184,12 +184,12 @@
    ],
    "mediasDistincts": 17,
    "sources": [
+    "BFMTV",
     "Sud Ouest",
     "EBRA",
     "Groupe Bolloré",
     "La Dépêche",
     "Valeurs actuelles",
-    "BFMTV",
     "Public Sénat",
     "Libération",
     "France Inter",
@@ -203,8 +203,14 @@
     "La Croix"
    ],
    "nb": 122,
-   "derniere": "2026-12-08T12:30:58.000Z",
+   "derniere": "2026-12-08T12:45:34.000Z",
    "articles": [
+    {
+     "media": "BFMTV",
+     "titre": "DIRECT. Présidentielle 2027: candidat \"planqué\" qui \"fuit les débats\"... David Lisnard sous le feu des critiques des LR et de l'entourage d'Édouard Philippe",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
+     "date": "2026-12-08T12:45:34.000Z"
+    },
     {
      "media": "Sud Ouest",
      "titre": "Présidentielle 2027 : Marine Le Pen veut interdire les frais bancaires abusifs et rémunérer les comptes courants",
@@ -252,12 +258,6 @@
      "titre": "Présidentielle 2027 : pour la première fois, David Lisnard donné gagnant face à Marine Le Pen, selon un sondage",
      "url": "https://www.valeursactuelles.com/politique/presidentielle-2027-pour-la-premiere-fois-david-lisnard-donne-gagnant-face-a-marine-le-pen-selon-un-sondage",
      "date": "2026-12-08T12:00:47.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "DIRECT. Présidentielle 2027: candidat \"planqué\" qui \"fuit les débats\"... David Lisnard sous le feu des critiques des LR et de l'entourage d'Édouard Philippe",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
-     "date": "2026-12-08T11:46:45.000Z"
     },
     {
      "media": "Public Sénat",
@@ -3047,6 +3047,62 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-08T12:45:34.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Édouard Philippe",
+      "photo": "photos/personnalites/edouard-philippe.jpg",
+      "photoHd": "photos/personnalites/hd/edouard-philippe.jpg",
+      "parti": "HOR",
+      "credit": "Wasasaq8, CC0, Wikimedia Commons"
+     },
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [
+     "LR"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "DIRECT. Présidentielle 2027: candidat \"planqué\" qui \"fuit les débats\"... David Lisnard sous le feu des critiques des LR et de l'entourage d'Édouard Philippe",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
+     "media": "BFMTV",
+     "date": "2026-12-08T12:45:34.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "David Lisnard : déclaration sur la présidentielle de 2027",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 18-19 novembre 2026, 2 088 personnes, marge d'erreur ±2,1 pts) : Philippe 9–10 %, Lisnard 11–12 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Édouard Philippe : président d'Horizons",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Europe 1"
    ],
    "derniere": "2026-12-08T12:39:00.000Z",
@@ -3458,62 +3514,6 @@
    "fait": "Emmanuel Macron confirme la construction de deux nouveaux réacteurs EPR2 dans le Blayais",
    "accroche": "Emmanuel Macron confirme la construction de deux nouveaux réacteurs EPR2 dans le Blayais",
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-08T11:46:45.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Édouard Philippe",
-      "photo": "photos/personnalites/edouard-philippe.jpg",
-      "photoHd": "photos/personnalites/hd/edouard-philippe.jpg",
-      "parti": "HOR",
-      "credit": "Wasasaq8, CC0, Wikimedia Commons"
-     },
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "LR"
-    ],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "DIRECT. Présidentielle 2027: candidat \"planqué\" qui \"fuit les débats\"... David Lisnard sous le feu des critiques des LR et de l'entourage d'Édouard Philippe",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-le-budget-de-la-secu-fait-son-retour-a-l-assemblee-nationale-sebastien-lecornu-s-apprete-a-degainer-l-article-49-3_LN-202612080140.html",
-     "media": "BFMTV",
-     "date": "2026-12-08T11:46:45.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : déclaration sur la présidentielle de 2027",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 18-19 novembre 2026, 2 088 personnes, marge d'erreur ±2,1 pts) : Philippe 9–10 %, Lisnard 11–12 %",
-     "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Édouard Philippe : président d'Horizons",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
   },
   {
    "medias": 1,
