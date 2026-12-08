@@ -251,6 +251,58 @@ export function extraireResultatsGraphiques(pages, { candidats = [], journal = (
   return { hypotheses1T, hypotheses2T };
 }
 
+/**
+ * Rapport PDF d'un institut dont les résultats sont un graphique en barres horizontales (Odoxa) : noms à gauche, score « 17,5% » sur la MÊME ligne,
+ * colonne des « rappels » d'une vague précédente (x >= 700) ignorée. Seules les pages « Intentions de vote au premier tour / Hypothèse n … » sont lues.
+ * Mêmes garde-fous que extraireResultatsGraphiques() : un seul score par nom, somme 98-102, hypothèses numérotées 1..n sans trou, refus total au moindre doute.
+ * (Les duels de second tour ne sont pas lus : leur graphique ne désigne pas sans ambiguïté qui a quel score.)
+ */
+export function extraireResultatsBarres(pages, { candidats = [], journal = () => {} } = {}) {
+  const dico = dictionnaire(candidats);
+  const refus = (msg) => { journal(`résultats du rapport refusés : ${msg}`); return null; };
+  if (!Array.isArray(pages) || !pages.length || !dico.size) return refus("aucune page ou liste des candidats connus vide");
+  const hypotheses1T = [], numeros = [];
+  for (const [i, items] of pages.entries()) {
+    const n = i + 1;
+    const texte = normaliserTexte(items.map((x) => x.str).join(" "));
+    const h = /Intentions de vote au premier tour Hypoth[èe]se (\d+)\b[^%]*?(?= \d|\s*$)/.exec(texte);
+    if (!h || /Soutiens/.test(texte)) continue;
+    const numero = Number(h[1]);
+    const titre = items.find((x) => /^Hypoth[èe]se \d/.test(x.str.trim()))?.str.trim() || "";
+    const lignes = [];
+    for (const it of [...items].sort((a, b) => b.y - a.y || a.x - b.x)) {
+      const l = lignes.find((q) => Math.abs(q.y - it.y) <= 2);
+      if (l) l.items.push(it); else lignes.push({ y: it.y, items: [it] });
+    }
+    const rangees = [];
+    for (const l of lignes) {
+      const gauche = l.items.filter((x) => x.x < 440).sort((a, b) => a.x - b.x);
+      const cle = plat(normaliserTexte(gauche.map((x) => x.str).join(" ")));
+      if (dico.has(cle)) rangees.push({ nom: dico.get(cle), y: l.y });
+    }
+    if (rangees.length < 5) return refus(`page ${n} : seulement ${rangees.length} candidat(s) reconnu(s)`);
+    const valeursPage = items.filter((x) => /^\d{1,2}(?:,\d)?\s?%$/.test(x.str.trim()) && x.x >= 440 && x.x < 700);
+    const noms = [], valeurs = [];
+    for (const r of rangees) {
+      const v = valeursPage.filter((x) => Math.abs(x.y - r.y) <= 3);
+      if (v.length !== 1) return refus(`page ${n} : ${v.length} score(s) sur la ligne de ${r.nom}`);
+      noms.push(r.nom); valeurs.push(Number(v[0].str.trim().replace(",", ".").replace("%", "")));
+    }
+    if (valeursPage.length !== rangees.length) return refus(`page ${n} : ${valeursPage.length} score(s) pour ${rangees.length} candidat(s)`);
+    if (new Set(noms).size !== noms.length) return refus(`page ${n} : nom en double`);
+    const total = valeurs.reduce((a, b) => a + b, 0);
+    if (total < 98 || total > 102) return refus(`page ${n} : somme des scores = ${total} (attendu 98 à 102)`);
+    if (valeurs.some((x) => x > 80)) return refus(`page ${n} : score supérieur à 80 %`);
+    if (numeros.includes(numero)) return refus(`page ${n} : hypothèse ${numero} lue deux fois`);
+    numeros.push(numero);
+    hypotheses1T.push({ label: titre.replace(/^Hypoth[èe]se \d+\s*:?\s*/, "").trim() || `Hypothèse ${numero}`, scores: Object.fromEntries(noms.map((nom, k) => [nom, valeurs[k]])) });
+  }
+  if (!hypotheses1T.length) return refus("aucune page de résultats de premier tour reconnue");
+  const tries = [...numeros].sort((a, b) => a - b);
+  if (tries.some((x, k) => x !== k + 1)) return refus(`hypothèses lues ${tries.join(", ")} : numérotation incomplète`);
+  return { hypotheses1T, hypotheses2T: [] };
+}
+
 // ---------- Dates ----------
 
 const MOIS_NOMS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];

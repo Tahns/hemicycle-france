@@ -1,19 +1,19 @@
 {
- "lastUpdated": "2026-12-08T14:41:12.652Z",
+ "lastUpdated": "2026-12-08T14:53:57.979Z",
  "source": "Commission des sondages — notices déposées",
  "sourceUrl": "https://www.commission-des-sondages.fr/notices/",
  "enquetes": [
   {
    "institut": "Odoxa",
-   "media": null,
+   "media": "Public Sénat, la Presse régionale et le Nouvel Obs",
    "terrain": {
     "debut": "2026-12-02",
     "fin": "2026-12-03"
    },
-   "echantillon": null,
+   "echantillon": 1302,
    "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2447",
    "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
-   "integre": false
+   "integre": true
   },
   {
    "institut": "Ipsos",
@@ -131,8 +131,8 @@
     "fin": "2026-11-12"
    },
    "echantillon": 1001,
-   "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2393",
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
+   "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2393",
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
    "integre": false
   },
   {
@@ -155,8 +155,8 @@
     "fin": "2026-11-10"
    },
    "echantillon": 1164,
-   "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2387",
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
+   "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2387",
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
    "integre": true
   },
   {
@@ -167,8 +167,8 @@
     "fin": "2026-11-05"
    },
    "echantillon": 2101,
-   "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2381",
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+   "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2381",
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
    "integre": true
   },
   {
@@ -191,8 +191,8 @@
     "fin": "2026-10-29"
    },
    "echantillon": 1501,
-   "notice": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2376",
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10351-pres-iv-ifop-lci-3-novembre.pdf",
+   "notice": "https://www.commission-des-sondages.fr/medias/fichiers/add/2376",
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10351-pres-iv-ifop-lci-3-novembre.pdf",
    "integre": true
   }
  ],
@@ -206,13 +206,63 @@
     "debut": "2026-12-02",
     "fin": "2026-12-03"
    },
-   "echantillon": null,
-   "commanditaire": null,
-   "lecture": 2,
+   "echantillon": 1302,
+   "commanditaire": "Public Sénat, la Presse régionale et le Nouvel Obs",
+   "lecture": 3,
    "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
-   "resultats": null,
+   "resultats": {
+    "hypotheses1T": [
+     {
+      "label": "avec Edouard Philippe et David Lisnard",
+      "scores": {
+       "Nathalie Arthaud": 0.5,
+       "Fabien Roussel": 1,
+       "Jean-Luc Mélenchon": 19.5,
+       "Marine Tondelier": 2,
+       "Raphaël Glucksmann": 11.5,
+       "Édouard Philippe": 9,
+       "David Lisnard": 17.5,
+       "Nicolas Dupont-Aignan": 2,
+       "Marine Le Pen": 30.5,
+       "Éric Zemmour": 3.5,
+       "Teddy Riner": 3
+      }
+     },
+     {
+      "label": "Edouard Philippe, seul candidat de la droite et du centre",
+      "scores": {
+       "Nathalie Arthaud": 1,
+       "Fabien Roussel": 1,
+       "Jean-Luc Mélenchon": 21,
+       "Marine Tondelier": 1.5,
+       "Raphaël Glucksmann": 13,
+       "Édouard Philippe": 15.5,
+       "Nicolas Dupont-Aignan": 2,
+       "Marine Le Pen": 37,
+       "Éric Zemmour": 5,
+       "Teddy Riner": 3
+      }
+     },
+     {
+      "label": "David Lisnard, seul candidat de la droite et du centre",
+      "scores": {
+       "Nathalie Arthaud": 1,
+       "Fabien Roussel": 1,
+       "Jean-Luc Mélenchon": 21,
+       "Marine Tondelier": 1.5,
+       "Raphaël Glucksmann": 14,
+       "David Lisnard": 20,
+       "Nicolas Dupont-Aignan": 2,
+       "Marine Le Pen": 31.5,
+       "Éric Zemmour": 4.5,
+       "Teddy Riner": 3.5
+      }
+     }
+    ],
+    "hypotheses2T": []
+   },
    "institut": "Odoxa",
-   "media": null
+   "media": "Public Sénat, la Presse régionale et le Nouvel Obs"
   },
   {
    "id": 2445,
@@ -611,7 +661,7 @@
    },
    "echantillon": 1694,
    "commanditaire": null,
-   "lecture": 2,
+   "lecture": 3,
    "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "resultats": null,
    "institut": "Ifop",
@@ -628,7 +678,7 @@
    },
    "echantillon": 1534,
    "commanditaire": null,
-   "lecture": 2,
+   "lecture": 3,
    "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
    "resultats": null,
    "institut": "Cluster17",
@@ -684,7 +734,7 @@
    },
    "echantillon": 1020,
    "commanditaire": null,
-   "lecture": 2,
+   "lecture": 3,
    "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
    "resultats": null,
    "institut": "OpinionWay",
@@ -874,7 +924,7 @@
    },
    "echantillon": 1834,
    "commanditaire": null,
-   "lecture": 2,
+   "lecture": 3,
    "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
    "resultats": null,
    "institut": "Ifop",
@@ -960,7 +1010,7 @@
    },
    "echantillon": 1690,
    "commanditaire": null,
-   "lecture": 2,
+   "lecture": 3,
    "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10384-pres-iv-ifop-18-novembre.pdf",
    "resultats": null,
    "institut": "Ifop",
@@ -992,7 +1042,7 @@
    },
    "echantillon": 1000,
    "commanditaire": null,
-   "lecture": 2,
+   "lecture": 3,
    "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "resultats": null,
    "institut": "YouGov",
@@ -1081,7 +1131,7 @@
    },
    "echantillon": 1391,
    "commanditaire": null,
-   "lecture": 2,
+   "lecture": 3,
    "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "resultats": null,
    "institut": "Elabe",
@@ -1128,7 +1178,7 @@
    },
    "echantillon": 1017,
    "commanditaire": null,
-   "lecture": 2,
+   "lecture": 3,
    "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf",
    "resultats": null,
    "institut": "OpinionWay",
@@ -1137,7 +1187,7 @@
   {
    "id": 2393,
    "titre": "10371 Pres IV OPINIONWAY Cnews 12 novembre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2393",
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2393",
    "iv": true,
    "terrain": {
     "debut": "2026-11-10",
@@ -1145,7 +1195,8 @@
    },
    "echantillon": 1001,
    "commanditaire": null,
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
+   "lecture": 3,
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
    "resultats": null,
    "institut": "OpinionWay",
    "media": "Cnews"
@@ -1180,7 +1231,7 @@
   {
    "id": 2387,
    "titre": "10368 Pres IV CLUSTER17 Politico 11 novembre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2387",
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2387",
    "iv": true,
    "terrain": {
     "debut": "2026-11-09",
@@ -1188,7 +1239,8 @@
    },
    "echantillon": 1164,
    "commanditaire": null,
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
+   "lecture": 3,
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
    "resultats": null,
    "institut": "Cluster17",
    "media": "Politico"
@@ -1268,7 +1320,7 @@
   {
    "id": 2381,
    "titre": "10362 Pres IV TOLUNA HARRIS INTERACTIVE 9 novembre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2381",
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2381",
    "iv": true,
    "terrain": {
     "debut": "2026-11-03",
@@ -1276,7 +1328,8 @@
    },
    "echantillon": 2101,
    "commanditaire": "M6 et RTL",
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+   "lecture": 3,
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
    "resultats": null,
    "institut": "Harris",
    "media": "M6 et RTL"
@@ -1395,7 +1448,7 @@
   {
    "id": 2376,
    "titre": "10351 Pres IV IFOP LCI 3 novembre",
-   "url": "https://www.commission-des-sondages.fr/notices/medias/fichiers/add/2376",
+   "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2376",
    "iv": true,
    "terrain": {
     "debut": "2026-10-27",
@@ -1403,7 +1456,8 @@
    },
    "echantillon": 1501,
    "commanditaire": null,
-   "pdf": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10351-pres-iv-ifop-lci-3-novembre.pdf",
+   "lecture": 3,
+   "pdf": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10351-pres-iv-ifop-lci-3-novembre.pdf",
    "resultats": null,
    "institut": "Ifop",
    "media": "LCI"
