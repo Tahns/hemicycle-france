@@ -960,6 +960,11 @@
     .progres-defilement,.accueil-hero-svg{animation:none;}
   }
   @media print{ .rev{opacity:1; transform:none;} .progres-defilement{display:none;} }
+  /* Accueil : sujets d'actualité en cartes (grille), plutôt qu'en liste continue */
+  .actu-accueil{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr)); gap:var(--s4); align-items:stretch;}
+  .actu-accueil > .actu-accueil-tete, .actu-accueil > .actu-actions, .actu-accueil > .actu-dossier, .actu-accueil > .actu-toutes{grid-column:1 / -1;}
+  .actu-accueil > .actu-sujet{background:var(--bg-elevated); border:1px solid var(--border-soft); border-radius:var(--r-3); padding:var(--s4); box-shadow:var(--ombre); align-content:start;}
+  .actu-accueil > .actu-sujet.actu-une{grid-column:1 / -1;}
   .accueil-hero{display:flex; align-items:center; gap:var(--s5); margin:0 0 var(--s5); padding:var(--s5); background:var(--accent); color:var(--sur-couleur); border-radius:var(--r-1);}
   .accueil-hero-svg{flex:0 0 190px; width:190px; height:auto; fill:none; stroke:#fff; stroke-width:14; stroke-linecap:round;}
   .accueil-hero-svg .a2{stroke:#E5364B;} .accueil-hero-svg .a3{stroke:#fff;} .accueil-hero-svg circle{fill:#fff; stroke:none;}
@@ -2258,6 +2263,8 @@
     <aside class="direct-bandeau" data-direct hidden aria-label="En direct"></aside>
     <div class="nouveautes" id="nouveautes" hidden></div>
     <a class="accueil-rebours" id="accueil-rebours" href="#meetings" hidden></a>
+    <div class="accueil-section-title">À la une</div>
+    <div class="accueil-highlight-grid" id="accueil-highlight-grid"></div>
     <div class="actu-accueil" id="accueil-actualites" hidden></div>
     <details class="accueil-methode" id="accueil-methode">
       <summary>D'où viennent les chiffres ?</summary>
@@ -2270,8 +2277,6 @@
         <p><a href="#methode" data-tab-lien="methode">Lire la méthode complète</a> · <a href="#mentions" data-tab-lien="mentions">Mentions légales</a></p>
       </div>
     </details>
-    <div class="accueil-section-title">À la une</div>
-    <div class="accueil-highlight-grid" id="accueil-highlight-grid"></div>
         <a class="debutant" href="#comprendre" data-tab-lien="comprendre"><b>Nouveau en politique ? Commencez ici</b><span>Qui décide quoi, comment une loi est créée, comment lire un vote : l'essentiel en quelques fiches courtes.</span></a>
     <details class="accueil-plie accueil-chiffres"><summary>Les chiffres clés</summary>
       <div class="accueil-hero-stats" id="accueil-hero-stats"></div>
