@@ -2161,6 +2161,28 @@
     .no-result-msg, .chargement{font-size:var(--fs-base); padding:var(--s4) 0;}
     .accueil-section-title{margin:var(--s4) 0 var(--s2);}
   }
+
+/* Rétrospective 2022 : derniers sondages face au vote réel */
+.retro-2022{margin:18px 0;background:var(--bg-elevated);border:1px solid var(--border,#dfe3ee);border-radius:var(--r-3);box-shadow:var(--ombre);padding:4px 16px}
+.retro-2022>summary{cursor:pointer;padding:12px 0;font-size:1.05rem;color:var(--text)}
+.retro-chapo{margin:0 0 10px;color:var(--text-muted,#4a5270)}
+.retro-ecart{background:var(--bg);border-radius:var(--r-2);padding:10px 12px;margin:8px 0 14px;font-size:1rem;line-height:1.45}
+.retro-leg{display:flex;gap:16px;flex-wrap:wrap;font-size:.88rem;margin:6px 0 12px;color:var(--text-muted,#4a5270)}
+.retro-leg i{display:inline-block;width:22px;height:9px;border-radius:5px;vertical-align:middle;margin-right:6px}
+.retro-ligne{display:grid;grid-template-columns:minmax(110px,170px) 1fr;gap:8px 12px;align-items:center;margin:9px 0}
+.retro-nom{font-weight:600;font-size:.95rem}
+.retro-barres{position:relative;height:26px;background:var(--bg);border-radius:8px}
+.retro-plage{position:absolute;top:9px;height:8px;border-radius:5px;background:rgba(42,92,205,.28)}
+.retro-reel{position:absolute;left:0;top:3px;height:20px;border-radius:7px;background:#e1000f;opacity:.92}
+.retro-moy{position:absolute;top:2px;width:3px;height:22px;background:#17338a;border-radius:2px}
+.retro-nb{grid-column:2;font-size:.86rem;color:var(--text-muted,#4a5270);margin-top:-4px}
+.retro-nb b{color:var(--text)}
+.retro-table{width:100%;border-collapse:collapse;font-size:.85rem;margin-top:8px}
+.retro-table th,.retro-table td{padding:5px 6px;border-bottom:1px solid var(--border,#e3e6f0);text-align:right}
+.retro-table th:first-child,.retro-table td:first-child{text-align:left}
+.retro-tw{overflow-x:auto}
+@media (max-width:560px){.retro-ligne{grid-template-columns:1fr}.retro-nb{grid-column:1}}
+@media (prefers-color-scheme:dark){.retro-plage{background:rgba(140,170,255,.35)}.retro-moy{background:#b8c7ff}}
 </style>
 </head>
 <body data-page="accueil">
@@ -2601,6 +2623,11 @@
         <div class="evolution-table-wrap" id="evolution-table"></div>
       </details>
     </div>
+    <details class="retro-2022" id="retro-2022">
+      <summary><b>2022 : ce que disaient les sondages, et ce que les gens ont voté</b></summary>
+      <p class="retro-chapo">Les derniers sondages publiés avant le premier tour du 10 avril 2022, comparés au vrai résultat. Un sondage donne une photo, pas le résultat : voici de combien il s'est trompé la dernière fois.</p>
+      <div id="retro-2022-corps" aria-live="polite">Chargement…</div>
+    </details>
   </section>
 
   <section class="view" id="view-candidats">
@@ -9156,6 +9183,44 @@ if("serviceWorker" in navigator && (location.protocol === "https:" || location.h
     new MutationObserver(function(ms){ ms.forEach(function(m){ m.addedNodes.forEach(balayer); }); }).observe(vue, { childList:true, subtree:true });
   }
   if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", demarrer); else demarrer();
+})();
+</script>
+<script>
+/* Rétrospective 2022 : charge data/sondages-2022.json à la première ouverture, puis dessine les barres (aucun calcul caché : moyenne simple des derniers sondages de chaque institut). */
+(function () {
+  var d = document.getElementById("retro-2022"); if (!d) return;
+  var fait = false;
+  var f1 = function (x) { return String(Math.round(x * 10) / 10).replace(".", ","); };
+  var f2 = function (x) { return (Math.round(x * 100) / 100).toFixed(2).replace(".", ","); };
+  var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  d.addEventListener("toggle", function () {
+    if (!d.open || fait) return; fait = true;
+    var corps = document.getElementById("retro-2022-corps");
+    fetch("data/sondages-2022.json").then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) {
+      var noms = Object.keys(j.reel), n = j.sondages.length, max = 0, lignes = [], ecarts = [];
+      noms.forEach(function (c) {
+        var v = j.sondages.map(function (s) { return s.scores[c]; });
+        var moy = v.reduce(function (a, b) { return a + b; }, 0) / n, mn = Math.min.apply(null, v), mx = Math.max.apply(null, v);
+        max = Math.max(max, mx, j.reel[c]); lignes.push({ c: c, reel: j.reel[c], moy: moy, mn: mn, mx: mx }); ecarts.push({ c: c, e: moy - j.reel[c], moy: moy, reel: j.reel[c] });
+      });
+      max = Math.ceil(max / 5) * 5; var pc = function (x) { return (x / max * 100).toFixed(2) + "%"; };
+      ecarts.sort(function (a, b) { return Math.abs(b.e) - Math.abs(a.e); });
+      var g = ecarts[0], verbe = g.e < 0 ? "sous-estimé" : "surestimé";
+      var h = '<p class="retro-ecart">Le plus gros écart : <b>' + esc(g.c) + '</b>, ' + verbe + ' par les sondages (' + f1(g.moy) + ' % en moyenne contre <b>' + f2(g.reel) + ' %</b> dans les urnes, soit ' + f1(Math.abs(g.e)) + ' points d’écart). ' +
+        'Pour les autres, l’écart moyen reste de ' + f1(ecarts.slice(1).reduce(function (a, b) { return a + Math.abs(b.e); }, 0) / (ecarts.length - 1)) + ' point.</p>' +
+        '<div class="retro-leg"><span><i style="background:#e1000f"></i>Vote réel (10 avril 2022)</span><span><i style="background:rgba(42,92,205,.28)"></i>Fourchette des ' + n + ' derniers sondages</span><span><i style="background:#17338a;width:4px"></i>Moyenne des sondages</span></div>';
+      lignes.forEach(function (l) {
+        h += '<div class="retro-ligne"><div class="retro-nom">' + esc(l.c) + '</div><div class="retro-barres" role="img" aria-label="' + esc(l.c) + ' : vote réel ' + f2(l.reel) + ' %, sondages ' + f1(l.mn) + ' à ' + f1(l.mx) + ' %">' +
+          '<div class="retro-plage" style="left:' + pc(l.mn) + ';width:' + pc(Math.max(l.mx - l.mn, 0.25)) + '"></div><div class="retro-reel" style="width:' + pc(l.reel) + '"></div><div class="retro-moy" style="left:calc(' + pc(l.moy) + ' - 1px)"></div></div>' +
+          '<div class="retro-nb">Vote réel <b>' + f2(l.reel) + ' %</b> · sondages : ' + f1(l.mn) + ' à ' + f1(l.mx) + ' % (moyenne ' + f1(l.moy) + ' %)</div></div>';
+      });
+      h += '<details><summary>Voir chaque sondage</summary><div class="retro-tw"><table class="retro-table"><thead><tr><th>Institut</th><th>Terrain</th>' + noms.map(function (c) { return "<th>" + esc(c.split(" ").slice(-1)[0]) + "</th>"; }).join("") + '</tr></thead><tbody>';
+      j.sondages.forEach(function (s) { h += '<tr><td><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.institut) + '</a></td><td>' + esc(s.dates) + '</td>' + noms.map(function (c) { return "<td>" + f1(s.scores[c]) + "</td>"; }).join("") + "</tr>"; });
+      h += '<tr><td><b>Vote réel</b></td><td>10 avril</td>' + noms.map(function (c) { return "<td><b>" + f2(j.reel[c]) + "</b></td>"; }).join("") + '</tr></tbody></table></div></details>' +
+        '<p class="retro-chapo" style="margin-top:10px"><small>' + esc(j.source) + ' Le second tour (24 avril 2022) : Emmanuel Macron 58,55 %, Marine Le Pen 41,45 %.</small></p>';
+      corps.innerHTML = h;
+    }).catch(function () { fait = false; corps.textContent = "Impossible de charger les chiffres de 2022 pour le moment."; });
+  });
 })();
 </script>
 </body>
