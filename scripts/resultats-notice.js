@@ -157,6 +157,100 @@ export function extraireResultats(textesParPage, { candidats = [], journal = () 
   return { hypotheses1T, hypotheses2T };
 }
 
+// ---------- Notices à graphiques (Ipsos) : noms et chiffres sont des textes séparés, alignés sur une même ligne ----------
+
+/** Éléments de texte positionnés { str, x, y } des pages `de` à `a` (1 = première page), un tableau par page. */
+export async function elementsPages(doc, de = 1, a = doc.numPages) {
+  const out = [];
+  for (let i = de; i <= Math.min(a, doc.numPages); i++) {
+    out.push((await (await doc.getPage(i)).getTextContent()).items.filter((x) => String(x.str).trim()).map((x) => ({ str: x.str, x: x.transform[4], y: x.transform[5] })));
+  }
+  return out;
+}
+
+/** « E. Philippe, D.Lisnard » -> noms canoniques (initiale + nom de famille retrouvés dans le dictionnaire) ; null au moindre doute. */
+function candidatsInitiales(intitule, dico) {
+  const noms = [];
+  for (const part of intitule.split(/,| et /).map((x) => x.trim()).filter(Boolean)) {
+    const m = /^(\p{L})\.?\s*(.+)$/u.exec(part);
+    if (!m) return null;
+    const ini = plat(m[1]), nom = plat(m[2]);
+    const trouves = [...dico.entries()].filter(([k]) => k.startsWith(ini) && (k.endsWith(" " + nom) || k.endsWith("-" + nom)));
+    if (trouves.length !== 1) return null;
+    noms.push(trouves[0][1]);
+  }
+  return noms.length ? noms : null;
+}
+
+/**
+ * Résultats d'une notice dont les pages sont des graphiques (Ipsos). `pages` : sortie de elementsPages().
+ * Un nom de candidat et son chiffre doivent se trouver sur la même ligne (écart vertical <= 4), avec UN SEUL chiffre à droite du nom.
+ * Les pages de tableaux croisés (plusieurs chiffres par ligne) sont ignorées. Même contrat de sortie que extraireResultats(), ou null.
+ * Toute anomalie sur une page de résultats refuse tout ; chaque hypothèse annoncée dans les en-têtes doit avoir été lue une fois.
+ */
+export function extraireResultatsGraphiques(pages, { candidats = [], journal = () => {} } = {}) {
+  const dico = dictionnaire(candidats);
+  const refus = (msg) => { journal(`résultats de la notice refusés : ${msg}`); return null; };
+  if (!Array.isArray(pages) || !pages.length || !dico.size) return refus("aucune page ou liste des candidats connus vide");
+  const hypotheses1T = [], hypotheses2T = [];
+  const annoncees = new Set(), lues = new Set();
+  const cles = [...dico.keys()].sort((a, b) => b.length - a.length);
+  for (const [i, items] of pages.entries()) {
+    const n = i + 1;
+    const texte = normaliserTexte(items.map((x) => x.str).join(" "));
+    const h = /Intentions de vote-(1er|2nd) tour de l[’']élection présidentielle 2027 Hypoth[èe]se ?: (.+?) Question/.exec(texte);
+    if (!h) continue;
+    const tour = h[1], intitule = h[2].trim();
+    annoncees.add(`${tour}|${plat(intitule)}`);
+    // Lignes : éléments regroupés par hauteur
+    const lignes = [];
+    for (const it of [...items].sort((a, b) => b.y - a.y || a.x - b.x)) {
+      const l = lignes.find((q) => Math.abs(q.y - it.y) <= 2);
+      if (l) l.items.push(it); else lignes.push({ y: it.y, items: [it] });
+    }
+    const rangees = [];
+    for (const l of lignes) {
+      const gauche = l.items.filter((x) => x.x < 300).sort((a, b) => a.x - b.x);
+      const nom = plat(normaliserTexte(gauche.map((x) => x.str).join(" ")));
+      if (!nom || !cles.includes(nom)) continue;
+      rangees.push({ nom: dico.get(nom), y: l.y, x: Math.max(...gauche.map((x) => x.x)) });
+    }
+    if (rangees.length < 2) continue;
+    const nombres = items.filter((x) => /^\d{1,2}(?:,\d)?$/.test(x.str.trim()) && x.y > 40);
+    const paires = rangees.map((r) => ({ ...r, v: nombres.filter((x) => Math.abs(x.y - r.y) <= 4 && x.x > r.x) }));
+    if (paires.some((r) => r.v.length > 1)) continue; // tableau croisé
+    if (paires.some((r) => r.v.length === 0)) return refus(`page ${n} : un candidat sans chiffre sur sa ligne`);
+    const utilises = new Set(paires.map((r) => r.v[0]));
+    if (utilises.size !== paires.length) return refus(`page ${n} : un même chiffre pour deux candidats`);
+    const valeurs = paires.map((r) => Number(r.v[0].str.trim().replace(",", ".")));
+    const total = valeurs.reduce((a, b) => a + b, 0);
+    const noms = paires.map((r) => r.nom);
+    if (new Set(noms).size !== noms.length) return refus(`page ${n} : nom en double`);
+    const citees = candidatsInitiales(intitule, dico);
+    if (!citees) return refus(`page ${n} : intitulé d'hypothèse non reconnu (« ${intitule.slice(0, 60)} »)`);
+    if (!citees.every((c) => noms.includes(c))) return refus(`page ${n} : un candidat de l'intitulé est absent des résultats`);
+    if (valeurs.some((x) => x > 80)) return refus(`page ${n} : score supérieur à 80 %`);
+    const cle = `${tour}|${plat(intitule)}`;
+    if (lues.has(cle)) return refus(`page ${n} : hypothèse « ${intitule} » lue deux fois`);
+    lues.add(cle);
+    const scores = Object.fromEntries(noms.map((nom, k) => [nom, valeurs[k]]));
+    if (tour === "1er") {
+      if (total < 98 || total > 102) return refus(`page ${n} : somme des scores = ${total} (attendu 98 à 102)`);
+      if (noms.length < 5) return refus(`page ${n} : seulement ${noms.length} candidats lus au premier tour`);
+      hypotheses1T.push({ label: libelleDe(citees), scores });
+    } else {
+      if (noms.length !== 2) return refus(`page ${n} : ${noms.length} candidats au second tour (attendu 2)`);
+      if (Math.abs(total - 100) > 0.01) return refus(`page ${n} : somme des scores = ${total} (attendu 100)`);
+      const tri = [...noms].sort();
+      hypotheses2T.push({ candidats: tri, scores: Object.fromEntries(tri.map((x) => [x, scores[x]])) });
+    }
+  }
+  if (!hypotheses1T.length) return refus("aucune page de résultats de premier tour reconnue");
+  const manquantes = [...annoncees].filter((c) => !lues.has(c));
+  if (manquantes.length) return refus(`hypothèse(s) annoncée(s) mais non lue(s) : ${manquantes.join(" ; ").slice(0, 120)}`);
+  return { hypotheses1T, hypotheses2T };
+}
+
 // ---------- Dates ----------
 
 const MOIS_NOMS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];

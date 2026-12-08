@@ -28,7 +28,7 @@ import { ecrireSiChange } from "./garde.js";
 import { fetchPoli } from "./http.js";
 import { readFile, writeFile } from "fs/promises";
 import path from "path";
-import { extraireResultats, construireEntrees, fusionnerNotices, regrouperEntrees, ouvrirPdf, textePages, periodeReserve, cleInstitut } from "./resultats-notice.js";
+import { extraireResultats, extraireResultatsGraphiques, elementsPages, construireEntrees, fusionnerNotices, regrouperEntrees, ouvrirPdf, textePages, periodeReserve, cleInstitut } from "./resultats-notice.js";
 
 const DATA_FILE = path.resolve("data/sondages-veille.json");
 const SONDAGES = path.resolve("data/sondages.json");
@@ -111,17 +111,18 @@ async function main() {
   for (const n of lignes.slice(0, 80)) {
     let info = connues.get(n.id);
     // Notices déjà lues avant l'ajout d'un champ (commanditaire, résultats) : relues, quelques-unes par passage
-    if (info && info.iv && recente(info) && (info.commanditaire === undefined || info.resultats === undefined) && relues < 10) info = undefined;
+    if (info && info.iv && recente(info) && (info.commanditaire === undefined || info.resultats === undefined || (!info.resultats && info.lecture !== 2)) && relues < 10) info = undefined;
     if (!info) {
       try {
         const { t, doc, debut, urlFinale } = await lirePdf(n.url);
         const iv = estIntentionsDeVote(t, n.titre), term = terrain(t);
-        info = { id: n.id, titre: n.titre, url: n.url, iv, terrain: term, echantillon: echantillon(t), commanditaire: commanditaireNotice(t) };
+        info = { id: n.id, titre: n.titre, url: n.url, iv, terrain: term, echantillon: echantillon(t), commanditaire: commanditaireNotice(t), lecture: 2 };
         if (/\.pdf(?:$|\?)/i.test(urlFinale)) info.pdf = urlFinale.replace(/^http:/i, "https:"); // le site officiel ne se consulte qu'en https
         // Résultats : lus dans TOUTES les pages de la notice, seulement pour une enquête récente d'intentions de vote
         if (iv && term && recente(info)) {
           const pages = [...debut, ...(await textePages(doc, 9))];
           info.resultats = extraireResultats(pages, { candidats: candidatsConnus, journal: (m) => warn(`notice ${n.id} (${n.titre}) : ${m}`) });
+          if (!info.resultats && doc.numPages > 20) info.resultats = extraireResultatsGraphiques(await elementsPages(doc), { candidats: candidatsConnus, journal: (m) => warn(`notice ${n.id} (${n.titre}) graphique : ${m}`) });
           if (info.resultats) log(`notice ${n.id} : ${info.resultats.hypotheses1T.length} hypothèse(s) de 1er tour et ${info.resultats.hypotheses2T.length} duel(s) de 2nd tour lus.`);
         }
         lues++; if (connues.has(n.id)) relues++;
