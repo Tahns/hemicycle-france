@@ -152,6 +152,16 @@ function ecrireChiffre(ctx, jt, x, y, T){
     else { ctx.font = `800 ${T * 0.36}px "Public Sans"`; ctx.fillStyle = BLANC.rouge; ctx.fillText(j.t, cx, y); cx += mesurer(ctx, j.t, 800, T * 0.36, "Public Sans"); }
   });
 }
+// « L'essentiel » ne répète jamais le titre affiché juste au-dessus : si le résumé commence par le titre, on le retire (le lecteur lit le titre une seule fois)
+function essentielNet(s){
+  const e = storyTypo(s.essentiel || s.titrePropre?.essentiel || ""), t = titreAffiche(s) || "";
+  const norm = x => String(x).toLowerCase().replace(/[\s.,;:!?«»"'’\-–—]+/g, " ").trim();
+  if(e && t && e.length > t.length && norm(e.slice(0, t.length)) === norm(t)){
+    const reste = e.slice(t.length).replace(/^[\s.,;:!?\-–—]+/, "");
+    if(reste.length >= 20) return reste;
+  }
+  return e;
+}
 STORY_PLUS.chiffre = async (ctx, info) => {
   const s = sujetDe(info), ch = s?.chiffre;
   if(!ch?.valeur) return null;
@@ -161,7 +171,7 @@ STORY_PLUS.chiffre = async (ctx, info) => {
   const cles = String(ch.valeur).match(/\d+/g) || [];
   const art = articleCite(s, cles);
   const d = {
-    essentiel: storyTypo(s.essentiel || s.titrePropre?.essentiel || ""),
+    essentiel: essentielNet(s),
     citation: art ? titreCite(art.titre) : "", media: art?.media || "",
     note: art ? (medias.length >= 2 ? "Chiffre tel que rapporté par plusieurs médias" : "Chiffre tel que rapporté par la presse") : "",
     contexte: contexteSur(s)
@@ -218,7 +228,7 @@ STORY_PLUS.facea = async (ctx, info) => {
   const medias = mediasDe(s), titre = titreAffiche(s);
   const noms = pers.map(p => p.nom), derniers = noms.map(n => n.split(/\s+/).slice(-1)[0]);
   const art = articleCite(s, [...noms, ...derniers]);
-  const d = { essentiel: storyTypo(s.essentiel || s.titrePropre?.essentiel || ""), citation: art ? titreCite(art.titre) : "", media: art?.media || "", contexte: contexteSur(s) };
+  const d = { essentiel: essentielNet(s), citation: art ? titreCite(art.titre) : "", media: art?.media || "", contexte: contexteSur(s) };
   const uniq = [...new Set(credits)];
   const pied = piedDe(ctx, medias, uniq.length ? `Photos : ${uniq.join(" ; ")}.` : "", videoDe(s)), haut = STORY_HAUT_BLANC, bas = basDe(pied);
   const por = { options:[400, 372, 344, 316, 288, 260, 232, 204].map(S => blocPortraits(ctx, pers, imgs, S)).filter(Boolean) };
@@ -262,7 +272,7 @@ STORY_PLUS.date = async (ctx, info) => {
   })) return { nom: nomFichier("date", s) };
   const medias = mediasDe(s), titre = titreAffiche(s);
   const art = articleCite(s, [`${dt.jour} ${dt.mois}`, String(dt.jour), dt.mois]);
-  const d = { essentiel: storyTypo(s.essentiel || s.titrePropre?.essentiel || ""), citation: art ? titreCite(art.titre) : "", media: art?.media || "", contexte: contexteSur(s) };
+  const d = { essentiel: essentielNet(s), citation: art ? titreCite(art.titre) : "", media: art?.media || "", contexte: contexteSur(s) };
   const pied = piedDe(ctx, medias, "", videoDe(s)), haut = STORY_HAUT_BLANC, bas = basDe(pied);
   const n = joursAvant(dt.iso);
   const compte = n > 1 ? { petit: "dans", grand: `${n} jours` } : n === 1 ? { petit: "", grand: "demain" } : n === 0 ? { petit: "", grand: "aujourd'hui" } : null;

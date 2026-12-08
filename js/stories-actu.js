@@ -104,8 +104,15 @@ async function dessineUne(ctx, s, style){
   const haut = STORY_HAUT_BLANC, bas = BLANC.bas - pied.h - 30;
 
   // blocs : titre (le nôtre ; à défaut le titre de presse cité), « L'essentiel », citation attribuée, image
-  const essentielTxt = s.sensible ? "" : norm(s.essentiel || s.titrePropre?.essentiel);
+  let essentielTxt = s.sensible ? "" : norm(s.essentiel || s.titrePropre?.essentiel);
   const titreTexte = propre || citation(titreCite(a0.titre));
+  { // « L'essentiel » ne répète jamais le titre juste au-dessus : s'il commence par lui, on le retire
+    const nm = x => String(x).toLowerCase().replace(/[\s.,;:!?«»"'’\-–—]+/g, " ").trim();
+    if(essentielTxt && propre && essentielTxt.length > propre.length && nm(essentielTxt.slice(0, propre.length)) === nm(propre)){
+      const reste = essentielTxt.slice(propre.length).replace(/^[\s.,;:!?\-–—]+/, "");
+      if(reste.length >= 20) essentielTxt = reste;
+    }
+  }
   const tTitre = storyBlancOptions(ctx, titreTexte, { tailles:storyBlancTailles(propre ? (pers.length ? 104 : 116) : 100, 52, 4), max:6, poids:800, police:BLANC.serif, interligne:1.13, ls:t => -t * 0.004, couleur:BLANC.encre, avant:34, rang:t => t >= 88 ? 3 : 5 });
   if(!tTitre.length) return null;
   const peutCiter = propre && !s.sensible?.sansCitation;

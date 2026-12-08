@@ -479,7 +479,9 @@ test("contenus retirés (J-23) : jamais republiés, texte jamais repris, images 
   for (const id of ["bardella-0210", "jour-0310", "lyceens-0310", "lyceens-0410", "post-primaire-0510"]) assert.ok(retires.has(id), id);
   // le registre n'est pas modifié (trace d'historique)
   const reg = JSON.parse(readFileSync(join(RACINE, "data", "instagram-publiees.json"), "utf-8"));
-  assert.ok(reg.entrees.some((x) => x.id === "bardella-0210"), "le registre garde la trace");
+  // le registre est borné (200 entrées) : l'entrée du 2 octobre en sort avec le temps ; la trace n'est exigée que tant que le registre remonte jusque-là
+  const plusAncienne = reg.entrees.map((x) => x.publieLe).filter(Boolean).sort()[0] || "9999";
+  if (plusAncienne <= "2026-10-02T23:59:59Z") assert.ok(reg.entrees.some((x) => x.id === "bardella-0210"), "le registre garde la trace");
   // une entrée de la file qui porte un id retiré n'est jamais publiée
   const e = entreeFile("bardella-0210", new Date(Date.parse("2026-10-05T10:00:00Z") - 36e5).toISOString());
   assert.ok(choir({ file: { entrees: [e] }, retires: new Set(["bardella-0210"]) }).refus, "id retiré : refus");

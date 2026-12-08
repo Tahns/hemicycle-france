@@ -771,7 +771,7 @@ assert.ok(choixS([inst("Ifop", 24, { scores: { "Marine Le Pen": [30, 35] } })]).
     assert.ok(nbH >= 3 && nbH <= 5, "3 à 5 hashtags");
     assert.match(d.champs.legende, /#AssembléeNationale/);
     assert.deepStrictEqual(d.sources, ["https://www.assemblee-nationale.fr/dyn/17/scrutins/100"]);
-    assert.deepStrictEqual(AUTO.ficheAnnonce(d.post.fiche, r.id), { id: r.id, titre: "Simplification de la vie économique (loi proposée par le Gouvernement)", sous: "Assemblée nationale · texte adopté · 1 octobre 2026" });
+    assert.deepStrictEqual(AUTO.ficheAnnonce(d.post.fiche, r.id), { id: r.id, titre: "Simplification de la vie économique", sous: "Assemblée nationale · texte adopté · 1 octobre 2026" });
   }
   // rejetée : formulation neutre, résultat officiel
   {

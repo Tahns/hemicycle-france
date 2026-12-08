@@ -81,7 +81,11 @@ test("ordre du jour réel : aucun point n'est écarté par un mot prudent", (t) 
   assert.deepStrictEqual(ecartes.map((p) => p.objet), [], "aucun point officiel écarté");
   const r = CA.choisirAujourdhui({ agenda: { ...agenda, lastUpdated: new Date(`${jour.date}T04:00:00Z`).toISOString() }, jour: jour.date, now: new Date(`${jour.date}T05:00:00Z`) });
   assert.ok(r.contenu, r.refus);
-  assert.ok(r.contenu.rendu.spec.points.filter((p) => p.k !== "qag").length >= Math.min(7, jour.points.filter((p) => p.type !== "qag" && !motExclu(p.objet, { officiel: true })).length), "tous les points non sensibles sont présentés");
+  // le contenu ne répète pas deux fois le même intitulé (l'ordre du jour réel en contient : « Éventuellement, suite de la discussion… »)
+  const distincts = new Set(jour.points.filter((p) => p.type !== "qag" && !motExclu(p.objet, { officiel: true })).map((p) => p.objet.replace(/\s+/g, " ").trim().slice(0, 150).toLowerCase()));
+  // l'image affiche 7 points au plus, questions au Gouvernement comprises (spec.points.slice(0, 7) dans scripts/contenus-auto.cjs)
+  const qag = jour.points.some((p) => p.type === "qag") ? 1 : 0;
+  assert.ok(r.contenu.rendu.spec.points.length >= Math.min(7, distincts.size + qag), "tous les points non sensibles (distincts) sont présentés, dans la limite de 7");
 });
 
 test("mesure : taux de faux négatifs et de faux positifs de la liste sur les titres de l'audit (voir docs/AUDIT-PUBLICATIONS.md)", () => {

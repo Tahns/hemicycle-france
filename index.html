@@ -110,17 +110,17 @@
      ========================================================= */
   :root{
     color-scheme:light;
-    --bg:#F5F1E8;            /* papier */
-    --bg-elevated:#FBF9F4;   /* encarts */
-    --bg-elevated-2:#EDE7DA; /* aplats */
-    --border:#D3CBBA;        /* filet clair */
-    --border-soft:#E4DDCE;
-    --ink:#1C1B18;           /* filet fort, texte */
-    --text:#1C1B18;
-    --text-soft:#47443D;
-    --text-faint:#625D53;    /* ≥ 4,5:1 sur le papier (WCAG AA) */
+    --bg:#F6F7FB;            /* papier froid, plus clair */
+    --bg-elevated:#FFFFFF;   /* encarts */
+    --bg-elevated-2:#E9EDF7; /* aplats */
+    --border:#CDD3E2;        /* filet clair */
+    --border-soft:#E1E5F0;
+    --ink:#141A33;           /* filet fort, texte */
+    --text:#141A33;
+    --text-soft:#3A4160;
+    --text-faint:#586079;    /* ≥ 4,5:1 sur le papier (WCAG AA) */
     --accent:#1B3A8C;        /* bleu République */
-    --accent-dim:rgba(27,58,140,.08);
+    --accent-dim:rgba(27,58,140,.09);
     --vert:#2E6B3F;
     --vert-dim:rgba(46,107,63,.10);
     --rouge:#B3261E;
@@ -137,15 +137,15 @@
     /* Échelle d'espacement */
     --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px;
     /* Rayons */
-    --r-1:3px; --r-2:6px; --r-3:12px; --r-pill:999px;
+    --r-1:10px; --r-2:12px; --r-3:18px; --r-pill:999px;
     /* Filets : fin, fort (encre), épais (double filet d'en-tête) */
     --filet:1px; --filet-fort:2px; --filet-epais:3px;
     /* Tailles de texte */
-    --fs-xs:12px; --fs-sm:13px; --fs-md:14px; --fs-base:15px; --fs-16:16px; --fs-lg:18px; --fs-h3:20px; --fs-xl:24px; --fs-2xl:32px; --fs-3xl:48px;
+    --fs-xs:12px; --fs-sm:13px; --fs-md:15px; --fs-base:16px; --fs-16:16px; --fs-lg:18px; --fs-h3:20px; --fs-xl:24px; --fs-2xl:32px; --fs-3xl:48px;
     --fs-etiquette:12px; --fs-h2:clamp(26px,3.6vw,36px); --fs-h1:clamp(34px,6vw,58px);
     --ls-etiquette:.1em;
     --voile:rgba(28,27,24,.5);
-    --ombre:3px 3px 0 var(--border);   /* ombre dure, jamais floue */
+    --ombre:0 2px 12px rgba(20,26,51,.09);   /* ombre douce */
     /* Couleurs de données : votes (pour / contre / abstention) et partis, toujours lues ici */
     --vote-pour:var(--vert); --vote-contre:var(--rouge); --vote-abst:var(--ambre);
     /* Séries du graphique des sondages : couleurs des partis, ajustées pour rester distinctes
@@ -938,6 +938,53 @@
   @media(min-width:860px){ .accueil-highlight-card:nth-child(2){border-top:none; padding-top:var(--s1);} }
   .accueil-highlight-eyebrow{font-size:var(--fs-xs); font-weight:700; letter-spacing:.09em; text-transform:uppercase; color:var(--accent); margin-bottom:var(--s2);}
   /* Accueil : compte à rebours, barre du vote, mini-classement des sondages */
+  /* ---------- Mouvement au défilement (sobre) : apparition douce des blocs, tracé de l'hémicycle, barre de progression ----------
+     Tout est coupé si l'utilisateur demande moins d'animations (prefers-reduced-motion) ; sans JavaScript, tout reste visible. */
+  .rev{opacity:0; transform:translateY(18px); transition:opacity .6s ease, transform .6s cubic-bezier(.2,.7,.2,1);}
+  .rev.vu{opacity:1; transform:none;}
+  .accueil-hero-svg path{stroke-dasharray:300; stroke-dashoffset:300; animation:tracer 1.1s cubic-bezier(.3,.6,.2,1) .15s forwards;}
+  .accueil-hero-svg .a2{animation-delay:.4s;} .accueil-hero-svg .a3{animation-delay:.65s;}
+  .accueil-hero-svg circle{opacity:0; animation:apparait .4s ease 1.1s forwards;}
+  @keyframes tracer{to{stroke-dashoffset:0;}}
+  @keyframes apparait{to{opacity:1;}}
+  .progres-defilement{position:fixed; top:0; left:0; z-index:200; width:100%; height:3px; background:#C8102E; transform:scaleX(0); transform-origin:0 50%; pointer-events:none;}
+  @supports (animation-timeline:scroll()){
+    .progres-defilement{animation:progres linear both; animation-timeline:scroll(root);}
+    .accueil-hero-svg{animation:parallaxe linear both; animation-timeline:view(); animation-range:exit 0% exit 100%;}
+  }
+  @keyframes progres{to{transform:scaleX(1);}}
+  @keyframes parallaxe{to{transform:translateY(36px) scale(.94); opacity:.55;}}
+  @media (prefers-reduced-motion:reduce){
+    .rev{opacity:1; transform:none; transition:none;}
+    .accueil-hero-svg path{stroke-dashoffset:0; animation:none;} .accueil-hero-svg circle{opacity:1; animation:none;}
+    .progres-defilement,.accueil-hero-svg{animation:none;}
+  }
+  @media print{ .rev{opacity:1; transform:none;} .progres-defilement{display:none;} }
+  /* Accueil : sujets d'actualité en cartes (grille), plutôt qu'en liste continue */
+  .actu-accueil{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr)); gap:var(--s4); align-items:stretch;}
+  .actu-accueil > .actu-accueil-tete, .actu-accueil > .actu-actions, .actu-accueil > .actu-dossier, .actu-accueil > .actu-toutes{grid-column:1 / -1;}
+  .actu-accueil > .actu-sujet{background:var(--bg-elevated); border:1px solid var(--border-soft); border-radius:var(--r-3); padding:var(--s4); box-shadow:var(--ombre); align-content:start;}
+  .actu-accueil > .actu-sujet.actu-une{grid-column:1 / -1;}
+  /* Accueil : un dossier ne montre que ses 3 premiers titres (la suite est dans « Toutes les actualités ») */
+  .actu-accueil .actu-dossier-liste li:nth-child(n+4){display:none;}
+  .actu-accueil .actu-dossier{padding-block:var(--s4);}
+  .actu-accueil .actu-dossier-medias{display:none;}
+  .accueil-hero{display:flex; align-items:center; gap:var(--s5); margin:0 0 var(--s5); padding:var(--s5); background:var(--accent); color:var(--sur-couleur); border-radius:var(--r-1);}
+  .accueil-hero-svg{flex:0 0 190px; width:190px; height:auto; fill:none; stroke:#fff; stroke-width:14; stroke-linecap:round;}
+  .accueil-hero-svg .a2{stroke:#E5364B;} .accueil-hero-svg .a3{stroke:#fff;} .accueil-hero-svg circle{fill:#fff; stroke:none;}
+  .accueil-hero-titre{font-family:var(--font-display); font-size:clamp(1.6rem, 4.6vw, 2.6rem); line-height:1.1; margin:0 0 var(--s3); color:inherit;}
+  .accueil-hero-texte{margin:0 0 var(--s4); max-width:56ch; font-size:1.05rem; line-height:1.45; color:inherit;}
+  .accueil-hero-form{display:flex; gap:var(--s3); flex-wrap:wrap;}
+  .accueil-hero-form input{flex:1 1 220px; min-width:0; padding:14px 16px; font-size:1rem; border:2px solid #fff; border-radius:var(--r-1); background:#fff; color:#111216;}
+  .accueil-hero-form .bouton-plein{background:#C8283B; color:#fff; border:2px solid #fff; padding:14px 22px; font-weight:700; border-radius:var(--r-1); cursor:pointer;}
+  .accueil-hero-action{margin:0 0 var(--s5);}
+  .accueil-hero .bouton-quiz-hero, :root[data-theme="sombre"] .accueil-hero .bouton-quiz-hero{display:inline-block; min-height:0; background:#C8102E; color:#fff; border:2px solid #fff; padding:16px 30px; font-size:1.15rem; font-weight:800; border-radius:var(--r-1); text-decoration:none;}
+  .accueil-hero .bouton-quiz-hero:hover{filter:brightness(1.08);}
+  .accueil-hero-label{flex:1 0 100%; font-size:.95rem; font-weight:700;}
+  .accueil-hero-form .bouton-secondaire-hero, :root[data-theme="sombre"] .accueil-hero-form .bouton-secondaire-hero{background:transparent; color:#fff;}
+  .accueil-hero-liens{margin:var(--s3) 0 0; font-size:.95rem;} .accueil-hero-liens a{color:#fff; text-decoration:underline;}
+  @media(max-width:640px){ .accueil-hero{flex-direction:column; align-items:flex-start; padding:var(--s4);} .accueil-hero-svg{flex-basis:auto; width:120px;} }
+  [data-theme="sombre"] .accueil-hero{background:#23305E; color:#F0ECE3;}
   .accueil-rebours{display:flex; align-items:center; gap:var(--s4) var(--s4); flex-wrap:wrap; margin:0 0 var(--s4); padding:var(--s4) var(--s4); background:var(--accent); color:var(--sur-couleur); text-decoration:none; border-radius:var(--r-1);}
   .accueil-rebours .n{font-family:var(--font-display); font-size:clamp(34px,5vw,46px); font-weight:600; line-height:1; font-variant-numeric:lining-nums tabular-nums;}
   .accueil-rebours .n small{font-size:.45em; font-weight:500; margin-left:var(--s1); opacity:.85;}
@@ -2117,6 +2164,7 @@
 </style>
 </head>
 <body data-page="accueil">
+<div class="progres-defilement" aria-hidden="true"></div>
 <a class="lien-evitement" href="#contenu" id="lien-evitement">Aller au contenu</a>
 
 <header class="masthead">
@@ -2185,9 +2233,42 @@
 <main id="contenu" tabindex="-1">
   <p class="alerte-donnees" id="alerte-donnees" role="alert" hidden></p>
   <section class="view active" id="view-accueil">
+    <div class="accueil-hero" id="accueil-hero">
+      <svg class="accueil-hero-svg" viewBox="0 0 200 104" aria-hidden="true" focusable="false"><path d="M10 100a90 90 0 0 1 180 0" /><path class="a2" d="M40 100a60 60 0 0 1 120 0" /><path class="a3" d="M70 100a30 30 0 0 1 60 0" /><circle cx="100" cy="100" r="5"/></svg>
+      <div class="accueil-hero-corps">
+        <h2 class="accueil-hero-titre">Et vous, vous votez comme qui&nbsp;?</h2>
+        <p class="accueil-hero-texte">Dites pour ou contre sur de vrais votes de l'Assemblée. On vous montre avec quel groupe de députés vous êtes d'accord. Une minute, sans compte.</p>
+        <p class="accueil-hero-action"><a class="bouton-plein bouton-quiz-hero" href="#quiz" data-tab-lien="quiz">Faire le quiz</a></p>
+        <div class="accueil-hero-form" role="search" aria-label="Trouver mon député">
+          <label class="accueil-hero-label" for="hero-commune">Ou trouvez votre député</label>
+          <input type="search" id="hero-commune" placeholder="Votre commune, par exemple Pessac" autocomplete="off">
+          <button type="button" class="bouton-plein bouton-secondaire-hero" id="hero-aller">Chercher</button>
+        </div>
+        <p class="accueil-hero-liens">Nouveau en politique ? <a href="#comprendre" data-tab-lien="comprendre">Commencez ici</a> · <a href="#sondages" data-tab-lien="sondages">Sondages 2027</a> · <a href="#quiz" data-tab-lien="quiz">Le quiz</a> · <a href="#scrutin" data-tab-lien="scrutin">Les votes du jour</a></p>
+      </div>
+    </div>
+    <script>
+    (function(){
+      var champ = document.getElementById("hero-commune"), bouton = document.getElementById("hero-aller");
+      if(!champ || !bouton) return;
+      function aller(){
+        var q = champ.value.trim(); if(!q) { champ.focus(); return; }
+        location.hash = "#deputes";
+        var essais = 0, t = setInterval(function(){
+          var cible = document.getElementById("depute-search");
+          if(cible && cible.offsetParent !== null){ clearInterval(t); cible.value = q; cible.dispatchEvent(new Event("input", { bubbles:true })); cible.focus(); }
+          else if(++essais > 40) clearInterval(t);
+        }, 150);
+      }
+      bouton.addEventListener("click", aller);
+      champ.addEventListener("keydown", function(e){ if(e.key === "Enter"){ e.preventDefault(); aller(); } });
+    })();
+    </script>
     <aside class="direct-bandeau" data-direct hidden aria-label="En direct"></aside>
     <div class="nouveautes" id="nouveautes" hidden></div>
     <a class="accueil-rebours" id="accueil-rebours" href="#meetings" hidden></a>
+    <div class="accueil-section-title">À la une</div>
+    <div class="accueil-highlight-grid" id="accueil-highlight-grid"></div>
     <div class="actu-accueil" id="accueil-actualites" hidden></div>
     <details class="accueil-methode" id="accueil-methode">
       <summary>D'où viennent les chiffres ?</summary>
@@ -2200,14 +2281,7 @@
         <p><a href="#methode" data-tab-lien="methode">Lire la méthode complète</a> · <a href="#mentions" data-tab-lien="mentions">Mentions légales</a></p>
       </div>
     </details>
-    <div class="accueil-section-title">À la une</div>
-    <div class="accueil-highlight-grid" id="accueil-highlight-grid"></div>
-    <a class="accueil-quiz" href="#quiz" data-tab-lien="quiz">
-      <span class="accueil-quiz-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.5v.01"/></svg></span>
-      <span class="accueil-quiz-texte"><b>Faites le quiz : avec quel groupe pensez-vous voter pareil ?</b><span>Quelques vrais votes de l'Assemblée : à vous de choisir. Une minute, sans compte.</span></span>
-      <span class="accueil-quiz-bouton">Faire le quiz</span>
-    </a>
-    <a class="debutant" href="#comprendre" data-tab-lien="comprendre"><b>Nouveau en politique ? Commencez ici</b><span>Qui décide quoi, comment une loi est créée, comment lire un vote : l'essentiel en quelques fiches courtes.</span></a>
+        <a class="debutant" href="#comprendre" data-tab-lien="comprendre"><b>Nouveau en politique ? Commencez ici</b><span>Qui décide quoi, comment une loi est créée, comment lire un vote : l'essentiel en quelques fiches courtes.</span></a>
     <details class="accueil-plie accueil-chiffres"><summary>Les chiffres clés</summary>
       <div class="accueil-hero-stats" id="accueil-hero-stats"></div>
     </details>
@@ -4764,14 +4838,21 @@ function sujetHTML(s, court, une, sup){
 function dossiersActu(){
   return (ACTUALITES?.dossiers || []).filter(d=> d?.titre && Array.isArray(d.articles) && d.articles.length >= 3);
 }
+// Titres de presse identiques (même dépêche reprise par plusieurs médias) : une seule ligne, avec les médias regroupés
+function titresGroupes(articles){
+  const cle = t => String(t || "").toLowerCase().replace(/[^a-z0-9àâçéèêëîïôûùüÿœ]+/g, " ").trim();
+  const m = new Map();
+  for(const x of articles){ const k = cle(x.titre); const g = m.get(k); if(g){ if(!g.medias.includes(x.media)) g.medias.push(x.media); } else m.set(k, { premier:x, medias:[x.media] }); }
+  return [...m.values()];
+}
 function dossierHTML(d, max){
   const medias = [...new Set(d.articles.map(x=>x.media))];
   return `<article class="actu-dossier">
     <span class="actu-recoupe">Dossier</span>
     <h3>${esc(d.titre)}</h3>
     <div class="actu-meta"><span class="actu-nb">${d.articles.length} articles · ${medias.length} médias</span><span class="actu-quand"> · ${esc(ilYA(d.derniere || d.articles[0].date))}</span> <button type="button" class="lien-bouton bouton-story mini" data-story="actualites" data-id="${esc(d.id)}" aria-label="Créer une story de ce dossier" title="Créer une story de ce dossier"></button></div>
-    <ul class="actu-autres actu-dossier-liste">${d.articles.slice(0, max).map(x=>`<li>${pastilleVideo(x)}<a href="${lien(x.url)}" target="_blank" rel="noopener"><b>${esc(x.media)}</b> · ${esc(x.titre)}</a></li>`).join("")}</ul>
-    <p class="actu-dossier-medias"><span>Médias :</span> <span>${esc(medias.join(", "))}</span></p>
+    <ul class="actu-autres actu-dossier-liste">${titresGroupes(d.articles).slice(0, max).map(g=>`<li>${pastilleVideo(g.premier)}<a href="${lien(g.premier.url)}" target="_blank" rel="noopener"><b>${esc(g.medias.slice(0, 2).join(", "))}</b>${g.medias.length > 2 ? ` <small>+${g.medias.length - 2}</small>` : ""} · ${esc(g.premier.titre)}</a></li>`).join("")}</ul>
+    <p class="actu-dossier-medias"><span>Médias :</span> <span>${esc(medias.length > 6 ? `${medias.slice(0, 6).join(", ")} et ${medias.length - 6} autres` : medias.join(", "))}</span></p>
   </article>`;
 }
 // Sujets simples hors dossiers (leurs articles figurent déjà dans le dossier)
@@ -6164,7 +6245,7 @@ function renderAccueil(){
     const jours = Math.round((Date.parse(tour.debut) - Date.parse(aujourdhuiISO())) / 864e5);
     const dateLongue = new Date(tour.debut + "T12:00:00").toLocaleDateString("fr-FR", { weekday:"long", day:"numeric", month:"long", year:"numeric" });
     rebours.innerHTML = jours > 0
-      ? `<span class="n">J-${formatNombre(jours)}</span><span class="t"><b>${esc(tour.titre.replace("Élection présidentielle : ", "Présidentielle, "))}</b>${esc(dateLongue)}</span><span class="fleche">L'agenda →</span>`
+      ? `<span class="n">${formatNombre(jours)}&nbsp;${jours > 1 ? "jours" : "jour"}</span><span class="t"><b>${esc(/^Élection présidentielle : /.test(tour.titre) ? tour.titre.replace("Élection présidentielle : ", "avant la présidentielle, ") : tour.titre)}</b>${esc(dateLongue)}</span><span class="fleche">L'agenda →</span>`
       : `<span class="n">Aujourd'hui</span><span class="t"><b>${esc(tour.titre)}</b>${esc(tour.heure || "")}</span><span class="fleche">L'agenda →</span>`;
     rebours.hidden = false;
   } else rebours.hidden = true;
@@ -9056,6 +9137,27 @@ if("serviceWorker" in navigator && (location.protocol === "https:" || location.h
 }
 </script>
 
+<script>
+/* Apparition douce des blocs de l'accueil quand on défile : seuls les blocs encore hors écran sont animés ; rien si « moins d'animations » est demandé */
+(function(){
+  if(!("IntersectionObserver" in window) || (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches)) return;
+  var SEL = ".actu-sujet,.actu-dossier,.accueil-highlight-grid > *,.accueil-rubrique,.accueil-quiz,.debutant,.faire-connaitre,.suivez";
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("vu"); io.unobserve(e.target); } }); }, { rootMargin:"0px 0px -6% 0px", threshold:0.04 });
+  function marquer(el){
+    if(!el || el.nodeType !== 1 || el.__rev) return; el.__rev = 1;
+    var r = el.getBoundingClientRect();
+    if(r.height > 0 && r.top < innerHeight && r.bottom > 0) return; // déjà à l'écran : pas d'animation
+    el.classList.add("rev"); io.observe(el);
+  }
+  function balayer(racine){ if(racine.matches && racine.matches(SEL)) marquer(racine); if(racine.querySelectorAll) racine.querySelectorAll(SEL).forEach(marquer); }
+  function demarrer(){
+    var vue = document.getElementById("view-accueil"); if(!vue) return;
+    balayer(vue);
+    new MutationObserver(function(ms){ ms.forEach(function(m){ m.addedNodes.forEach(balayer); }); }).observe(vue, { childList:true, subtree:true });
+  }
+  if(document.readyState === "loading") document.addEventListener("DOMContentLoaded", demarrer); else demarrer();
+})();
+</script>
 </body>
 </html>
 
