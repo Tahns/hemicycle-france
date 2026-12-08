@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-08T20:50:56.991Z",
+ "lastUpdated": "2026-12-08T20:55:35.380Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Parisien",
@@ -159,6 +159,7 @@
     "motion"
    ],
    "medias": [
+    "Public Sénat",
     "Ouest-France",
     "BFMTV",
     "Mediapart",
@@ -174,7 +175,6 @@
     "La Croix",
     "Le Monde",
     "Le Figaro",
-    "Public Sénat",
     "20 Minutes",
     "L'Obs",
     "Nice-Matin",
@@ -185,6 +185,7 @@
    ],
    "mediasDistincts": 18,
    "sources": [
+    "Public Sénat",
     "Ouest-France",
     "BFMTV",
     "Mediapart",
@@ -197,16 +198,21 @@
     "La Croix",
     "Le Monde",
     "Le Figaro",
-    "Public Sénat",
     "20 Minutes",
     "L'Obs",
     "Nice-Matin",
     "France Médias Monde",
     "Valeurs actuelles"
    ],
-   "nb": 111,
-   "derniere": "2026-12-08T20:36:03.000Z",
+   "nb": 112,
+   "derniere": "2026-12-08T20:54:41.000Z",
    "articles": [
+    {
+     "media": "Public Sénat",
+     "titre": "Audiovisuel public : la majorité sénatoriale valide une baisse de 47 millions d’euros pour le budget de France TV, la gauche dénonce une « asphyxie »",
+     "url": "https://www.publicsenat.fr/actualites/culture/audiovisuel-public-la-majorite-senatoriale-valide-une-baisse-de-47-millions-deuros-pour-le-budget-de-france-tv-la-gauche-denonce-une-asphyxie",
+     "date": "2026-12-08T20:54:41.000Z"
+    },
     {
      "media": "Ouest-France",
      "titre": "Budget 2027 : le Premier ministre Sébastien Lecornu recourt à l’article 49.3, les groupes LFI et PS déposent chacun une motion de censure",
@@ -297,12 +303,6 @@
      "titre": "Budget 2027 : le jeu du RN, qui fait monter la pression pour obtenir des concessions sur les retraites",
      "url": "https://www.lefigaro.fr/politique/budget-2027-le-jeu-du-rn-qui-fait-monter-la-pression-pour-obtenir-des-concessions-sur-les-retraites-20261208",
      "date": "2026-12-08T17:45:00.000Z"
-    },
-    {
-     "media": "Public Sénat",
-     "titre": "« Je ne comprends pas les zigzags du gouvernement » : le Sénat adopte le budget de l’enseignement supérieur, mais dénonce l’absence de traduction dans le texte des dernières annonces de Sébastien Lecornu",
-     "url": "https://www.publicsenat.fr/actualites/politique/je-ne-comprends-pas-les-zigzags-du-gouvernement-le-senat-adopte-le-budget-de-lenseignement-superieur-mais-denonce-labsence-de-traduction-dans-le-texte-des-derni",
-     "date": "2026-12-08T17:44:04.000Z"
     },
     {
      "media": "20 Minutes",
@@ -876,7 +876,7 @@
     "Libération",
     "EBRA"
    ],
-   "derniere": "2026-12-08T18:51:48.000Z",
+   "derniere": "2026-12-08T20:50:43.000Z",
    "illustration": {
     "personnes": [
      {
@@ -888,8 +888,10 @@
       "credit": "Assemblée nationale"
      }
     ],
-    "partis": [],
-    "theme": "politique",
+    "partis": [
+     "LFI"
+    ],
+    "theme": "justice",
     "vignette": null
    },
    "articles": [
@@ -898,6 +900,12 @@
      "url": "https://www.lemonde.fr/societe/article/2026/12/08/mort-de-quentin-deranque-raphael-arnault-redit-n-etre-responsable-de-rien-apres-de-nouvelles-revelations_6819548_3224.html",
      "media": "Le Monde",
      "date": "2026-12-08T18:51:48.000Z"
+    },
+    {
+     "titre": "Mort de Quentin Deranque : les révélations de l’enquête accentuent la pression sur le député Raphaël Arnault, toujours soutenu par LFI",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/08/mort-de-quentin-deranque-les-revelations-de-l-enquete-accentuent-la-pression-sur-le-depute-raphael-arnault-toujours-soutenu-par-lfi_6819554_823448.html",
+     "media": "Le Monde",
+     "date": "2026-12-08T20:50:43.000Z"
     },
     {
      "titre": "Affaire Quentin Deranque : après de nouvelles révélations, Raphaël Arnault redit n’être «responsable de rien»",
@@ -931,10 +939,11 @@
     }
    ],
    "titrePropre": {
-    "titre": "Redit n être",
-    "origine": "recoupement"
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
-   "rubrique": "Politique"
+   "rubrique": "Justice"
   },
   {
    "medias": 3,
@@ -2456,6 +2465,63 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Public Sénat"
+   ],
+   "derniere": "2026-12-08T20:54:41.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Audiovisuel public : la majorité sénatoriale valide une baisse de 47 millions d’euros pour le budget de France TV, la gauche dénonce une « asphyxie »",
+     "url": "https://www.publicsenat.fr/actualites/culture/audiovisuel-public-la-majorite-senatoriale-valide-une-baisse-de-47-millions-deuros-pour-le-budget-de-france-tv-la-gauche-denonce-une-asphyxie",
+     "media": "Public Sénat",
+     "date": "2026-12-08T20:54:41.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Budget",
+    "origine": "dossier"
+   },
+   "rubrique": "Budget"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-08T20:47:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Isère. Pour la première fois, le Canon français fera étape à Grenoble le 17 avril",
+     "url": "https://www.ledauphine.com/politique/2026/12/08/pour-la-premiere-fois-le-canon-francais-fera-etape-a-grenoble-le-17-avril",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-08T20:47:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Isère : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Le Canon français fera étape à Grenoble le 17 avril",
+   "accroche": "Le Canon français fera étape à Grenoble le 17 avril",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Sud Ouest"
    ],
    "derniere": "2026-12-08T20:43:44.000Z",
@@ -2956,6 +3022,34 @@
      "source": "Commission des sondages (notice Harris)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-08T19:39:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Le Péage-de-Roussillon. Ex-adjoint, Thierry Darbon conteste sa mise à l’écart de l’exécutif",
+     "url": "https://www.ledauphine.com/politique/2026/12/08/ex-adjoint-thierry-darbon-conteste-sa-mise-a-l-ecart-de-l-executif",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-08T19:39:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Le Péage-de-Roussillon : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -4978,35 +5072,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-08T17:51:22.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Chomérac. Arrêt de la fourniture d’ordinateurs aux CM2 par l’agglo : pas de demande de restitution financière assure le maire",
-     "url": "https://www.ledauphine.com/politique/2026/12/08/arret-de-la-fourniture-d-ordinateurs-aux-cm2-par-l-agglo-pas-de-demande-de-restitution-financiere-assure-le-maire",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-08T17:51:22.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Chomérac : vie municipale",
-    "origine": "regles"
-   },
-   "fait": "Pas de demande de restitution financière assure le maire",
-   "accroche": "Pas de demande de restitution financière assure le maire",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "L'Obs"
    ],
    "derniere": "2026-12-08T17:50:36.000Z",
@@ -5031,36 +5096,6 @@
    },
    "fait": "Après l’agression d’une élue d’opposition à Clichy",
    "accroche": "Après l’agression d’une élue d’opposition à Clichy",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-08T17:48:59.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Saint-Alban-Leysse. Plus de 450 paniers gourmands remis aux aînés pour les fêtes",
-     "url": "https://www.ledauphine.com/politique/2026/12/08/plus-de-450-paniers-gourmands-remis-aux-aines-pour-les-fetes",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-08T17:48:59.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Saint-Alban-Leysse : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Plus de 450 paniers gourmands remis aux aînés pour les fêtes",
-   "accroche": "Plus de 450 paniers gourmands remis aux aînés pour les fêtes",
    "rubrique": "Politique"
   },
   {
@@ -5123,8 +5158,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
+    "titre": "Sénat : vote sur les finances publiques",
+    "origine": "regles"
    },
    "rubrique": "Budget",
    "contexte": [
@@ -5198,36 +5233,6 @@
     "origine": "regles"
    },
    "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Sud Ouest"
-   ],
-   "derniere": "2026-12-08T17:42:01.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Fermeture de la verrerie de Vayres en Gironde : près de 300 manifestants dans la rue pour demander « à ce qu’O-I France prenne pleinement ses responsabilités »",
-     "url": "https://www.sudouest.fr/gironde/vayres/fermeture-de-la-verrerie-de-vayres-en-gironde-pres-de-300-manifestants-dans-la-rue-pour-demander-a-ce-qu-o-i-france-prenne-pleinement-ses-responsabilites-31839334.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-08T17:42:01.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Près de 300 manifestants dans la rue pour demander",
-   "accroche": "Près de 300 manifestants dans la rue pour demander",
-   "rubrique": "Politique"
   }
  ]
 }
