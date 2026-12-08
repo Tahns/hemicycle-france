@@ -19,13 +19,13 @@ function storyBlancFond(ctx, hauteur = ctx.canvas.height){
 }
 
 // Marque vectorielle : arcs d'hémicycle bleu et rouge + point, puis « Hémicycle France » ; renvoie le bord droit
-function storyBlancMarque(ctx, x, y, { taille = 40 } = {}){
-  const r = taille * 0.62, cy = y;
+function storyBlancMarque(ctx, x, y, { taille = 40, surBleu = false } = {}){
+  const r = taille * 0.62, cy = y, encre = surBleu ? "#FFFFFF" : BLANC.encre;
   ctx.lineCap = "round"; ctx.lineWidth = Math.max(5, taille * 0.15);
-  ctx.strokeStyle = BLANC.bleu; ctx.beginPath(); ctx.arc(x + r, cy, r, Math.PI, 0); ctx.stroke();
+  ctx.strokeStyle = surBleu ? "#FFFFFF" : BLANC.bleu; ctx.beginPath(); ctx.arc(x + r, cy, r, Math.PI, 0); ctx.stroke();
   ctx.strokeStyle = BLANC.rouge; ctx.beginPath(); ctx.arc(x + r, cy, r * 0.5, Math.PI, 0); ctx.stroke();
-  ctx.lineCap = "butt"; ctx.fillStyle = BLANC.encre; ctx.beginPath(); ctx.arc(x + r, cy, taille * 0.09, 0, 2 * Math.PI); ctx.fill();
-  ctx.font = `800 ${taille}px "Public Sans"`; ctx.fillStyle = BLANC.encre; ctx.textAlign = "left"; ctx.textBaseline = "alphabetic"; ctx.letterSpacing = "-0.5px";
+  ctx.lineCap = "butt"; ctx.fillStyle = encre; ctx.beginPath(); ctx.arc(x + r, cy, taille * 0.09, 0, 2 * Math.PI); ctx.fill();
+  ctx.font = `800 ${taille}px "Public Sans"`; ctx.fillStyle = encre; ctx.textAlign = "left"; ctx.textBaseline = "alphabetic"; ctx.letterSpacing = "-0.5px";
   ctx.fillText("Hémicycle France", x + 2 * r + taille * 0.4, cy + taille * 0.36);
   const w = ctx.measureText("Hémicycle France").width;
   ctx.letterSpacing = "0px";
@@ -35,13 +35,15 @@ function storyBlancMarque(ctx, x, y, { taille = 40 } = {}){
 // Bandeau de tête : marque à gauche, date à droite, filet noir épais dessous ; renvoie l'ordonnée sous le filet
 function storyBlancEntete(ctx, { date = "", y = BLANC.haut, largeur = ctx.canvas.width } = {}){
   const m = BLANC.marge;
-  storyBlancMarque(ctx, m, y + 34);
+  // bandeau bleu plein cadre (du haut de l'image au filet) : la couleur de la marque, texte blanc (contraste > 10:1), filet rouge dessous
+  ctx.fillStyle = BLANC.bleu; ctx.fillRect(0, 0, largeur, y + 74);
+  ctx.fillStyle = BLANC.rouge; ctx.fillRect(0, y + 74, largeur, 12);
+  storyBlancMarque(ctx, m, y + 34, { taille: 44, surBleu: true });
   if(date){
-    ctx.font = `600 28px "Public Sans"`; ctx.fillStyle = BLANC.gris; ctx.textAlign = "right"; ctx.textBaseline = "alphabetic";
+    ctx.font = `600 28px "Public Sans"`; ctx.fillStyle = "#FFFFFF"; ctx.textAlign = "right"; ctx.textBaseline = "alphabetic";
     ctx.fillText(String(date), largeur - m, y + 44); ctx.textAlign = "left";
   }
-  ctx.fillStyle = BLANC.encre; ctx.fillRect(m, y + 74, largeur - 2 * m, 10);
-  return y + 84;
+  return y + 86;
 }
 
 // Rubrique : capitales espacées rouges avec un petit carré plein devant (comme les « kickers » de la presse) ; renvoie l'ordonnée de la ligne de base + 1 interligne

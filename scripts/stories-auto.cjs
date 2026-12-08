@@ -1034,7 +1034,7 @@ function ficheLoi({ chambre, id, numero, titre, dossierTitre, date, dateISO, res
     piedLegende(COMPTE, gr),
     hashtagsLegende({ genre: "loi", chambre, theme: an ? "assemblee" : "senat", titre: d.court, max: 5, seed: gr }).join(" "),
   ].join("\n");
-  const accroche = d.simple ? `${d.simple} (${natureTxt})` : null;
+  const accroche = d.simple || null; // titre en mots simples, sans la parenthèse de nature (elle est dans la légende)
   return {
     spec,
     titreCourt: d.court,
