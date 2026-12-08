@@ -164,6 +164,8 @@ const estPostFil = (e) => estPost(e) || estCarrousel(e); // images de fil : plaf
 const estCreneau = (e) => Boolean(e.contenu); // contenu récurrent à créneau (pasAvant / expire)
 const instant = (iso) => { const t = Date.parse(iso); return Number.isNaN(t) ? null : t; };
 const estAnnonce = (e) => Boolean(e.annonceDe);
+/** Contenu sur un VOTE du Parlement (vote du jour, vote final par groupe, loi expliquée) : prioritaire sur le reste à l'ordre de sortie (décision du propriétaire du 2026-12-08). */
+const estVote = (e) => ['vote-jour', 'vote-loi', 'carrousel-loi'].includes(e.contenu) || (e.type === 'post' && /^post-loi|vote/.test(String(e.contenu || e.modele || '')));
 const estReel = (e) => e.type === "reel";
 const entier = (v, defaut, min, max) => (Number.isInteger(v) && v >= min && v <= max ? v : defaut);
 /** GROS sujet de presse : repris par au moins « grosSujetMedias » médias distincts (jamais perdu : exempt d'espacement, marge sur le plafond total). */
@@ -219,7 +221,7 @@ function choisir({ file, registre, config, now = new Date(), retires = new Set()
   }
   // les annonces d'abord (leur fenêtre est courte), puis l'ordre de création
   // les annonces d'abord, puis les contenus à créneau (par heure de créneau : « tenir l'heure »), puis l'actualité au fil de l'eau
-  candidates.sort((a, b) => Number(estAnnonce(b)) - Number(estAnnonce(a)) || Number(estCreneau(b)) - Number(estCreneau(a)) || (estCreneau(a) && estCreneau(b) ? String(a.pasAvant).localeCompare(String(b.pasAvant)) : 0) || String(a.cree).localeCompare(String(b.cree)));
+  candidates.sort((a, b) => Number(estAnnonce(b)) - Number(estAnnonce(a)) || Number(estVote(b)) - Number(estVote(a)) || Number(estCreneau(b)) - Number(estCreneau(a)) || (estCreneau(a) && estCreneau(b) ? String(a.pasAvant).localeCompare(String(b.pasAvant)) : 0) || String(a.cree).localeCompare(String(b.cree)));
   const sortie = (refus) => ({ refus, perimees });
   if (config.validationHumaine) { // seules les entrées validées par un humain (workflow « Valider un brouillon ») sortent
     const validees = candidates.filter((e) => e.valideHumain === true);
