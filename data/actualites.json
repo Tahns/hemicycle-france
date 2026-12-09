@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-12-09T17:30:57.372Z",
+ "lastUpdated": "2026-12-09T17:35:42.083Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
    "nom": "franceinfo",
    "site": "https://www.francetvinfo.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Monde",
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Parisien",
@@ -154,13 +154,14 @@
    "titre": "Présidentielle",
    "motifs": [
     "présidentielle",
+    "emmanuel",
     "candidats",
-    "édouard",
-    "emmanuel"
+    "dates"
    ],
    "medias": [
     "Le Dauphiné libéré",
     "Sud Ouest",
+    "BFMTV",
     "France 24",
     "L'Obs",
     "RFI",
@@ -174,18 +175,17 @@
     "Dernières Nouvelles d'Alsace",
     "L'Est républicain",
     "Libération",
-    "BFMTV",
     "Le Figaro",
     "Europe 1",
     "Le Monde",
     "Ouest-France",
-    "Le JDD",
-    "Mediapart"
+    "Le JDD"
    ],
-   "mediasDistincts": 17,
+   "mediasDistincts": 16,
    "sources": [
     "EBRA",
     "Sud Ouest",
+    "BFMTV",
     "France Médias Monde",
     "L'Obs",
     "20 Minutes",
@@ -195,27 +195,32 @@
     "Valeurs actuelles",
     "La Dépêche",
     "Libération",
-    "BFMTV",
     "Le Figaro",
     "Groupe Bolloré",
     "Le Monde",
-    "Ouest-France",
-    "Mediapart"
+    "Ouest-France"
    ],
-   "nb": 122,
-   "derniere": "2026-12-09T17:28:08.000Z",
+   "nb": 115,
+   "derniere": "2026-12-09T17:15:00.000Z",
    "articles": [
     {
      "media": "Le Dauphiné libéré",
-     "titre": "Sainte-Hélène-du-Lac. Hameau du Pognient, vie associative, affaires scolaires : les principales décisions du conseil municipal",
-     "url": "https://www.ledauphine.com/politique/2026/12/09/hameau-du-pognient-vie-associative-affaires-scolaires-les-principales-decisions-du-conseil-municipal",
-     "date": "2026-12-09T17:28:08.000Z"
+     "titre": "Vaucluse. « Ils sont revenus à la charge trois fois... » : parrainages, les maires sollicités de toutes parts par les candidats à la présidentielle",
+     "url": "https://www.ledauphine.com/elections/2026/12/09/ils-sont-revenus-a-la-charge-trois-fois-parrainages-les-maires-sollicites-de-toutes-parts-par-les-candidats-a-la-presidentielle",
+     "date": "2026-12-09T17:15:00.000Z"
     },
     {
      "media": "Sud Ouest",
      "titre": "« Nous devons adapter notre projet de territoire aux nouveaux enjeux » : Patrick Coutarel succède à Jacques Breillat à la présidence de Castillon-Pujols",
      "url": "https://www.sudouest.fr/gironde/castillon-la-bataille/nous-devons-adapter-notre-projet-de-territoire-aux-nouveaux-enjeux-patrick-coutarel-succede-a-jacques-breillat-a-la-presidence-de-castillon-pujols-31850903.php",
      "date": "2026-12-09T17:08:00.000Z"
+    },
+    {
+     "media": "BFMTV",
+     "titre": "Budget 2027: \"C'est un musée des horreurs\", lance Florence Blatrix Contat, sénatrice socialiste de l'Ain",
+     "url": "https://www.bfmtv.com/politique/parti-socialiste/video-budget-2027-c-est-un-musee-des-horreurs-lance-florence-blatrix-contat-senatrice-socialiste-de-l-ain_VN-202612090696.html",
+     "date": "2026-12-09T17:06:14.000Z",
+     "video": true
     },
     {
      "media": "France 24",
@@ -296,13 +301,6 @@
      "date": "2026-12-09T15:06:12.000Z"
     },
     {
-     "media": "BFMTV",
-     "titre": "Consultations sur les dates de la présidentielle: \"Cela ne préjuge absolument pas de la décision qui sera prise\", rappelle le ministre de l'Intérieur, Laurent Nuñez",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-consultations-sur-les-dates-de-la-presidentielle-cela-ne-prejuge-absolument-pas-de-la-decision-qui-sera-prise-rappelle-le-ministre-de-l-interieur-laurent-nunez_VN-202612090604.html",
-     "date": "2026-12-09T15:04:14.000Z",
-     "video": true
-    },
-    {
      "media": "Le Figaro",
      "titre": "L’ex-LFI Thomas Guénolé lance une formation à la désobéissance civile en cas de victoire du RN à la présidentielle",
      "url": "https://www.lefigaro.fr/politique/l-ex-lfi-thomas-guenole-lance-une-formation-a-la-desobeissance-civile-en-cas-de-victoire-du-rn-a-la-presidentielle-20261209",
@@ -331,12 +329,6 @@
      "titre": "Présidentielle : David Lisnard dépasse pour la première fois Marine Le Pen sur Polymarket",
      "url": "https://www.lejdd.fr/politique/presidentielle-david-lisnard-depasse-pour-la-premiere-fois-marine-le-pen-sur-polymarket-190938",
      "date": "2026-12-09T10:23:39.000Z"
-    },
-    {
-     "media": "Mediapart",
-     "titre": "El Obeid, une ville au cœur de combats décisifs pour le contrôle du Soudan",
-     "url": "https://www.mediapart.fr/journal/international/091226/el-obeid-une-ville-au-coeur-de-combats-decisifs-pour-le-controle-du-soudan",
-     "date": "2026-12-09T06:25:55.000Z"
     }
    ]
   },
@@ -471,7 +463,7 @@
    "id": "retraites",
    "titre": "Retraites",
    "motifs": [
-    "retraités",
+    "retraites",
     "fiscal"
    ],
    "medias": [
@@ -498,7 +490,7 @@
     "Nice-Matin",
     "Public Sénat"
    ],
-   "nb": 19,
+   "nb": 18,
    "derniere": "2026-12-09T17:30:00.000Z",
    "articles": [
     {
@@ -803,6 +795,139 @@
    "medias": 3,
    "mediasDistincts": 3,
    "sources": [
+    "Sud Ouest",
+    "BFMTV",
+    "Europe 1"
+   ],
+   "derniere": "2026-12-09T16:09:13.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Budgets : Sébastien Lecornu réunira son gouvernement vendredi matin, avant le vote des motions de censure",
+     "url": "https://www.europe1.fr/politique/budgets-sebastien-lecornu-reunira-son-gouvernement-vendredi-matin-avant-le-vote-des-motions-de-censure-1254692?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-09T15:01:00.000Z"
+    },
+    {
+     "titre": "Budget : avant le vote des motions de censure, Lecornu réunira vendredi son gouvernement",
+     "url": "https://www.sudouest.fr/france/budget-avant-le-vote-des-motions-de-censure-lecornu-reunira-vendredi-son-gouvernement-31851935.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-09T16:09:13.000Z"
+    },
+    {
+     "titre": "DIRECT. Budget: les deux motions de censure seront examinées vendredi matin, Sébastien Lecornu réunira un séminaire gouvernemental",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-le-gouvernement-sous-pression-apres-le-declenchement-du-49-3-deux-motions-de-censure-deposees_LN-202612090120.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T15:59:36.000Z"
+    },
+    {
+     "titre": "Les motions de censure de la gauche examinées vendredi, Sébastien Lecornu réunira son gouvernement avant le vote",
+     "url": "https://www.bfmtv.com/politique/gouvernement/les-motions-de-censure-de-la-gauche-examinees-vendredi-sebastien-lecornu-reunira-son-gouvernement-avant-le-vote_AV-202612090625.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T15:41:13.000Z"
+    },
+    {
+     "titre": "49.3: les deux motions de censure de gauche seront examinées vendredi matin",
+     "url": "https://www.bfmtv.com/politique/gouvernement/video-49-3-les-deux-motions-de-censure-de-gauche-seront-examinees-vendredi-matin_VN-202612090608.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T15:15:19.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Motions de censure",
+    "origine": "recoupement"
+   },
+   "fait": "Budgets : Sébastien Lecornu réunira son gouvernement, avant le vote des vote pour renverser le Gouvernement",
+   "accroche": "Budgets : Sébastien Lecornu réunira son gouvernement, avant le vote des vote pour renverser le Gouvernement",
+   "essentiel": "Sur le budget, les deux vote pour renverser le Gouvernement seront examinées, Sébastien Lecornu réunira un séminaire gouvernemental. Trois médias en parlent : Europe 1, Sud Ouest et BFMTV.",
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
+    "BFMTV",
+    "Le Monde",
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-09T15:54:23.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Bruno Retailleau",
+      "photo": "photos/senateurs/04033B.jpg",
+      "photoHd": "photos/senateurs/hd/04033B.jpg",
+      "parti": "LR",
+      "lien": "#senateur-04033B",
+      "credit": "Sénat"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : Retailleau critique la reconnaissance de l’État palestinien par la France mais ne reviendra pas dessus s’il est élu",
+     "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-retailleau-critique-la-reconnaissance-de-l-etat-palestinien-par-la-france-mais-ne-reviendra-pas-dessus-s-il-est-elu-31849265.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-09T12:23:31.000Z"
+    },
+    {
+     "titre": "Bruno Retailleau critique la reconnaissance de l'État de Palestine par Emmanuel Macron mais \"ne reviendra pas\" dessus s'il est élu président",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/bruno-retailleau-critique-la-reconnaissance-de-l-etat-de-palestine-par-emmanuel-macron-mais-ne-reviendra-pas-dessus-s-il-est-elu-president_AD-202612090634.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T15:54:23.000Z"
+    },
+    {
+     "titre": "Bruno Retailleau assure qu’il ne remettra pas en cause la reconnaissance de l’Etat palestinien par la France, s’il est élu président",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/09/bruno-retailleau-assure-qu-il-ne-remettra-pas-en-cause-la-reconnaissance-de-l-etat-palestinien-par-la-france-s-il-est-elu-president_6819784_823448.html",
+     "media": "Le Monde",
+     "date": "2026-12-09T12:27:07.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Reconnaissance de l État",
+    "origine": "recoupement"
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Retailleau 3–5 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Bruno Retailleau : président des Républicains",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
     "BFMTV",
     "Nice-Matin",
     "Libération"
@@ -1011,62 +1136,6 @@
    }
   },
   {
-   "medias": 4,
-   "mediasDistincts": 2,
-   "sources": [
-    "EBRA",
-    "BFMTV"
-   ],
-   "derniere": "2026-12-09T08:58:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [
-     "RN"
-    ],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Politique. Retraites : le gouvernement ne renonce pas à l'abattement fiscal plafonné à 1 000 euros, ligne rouge du RN",
-     "url": "https://www.leprogres.fr/politique/2026/12/09/retraites-le-gouvernement-ne-renonce-pas-a-l-abattement-conteste-plafonne-a-1-000-euros-ligne-rouge-du-rn",
-     "media": "Le Progrès",
-     "date": "2026-12-09T08:58:00.000Z"
-    },
-    {
-     "titre": "Politique. Retraites : le gouvernement ne renonce pas à l'abattement fiscal plafonné à 1 000 euros, ligne rouge du RN",
-     "url": "https://www.dna.fr/politique/2026/12/09/retraites-le-gouvernement-ne-renonce-pas-a-l-abattement-conteste-plafonne-a-1-000-euros-ligne-rouge-du-rn",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-09T08:58:00.000Z"
-    },
-    {
-     "titre": "Politique. Retraites : le gouvernement ne renonce pas à l'abattement fiscal plafonné à 1 000 euros, ligne rouge du RN",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/09/retraites-le-gouvernement-ne-renonce-pas-a-l-abattement-conteste-plafonne-a-1-000-euros-ligne-rouge-du-rn",
-     "media": "L'Est républicain",
-     "date": "2026-12-09T08:58:00.000Z"
-    },
-    {
-     "titre": "Budget: le gouvernement ne renonce pas à un abattement plafonné à 1.000 euros pour les retraités",
-     "url": "https://www.bfmtv.com/politique/video-budget-le-gouvernement-ne-renonce-pas-a-un-abattement-plafonne-a-1-000-euros-pour-les-retraites_VN-202612090331.html",
-     "media": "BFMTV",
-     "date": "2026-12-09T08:44:10.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Retraites",
-    "origine": "dossier"
-   },
-   "fait": "Le gouvernement ne renonce pas à l'abattement fiscal plafonné à 1 000 euros",
-   "accroche": "Le gouvernement ne renonce pas à l'abattement fiscal plafonné à 1 000 euros",
-   "essentiel": "Sur le budget, le gouvernement ne renonce pas à un abattement plafonné à 1 000 euros pour les retraités. Le gouvernement ne renonce pas à l'abattement fiscal plafonné à 1 000 euros, ligne rouge du Rassemblement national. Quatre médias en parlent.",
-   "rubrique": "Budget",
-   "chiffre": {
-    "valeur": "1 000",
-    "unite": "euros"
-   }
-  },
-  {
    "medias": 3,
    "mediasDistincts": 2,
    "sources": [
@@ -1169,10 +1238,10 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "Sud Ouest",
-    "Europe 1"
+    "Public Sénat",
+    "BFMTV"
    ],
-   "derniere": "2026-12-09T16:09:13.000Z",
+   "derniere": "2026-12-09T16:19:53.000Z",
    "illustration": {
     "personnes": [
      {
@@ -1182,90 +1251,37 @@
       "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
      }
     ],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget : avant le vote des motions de censure, Lecornu réunira vendredi son gouvernement",
-     "url": "https://www.sudouest.fr/france/budget-avant-le-vote-des-motions-de-censure-lecornu-reunira-vendredi-son-gouvernement-31851935.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-09T16:09:13.000Z"
-    },
-    {
-     "titre": "Budgets : Sébastien Lecornu réunira son gouvernement vendredi matin, avant le vote des motions de censure",
-     "url": "https://www.europe1.fr/politique/budgets-sebastien-lecornu-reunira-son-gouvernement-vendredi-matin-avant-le-vote-des-motions-de-censure-1254692?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-09T15:01:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Finances publiques : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Budgets : Sébastien Lecornu réunira son gouvernement, avant le vote des vote pour renverser le Gouvernement",
-   "accroche": "Budgets : Sébastien Lecornu réunira son gouvernement, avant le vote des vote pour renverser le Gouvernement",
-   "essentiel": "Budgets : Sébastien Lecornu réunira son gouvernement, avant le vote des vote pour renverser le Gouvernement. Deux médias en parlent : Sud Ouest et Europe 1.",
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "La Dépêche",
-    "BFMTV"
-   ],
-   "derniere": "2026-12-09T15:51:32.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
     "partis": [
-     "RN"
+     "SOC"
     ],
     "theme": "budget",
     "vignette": "budget"
    },
    "articles": [
     {
-     "titre": "DIRECT. Présidentielle 2027 : \"Marine Le Pen n’a pas encore pris sa décision\" sur une censure du gouvernement, selon un porte-parole du RN",
-     "url": "https://www.ladepeche.fr/2026/12/09/direct-presidentielle-2027-meeting-national-de-raphael-glucksmann-a-toulouse-fabien-roussel-communiste-pour-la-propriete-suivez-les-dernieres-infos-de-13693700.php",
-     "media": "La Dépêche",
-     "date": "2026-12-09T15:51:32.000Z"
+     "titre": "Budget 2027 : Sébastien Lecornu appelle les socialistes à « ne pas précipiter le pays dans le ravin »",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-sebastien-lecornu-appelle-les-socialistes-a-ne-pas-precipiter-le-pays-dans-le-ravin",
+     "media": "Public Sénat",
+     "date": "2026-12-09T16:19:53.000Z"
     },
     {
-     "titre": "DIRECT. Budget: vers une censure du gouvernement? \"Marine Le Pen n’a pas encore pris sa décision\", assure un porte-parole du RN",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-le-gouvernement-sous-pression-apres-le-declenchement-du-49-3-deux-motions-de-censure-deposees_LN-202612090120.html",
+     "titre": "Censure: Sébastien Lecornu demande au Parlement de ne pas \"précipiter le pays dans le ravin et l'incertitude\"",
+     "url": "https://www.bfmtv.com/politique/gouvernement/video-censure-sebastien-lecornu-demande-au-parlement-de-ne-pas-precipiter-le-pays-dans-le-ravin-et-l-incertitude_VN-202612090636.html",
      "media": "BFMTV",
-     "date": "2026-12-09T14:41:54.000Z"
+     "date": "2026-12-09T15:52:01.000Z",
+     "video": true
     }
    ],
    "titrePropre": {
-    "titre": "Censure du gouvernement",
+    "titre": "Pays dans le ravin",
     "origine": "recoupement"
    },
    "rubrique": "Budget",
    "contexte": [
     {
      "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Assemblée nationale (open data)"
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
     }
    ]
   },
@@ -1527,62 +1543,6 @@
    "accroche": "Le Conseil d’Etat annule l’élection d’un maire à cause d’une vidéo caricaturale",
    "essentiel": "Le Conseil d’Etat annule l’élection d’un maire à cause d’une vidéo caricaturale. Hautes-Alpes : le Conseil d’État annule l’élection municipale de Vars après la diffusion d’un deepfake visant le maire sortant. Deux médias en parlent : 20 Minutes et Le Figaro.",
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "Le Monde",
-    "Sud Ouest"
-   ],
-   "derniere": "2026-12-09T12:27:07.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Bruno Retailleau",
-      "photo": "photos/senateurs/04033B.jpg",
-      "photoHd": "photos/senateurs/hd/04033B.jpg",
-      "parti": "LR",
-      "lien": "#senateur-04033B",
-      "credit": "Sénat"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Bruno Retailleau assure qu’il ne remettra pas en cause la reconnaissance de l’Etat palestinien par la France, s’il est élu président",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/09/bruno-retailleau-assure-qu-il-ne-remettra-pas-en-cause-la-reconnaissance-de-l-etat-palestinien-par-la-france-s-il-est-elu-president_6819784_823448.html",
-     "media": "Le Monde",
-     "date": "2026-12-09T12:27:07.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027 : Retailleau critique la reconnaissance de l’État palestinien par la France mais ne reviendra pas dessus s’il est élu",
-     "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-retailleau-critique-la-reconnaissance-de-l-etat-palestinien-par-la-france-mais-ne-reviendra-pas-dessus-s-il-est-elu-31849265.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-09T12:23:31.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Retailleau 3–5 %",
-     "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Bruno Retailleau : président des Républicains",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
   },
   {
    "medias": 2,
@@ -2368,6 +2328,54 @@
    "sources": [
     "EBRA"
    ],
+   "derniere": "2026-12-09T08:58:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "RN"
+    ],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Politique. Retraites : le gouvernement ne renonce pas à l'abattement fiscal plafonné à 1 000 euros, ligne rouge du RN",
+     "url": "https://www.leprogres.fr/politique/2026/12/09/retraites-le-gouvernement-ne-renonce-pas-a-l-abattement-conteste-plafonne-a-1-000-euros-ligne-rouge-du-rn",
+     "media": "Le Progrès",
+     "date": "2026-12-09T08:58:00.000Z"
+    },
+    {
+     "titre": "Politique. Retraites : le gouvernement ne renonce pas à l'abattement fiscal plafonné à 1 000 euros, ligne rouge du RN",
+     "url": "https://www.dna.fr/politique/2026/12/09/retraites-le-gouvernement-ne-renonce-pas-a-l-abattement-conteste-plafonne-a-1-000-euros-ligne-rouge-du-rn",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-09T08:58:00.000Z"
+    },
+    {
+     "titre": "Politique. Retraites : le gouvernement ne renonce pas à l'abattement fiscal plafonné à 1 000 euros, ligne rouge du RN",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/09/retraites-le-gouvernement-ne-renonce-pas-a-l-abattement-conteste-plafonne-a-1-000-euros-ligne-rouge-du-rn",
+     "media": "L'Est républicain",
+     "date": "2026-12-09T08:58:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Retraites",
+    "origine": "dossier"
+   },
+   "fait": "Le gouvernement ne renonce pas à l'abattement fiscal plafonné à 1 000 euros",
+   "accroche": "Le gouvernement ne renonce pas à l'abattement fiscal plafonné à 1 000 euros",
+   "essentiel": "Retraites : le gouvernement ne renonce pas à l'abattement fiscal plafonné à 1 000 euros, ligne rouge du Rassemblement national. Trois médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace et L'Est républicain.",
+   "rubrique": "Budget",
+   "chiffre": {
+    "valeur": "1 000",
+    "unite": "euros"
+   }
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 1,
+   "sources": [
+    "EBRA"
+   ],
    "derniere": "2026-12-09T07:30:00.000Z",
    "illustration": {
     "personnes": [],
@@ -2515,6 +2523,38 @@
     "valeur": "67",
     "unite": "ans"
    }
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Valeurs actuelles"
+   ],
+   "derniere": "2026-12-09T17:31:55.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "ECO"
+    ],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Bras de fer à Lyon : la droite veut rendre le centre-ville aux automobilistes, les écologistes barrent la route",
+     "url": "https://www.valeursactuelles.com/clubvaleurs/regions/auvergne-rhone-alpes/rhone/lyon/politique/bras-de-fer-a-lyon-la-droite-veut-rendre-le-centre-ville-aux-automobilistes-les-ecologistes-barrent-la-route",
+     "media": "Valeurs actuelles",
+     "date": "2026-12-09T17:31:55.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Écologistes : ce qu'il faut savoir sur l'environnement",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "La droite veut rendre le centre-ville aux automobilistes, les écologistes barrent la route",
+   "accroche": "La droite veut rendre le centre-ville aux automobilistes, les écologistes barrent la route",
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2765,6 +2805,33 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-09T17:23:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": "education"
+   },
+   "articles": [
+    {
+     "titre": "Avignon. Des \"températures trop basses dans plusieurs classes de l’école maternelle Louis-Gros\" : FO alerte le directeur académique",
+     "url": "https://www.ledauphine.com/societe/2026/12/09/des-temperatures-trop-basses-dans-plusieurs-classes-de-l-ecole-maternelle-louis-gros-fo-alerte-le-directeur-academique",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-09T17:23:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Avignon : actualité scolaire",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "L'Est républicain"
    ],
    "derniere": "2026-12-09T17:18:00.000Z",
@@ -2812,8 +2879,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Maire",
-    "origine": "dossier"
+    "titre": "Vaucluse : présidentielle",
+    "origine": "regles"
    },
    "fait": "Parrainages, les maires sollicités de toutes parts par les candidats à la présidentielle",
    "accroche": "Parrainages, les maires sollicités de toutes parts par les candidats à la présidentielle",
@@ -2967,6 +3034,46 @@
    "fait": "Un premier bilan d’étape dévoile 17 mesures déjà réalisées par le plan national, un an après son lancement",
    "accroche": "Un premier bilan d’étape dévoile 17 mesures déjà réalisées par le plan national, un an après son lancement",
    "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-09T17:06:14.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Florence Blatrix Contat",
+      "photo": "photos/senateurs/20094J.jpg",
+      "parti": "SER",
+      "lien": "#senateur-20094J",
+      "credit": "Sénat"
+     }
+    ],
+    "partis": [
+     "SOC"
+    ],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Budget 2027: \"C'est un musée des horreurs\", lance Florence Blatrix Contat, sénatrice socialiste de l'Ain",
+     "url": "https://www.bfmtv.com/politique/parti-socialiste/video-budget-2027-c-est-un-musee-des-horreurs-lance-florence-blatrix-contat-senatrice-socialiste-de-l-ain_VN-202612090696.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T17:06:14.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Florence Blatrix Contat : annonces sur les finances publiques",
+    "origine": "regles"
+   },
+   "fait": "Lance Florence Blatrix Contat, sénatrice socialiste de l'Ain",
+   "accroche": "Lance Florence Blatrix Contat, sénatrice socialiste de l'Ain",
+   "rubrique": "Budget"
   },
   {
    "medias": 1,
@@ -3557,6 +3664,44 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-09T16:46:07.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Edwige Diaz",
+      "parti": "UNT",
+      "lien": "#senateur-20390P"
+     }
+    ],
+    "partis": [
+     "RN"
+    ],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "\"Face à la coalition du déclin\": la sénatrice RN Edwige Diaz votera contre le projet de budget 2027",
+     "url": "https://www.bfmtv.com/politique/front-national/video-face-a-la-coalition-du-declin-la-senatrice-rn-edwige-diaz-votera-contre-le-projet-de-budget-2027_VN-202612090673.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T16:46:07.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Edwige Diaz : réponse sur les finances publiques",
+    "origine": "regles"
+   },
+   "fait": "La sénatrice Rassemblement national Edwige Diaz votera contre le projet de budget 2027",
+   "accroche": "La sénatrice Rassemblement national Edwige Diaz votera contre le projet de budget 2027",
+   "rubrique": "Budget"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "L'Humanité"
    ],
    "derniere": "2026-12-09T16:46:02.000Z",
@@ -3952,6 +4097,36 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-09T16:26:47.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "GDR"
+    ],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Budget 2027: \"On n'est pas du tout au niveau\", estime Guillaume Roubaud-Quashie (PCF)",
+     "url": "https://www.bfmtv.com/politique/video-budget-2027-on-n-est-pas-du-tout-au-niveau-estime-guillaume-roubaud-quashie-pcf_VN-202612090662.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T16:26:47.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Finances publiques : déclaration sur les finances publiques",
+    "origine": "regles"
+   },
+   "rubrique": "Budget"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Public Sénat"
    ],
    "derniere": "2026-12-09T16:24:36.000Z",
@@ -3984,49 +4159,6 @@
     "origine": "regles"
    },
    "rubrique": "Sénat"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Public Sénat"
-   ],
-   "derniere": "2026-12-09T16:19:53.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "SOC"
-    ],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget 2027 : Sébastien Lecornu appelle les socialistes à « ne pas précipiter le pays dans le ravin »",
-     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-sebastien-lecornu-appelle-les-socialistes-a-ne-pas-precipiter-le-pays-dans-le-ravin",
-     "media": "Public Sénat",
-     "date": "2026-12-09T16:19:53.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Premier ministre : appel sur les finances publiques",
-    "origine": "regles"
-   },
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
   },
   {
    "medias": 1,
@@ -4113,6 +4245,37 @@
    "fait": "Sortie du Grand Est : la loi proposée par des parlementaires débattue au Sénat en janvier 2027 ?",
    "accroche": "Sortie du Grand Est : la loi proposée par des parlementaires débattue au Sénat en janvier 2027 ?",
    "rubrique": "Sénat"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-09T16:14:36.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "LR"
+    ],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Censure du budget: \"Je trouve qu'on a des discussions de boutiquiers\", déplore Jonas Haddad (LR)",
+     "url": "https://www.bfmtv.com/politique/les-republicains/video-censure-du-budget-je-trouve-qu-on-a-des-discussions-de-boutiquiers-deplore-jonas-haddad-lr_VN-202612090655.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T16:14:36.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Les Républicains : ce qu'il faut savoir sur les finances publiques",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Budget"
   },
   {
    "medias": 1,
@@ -4352,6 +4515,85 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-09T15:54:23.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Emmanuel Macron",
+     "url": "https://www.bfmtv.com/politique/emmanuel-macron_DN-201609010121.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T15:54:23.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-09T15:54:23.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Bruno Retailleau",
+      "photo": "photos/senateurs/04033B.jpg",
+      "photoHd": "photos/senateurs/hd/04033B.jpg",
+      "parti": "LR",
+      "lien": "#senateur-04033B",
+      "credit": "Sénat"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Bruno Retailleau",
+     "url": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T15:54:23.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Bruno Retailleau (Les Républicains) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Bruno Retailleau : président des Républicains",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "France Inter"
    ],
    "derniere": "2026-12-09T15:54:00.000Z",
@@ -4374,6 +4616,57 @@
     "origine": "regles"
    },
    "rubrique": "Assemblée nationale"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "La Dépêche"
+   ],
+   "derniere": "2026-12-09T15:51:32.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [
+     "RN"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "DIRECT. Présidentielle 2027 : \"Marine Le Pen n’a pas encore pris sa décision\" sur une censure du gouvernement, selon un porte-parole du RN",
+     "url": "https://www.ladepeche.fr/2026/12/09/direct-presidentielle-2027-meeting-national-de-raphael-glucksmann-a-toulouse-fabien-roussel-communiste-pour-la-propriete-suivez-les-dernieres-infos-de-13693700.php",
+     "media": "La Dépêche",
+     "date": "2026-12-09T15:51:32.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Marine Le Pen : ce qu'il faut savoir sur la présidentielle de 2027",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Pen 31–33 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -4810,38 +5103,37 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
+    "BFMTV"
    ],
-   "derniere": "2026-12-09T15:30:00.000Z",
+   "derniere": "2026-12-09T15:33:48.000Z",
    "illustration": {
     "personnes": [
      {
-      "nom": "Natacha Polony",
-      "photo": "photos/personnalites/natacha-polony.jpg",
-      "photoHd": "photos/personnalites/hd/natacha-polony.jpg",
-      "credit": "Georges Biard, CC BY-SA 3.0, Wikimedia Commons"
+      "nom": "Édouard Geffray",
+      "photo": "photos/personnalites/edouard-geffray.jpg",
+      "photoHd": "photos/personnalites/hd/edouard-geffray.jpg",
+      "credit": "Ministère de l'Éducation Nationale, Licence Ouverte, Wikimedia Commons"
      }
     ],
     "partis": [],
-    "theme": "election",
-    "vignette": "election"
+    "theme": "gouvernement",
+    "vignette": "education"
    },
    "articles": [
     {
-     "titre": "Drôme Ardèche. « Défendre la souveraineté » : ils organisent la campagne présidentielle de Natacha Polony au niveau local",
-     "url": "https://www.ledauphine.com/politique/2026/12/09/defendre-la-souverainete-ils-organisent-la-campagne-presidentielle-de-natacha-polony-au-niveau-local",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-09T15:30:00.000Z"
+     "titre": "Mouvement lycéen: \"Aujourd'hui, nous avons eu 1.000 exclusions définitives depuis le début du mouvement vis-à-vis d'élèves qui avaient commis des actes de violence\", déclare Édouard Geffray, ministre de l'Éducation nationale",
+     "url": "https://www.bfmtv.com/politique/gouvernement/video-mouvement-lyceen-aujourd-hui-nous-avons-eu-1-000-exclusions-definitives-depuis-le-debut-du-mouvement-vis-a-vis-d-eleves-qui-avaient-commis-des-actes-de-violence-declare-edouard-geffray-ministre-de-l-education-nationale_VN-202612090623.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T15:33:48.000Z",
+     "video": true
     }
    ],
    "titrePropre": {
-    "titre": "Natacha Polony : ce qu'il faut savoir sur la présidentielle de 2027",
+    "titre": "Lycées : ce que disent les médias",
     "origine": "regles",
     "generique": true
    },
-   "fait": "Ils organisent la campagne présidentielle de Natacha Polony au niveau local",
-   "accroche": "Ils organisent la campagne présidentielle de Natacha Polony au niveau local",
-   "rubrique": "Élysée 2027"
+   "rubrique": "Gouvernement"
   },
   {
    "medias": 1,
@@ -4910,37 +5202,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-09T15:15:19.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "assemblee",
-    "vignette": "assemblee"
-   },
-   "articles": [
-    {
-     "titre": "49.3: les deux motions de censure de gauche seront examinées vendredi matin",
-     "url": "https://www.bfmtv.com/politique/gouvernement/video-49-3-les-deux-motions-de-censure-de-gauche-seront-examinees-vendredi-matin_VN-202612090608.html",
-     "media": "BFMTV",
-     "date": "2026-12-09T15:15:19.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Assemblée nationale : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Les deux vote pour renverser le Gouvernement de gauche seront examinées",
-   "accroche": "Les deux vote pour renverser le Gouvernement de gauche seront examinées",
-   "rubrique": "Assemblée nationale"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "20 Minutes"
    ],
    "derniere": "2026-12-09T15:13:36.000Z",
@@ -4973,240 +5234,6 @@
    "fait": "Macron et le gouvernement ouvrent la porte à une modification des dates du scrutin",
    "accroche": "Macron et le gouvernement ouvrent la porte à une modification des dates du scrutin",
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-09T15:10:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Jura. Salins-les-Bains : le chef de file de l’opposition, Clément Forêt, met fin à son mandat",
-     "url": "https://www.leprogres.fr/politique/2026/12/09/le-chef-de-file-de-l-opposition-clement-foret-met-fin-a-son-mandat",
-     "media": "Le Progrès",
-     "date": "2026-12-09T15:10:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jura : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Figaro"
-   ],
-   "derniere": "2026-12-09T15:09:29.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "«Faire d’une histoire personnelle quelque chose d’universel» : le combat de l’élue Lamia El Aaraje, mariée à un homme atteint de la maladie de Charcot",
-     "url": "https://www.lefigaro.fr/politique/faire-d-une-histoire-personnelle-quelque-chose-d-universel-le-combat-de-l-elue-lamia-el-aaraje-mariee-a-un-homme-atteint-de-la-maladie-de-charcot-20261209",
-     "media": "Le Figaro",
-     "date": "2026-12-09T15:09:29.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Vie locale : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Le combat de l’élue Lamia El Aaraje, mariée à un homme atteint de la maladie de Charcot",
-   "accroche": "Le combat de l’élue Lamia El Aaraje, mariée à un homme atteint de la maladie de Charcot",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Public Sénat"
-   ],
-   "derniere": "2026-12-09T15:08:17.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget 2027 : « Quoi qu’il m’arrive, merci »… Sébastien Lecornu laisse planer le suspense sur son avenir à Matignon",
-     "url": "https://www.publicsenat.fr/actualites/parlementaire/budget-2027-quoi-quil-marrive-merci-sebastien-lecornu-laisse-planer-le-suspense-sur-son-avenir-a-matignon",
-     "media": "Public Sénat",
-     "date": "2026-12-09T15:08:17.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Premier ministre : ce qu'il faut savoir sur les finances publiques",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Libération"
-   ],
-   "derniere": "2026-12-09T15:06:12.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "France : le gouvernement ouvre la voie à une modification des dates de la présidentielle",
-     "url": "https://www.liberation.fr/politique/elections/dates-de-la-presidentielle-2027-emmanuel-macron-a-demande-a-laurent-nunez-de-nouvelles-consultations-20261209_ZR3OIFPUEJAEBJK3XMV4WT4ZUA/",
-     "media": "Libération",
-     "date": "2026-12-09T15:06:12.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Gouvernement : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Le gouvernement ouvre la voie à une modification des dates de la présidentielle",
-   "accroche": "Le gouvernement ouvre la voie à une modification des dates de la présidentielle",
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "France 24"
-   ],
-   "derniere": "2026-12-09T15:05:38.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [
-     "RN"
-    ],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Motions de censure : le Rassemblement national laisse planer la menace",
-     "url": "https://www.france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261209-motions-de-censure-le-rassemblement-national-laisse-planer-la-menace",
-     "media": "France 24",
-     "date": "2026-12-09T15:05:38.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Vote pour renverser le Gouvernement : le Rassemblement national laisse planer la menace",
-   "accroche": "Vote pour renverser le Gouvernement : le Rassemblement national laisse planer la menace",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-09T15:04:14.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Laurent Nunez",
-      "photo": "photos/personnalites/laurent-nunez.jpg",
-      "photoHd": "photos/personnalites/hd/laurent-nunez.jpg",
-      "credit": "Ministère de l'Intérieur, Licence Ouverte, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "justice",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Consultations sur les dates de la présidentielle: \"Cela ne préjuge absolument pas de la décision qui sera prise\", rappelle le ministre de l'Intérieur, Laurent Nuñez",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-consultations-sur-les-dates-de-la-presidentielle-cela-ne-prejuge-absolument-pas-de-la-decision-qui-sera-prise-rappelle-le-ministre-de-l-interieur-laurent-nunez_VN-202612090604.html",
-     "media": "BFMTV",
-     "date": "2026-12-09T15:04:14.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Ministre de l'intérieur : déclaration sur la présidentielle de 2027",
-    "origine": "regles"
-   },
-   "rubrique": "Justice",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Laurent Nunez : ministre de l'intérieur",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-09T15:02:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Strasbourg. C’est officiel : l’ancien parking du Fossé-des-Tanneurs va devenir un hôtel Mama Shelter",
-     "url": "https://www.dna.fr/economie/2026/12/09/c-est-officiel-l-ancien-parking-du-fosse-des-tanneurs-va-devenir-un-hotel-mama-shelter",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-09T15:02:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Strasbourg : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "L’ancien parking du Fossé-des-Tanneurs va devenir un hôtel Mama Shelter",
-   "accroche": "L’ancien parking du Fossé-des-Tanneurs va devenir un hôtel Mama Shelter",
-   "rubrique": "Politique"
   }
  ]
 }
