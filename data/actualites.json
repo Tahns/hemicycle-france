@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-09T22:15:43.990Z",
+ "lastUpdated": "2026-12-09T22:20:41.265Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Parisien",
@@ -154,9 +154,9 @@
    "titre": "Présidentielle",
    "motifs": [
     "présidentielle",
-    "marine",
+    "dates",
     "candidats",
-    "dates"
+    "proposent"
    ],
    "medias": [
     "La Dépêche",
@@ -169,10 +169,8 @@
     "Le Dauphiné libéré",
     "L'Est républicain",
     "L'Obs",
-    "Europe 1",
     "Sud Ouest",
     "RFI",
-    "Le JDD",
     "L'Humanité",
     "Nice-Matin",
     "20 Minutes",
@@ -180,7 +178,9 @@
     "Valeurs actuelles",
     "Le Figaro",
     "France 24",
-    "Ouest-France"
+    "Ouest-France",
+    "Europe 1",
+    "Le JDD"
    ],
    "mediasDistincts": 17,
    "sources": [
@@ -191,7 +191,6 @@
     "Le Monde",
     "Libération",
     "L'Obs",
-    "Groupe Bolloré",
     "Sud Ouest",
     "France Médias Monde",
     "L'Humanité",
@@ -200,9 +199,10 @@
     "France Inter",
     "Valeurs actuelles",
     "Le Figaro",
-    "Ouest-France"
+    "Ouest-France",
+    "Groupe Bolloré"
    ],
-   "nb": 87,
+   "nb": 79,
    "derniere": "2026-12-09T21:49:25.000Z",
    "articles": [
     {
@@ -267,12 +267,6 @@
      "date": "2026-12-09T17:59:11.000Z"
     },
     {
-     "media": "Europe 1",
-     "titre": "Abattement des retraités : Marine Le Pen espère « faire plier Sébastien Lecornu à peu de frais », estime Alexandre Chauveau",
-     "url": "https://www.europe1.fr/politique/abattement-des-retraites-marine-le-pen-espere-faire-plier-sebastien-lecornu-a-peu-de-frais-estime-alexandre-chauveau-1254776?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "date": "2026-12-09T17:41:00.000Z"
-    },
-    {
      "media": "Sud Ouest",
      "titre": "« Nous devons adapter notre projet de territoire aux nouveaux enjeux » : Patrick Coutarel succède à Jacques Breillat à la présidence de Castillon-Pujols",
      "url": "https://www.sudouest.fr/gironde/castillon-la-bataille/nous-devons-adapter-notre-projet-de-territoire-aux-nouveaux-enjeux-patrick-coutarel-succede-a-jacques-breillat-a-la-presidence-de-castillon-pujols-31850903.php",
@@ -283,12 +277,6 @@
      "titre": "Le 1er-Mai dans la campagne: pourquoi les dates de la présidentielle font polémique en France",
      "url": "https://www.rfi.fr/fr/france/20261209-le-1er-mai-dans-la-campagne-pourquoi-les-dates-de-la-pr%C3%A9sidentielle-font-pol%C3%A9mique-en-france",
      "date": "2026-12-09T16:55:23.000Z"
-    },
-    {
-     "media": "Le JDD",
-     "titre": "Vitraux de Notre-Dame : Marine Le Pen promet de réinstaller les verrières de Viollet-le-Duc si elle est élue",
-     "url": "https://www.lejdd.fr/politique/vitraux-de-notre-dame-marine-le-pen-promet-de-reinstaller-les-verrieres-de-viollet-le-duc-si-elle-est-elue-190995",
-     "date": "2026-12-09T16:47:04.000Z"
     },
     {
      "media": "L'Humanité",
@@ -337,6 +325,18 @@
      "titre": "Les titres-restaurant devraient encore pouvoir être utilisés pour payer les courses, députés et sénateurs d’accord sur la proposition de loi",
      "url": "https://www.ouest-france.fr/economie/consommation/les-titres-restaurant-devraient-encore-pouvoir-etre-utilises-pour-payer-les-courses-deputes-et-senateurs-daccord-sur-la-proposition-de-loi-ff723e4c-f3b7-11f1-af69-3079f260c458?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
      "date": "2026-12-09T13:39:35.000Z"
+    },
+    {
+     "media": "Europe 1",
+     "titre": "Présidentielle 2027 : «Édouard Philippe a eu sa chance, il a eu son coup à jouer», estime Gérard Carreyrou",
+     "url": "https://www.europe1.fr/politique/presidentielle-2027-edouard-philippe-a-eu-sa-chance-il-a-eu-son-coup-a-jouer-estime-gerard-carreyrou-1254482?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "date": "2026-12-09T13:11:00.000Z"
+    },
+    {
+     "media": "Le JDD",
+     "titre": "Présidentielle : David Lisnard dépasse pour la première fois Marine Le Pen sur Polymarket",
+     "url": "https://www.lejdd.fr/politique/presidentielle-david-lisnard-depasse-pour-la-premiere-fois-marine-le-pen-sur-polymarket-190938",
+     "date": "2026-12-09T10:23:39.000Z"
     }
    ]
   },
@@ -344,11 +344,11 @@
    "id": "retraites",
    "titre": "Retraites",
    "motifs": [
-    "retraités",
-    "fiscal",
-    "abattement"
+    "retraites",
+    "fiscal"
    ],
    "medias": [
+    "BFMTV",
     "Libération",
     "Valeurs actuelles",
     "Le Progrès",
@@ -358,7 +358,6 @@
     "L'Humanité",
     "Public Sénat",
     "Europe 1",
-    "BFMTV",
     "Le Figaro",
     "Le JDD",
     "Le Monde",
@@ -366,20 +365,27 @@
    ],
    "mediasDistincts": 10,
    "sources": [
+    "BFMTV",
     "Libération",
     "Valeurs actuelles",
     "EBRA",
     "L'Humanité",
     "Public Sénat",
     "Groupe Bolloré",
-    "BFMTV",
     "Le Figaro",
     "Le Monde",
     "Nice-Matin"
    ],
-   "nb": 21,
-   "derniere": "2026-12-09T21:18:08.000Z",
+   "nb": 22,
+   "derniere": "2026-12-09T22:01:57.000Z",
    "articles": [
+    {
+     "media": "BFMTV",
+     "titre": "Quand le RN présentait le même plafonnement sur les retraites que le gouvernement: \"Cet amendement n'aurait jamais dû être déposé\", affirme Laurent Jacobelli, porte-parole du Rassemblement national",
+     "url": "https://www.bfmtv.com/politique/front-national/video-quand-le-rn-presentait-le-meme-plafonnement-sur-les-retraites-que-le-gouvernement-cet-amendement-n-aurait-jamais-du-etre-depose-affirme-laurent-jacobelli-porte-parole-du-rassemblement-national_VN-202612090905.html",
+     "date": "2026-12-09T22:01:57.000Z",
+     "video": true
+    },
     {
      "media": "Libération",
      "titre": "A La Courneuve, le retrait de l’alcool des colis de Noël aux seniors n’échappe pas à la polémique",
@@ -435,13 +441,6 @@
      "date": "2026-12-09T17:41:00.000Z"
     },
     {
-     "media": "BFMTV",
-     "titre": "LES ÉCLAIREURS - Abattement fiscal plafonné, qu'est-ce que ça va changer pour les retraités ?",
-     "url": "https://www.bfmtv.com/politique/gouvernement/video-les-eclaireurs-abattement-fiscal-plafonne-qu-est-ce-que-ca-va-changer-pour-les-retraites_VN-202612090609.html",
-     "date": "2026-12-09T15:18:28.000Z",
-     "video": true
-    },
-    {
      "media": "Le Figaro",
      "titre": "Budget 2027 : le jeu du RN, qui fait monter la pression pour obtenir des concessions sur les retraites",
      "url": "https://www.lefigaro.fr/politique/budget-2027-le-jeu-du-rn-qui-fait-monter-la-pression-pour-obtenir-des-concessions-sur-les-retraites-20261208",
@@ -468,122 +467,126 @@
    ]
   },
   {
-   "id": "appelle",
-   "titre": "Appelle",
+   "id": "maire",
+   "titre": "Maire",
    "motifs": [
-    "appelle",
-    "polémique"
+    "maire",
+    "refuse"
    ],
    "medias": [
-    "Libération",
-    "Le Progrès",
-    "Dernières Nouvelles d'Alsace",
+    "BFMTV",
     "Le Dauphiné libéré",
-    "L'Est républicain",
-    "RFI",
-    "Public Sénat",
+    "Sud Ouest",
+    "Le JDD",
+    "20 Minutes",
+    "L'Obs",
     "La Dépêche",
     "Nice-Matin",
-    "Europe 1",
-    "20 Minutes"
+    "Le Figaro",
+    "Public Sénat",
+    "Libération"
    ],
-   "mediasDistincts": 8,
+   "mediasDistincts": 11,
    "sources": [
-    "Libération",
-    "EBRA",
-    "RFI",
-    "Public Sénat",
+    "BFMTV",
+    "Le Dauphiné libéré",
+    "Sud Ouest",
+    "Le JDD",
+    "20 Minutes",
+    "L'Obs",
     "La Dépêche",
     "Nice-Matin",
-    "Europe 1",
-    "20 Minutes"
+    "Le Figaro",
+    "Public Sénat",
+    "Libération"
    ],
    "nb": 15,
-   "derniere": "2026-12-09T21:18:08.000Z",
+   "derniere": "2026-12-09T21:58:42.000Z",
    "articles": [
     {
-     "media": "Libération",
-     "titre": "A La Courneuve, le retrait de l’alcool des colis de Noël aux seniors n’échappe pas à la polémique",
-     "url": "https://www.liberation.fr/politique/a-la-courneuve-le-retrait-de-lalcool-des-colis-de-noel-aux-seniors-nechappe-pas-a-la-polemique-20261209_CHRX5LJX4BCI5NGPNVHJYNFTSA/",
-     "date": "2026-12-09T21:18:08.000Z"
-    },
-    {
-     "media": "Le Progrès",
-     "titre": "Bourgogne-Franche-Comté. « Une trajectoire financière alarmante » : la droite appelle à « réduire le train de vie »",
-     "url": "https://www.leprogres.fr/economie/2026/12/09/une-trajectoire-financiere-alarmante-la-droite-appelle-a-reduire-le-train-de-vie",
-     "date": "2026-12-09T20:08:25.000Z"
-    },
-    {
-     "media": "Le Progrès",
-     "titre": "Chine. GTA VI : un drapeau de Taïwan visible dans le jeu fait polémique, des joueurs appellent au boycott",
-     "url": "https://www.leprogres.fr/culture-loisirs/2026/12/09/gta-vi-un-drapeau-de-taiwan-visible-dans-le-jeu-fait-polemique-des-joueurs-appellent-au-boycott",
-     "date": "2026-12-09T20:00:00.000Z"
-    },
-    {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Chine. GTA VI : un drapeau de Taïwan visible dans le jeu fait polémique, des joueurs appellent au boycott",
-     "url": "https://www.dna.fr/culture-loisirs/2026/12/09/gta-vi-un-drapeau-de-taiwan-visible-dans-le-jeu-fait-polemique-des-joueurs-appellent-au-boycott",
-     "date": "2026-12-09T20:00:00.000Z"
+     "media": "BFMTV",
+     "titre": "\"Le danger, c'est de ne pas avoir de budget\", estime Bruno Le Maire, ancien ministre de l'Économie et des Finances",
+     "url": "https://www.bfmtv.com/politique/video-le-danger-c-est-de-ne-pas-avoir-de-budget-estime-bruno-le-maire-ancien-ministre-de-l-economie-et-des-finances_VN-202612090902.html",
+     "date": "2026-12-09T21:58:42.000Z",
+     "video": true
     },
     {
      "media": "Le Dauphiné libéré",
-     "titre": "Chine. GTA VI : un drapeau de Taïwan visible dans le jeu fait polémique, des joueurs appellent au boycott",
-     "url": "https://www.ledauphine.com/culture-loisirs/2026/12/09/gta-vi-un-drapeau-de-taiwan-visible-dans-le-jeu-fait-polemique-des-joueurs-appellent-au-boycott",
-     "date": "2026-12-09T20:00:00.000Z"
+     "titre": "Tain-l’Hermitage. Camping, finances, collectifs d’habitants : le maire, Cyril Laurent, fait le point sur les dossiers chauds (1/2)",
+     "url": "https://www.ledauphine.com/politique/2026/12/09/camping-finances-collectifs-d-habitants-les-dossiers-chauds-de-cyril-laurent-(1-2)",
+     "date": "2026-12-09T20:56:00.000Z"
     },
     {
-     "media": "L'Est républicain",
-     "titre": "Chine. GTA VI : un drapeau de Taïwan visible dans le jeu fait polémique, des joueurs appellent au boycott",
-     "url": "https://www.estrepublicain.fr/culture-loisirs/2026/12/09/gta-vi-un-drapeau-de-taiwan-visible-dans-le-jeu-fait-polemique-des-joueurs-appellent-au-boycott",
-     "date": "2026-12-09T20:00:00.000Z"
+     "media": "Sud Ouest",
+     "titre": "Près de Bordeaux, un maire se vante de stopper la moitié des projets de logements sur sa ville",
+     "url": "https://www.sudouest.fr/gironde/ambares-et-lagrave/pres-de-bordeaux-un-maire-se-vante-de-stopper-la-moitie-des-projets-de-logements-sur-sa-ville-31846875.php",
+     "date": "2026-12-09T20:35:00.000Z"
     },
     {
-     "media": "RFI",
-     "titre": "Le 1er-Mai dans la campagne: pourquoi les dates de la présidentielle font polémique en France",
-     "url": "https://www.rfi.fr/fr/france/20261209-le-1er-mai-dans-la-campagne-pourquoi-les-dates-de-la-pr%C3%A9sidentielle-font-pol%C3%A9mique-en-france",
-     "date": "2026-12-09T16:55:23.000Z"
+     "media": "Le Dauphiné libéré",
+     "titre": "Coucouron. Jacques Genest élevé au rang de maire honoraire",
+     "url": "https://www.ledauphine.com/politique/2026/12/09/jacques-genest-eleve-au-rang-de-maire-honoraire",
+     "date": "2026-12-09T19:44:00.000Z"
     },
     {
-     "media": "Public Sénat",
-     "titre": "Budget 2027 : Sébastien Lecornu appelle les socialistes à « ne pas précipiter le pays dans le ravin »",
-     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-sebastien-lecornu-appelle-les-socialistes-a-ne-pas-precipiter-le-pays-dans-le-ravin",
-     "date": "2026-12-09T16:19:53.000Z"
-    },
-    {
-     "media": "La Dépêche",
-     "titre": "Présidentielle 2027 : \"Qu’il monte au front avec nous\"... Éric Ciotti trop proche de David Lisnard ? Le Rassemblement National appelle le cadre UDR à durcir le ton",
-     "url": "https://www.ladepeche.fr/2026/12/09/presidentielle-2027-quil-monte-au-front-avec-nous-eric-ciotti-trop-proche-de-david-lisnard-le-rassemblement-national-appelle-le-cadre-udr-a-durcir-le-13694116.php",
-     "date": "2026-12-09T12:51:36.000Z"
-    },
-    {
-     "media": "Nice-Matin",
-     "titre": "« Avec ces histoires, on n’a jamais vendu autant de places » : les banquets du Canon français reviennent en force sur la Côte d’Azur, polémiques au menu",
-     "url": "https://www.nicematin.com/societe/polemique/avec-ces-histoires-on-n-a-jamais-vendu-autant-de-places-les-banquets-du-canon-francais-reviennent-en-force-sur-la-cote-d-azur-polemiques-au-menu-10771248",
-     "date": "2026-12-09T10:19:51.000Z"
-    },
-    {
-     "media": "Europe 1",
-     "titre": "Israël : alors qu'Eisenkot doit soumettre son gouvernement à la Knesset, Netanyahu appelle ses partisans à la mobilisation",
-     "url": "https://www.europe1.fr/international/israel-alors-queisenkot-doit-soumettre-son-gouvernement-a-la-knesset-netanyahu-appelle-ses-partisans-a-la-mobilisation-1254179?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "date": "2026-12-09T08:47:00.000Z"
-    },
-    {
-     "media": "Libération",
-     "titre": "Affaire Quentin Deranque : appelé à démissionner de l’Assemblée, Raphaël Arnault sort du silence",
-     "url": "https://www.liberation.fr/politique/affaire-quentin-deranque-appele-a-demissionner-de-lassemblee-raphael-arnault-sort-du-silence-20261208_ZAJMPFJPR5DWHIPK7C5EEKZLWU/",
-     "date": "2026-12-08T19:13:00.000Z"
+     "media": "Le JDD",
+     "titre": "La Courneuve : le maire LFI Aly Diouara retire l'alcool des paniers de Noël",
+     "url": "https://www.lejdd.fr/Societe/la-courneuve-le-maire-lfi-aly-diouara-retire-lalcool-des-paniers-de-noel-191001",
+     "date": "2026-12-09T17:02:52.000Z"
     },
     {
      "media": "20 Minutes",
-     "titre": "Cannes : « Honte à Lisnard ! »… La suppression d’une aide de la mairie à un festival LGBT+ fait polémique",
-     "url": "https://www.20minutes.fr/politique/4268749-20261208-cannes-honte-lisnard-suppression-aide-mairie-festival-lgbt-fait-polemique?at_medium=display&at_campaign=149",
-     "date": "2026-12-08T18:08:50.000Z"
+     "titre": "Hautes-ALpes : Le Conseil d’Etat annule l’élection d’un maire à cause d’une vidéo caricaturale",
+     "url": "https://www.20minutes.fr/justice/4268916-20261209-hautes-alpes-conseil-etat-annule-election-maire-cause-video-caricaturale?at_medium=display&at_campaign=149",
+     "date": "2026-12-09T14:31:23.000Z"
     },
     {
-     "media": "RFI",
-     "titre": "Affaire Deranque: les appels à la démission du député Raphaël Arnault se multiplient, LFI fait bloc",
-     "url": "https://www.rfi.fr/fr/france/20261208-les-messages-publi%C3%A9s-par-le-figaro-relancent-la-pression-sur-le-d%C3%A9put%C3%A9-lfi-rapha%C3%ABl-arnault",
-     "date": "2026-12-08T16:02:13.000Z"
+     "media": "L'Obs",
+     "titre": "Pourquoi les boomers de gauche se refusent à Mélenchon ?",
+     "url": "https://www.nouvelobs.com/politique/20261209.OBS183921/pourquoi-les-boomers-de-gauche-se-refusent-a-melenchon.html",
+     "date": "2026-12-09T10:30:14.000Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "\"J’lui ferais bouffer sa croix de bois\" : des parents d’élèves indignés par les paroles d’une chanson de Noël d’Aldebert, elle est retirée après une intervention du maire RN",
+     "url": "https://www.ladepeche.fr/2026/12/09/jlui-ferais-bouffer-sa-croix-de-bois-des-parents-deleves-indignes-par-les-paroles-dune-chanson-de-noel-daldebert-elle-est-retiree-apres-une-13693728.php",
+     "date": "2026-12-09T09:29:14.000Z"
+    },
+    {
+     "media": "Le JDD",
+     "titre": "«Nous refusons ce racket fiscal» : le RN déposera un amendement pour «qu’aucun retraité non imposable en 2026 ne le deviendra en 2027»",
+     "url": "https://www.lejdd.fr/politique/nous-refusons-ce-racket-fiscal-le-rn-deposera-un-amendement-pour-quaucun-retraite-non-imposable-en-2026-ne-le-deviendra-en-2027-190905",
+     "date": "2026-12-09T06:54:13.000Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "\"Nous ne payons aucun pot à personne\" : ce maire du Lot refuse de financer le traditionnel apéritif de la cérémonie des pompiers, l'opposition décide de payer la facture",
+     "url": "https://www.ladepeche.fr/2026/12/09/nous-ne-payons-aucun-pot-a-personne-ce-maire-du-lot-refuse-de-financer-le-traditionnel-aperitif-servi-lors-de-la-ceremonie-des-pompiers-les-elus-de-13692928.php",
+     "date": "2026-12-09T06:20:56.000Z"
+    },
+    {
+     "media": "Nice-Matin",
+     "titre": "« Un emblème religieux n’a pas sa place à l’hôtel de ville » : une association demande le retrait de la crèche dans la mairie de cette commune près de Grasse, la première magistrate s’y refuse",
+     "url": "https://www.nicematin.com/societe/polemique/un-embleme-religieux-n-a-pas-sa-place-a-l-hotel-de-ville-une-association-demande-le-retrait-de-la-creche-dans-la-mairie-de-cette-commune-pres-de-grasse-la-premiere-magistrate-s-y-refuse-10773424",
+     "date": "2026-12-09T05:05:03.000Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Hautes-Alpes : le Conseil d’État annule l’élection municipale de Vars après la diffusion d’un deepfake visant le maire sortant",
+     "url": "https://www.lefigaro.fr/politique/hautes-alpes-le-conseil-d-etat-annule-l-election-municipale-de-vars-apres-la-diffusion-d-un-deepfake-visant-le-maire-sortant-20261208",
+     "date": "2026-12-08T18:08:33.000Z"
+    },
+    {
+     "media": "Public Sénat",
+     "titre": "« Le souvenir d’une République prise pour cible » : devant le Sénat les maires racontent « l’effroi » du 17 octobre",
+     "url": "https://www.publicsenat.fr/actualites/parlementaire/le-souvenir-dune-republique-prise-pour-cible-devant-le-senat-les-maires-racontent-leffroi-du-17-octobre",
+     "date": "2026-12-08T17:09:29.000Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "«Un système que je refuse de cautionner» : le maire de Toulouse refuse de recevoir l’ambassadeur américain en France",
+     "url": "https://www.liberation.fr/politique/un-systeme-que-je-refuse-de-cautionner-le-maire-de-toulouse-refuse-de-recevoir-lambassadeur-americain-20261207_EJN2CWGCCZDXZG73PDOGVUWYA4/",
+     "date": "2026-12-08T11:26:35.000Z"
     }
    ]
   }
@@ -1029,8 +1032,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Appelle",
-    "origine": "dossier"
+    "titre": "Appels à la démission",
+    "origine": "recoupement"
    },
    "rubrique": "Assemblée nationale"
   },
@@ -1303,8 +1306,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Appelle",
-    "origine": "dossier"
+    "titre": "Pays dans le ravin",
+    "origine": "recoupement"
    },
    "rubrique": "Budget",
    "contexte": [
@@ -1484,8 +1487,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Hautes-ALpes : vie municipale",
-    "origine": "regles"
+    "titre": "Maire",
+    "origine": "dossier"
    },
    "fait": "Le Conseil d’Etat annule l’élection d’un maire à cause d’une vidéo caricaturale",
    "accroche": "Le Conseil d’Etat annule l’élection d’un maire à cause d’une vidéo caricaturale",
@@ -2297,6 +2300,214 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-09T22:16:41.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "RN"
+    ],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "INFO BFMTV - Budget: le RN ne déposera pas de motion de censure et ne votera pas celles de la gauche sur le budget de la sécurité sociale",
+     "url": "https://www.bfmtv.com/politique/parti-socialiste/video-info-bfmtv-budget-le-rn-ne-deposera-pas-de-motion-de-censure-et-ne-votera-pas-celles-de-la-gauche-sur-le-budget-de-la-securite-sociale_VN-202612090774.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T18:13:26.000Z",
+     "video": true
+    },
+    {
+     "titre": "DIRECT. Budget: le RN ne déposera pas de motion de censure et ne votera pas celles de la gauche sur le budget de la sécurité sociale (info BFMTV)",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-le-gouvernement-sous-pression-apres-le-declenchement-du-49-3-deux-motions-de-censure-deposees_LN-202612090120.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T22:16:41.000Z"
+    },
+    {
+     "titre": "INFO BFMTV. Le RN ne déposera pas de motion de censure vendredi sur le budget de la sécurité sociale et ne votera pas celles de la gauche",
+     "url": "https://www.bfmtv.com/politique/front-national/info-bfmtv-le-rn-ne-deposera-pas-de-motion-de-censure-vendredi-sur-le-budget-de-la-securite-sociale-et-ne-votera-pas-celles-de-la-gauche_AN-202612090788.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T18:26:47.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Finances publiques : ce qu'il faut savoir sur les finances publiques",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Budget"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-09T22:01:57.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Laurent Jacobelli",
+      "photo": "photos/deputes/PA794598.jpg",
+      "photoHd": "photos/deputes/hd/PA794598.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA794598",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [
+     "RN"
+    ],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Quand le RN présentait le même plafonnement sur les retraites que le gouvernement: \"Cet amendement n'aurait jamais dû être déposé\", affirme Laurent Jacobelli, porte-parole du Rassemblement national",
+     "url": "https://www.bfmtv.com/politique/front-national/video-quand-le-rn-presentait-le-meme-plafonnement-sur-les-retraites-que-le-gouvernement-cet-amendement-n-aurait-jamais-du-etre-depose-affirme-laurent-jacobelli-porte-parole-du-rassemblement-national_VN-202612090905.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T22:01:57.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Retraites",
+    "origine": "dossier"
+   },
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Laurent Jacobelli : député RN (Moselle)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-09T21:59:32.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "\"Vous êtes les visages que je croise\": le message personnel d'Emmanuel Macron à la 280e promotion des gardiens de la paix",
+     "url": "https://www.bfmtv.com/politique/video-vous-etes-les-visages-que-je-croise-le-message-personnel-d-emmanuel-macron-a-la-280e-promotion-des-gardiens-de-la-paix_VN-202612090904.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T21:59:32.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-09T21:58:42.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Bruno Le Maire",
+      "photo": "photos/personnalites/bruno-le-maire.jpg",
+      "photoHd": "photos/personnalites/hd/bruno-le-maire.jpg",
+      "credit": "Sebastiaan ter Burg from Utrecht, The Netherlands, CC BY 2.5, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "\"Le danger, c'est de ne pas avoir de budget\", estime Bruno Le Maire, ancien ministre de l'Économie et des Finances",
+     "url": "https://www.bfmtv.com/politique/video-le-danger-c-est-de-ne-pas-avoir-de-budget-estime-bruno-le-maire-ancien-ministre-de-l-economie-et-des-finances_VN-202612090902.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T21:58:42.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Maire",
+    "origine": "dossier"
+   },
+   "rubrique": "Budget"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-09T21:52:17.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sandrine Runel",
+      "photo": "photos/deputes/PA841717.jpg",
+      "photoHd": "photos/deputes/hd/PA841717.jpg",
+      "parti": "SOC",
+      "lien": "#depute-PA841717",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [
+     "SOC"
+    ],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Budget 2027: \"Laissons tranquille les retraités\", réclame Sandrine Runel, députée \"Parti Socialiste\" du Rhône",
+     "url": "https://www.bfmtv.com/politique/parti-socialiste/video-budget-2027-laissons-tranquille-les-retraites-reclame-sandrine-runel-deputee-parti-socialiste-du-rhone_VN-202612090899.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T21:52:17.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Sandrine Runel : déclaration sur les finances publiques",
+    "origine": "regles"
+   },
+   "fait": "Réclame Sandrine Runel, députée \"Parti Socialiste\" du Rhône",
+   "accroche": "Réclame Sandrine Runel, députée \"Parti Socialiste\" du Rhône",
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sandrine Runel : députée SOC (Rhône)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "La Dépêche"
    ],
    "derniere": "2026-12-09T21:49:25.000Z",
@@ -2621,8 +2832,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Tain-l’Hermitage : finances locales",
-    "origine": "regles"
+    "titre": "Maire",
+    "origine": "dossier"
    },
    "fait": "Le maire, Cyril Laurent, fait le point sur les dossiers chauds",
    "accroche": "Le maire, Cyril Laurent, fait le point sur les dossiers chauds",
@@ -2718,49 +2929,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-09T20:36:09.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [
-     "RN"
-    ],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "INFO BFMTV - Budget: le RN ne déposera pas de motion de censure et ne votera pas celles de la gauche sur le budget de la sécurité sociale",
-     "url": "https://www.bfmtv.com/politique/parti-socialiste/video-info-bfmtv-budget-le-rn-ne-deposera-pas-de-motion-de-censure-et-ne-votera-pas-celles-de-la-gauche-sur-le-budget-de-la-securite-sociale_VN-202612090774.html",
-     "media": "BFMTV",
-     "date": "2026-12-09T18:13:26.000Z",
-     "video": true
-    },
-    {
-     "titre": "DIRECT. Budget: le RN ne déposera pas de motion de censure et ne votera pas celles de la gauche sur le budget de la sécurité sociale (info BFMTV)",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-le-gouvernement-sous-pression-apres-le-declenchement-du-49-3-deux-motions-de-censure-deposees_LN-202612090120.html",
-     "media": "BFMTV",
-     "date": "2026-12-09T20:36:09.000Z"
-    },
-    {
-     "titre": "INFO BFMTV. Le RN ne déposera pas de motion de censure vendredi sur le budget de la sécurité sociale et ne votera pas celles de la gauche",
-     "url": "https://www.bfmtv.com/politique/front-national/info-bfmtv-le-rn-ne-deposera-pas-de-motion-de-censure-vendredi-sur-le-budget-de-la-securite-sociale-et-ne-votera-pas-celles-de-la-gauche_AN-202612090788.html",
-     "media": "BFMTV",
-     "date": "2026-12-09T18:26:47.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Finances publiques : ce qu'il faut savoir sur les finances publiques",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Sud Ouest"
    ],
    "derniere": "2026-12-09T20:35:00.000Z",
@@ -2779,8 +2947,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Logement et accueil : ce que disent les médias",
-    "origine": "regles"
+    "titre": "Maire",
+    "origine": "dossier"
    },
    "rubrique": "Politique"
   },
@@ -3015,8 +3183,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Appelle",
-    "origine": "dossier"
+    "titre": "Bourgogne-Franche-Comté : actualité locale",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Politique"
   },
@@ -3191,8 +3360,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Coucouron : vie municipale",
-    "origine": "regles"
+    "titre": "Maire",
+    "origine": "dossier"
    },
    "rubrique": "Politique"
   },
@@ -4802,122 +4971,6 @@
     "origine": "dossier"
    },
    "rubrique": "Justice"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-12-09T18:05:05.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "assemblee",
-    "vignette": "assemblee"
-   },
-   "articles": [
-    {
-     "titre": "L’Assemblée nationale adopte le projet de loi de protection des enfants, dont l’imprescriptibilité des crimes sexuels commis sur des mineurs",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/09/l-assemblee-nationale-adopte-le-projet-de-loi-de-protection-des-enfants-dont-l-imprescriptibilite-des-crimes-sexuels-commis-sur-des-mineurs_6819832_823448.html",
-     "media": "Le Monde",
-     "date": "2026-12-09T18:05:05.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Assemblée nationale : vote sur l'éducation et la jeunesse",
-    "origine": "regles"
-   },
-   "fait": "L’Assemblée nationale adopte la loi proposée par le Gouvernement de protection des enfants",
-   "accroche": "L’Assemblée nationale adopte la loi proposée par le Gouvernement de protection des enfants",
-   "rubrique": "Assemblée nationale"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-09T18:05:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Colmar. Le nouveau Conseil d’initiative citoyenne est installé : 27 habitants « au service de l'intérêt général »",
-     "url": "https://www.dna.fr/politique/2026/12/09/le-nouveau-conseil-d-initiative-citoyenne-est-installe-27-habitants-au-service-de-l-interet-general",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-09T18:05:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Colmar : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Le nouveau Conseil d’initiative citoyenne est installé : 27 habitants",
-   "accroche": "Le nouveau Conseil d’initiative citoyenne est installé : 27 habitants",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Libération"
-   ],
-   "derniere": "2026-12-09T18:02:56.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [
-     "RN"
-    ],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "A Carcassonne, «on a vraiment l’impression que le RN teste ses idées ici»",
-     "url": "https://www.liberation.fr/politique/a-carcassonne-on-a-vraiment-limpression-que-le-rn-teste-ses-idees-ici-20261209_ML5FVJF72BBSRDZTS325MO3I6I/",
-     "media": "Libération",
-     "date": "2026-12-09T18:02:56.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Public Sénat"
-   ],
-   "derniere": "2026-12-09T18:02:10.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "APL, retraites, fonctionnaires… Que contient le budget adopté par le Sénat pour 2027 ?",
-     "url": "https://www.publicsenat.fr/actualites/parlementaire/apl-retraites-fonctionnaires-que-contient-le-budget-adopte-par-le-senat-pour-2027",
-     "media": "Public Sénat",
-     "date": "2026-12-09T18:02:10.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Retraites",
-    "origine": "dossier"
-   },
-   "rubrique": "Budget"
   }
  ]
 }
