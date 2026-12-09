@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-09T17:50:39.897Z",
+ "lastUpdated": "2026-12-09T17:55:32.137Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Parisien",
@@ -159,12 +159,12 @@
     "candidats"
    ],
    "medias": [
+    "BFMTV",
     "Le Monde",
     "L'Obs",
     "Le Progrès",
     "Le Dauphiné libéré",
     "Sud Ouest",
-    "BFMTV",
     "France 24",
     "RFI",
     "20 Minutes",
@@ -183,11 +183,11 @@
    ],
    "mediasDistincts": 16,
    "sources": [
+    "BFMTV",
     "Le Monde",
     "L'Obs",
     "EBRA",
     "Sud Ouest",
-    "BFMTV",
     "France Médias Monde",
     "20 Minutes",
     "L'Humanité",
@@ -201,8 +201,14 @@
     "Ouest-France"
    ],
    "nb": 112,
-   "derniere": "2026-12-09T17:37:16.000Z",
+   "derniere": "2026-12-09T17:50:49.000Z",
    "articles": [
+    {
+     "media": "BFMTV",
+     "titre": "Emmanuel Macron recevra Zelensky jeudi à Paris et lui \"redira le soutien de la France à l'Ukraine\"",
+     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-recevra-zelensky-jeudi-a-paris-et-lui-redira-le-soutien-de-la-france-a-l-ukraine_AD-202612090750.html",
+     "date": "2026-12-09T17:50:49.000Z"
+    },
     {
      "media": "Le Monde",
      "titre": "Présidentielle 2027 : sous pression, Emmanuel Macron ouvre la porte à un changement des dates controversées du scrutin",
@@ -232,13 +238,6 @@
      "titre": "« Nous devons adapter notre projet de territoire aux nouveaux enjeux » : Patrick Coutarel succède à Jacques Breillat à la présidence de Castillon-Pujols",
      "url": "https://www.sudouest.fr/gironde/castillon-la-bataille/nous-devons-adapter-notre-projet-de-territoire-aux-nouveaux-enjeux-patrick-coutarel-succede-a-jacques-breillat-a-la-presidence-de-castillon-pujols-31850903.php",
      "date": "2026-12-09T17:08:00.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Budget 2027: \"C'est un musée des horreurs\", lance Florence Blatrix Contat, sénatrice socialiste de l'Ain",
-     "url": "https://www.bfmtv.com/politique/parti-socialiste/video-budget-2027-c-est-un-musee-des-horreurs-lance-florence-blatrix-contat-senatrice-socialiste-de-l-ain_VN-202612090696.html",
-     "date": "2026-12-09T17:06:14.000Z",
-     "video": true
     },
     {
      "media": "France 24",
@@ -1081,6 +1080,60 @@
    "medias": 3,
    "mediasDistincts": 2,
    "sources": [
+    "L'Humanité",
+    "France Médias Monde"
+   ],
+   "derniere": "2026-12-09T17:52:45.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Édouard Geffray",
+      "photo": "photos/personnalites/edouard-geffray.jpg",
+      "photoHd": "photos/personnalites/hd/edouard-geffray.jpg",
+      "credit": "Ministère de l'Éducation Nationale, Licence Ouverte, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": "education"
+   },
+   "articles": [
+    {
+     "titre": "Mouvement lycéen en France: plus de 1000 élèves exclus définitivement de leurs établissements",
+     "url": "https://www.rfi.fr/fr/france/20261209-mouvement-lyc%C3%A9en-en-france-plus-de-1000-%C3%A9l%C3%A8ves-exclus-d%C3%A9finitivement-de-leurs-%C3%A9tablissements",
+     "media": "RFI",
+     "date": "2026-12-09T17:41:32.000Z"
+    },
+    {
+     "titre": "Mouvement lycéen : 1 000 élèves exclus définitivement, la politique de l’escalade autoritaire continue",
+     "url": "https://www.humanite.fr/politique/lycees/mouvement-lyceen-1-000-eleves-exclus-definitivement-la-politique-de-lescalade-autoritaire-continue",
+     "media": "L'Humanité",
+     "date": "2026-12-09T17:52:45.000Z"
+    },
+    {
+     "titre": "Mouvement lycéen : 1 000 élèves exclus définitivement de leur établissement, selon Edouard Geffray",
+     "url": "https://www.france24.com/fr/france/20261209-mouvement-lyc%C3%A9en-un-millier-eleves-exclus-definitivement-de-leur-etablissement-selon-edouard-geffray-ministre",
+     "media": "France 24",
+     "date": "2026-12-09T17:05:41.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Lycées : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Édouard Geffray : ministre de l’éducation nationale",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 2,
+   "sources": [
     "France Médias Monde",
     "Hugo Décrypte"
    ],
@@ -1226,50 +1279,6 @@
      "source": "Assemblée nationale (mandats du Gouvernement)"
     }
    ]
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "L'Humanité",
-    "Sud Ouest"
-   ],
-   "derniere": "2026-12-09T15:36:18.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Le nombre d’emballages plastique à usage unique en forte hausse pendant les quinquennats Macron",
-     "url": "https://www.humanite.fr/environnement/dechets-plastiques/le-nombre-demballages-plastique-a-usage-unique-en-forte-hausse-pendant-les-quinquennats-macron",
-     "media": "L'Humanité",
-     "date": "2026-12-09T15:36:18.000Z"
-    },
-    {
-     "titre": "Emballages en plastique à usage unique : leur utilisation est en hausse en France entre 2018 et 2025, « à contre-courant des objectifs fixés »",
-     "url": "https://www.sudouest.fr/ile-de-france/paris/emballages-en-plastique-a-usage-unique-leur-utilisation-est-en-hausse-en-france-entre-2018-et-2025-a-contre-courant-des-objectifs-fixes-31845878.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-09T07:48:19.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Plastique à usage unique",
-    "origine": "recoupement"
-   },
-   "fait": "Emballages en plastique à usage unique : leur utilisation est en hausse en France entre 2018 et 2025",
-   "accroche": "Emballages en plastique à usage unique : leur utilisation est en hausse en France entre 2018 et 2025",
-   "essentiel": "Emballages en plastique à usage unique : leur utilisation est en hausse en France entre 2018 et 2025. Le nombre d’emballages plastique à usage unique en forte hausse pendant les quinquennats Macron. Deux médias en parlent : L'Humanité et Sud Ouest.",
-   "rubrique": "Politique"
   },
   {
    "medias": 2,
@@ -2356,53 +2365,6 @@
    "medias": 2,
    "mediasDistincts": 1,
    "sources": [
-    "France Médias Monde"
-   ],
-   "derniere": "2026-12-09T17:41:32.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Édouard Geffray",
-      "photo": "photos/personnalites/edouard-geffray.jpg",
-      "photoHd": "photos/personnalites/hd/edouard-geffray.jpg",
-      "credit": "Ministère de l'Éducation Nationale, Licence Ouverte, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": "education"
-   },
-   "articles": [
-    {
-     "titre": "Mouvement lycéen en France: plus de 1000 élèves exclus définitivement de leurs établissements",
-     "url": "https://www.rfi.fr/fr/france/20261209-mouvement-lyc%C3%A9en-en-france-plus-de-1000-%C3%A9l%C3%A8ves-exclus-d%C3%A9finitivement-de-leurs-%C3%A9tablissements",
-     "media": "RFI",
-     "date": "2026-12-09T17:41:32.000Z"
-    },
-    {
-     "titre": "Mouvement lycéen : 1 000 élèves exclus définitivement de leur établissement, selon Edouard Geffray",
-     "url": "https://www.france24.com/fr/france/20261209-mouvement-lyc%C3%A9en-un-millier-eleves-exclus-definitivement-de-leur-etablissement-selon-edouard-geffray-ministre",
-     "media": "France 24",
-     "date": "2026-12-09T17:05:41.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Lycées : ce que disent les médias",
-    "origine": "regles"
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Édouard Geffray : ministre de l’éducation nationale",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 1,
-   "sources": [
     "EBRA"
    ],
    "derniere": "2026-12-09T12:19:00.000Z",
@@ -2551,6 +2513,132 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-09T17:53:18.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Dampierre-les-Bois. Une subvention en deux temps pour le CCAS",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/09/une-subvention-en-deux-temps-pour-le-ccas",
+     "media": "L'Est républicain",
+     "date": "2026-12-09T17:53:18.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Dampierre-les-Bois : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "France Inter"
+   ],
+   "derniere": "2026-12-09T17:52:15.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Instruments, valeurs, langue gaélique : le retour de la folk irlandaise, comme une arme politique",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/la-b-o-du-monde/la-bo-du-monde-du-mercredi-09-decembre-2026-5898325",
+     "media": "France Inter",
+     "date": "2026-12-09T17:52:15.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-09T17:50:49.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "international",
+    "vignette": "international"
+   },
+   "articles": [
+    {
+     "titre": "Emmanuel Macron recevra Zelensky jeudi à Paris et lui \"redira le soutien de la France à l'Ukraine\"",
+     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-recevra-zelensky-jeudi-a-paris-et-lui-redira-le-soutien-de-la-france-a-l-ukraine_AD-202612090750.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T17:50:49.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "International"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-09T17:50:49.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Emmanuel Macron",
+     "url": "https://www.bfmtv.com/politique/emmanuel-macron_DN-201609010121.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T17:50:49.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Le Dauphiné libéré"
    ],
    "derniere": "2026-12-09T17:49:53.000Z",
@@ -2608,34 +2696,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-12-09T17:48:11.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Dampierre-les-Bois. Une subvention en deux temps pour le CCAS",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/09/une-subvention-en-deux-temps-pour-le-ccas",
-     "media": "L'Est républicain",
-     "date": "2026-12-09T17:48:11.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Dampierre-les-Bois : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Le Dauphiné libéré"
    ],
    "derniere": "2026-12-09T17:47:00.000Z",
@@ -2684,6 +2744,34 @@
    "titrePropre": {
     "titre": "Miribel : vie municipale",
     "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-09T17:45:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Aytré : 217 000 euros investis pour la rénovation complète du gymnase Petite-Couture",
+     "url": "https://www.sudouest.fr/charente-maritime/aytre/aytre-217-000-euros-investis-pour-la-renovation-complete-du-gymnase-petite-couture-31847641.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-09T17:45:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Aytré : actualité locale",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Politique"
   },
@@ -2771,6 +2859,35 @@
     "origine": "regles"
    },
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-09T17:44:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Bourg-lès-Valence. Face aux insultes et menaces de mort, la maire et son opposant font front commun",
+     "url": "https://www.ledauphine.com/politique/2026/12/09/face-aux-insultes-et-menaces-de-mort-la-maire-et-son-opposant-font-front-commun",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-09T17:44:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Bourg-lès-Valence : vie municipale",
+    "origine": "regles"
+   },
+   "fait": "Face aux insultes et menaces de mort, la maire et son opposant font front commun",
+   "accroche": "Face aux insultes et menaces de mort, la maire et son opposant font front commun",
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -4950,41 +5067,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-09T15:54:23.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Emmanuel Macron",
-     "url": "https://www.bfmtv.com/politique/emmanuel-macron_DN-201609010121.html",
-     "media": "BFMTV",
-     "date": "2026-12-09T15:54:23.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel Macron : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "France Inter"
    ],
    "derniere": "2026-12-09T15:54:00.000Z",
@@ -5127,89 +5209,6 @@
     "generique": true
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Public Sénat"
-   ],
-   "derniere": "2026-12-09T15:41:06.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Documentaire — Le Goncourt des détenus",
-     "url": "https://www.publicsenat.fr/emission/documentaire/le-goncourt-des-detenus-e0",
-     "media": "Public Sénat",
-     "date": "2026-12-09T15:41:06.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Public Sénat"
-   ],
-   "derniere": "2026-12-09T15:41:05.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Documentaire — Celui qui voulait devenir le meilleur berger du monde",
-     "url": "https://www.publicsenat.fr/emission/documentaire/celui-qui-voulait-devenir-le-meilleur-berger-du-monde-e0",
-     "media": "Public Sénat",
-     "date": "2026-12-09T15:41:05.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-12-09T15:40:29.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Seichamps. Conseil municipal : l’opposition conteste plusieurs délibérations",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/09/conseil-municipal-l-opposition-conteste-plusieurs-deliberations",
-     "media": "L'Est républicain",
-     "date": "2026-12-09T15:40:29.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Seichamps : conseil municipal",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027"
   }
  ]
 }
