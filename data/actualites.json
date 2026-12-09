@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-09T22:20:41.265Z",
+ "lastUpdated": "2026-12-09T22:25:37.642Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Parisien",
@@ -156,9 +156,10 @@
     "présidentielle",
     "dates",
     "candidats",
-    "proposent"
+    "accord"
    ],
    "medias": [
+    "RFI",
     "La Dépêche",
     "Public Sénat",
     "Le Progrès",
@@ -170,7 +171,6 @@
     "L'Est républicain",
     "L'Obs",
     "Sud Ouest",
-    "RFI",
     "L'Humanité",
     "Nice-Matin",
     "20 Minutes",
@@ -184,6 +184,7 @@
    ],
    "mediasDistincts": 17,
    "sources": [
+    "France Médias Monde",
     "La Dépêche",
     "Public Sénat",
     "EBRA",
@@ -192,7 +193,6 @@
     "Libération",
     "L'Obs",
     "Sud Ouest",
-    "France Médias Monde",
     "L'Humanité",
     "Nice-Matin",
     "20 Minutes",
@@ -202,9 +202,15 @@
     "Ouest-France",
     "Groupe Bolloré"
    ],
-   "nb": 79,
-   "derniere": "2026-12-09T21:49:25.000Z",
+   "nb": 80,
+   "derniere": "2026-12-09T22:25:19.000Z",
    "articles": [
+    {
+     "media": "RFI",
+     "titre": "France: le parti de Marine Le Pen accorde un sursis au gouvernement de Sébastien Lecornu",
+     "url": "https://www.rfi.fr/fr/france/20261209-france-le-parti-de-marine-le-pen-accorde-un-sursis-au-gouvernement-de-s%C3%A9bastien-lecornu",
+     "date": "2026-12-09T22:25:19.000Z"
+    },
     {
      "media": "La Dépêche",
      "titre": "REPLAY. Présidentielle 2027 : \"Marine Le Pen n’a pas encore pris sa décision\" sur une censure du gouvernement, selon un porte-parole du RN",
@@ -271,12 +277,6 @@
      "titre": "« Nous devons adapter notre projet de territoire aux nouveaux enjeux » : Patrick Coutarel succède à Jacques Breillat à la présidence de Castillon-Pujols",
      "url": "https://www.sudouest.fr/gironde/castillon-la-bataille/nous-devons-adapter-notre-projet-de-territoire-aux-nouveaux-enjeux-patrick-coutarel-succede-a-jacques-breillat-a-la-presidence-de-castillon-pujols-31850903.php",
      "date": "2026-12-09T17:08:00.000Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "Le 1er-Mai dans la campagne: pourquoi les dates de la présidentielle font polémique en France",
-     "url": "https://www.rfi.fr/fr/france/20261209-le-1er-mai-dans-la-campagne-pourquoi-les-dates-de-la-pr%C3%A9sidentielle-font-pol%C3%A9mique-en-france",
-     "date": "2026-12-09T16:55:23.000Z"
     },
     {
      "media": "L'Humanité",
@@ -2295,6 +2295,56 @@
     "valeur": "67",
     "unite": "ans"
    }
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "RFI"
+   ],
+   "derniere": "2026-12-09T22:25:19.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     },
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "gouvernement",
+    "vignette": "gouvernement"
+   },
+   "articles": [
+    {
+     "titre": "France: le parti de Marine Le Pen accorde un sursis au gouvernement de Sébastien Lecornu",
+     "url": "https://www.rfi.fr/fr/france/20261209-france-le-parti-de-marine-le-pen-accorde-un-sursis-au-gouvernement-de-s%C3%A9bastien-lecornu",
+     "media": "RFI",
+     "date": "2026-12-09T22:25:19.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Gouvernement",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais) · Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -4944,33 +4994,6 @@
      "source": "Wikipédia (infobox du parti)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Humanité"
-   ],
-   "derniere": "2026-12-09T18:05:25.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Réforme des retraites : la Cour de cassation annule la condamnation du cégétiste Christophe Garcia",
-     "url": "https://www.humanite.fr/social-et-economie/reforme-des-retraites/reforme-des-retraites-la-cour-de-cassation-annule-la-condamnation-du-cegetiste-christophe-garcia",
-     "media": "L'Humanité",
-     "date": "2026-12-09T18:05:25.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Retraites",
-    "origine": "dossier"
-   },
-   "rubrique": "Justice"
   }
  ]
 }
