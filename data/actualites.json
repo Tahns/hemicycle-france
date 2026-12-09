@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-12-09T23:01:20.428Z",
+ "lastUpdated": "2026-12-09T23:05:41.210Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
    "nom": "franceinfo",
    "site": "https://www.francetvinfo.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Monde",
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Parisien",
@@ -154,16 +154,16 @@
    "titre": "Présidentielle",
    "motifs": [
     "présidentielle",
-    "candidats",
     "dates",
+    "candidats",
     "accord"
    ],
    "medias": [
+    "BFMTV",
     "RFI",
     "La Dépêche",
     "Public Sénat",
     "Le Progrès",
-    "BFMTV",
     "Le Monde",
     "Libération",
     "Dernières Nouvelles d'Alsace",
@@ -184,11 +184,11 @@
    ],
    "mediasDistincts": 17,
    "sources": [
+    "BFMTV",
     "France Médias Monde",
     "La Dépêche",
     "Public Sénat",
     "EBRA",
-    "BFMTV",
     "Le Monde",
     "Libération",
     "L'Obs",
@@ -202,9 +202,16 @@
     "Ouest-France",
     "Groupe Bolloré"
    ],
-   "nb": 78,
-   "derniere": "2026-12-09T22:25:19.000Z",
+   "nb": 79,
+   "derniere": "2026-12-09T23:02:19.000Z",
    "articles": [
+    {
+     "media": "BFMTV",
+     "titre": "Dates de la présidentielle : \"Avec Raphaël Glucksmann, on est favorable à l'idée d'avancer l'élection\", explique Arthur Delaporte, porte-parole du groupe \"Parti Socialiste\" à l'Assemblée nationale",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-avec-raphael-glucksmann-on-est-favorable-a-l-idee-d-avancer-l-election-explique-arthur-delaporte-porte-parole-du-groupe-parti-socialiste-a-l-assemblee-nationale_VN-202612090927.html",
+     "date": "2026-12-09T23:02:19.000Z",
+     "video": true
+    },
     {
      "media": "RFI",
      "titre": "France: le parti de Marine Le Pen accorde un sursis au gouvernement de Sébastien Lecornu",
@@ -228,13 +235,6 @@
      "titre": "Bourgogne-Franche-Comté. En février, lancement d’un test sur la vente de titres de transports régionaux à La Poste",
      "url": "https://www.leprogres.fr/politique/2026/12/07/en-fevrier-lancement-d-un-test-sur-la-vente-de-titres-de-transports-regionaux-a-la-poste",
      "date": "2026-12-09T20:29:10.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Nucléaire: que proposent les candidats à l'élection présidentielle?",
-     "url": "https://www.bfmtv.com/politique/video-nucleaire-que-proposent-les-candidats-a-l-election-presidentielle_VN-202612090845.html",
-     "date": "2026-12-09T19:51:50.000Z",
-     "video": true
     },
     {
      "media": "Le Monde",
@@ -376,7 +376,7 @@
     "Le Monde",
     "Nice-Matin"
    ],
-   "nb": 22,
+   "nb": 21,
    "derniere": "2026-12-09T22:01:57.000Z",
    "articles": [
     {
@@ -984,48 +984,6 @@
      "source": "Assemblée nationale (agenda officiel)"
     }
    ]
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 3,
-   "sources": [
-    "BFMTV",
-    "Nice-Matin",
-    "Libération"
-   ],
-   "derniere": "2026-12-09T15:18:28.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget : en cas de 49.3, les pensions de retraite seront indexées sur l’inflation mais l’abattement fiscal sera plafonné",
-     "url": "https://www.liberation.fr/politique/budget-2027-toutes-les-pensions-de-retraite-indexees-et-labattement-de-10-plafonne-en-cas-de-493-20261208_RNI3VHTM4VFWDET7ODIDSPXCGM/",
-     "media": "Libération",
-     "date": "2026-12-08T07:44:57.000Z"
-    },
-    {
-     "titre": "LES ÉCLAIREURS - Abattement fiscal plafonné, qu'est-ce que ça va changer pour les retraités ?",
-     "url": "https://www.bfmtv.com/politique/gouvernement/video-les-eclaireurs-abattement-fiscal-plafonne-qu-est-ce-que-ca-va-changer-pour-les-retraites_VN-202612090609.html",
-     "media": "BFMTV",
-     "date": "2026-12-09T15:18:28.000Z",
-     "video": true
-    },
-    {
-     "titre": "Pensions, abattement fiscal... Ce que prévoit le budget de la Sécurité sociale pour les retraités",
-     "url": "https://www.nicematin.com/societe/politique/pensions-abattement-fiscal-ce-que-prevoit-le-budget-de-la-securite-sociale-pour-les-retraites-10773272",
-     "media": "Nice-Matin",
-     "date": "2026-12-08T09:56:11.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Finances publiques : ce que disent les médias",
-    "origine": "regles"
-   },
-   "rubrique": "Budget"
   },
   {
    "medias": 3,
@@ -1767,6 +1725,40 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
+    "Nice-Matin",
+    "Libération"
+   ],
+   "derniere": "2026-12-08T09:56:11.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Pensions, abattement fiscal... Ce que prévoit le budget de la Sécurité sociale pour les retraités",
+     "url": "https://www.nicematin.com/societe/politique/pensions-abattement-fiscal-ce-que-prevoit-le-budget-de-la-securite-sociale-pour-les-retraites-10773272",
+     "media": "Nice-Matin",
+     "date": "2026-12-08T09:56:11.000Z"
+    },
+    {
+     "titre": "Budget : en cas de 49.3, les pensions de retraite seront indexées sur l’inflation mais l’abattement fiscal sera plafonné",
+     "url": "https://www.liberation.fr/politique/budget-2027-toutes-les-pensions-de-retraite-indexees-et-labattement-de-10-plafonne-en-cas-de-493-20261208_RNI3VHTM4VFWDET7ODIDSPXCGM/",
+     "media": "Libération",
+     "date": "2026-12-08T07:44:57.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Finances publiques : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Budget"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
     "20 Minutes",
     "Nice-Matin"
    ],
@@ -2291,6 +2283,65 @@
     "valeur": "67",
     "unite": "ans"
    }
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-09T23:02:19.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Arthur Delaporte",
+      "photo": "photos/deputes/PA793394.jpg",
+      "photoHd": "photos/deputes/hd/PA793394.jpg",
+      "parti": "SOC",
+      "lien": "#depute-PA793394",
+      "credit": "Assemblée nationale"
+     },
+     {
+      "nom": "Raphaël Glucksmann",
+      "photo": "photos/personnalites/raphael-glucksmann.jpg",
+      "photoHd": "photos/personnalites/hd/raphael-glucksmann.jpg",
+      "parti": "PP",
+      "credit": "Librairie Mollat, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [
+     "SOC"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Dates de la présidentielle : \"Avec Raphaël Glucksmann, on est favorable à l'idée d'avancer l'élection\", explique Arthur Delaporte, porte-parole du groupe \"Parti Socialiste\" à l'Assemblée nationale",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-la-presidentielle-avec-raphael-glucksmann-on-est-favorable-a-l-idee-d-avancer-l-election-explique-arthur-delaporte-porte-parole-du-groupe-parti-socialiste-a-l-assemblee-nationale_VN-202612090927.html",
+     "media": "BFMTV",
+     "date": "2026-12-09T23:02:19.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Raphaël Glucksmann : ce qu'il faut savoir sur présidentielle 2027",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Glucksmann 9–11 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Arthur Delaporte : député SOC (Calvados)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -5028,33 +5079,6 @@
      "source": "Wikipédia (infobox du parti)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Humanité"
-   ],
-   "derniere": "2026-12-09T18:05:25.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Réforme des retraites : la Cour de cassation annule la condamnation du cégétiste Christophe Garcia",
-     "url": "https://www.humanite.fr/social-et-economie/reforme-des-retraites/reforme-des-retraites-la-cour-de-cassation-annule-la-condamnation-du-cegetiste-christophe-garcia",
-     "media": "L'Humanité",
-     "date": "2026-12-09T18:05:25.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Retraites",
-    "origine": "dossier"
-   },
-   "rubrique": "Justice"
   }
  ]
 }
