@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-10T13:25:45.616Z",
+ "lastUpdated": "2026-12-10T13:31:04.735Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Parisien",
@@ -159,9 +159,9 @@
     "accord"
    ],
    "medias": [
+    "L'Obs",
     "La Dépêche",
     "Le Monde",
-    "L'Obs",
     "BFMTV",
     "Nice-Matin",
     "Libération",
@@ -183,9 +183,9 @@
    ],
    "mediasDistincts": 16,
    "sources": [
+    "L'Obs",
     "La Dépêche",
     "Le Monde",
-    "L'Obs",
     "BFMTV",
     "Nice-Matin",
     "Libération",
@@ -200,9 +200,15 @@
     "20 Minutes",
     "Le Figaro"
    ],
-   "nb": 113,
-   "derniere": "2026-12-10T13:02:54.000Z",
+   "nb": 112,
+   "derniere": "2026-12-10T13:21:12.000Z",
    "articles": [
+    {
+     "media": "L'Obs",
+     "titre": "La fonction publique, punching-ball des candidats à la présidentielle",
+     "url": "https://www.nouvelobs.com/opinions/20261210.OBS194114/la-fonction-publique-punching-ball-des-candidats-a-la-presidentielle.html",
+     "date": "2026-12-10T13:21:12.000Z"
+    },
     {
      "media": "La Dépêche",
      "titre": "DIRECT. Présidentielle 2027 : \"Attaquer les femmes politiques sur le fond, pas sur leurs enfants\", pourquoi Marine Tondelier prend la défense de Marine Le Pen",
@@ -214,12 +220,6 @@
      "titre": "« Pour sauver la démocratie libérale, il faut institutionnaliser le quatrième pouvoir de l’information »",
      "url": "https://www.lemonde.fr/idees/article/2026/12/10/pour-sauver-la-democratie-liberale-il-faut-institutionnaliser-le-quatrieme-pouvoir-de-l-information_6820322_3232.html",
      "date": "2026-12-10T13:00:11.000Z"
-    },
-    {
-     "media": "L'Obs",
-     "titre": "La fonction publique, punching-ball des candidats à la présidentielle",
-     "url": "https://www.nouvelobs.com/opinions/20261210.OBS194114/la-fonction-publique-punching-ball-des-candidats-a-la-presidentielle.html",
-     "date": "2026-12-10T13:00:03.000Z"
     },
     {
      "media": "BFMTV",
@@ -1573,41 +1573,6 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "L'Humanité",
-    "Le Monde"
-   ],
-   "derniere": "2026-12-10T05:51:27.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Agression de Julie Martinez : à Clichy, un rassemblement pour dire « stop aux violences » contre les femmes en politique",
-     "url": "https://www.humanite.fr/feminisme/agressions-delus/agression-de-julie-martinez-a-clichy-un-rassemblement-pour-dire-stop-aux-violences-contre-les-femmes-en-politique",
-     "media": "L'Humanité",
-     "date": "2026-12-10T05:51:27.000Z"
-    },
-    {
-     "titre": "Agression de Julie Martinez à Clichy : l’auteur présumé mis en examen pour violences aggravées",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/09/agression-de-julie-martinez-a-clichy-l-auteur-presume-mis-en-examen-pour-violences-aggravees_6819847_823448.html",
-     "media": "Le Monde",
-     "date": "2026-12-09T20:54:02.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Agression de Julie Martinez : actualité de la justice",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Justice"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
     "20 Minutes",
     "Le Figaro"
    ],
@@ -2497,6 +2462,35 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "L'Obs"
+   ],
+   "derniere": "2026-12-10T13:21:12.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "La fonction publique, punching-ball des candidats à la présidentielle",
+     "url": "https://www.nouvelobs.com/opinions/20261210.OBS194114/la-fonction-publique-punching-ball-des-candidats-a-la-presidentielle.html",
+     "media": "L'Obs",
+     "date": "2026-12-10T13:21:12.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Présidentielle 2027 : ce que disent les médias",
+    "origine": "regles"
+   },
+   "fait": "La fonction publique, punching-ball des candidats",
+   "accroche": "La fonction publique, punching-ball des candidats",
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Le Dauphiné libéré"
    ],
    "derniere": "2026-12-10T13:20:00.000Z",
@@ -2759,35 +2753,6 @@
    "fait": "Vers une probable hausse de la taxe foncière",
    "accroche": "Vers une probable hausse de la taxe foncière",
    "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Obs"
-   ],
-   "derniere": "2026-12-10T13:00:03.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "La fonction publique, punching-ball des candidats à la présidentielle",
-     "url": "https://www.nouvelobs.com/opinions/20261210.OBS194114/la-fonction-publique-punching-ball-des-candidats-a-la-presidentielle.html",
-     "media": "L'Obs",
-     "date": "2026-12-10T13:00:03.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Présidentielle 2027 : ce que disent les médias",
-    "origine": "regles"
-   },
-   "fait": "La fonction publique, punching-ball des candidats",
-   "accroche": "La fonction publique, punching-ball des candidats",
-   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -4198,6 +4163,50 @@
    "illustration": {
     "personnes": [
      {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Marine Le Pen",
+     "url": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
+     "media": "BFMTV",
+     "date": "2026-12-10T10:55:11.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-10T10:55:11.000Z",
+   "illustration": {
+    "personnes": [
+     {
       "nom": "Emmanuel Macron",
       "photo": "photos/personnalites/emmanuel-macron.jpg",
       "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
@@ -4257,50 +4266,6 @@
     "generique": true
    },
    "rubrique": "International"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-10T10:55:11.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Marine Le Pen",
-     "url": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-     "media": "BFMTV",
-     "date": "2026-12-10T10:55:11.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
   },
   {
    "medias": 1,
@@ -5424,6 +5389,34 @@
      "source": "Commission des sondages (notice Harris)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-10T09:37:11.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "Vincent Bolloré giflé au tribunal : l’auteur du geste affirme qu’il « ne regrette rien »",
+     "url": "https://www.sudouest.fr/economie/vincent-bollore/vincent-bollore-gifle-au-tribunal-l-auteur-du-geste-affirme-qu-il-ne-regrette-rien-31861150.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-10T09:37:11.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Justice : actualité de la justice",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Justice"
   }
  ]
 }
