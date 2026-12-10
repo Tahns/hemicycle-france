@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-10T12:45:45.514Z",
+ "lastUpdated": "2026-12-10T12:50:44.554Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Parisien",
@@ -161,6 +161,7 @@
    "medias": [
     "BFMTV",
     "La Dépêche",
+    "Nice-Matin",
     "Libération",
     "Le Monde",
     "Public Sénat",
@@ -172,7 +173,6 @@
     "France 24",
     "L'Humanité",
     "La Croix",
-    "Nice-Matin",
     "Le Dauphiné libéré",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
@@ -185,6 +185,7 @@
    "sources": [
     "BFMTV",
     "La Dépêche",
+    "Nice-Matin",
     "Libération",
     "Le Monde",
     "Public Sénat",
@@ -195,12 +196,11 @@
     "France Médias Monde",
     "L'Humanité",
     "La Croix",
-    "Nice-Matin",
     "Ouest-France",
     "20 Minutes",
     "Le Figaro"
    ],
-   "nb": 112,
+   "nb": 113,
    "derniere": "2026-12-10T12:36:39.000Z",
    "articles": [
     {
@@ -214,6 +214,12 @@
      "titre": "DIRECT. Présidentielle 2027 : \"Attaquer les femmes politiques sur le fond, pas sur leurs enfants\", pourquoi Marine Tondelier prend la défense de Marine Le Pen",
      "url": "https://www.ladepeche.fr/2026/12/10/direct-presidentielle-2027-melenchon-accuse-davoir-partage-des-publications-antisemites-le-rn-ne-votera-pas-les-motions-de-censure-suivez-les-13695502.php",
      "date": "2026-12-10T12:27:09.000Z"
+    },
+    {
+     "media": "Nice-Matin",
+     "titre": "Tensions autour de la venue d’un député LFI à Nice : manif et contre-manif annoncées ce jeudi soir, les forces de l’ordre « vigilantes »",
+     "url": "https://www.nicematin.com/societe/politique/tensions-autour-de-la-venue-d-un-depute-lfi-a-nice-manif-et-contre-manif-annoncees-ce-jeudi-soir-les-forces-de-l-ordre-vigilantes-10774122",
+     "date": "2026-12-10T12:15:03.000Z"
     },
     {
      "media": "Libération",
@@ -280,12 +286,6 @@
      "titre": "Présidentielles 2027 : les dons aux partis politiques, une démarche très surveillée",
      "url": "https://www.la-croix.com/societe/presidentielles-2027-les-dons-aux-partis-politiques-une-demarche-tres-surveillee-20261210",
      "date": "2026-12-10T08:00:08.000Z"
-    },
-    {
-     "media": "Nice-Matin",
-     "titre": "Pour ou contre une union en vue de la présidentielle 2027 : les Écologistes votent jusqu’à dimanche sur l’accord de coalition avec La France insoumise",
-     "url": "https://www.nicematin.com/societe/politique/pour-ou-contre-une-union-en-vue-de-la-presidentielle-2027-les-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-la-france-insoumise-10773959",
-     "date": "2026-12-10T07:37:50.000Z"
     },
     {
      "media": "Le Dauphiné libéré",
@@ -2843,6 +2843,38 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Nice-Matin"
+   ],
+   "derniere": "2026-12-10T12:15:03.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "LFI"
+    ],
+    "theme": "assemblee",
+    "vignette": "assemblee"
+   },
+   "articles": [
+    {
+     "titre": "Tensions autour de la venue d’un député LFI à Nice : manif et contre-manif annoncées ce jeudi soir, les forces de l’ordre « vigilantes »",
+     "url": "https://www.nicematin.com/societe/politique/tensions-autour-de-la-venue-d-un-depute-lfi-a-nice-manif-et-contre-manif-annoncees-ce-jeudi-soir-les-forces-de-l-ordre-vigilantes-10774122",
+     "media": "Nice-Matin",
+     "date": "2026-12-10T12:15:03.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "La France insoumise : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Tensions autour de la venue d’un député La France insoumise à Nice : manif et contre-manif annoncées",
+   "accroche": "Tensions autour de la venue d’un député La France insoumise à Nice : manif et contre-manif annoncées",
+   "rubrique": "Assemblée nationale"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Libération"
    ],
    "derniere": "2026-12-10T12:13:08.000Z",
@@ -5391,49 +5423,6 @@
     "generique": true
    },
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Public Sénat"
-   ],
-   "derniere": "2026-12-10T09:00:48.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Éric Coquerel",
-      "photo": "photos/deputes/PA721202.jpg",
-      "photoHd": "photos/deputes/hd/PA721202.jpg",
-      "parti": "LFI",
-      "lien": "#depute-PA721202",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget : « Si le gouvernement tombe au cours de l’examen du budget, vous verrez qu’il y aura les ordonnances le 18 décembre », prédit Eric Coquerel",
-     "url": "https://www.publicsenat.fr/actualites/politique/budget-si-le-gouvernement-tombe-au-cours-de-lexamen-du-budget-vous-verrez-quil-y-aura-les-ordonnances-le-18-decembre-predit-eric-coquerel",
-     "media": "Public Sénat",
-     "date": "2026-12-10T09:00:48.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
-   },
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Éric Coquerel : député LFI (Seine-Saint-Denis)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
   }
  ]
 }
