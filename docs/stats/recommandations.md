@@ -1,6 +1,6 @@
 # Recommandations (suggestions, rien n'est modifié automatiquement)
 
-Calculées le 2026-12-09 à partir de 358 média(s) mesuré(s) (data/instagram-stats.json). Ce sont des pistes à valider par vous ; voir docs/STATS.md.
+Calculées le 2026-12-10 à partir de 358 média(s) mesuré(s) (data/instagram-stats.json). Ce sont des pistes à valider par vous ; voir docs/STATS.md.
 
 ## Stories (315 mesuré(s))
 
