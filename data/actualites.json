@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-10T19:25:39.841Z",
+ "lastUpdated": "2026-12-10T19:31:10.364Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Parisien",
@@ -160,11 +160,11 @@
    ],
    "medias": [
     "La Dépêche",
+    "Libération",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
     "L'Est républicain",
-    "Libération",
     "Europe 1",
     "BFMTV",
     "L'Humanité",
@@ -174,19 +174,19 @@
     "Valeurs actuelles",
     "Le Monde",
     "Le JDD",
-    "RFI",
     "L'Obs",
     "Public Sénat",
     "France 24",
     "La Croix",
     "Nice-Matin",
+    "RFI",
     "Le Figaro"
    ],
    "mediasDistincts": 17,
    "sources": [
     "La Dépêche",
-    "EBRA",
     "Libération",
+    "EBRA",
     "Groupe Bolloré",
     "BFMTV",
     "L'Humanité",
@@ -195,14 +195,14 @@
     "20 Minutes",
     "Valeurs actuelles",
     "Le Monde",
-    "France Médias Monde",
     "L'Obs",
     "Public Sénat",
+    "France Médias Monde",
     "La Croix",
     "Nice-Matin",
     "Le Figaro"
    ],
-   "nb": 108,
+   "nb": 104,
    "derniere": "2026-12-10T19:22:30.000Z",
    "articles": [
     {
@@ -210,6 +210,12 @@
      "titre": "Procès du RN : l'examen du pourvoi de Marine Le Pen \"devrait se tenir\" le 4 mars 2027... juste avant l'élection présidentielle",
      "url": "https://www.ladepeche.fr/2026/12/10/proces-du-rn-lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-juste-avant-lelection-presidentielle-13696635.php",
      "date": "2026-12-10T19:22:30.000Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "L’examen du pourvoi en cassation de Marine Le Pen «devrait se tenir» le 4 mars 2027, avant la présidentielle",
+     "url": "https://www.liberation.fr/societe/police-justice/lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210_OTPBCPSNBRHZPOMSX3WEBPIHDQ/",
+     "date": "2026-12-10T19:22:16.000Z"
     },
     {
      "media": "Le Progrès",
@@ -234,12 +240,6 @@
      "titre": "Présidentielle 2027. « Ça m’aide à m’y retrouver » : l’IA, le nouveau « conseiller politique » des Français ?",
      "url": "https://www.estrepublicain.fr/elections/2026/12/10/ca-m-aide-a-m-y-retrouver-l-ia-le-nouveau-conseiller-politique-des-francais",
      "date": "2026-12-10T19:20:00.000Z"
-    },
-    {
-     "media": "Libération",
-     "titre": "L’examen du pourvoi de Marine Le Pen «devrait se tenir» le 4 mars 2027, juste avant la présidentielle",
-     "url": "https://www.liberation.fr/societe/police-justice/lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210_OTPBCPSNBRHZPOMSX3WEBPIHDQ/",
-     "date": "2026-12-10T19:19:24.000Z"
     },
     {
      "media": "Europe 1",
@@ -296,12 +296,6 @@
      "date": "2026-12-10T16:42:50.000Z"
     },
     {
-     "media": "RFI",
-     "titre": "France: l'accord de coalition avec LFI soumis au vote des Écologistes, entre enthousiasme et résignation",
-     "url": "https://www.rfi.fr/fr/france/20261210-france-l-accord-de-coalition-avec-lfi-soumis-au-vote-des-%C3%A9cologistes-entre-enthousiasme-et-r%C3%A9signation",
-     "date": "2026-12-10T14:11:34.000Z"
-    },
-    {
      "media": "L'Obs",
      "titre": "La fonction publique, punching-ball des candidats à la présidentielle",
      "url": "https://www.nouvelobs.com/opinions/20261210.OBS194114/la-fonction-publique-punching-ball-des-candidats-a-la-presidentielle.html",
@@ -330,6 +324,12 @@
      "titre": "Pour ou contre une union en vue de la présidentielle 2027 : les Écologistes votent jusqu’à dimanche sur l’accord de coalition avec La France insoumise",
      "url": "https://www.nicematin.com/societe/politique/pour-ou-contre-une-union-en-vue-de-la-presidentielle-2027-les-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-la-france-insoumise-10773959",
      "date": "2026-12-10T07:37:50.000Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Le 1er-Mai dans la campagne: pourquoi les dates de la présidentielle font polémique en France",
+     "url": "https://www.rfi.fr/fr/france/20261209-le-1er-mai-dans-la-campagne-pourquoi-les-dates-de-la-pr%C3%A9sidentielle-font-pol%C3%A9mique-en-france",
+     "date": "2026-12-09T16:55:23.000Z"
     },
     {
      "media": "Le Figaro",
@@ -715,15 +715,16 @@
    ]
   },
   {
-   "medias": 7,
-   "mediasDistincts": 4,
+   "medias": 8,
+   "mediasDistincts": 5,
    "sources": [
+    "Le Monde",
     "La Dépêche",
     "Libération",
     "EBRA",
     "Europe 1"
    ],
-   "derniere": "2026-12-10T19:22:30.000Z",
+   "derniere": "2026-12-10T19:23:43.000Z",
    "illustration": {
     "personnes": [
      {
@@ -749,16 +750,22 @@
      "date": "2026-12-10T19:06:00.000Z"
     },
     {
+     "titre": "Procès des assistants parlementaires du FN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, annonce la Cour de cassation",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/10/proces-des-assistants-parlementaires-du-fn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-annonce-la-cour-de-cassation_6820385_823448.html",
+     "media": "Le Monde",
+     "date": "2026-12-10T19:23:43.000Z"
+    },
+    {
      "titre": "Procès du RN : l'examen du pourvoi de Marine Le Pen \"devrait se tenir\" le 4 mars 2027... juste avant l'élection présidentielle",
      "url": "https://www.ladepeche.fr/2026/12/10/proces-du-rn-lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-juste-avant-lelection-presidentielle-13696635.php",
      "media": "La Dépêche",
      "date": "2026-12-10T19:22:30.000Z"
     },
     {
-     "titre": "L’examen du pourvoi de Marine Le Pen «devrait se tenir» le 4 mars 2027, juste avant la présidentielle",
+     "titre": "L’examen du pourvoi en cassation de Marine Le Pen «devrait se tenir» le 4 mars 2027, avant la présidentielle",
      "url": "https://www.liberation.fr/societe/police-justice/lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210_OTPBCPSNBRHZPOMSX3WEBPIHDQ/",
      "media": "Libération",
-     "date": "2026-12-10T19:19:24.000Z"
+     "date": "2026-12-10T19:22:16.000Z"
     },
     {
      "titre": "Justice. Procès du RN : le pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars 2027",
@@ -1409,53 +1416,6 @@
     "valeur": "101",
     "unite": "ans"
    }
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 2,
-   "sources": [
-    "France Médias Monde",
-    "Le Monde"
-   ],
-   "derniere": "2026-12-10T14:11:34.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [
-     "LFI",
-     "ECO"
-    ],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : Les Écologistes appelés à se prononcer sur l'accord de coalition avec LFI",
-     "url": "https://www.france24.com/fr/france/20261210-france-presidentielle-2027-les-ecologistes-se-prononcent-accord-coalition-la-france-insoumise-tondelier-melenchon",
-     "media": "France 24",
-     "date": "2026-12-10T09:57:21.000Z"
-    },
-    {
-     "titre": "France: l'accord de coalition avec LFI soumis au vote des Écologistes, entre enthousiasme et résignation",
-     "url": "https://www.rfi.fr/fr/france/20261210-france-l-accord-de-coalition-avec-lfi-soumis-au-vote-des-%C3%A9cologistes-entre-enthousiasme-et-r%C3%A9signation",
-     "media": "RFI",
-     "date": "2026-12-10T14:11:34.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027 : ce que contient l’accord entre LFI et Les Ecologistes",
-     "url": "https://www.lemonde.fr/politique/video/2026/12/10/presidentielle-2027-ce-que-contient-l-accord-entre-lfi-et-les-ecologistes_6820316_823448.html",
-     "media": "Le Monde",
-     "date": "2026-12-10T11:39:47.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Accord de coalition",
-    "origine": "recoupement"
-   },
-   "fait": "Les Écologistes appelés à se prononcer sur l'accord de coalition avec La France insoumise",
-   "accroche": "Les Écologistes appelés à se prononcer sur l'accord de coalition avec La France insoumise",
-   "essentiel": "Présidentielle 2027 : Les Écologistes appelés à se prononcer sur l'accord de coalition avec La France insoumise. L'accord de coalition avec La France insoumise soumis au vote des Écologistes, entre enthousiasme et résignation. Trois médias en parlent : France 24, RFI et Le Monde.",
-   "rubrique": "Élysée 2027"
   },
   {
    "medias": 2,
@@ -2240,6 +2200,45 @@
    "sources": [
     "France Médias Monde"
    ],
+   "derniere": "2026-12-10T14:11:34.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "LFI",
+     "ECO"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "France: l'accord de coalition avec LFI soumis au vote des Écologistes, entre enthousiasme et résignation",
+     "url": "https://www.rfi.fr/fr/france/20261210-france-l-accord-de-coalition-avec-lfi-soumis-au-vote-des-%C3%A9cologistes-entre-enthousiasme-et-r%C3%A9signation",
+     "media": "RFI",
+     "date": "2026-12-10T14:11:34.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027 : Les Écologistes appelés à se prononcer sur l'accord de coalition avec LFI",
+     "url": "https://www.france24.com/fr/france/20261210-france-presidentielle-2027-les-ecologistes-se-prononcent-accord-coalition-la-france-insoumise-tondelier-melenchon",
+     "media": "France 24",
+     "date": "2026-12-10T09:57:21.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Accord de coalition",
+    "origine": "recoupement"
+   },
+   "fait": "Les Écologistes appelés à se prononcer sur l'accord de coalition avec La France insoumise",
+   "accroche": "Les Écologistes appelés à se prononcer sur l'accord de coalition avec La France insoumise",
+   "essentiel": "Présidentielle 2027 : Les Écologistes appelés à se prononcer sur l'accord de coalition avec La France insoumise. L'accord de coalition avec La France insoumise soumis au vote des Écologistes, entre enthousiasme et résignation. Deux médias en parlent : RFI et France 24.",
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "France Médias Monde"
+   ],
    "derniere": "2026-12-09T17:41:32.000Z",
    "illustration": {
     "personnes": [
@@ -2316,6 +2315,63 @@
    "accroche": "Le gouvernement annonce 60 000 nouvelles places d'étudiants et 100 000 nouveaux boursiers",
    "essentiel": "Pendant le mouvement lycéen en France, le gouvernement annonce 60 000 nouvelles places d'étudiants et 100 000 nouveaux boursiers. Deux médias en parlent : RFI et France 24.",
    "rubrique": "Gouvernement"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-10T19:30:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Besançon. Panneaux publicitaires : Paysages de France et Alternatiba s’interrogent sur la volonté de GBM de faire respecter son règlement",
+     "url": "https://www.estrepublicain.fr/economie/2026/12/10/panneaux-publicitaires-paysages-de-france-et-alternatiba-s-interrogent-sur-la-volonte-de-gbm-de-faire-respecter-son-reglement",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T19:30:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Besançon : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Progrès"
+   ],
+   "derniere": "2026-12-10T19:27:05.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Colombier-Saugnieu. L’opposition vote contre l’augmentation des tarifs de l’eau",
+     "url": "https://www.leprogres.fr/politique/2026/12/10/l-opposition-vote-contre-l-augmentation-des-tarifs-de-l-eau",
+     "media": "Le Progrès",
+     "date": "2026-12-10T19:27:05.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Colombier-Saugnieu : environnement",
+    "origine": "regles"
+   },
+   "fait": "L’opposition vote contre l’augmentation des tarifs de l’eau",
+   "accroche": "L’opposition vote contre l’augmentation des tarifs de l’eau",
+   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -2516,6 +2572,36 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-10T19:13:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Avignon. « C’est tout simplement suicidaire » : l'inquiétude des acteurs du spectacle vivant à propos des subventions",
+     "url": "https://www.ledauphine.com/politique/2026/12/10/c-est-tout-simplement-suicidaire-l-inquietude-des-acteurs-du-spectacle-vivant-a-propos-des-subventions",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-10T19:13:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Avignon : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "L'inquiétude des acteurs du spectacle vivant à propos des subventions",
+   "accroche": "L'inquiétude des acteurs du spectacle vivant à propos des subventions",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Mediapart"
    ],
    "derniere": "2026-12-10T19:12:42.000Z",
@@ -2610,35 +2696,6 @@
      "source": "Commission des sondages (notice Harris)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-10T19:06:54.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Colombier-Saugnieu. L’opposition vote contre l’augmentation des tarifs de l’eau",
-     "url": "https://www.leprogres.fr/politique/2026/12/10/l-opposition-vote-contre-l-augmentation-des-tarifs-de-l-eau",
-     "media": "Le Progrès",
-     "date": "2026-12-10T19:06:54.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Colombier-Saugnieu : environnement",
-    "origine": "regles"
-   },
-   "fait": "L’opposition vote contre l’augmentation des tarifs de l’eau",
-   "accroche": "L’opposition vote contre l’augmentation des tarifs de l’eau",
-   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -4760,33 +4817,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-10T17:51:16.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Guillestrois Queyras. Un peu plus de 1,5 million d’euros de travaux",
-     "url": "https://www.ledauphine.com/politique/2026/12/10/un-peu-plus-de-1-5-million-d-euros-de-travaux",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-10T17:51:16.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Guillestrois Queyras : projet d'aménagement",
-    "origine": "regles"
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "La Dépêche"
    ],
    "derniere": "2026-12-10T17:46:38.000Z",
@@ -5007,34 +5037,6 @@
      "source": "Assemblée nationale (open data)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-12-10T17:38:04.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Beaucourt. Du changement au niveau de la forêt communale",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/10/du-changement-au-niveau-de-la-foret-communale",
-     "media": "L'Est républicain",
-     "date": "2026-12-10T17:38:04.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Beaucourt : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
