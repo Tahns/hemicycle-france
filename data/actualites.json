@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-10T19:40:49.064Z",
+ "lastUpdated": "2026-12-10T19:45:46.603Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Parisien",
@@ -159,10 +159,10 @@
     "place"
    ],
    "medias": [
+    "La Dépêche",
     "20 Minutes",
     "BFMTV",
     "L'Obs",
-    "La Dépêche",
     "Libération",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
@@ -185,10 +185,10 @@
    ],
    "mediasDistincts": 18,
    "sources": [
+    "La Dépêche",
     "20 Minutes",
     "BFMTV",
     "L'Obs",
-    "La Dépêche",
     "Libération",
     "EBRA",
     "Groupe Bolloré",
@@ -204,9 +204,15 @@
     "Nice-Matin",
     "Le Figaro"
    ],
-   "nb": 110,
-   "derniere": "2026-12-10T19:38:54.000Z",
+   "nb": 105,
+   "derniere": "2026-12-10T19:43:17.000Z",
    "articles": [
+    {
+     "media": "La Dépêche",
+     "titre": "Jean-Luc Mélenchon : quand un lien sur la page Facebook personnelle du candidat à la présidentielle renvoie vers un site de vente de CBD",
+     "url": "https://www.ladepeche.fr/2026/12/10/jean-luc-melenchon-quand-un-lien-sur-la-page-facebook-personnelle-du-candidat-a-la-presidentielle-renvoie-vers-un-site-de-vente-de-cbd-13696634.php",
+     "date": "2026-12-10T19:43:17.000Z"
+    },
     {
      "media": "20 Minutes",
      "titre": "Présidentielle 2027 : « A l’écoute des propos du président russe »… Quand Teddy Riner reparle d’Ukraine",
@@ -224,12 +230,6 @@
      "titre": "Comment David Lisnard chamboule le scénario présidentiel : « Maintenant, je dois terminer mon programme »",
      "url": "https://www.nouvelobs.com/politique/20261210.OBS191927/comment-david-lisnard-chamboule-le-scenario-presidentiel-maintenant-je-dois-terminer-mon-programme.html",
      "date": "2026-12-10T19:27:13.000Z"
-    },
-    {
-     "media": "La Dépêche",
-     "titre": "Procès du RN : l'examen du pourvoi de Marine Le Pen \"devrait se tenir\" le 4 mars 2027... juste avant l'élection présidentielle",
-     "url": "https://www.ladepeche.fr/2026/12/10/proces-du-rn-lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-juste-avant-lelection-presidentielle-13696635.php",
-     "date": "2026-12-10T19:22:30.000Z"
     },
     {
      "media": "Libération",
@@ -646,7 +646,7 @@
     "EBRA",
     "Europe 1"
    ],
-   "derniere": "2026-12-10T19:23:43.000Z",
+   "derniere": "2026-12-10T19:23:41.000Z",
    "illustration": {
     "personnes": [
      {
@@ -675,7 +675,7 @@
      "titre": "Procès des assistants parlementaires du FN : l’examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, annonce la Cour de cassation",
      "url": "https://www.lemonde.fr/politique/article/2026/12/10/proces-des-assistants-parlementaires-du-fn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-annonce-la-cour-de-cassation_6820385_823448.html",
      "media": "Le Monde",
-     "date": "2026-12-10T19:23:43.000Z"
+     "date": "2026-12-10T19:23:41.000Z"
     },
     {
      "titre": "Procès du RN : l'examen du pourvoi de Marine Le Pen \"devrait se tenir\" le 4 mars 2027... juste avant l'élection présidentielle",
@@ -1818,10 +1818,10 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "BFMTV",
-    "France 24"
+    "France 24",
+    "BFMTV"
    ],
-   "derniere": "2026-12-10T10:46:56.000Z",
+   "derniere": "2026-12-10T11:20:54.000Z",
    "illustration": {
     "personnes": [
      {
@@ -1833,15 +1833,9 @@
     ],
     "partis": [],
     "theme": "politique",
-    "vignette": null
+    "vignette": "education"
    },
    "articles": [
-    {
-     "titre": "Après le nucléaire, l'IA ouvre un \"nouvel âge\" de la guerre, affirme Emmanuel Macron",
-     "url": "https://www.france24.com/fr/france/20261210-direct-emmanuel-macron-%C3%A9cole-guerre-discours-probablement-annonces-arm%C3%A9e-francaise-d%C3%A9fense",
-     "media": "France 24",
-     "date": "2026-12-10T09:34:48.000Z"
-    },
     {
      "titre": "Discours aux Armées : L'IA ouvre un \"nouvel âge\" de la guerre pour Emmanuel Macron",
      "url": "https://www.bfmtv.com/politique/video-discours-aux-armees-l-ia-ouvre-un-nouvel-age-de-la-guerre-pour-emmanuel-macron_VN-202612100437.html",
@@ -1850,16 +1844,21 @@
      "video": true
     },
     {
-     "titre": "Pour Emmanuel Macron, l'intelligence artificielle ouvre \"le nouvel âge de la guerre\" après le nucléaire",
-     "url": "https://www.bfmtv.com/politique/video-pour-emmanuel-macron-l-intelligence-artificielle-ouvre-le-nouvel-age-de-la-guerre-apres-le-nucleaire_VN-202612100438.html",
-     "media": "BFMTV",
-     "date": "2026-12-10T10:32:23.000Z",
-     "video": true
+     "titre": "REPLAY : le discours d'Emmanuel Macron à l'occasion des 150 ans des l'École de Guerre",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-le-discours-d-emmanuel-macron-%C3%A0-l-occasion-des-150-ans-des-l-%C3%A9cole-de-guerre",
+     "media": "France 24",
+     "date": "2026-12-10T11:20:54.000Z"
+    },
+    {
+     "titre": "Après le nucléaire, l'IA ouvre un \"nouvel âge\" de la guerre, affirme Emmanuel Macron",
+     "url": "https://www.france24.com/fr/france/20261210-direct-emmanuel-macron-%C3%A9cole-guerre-discours-probablement-annonces-arm%C3%A9e-francaise-d%C3%A9fense",
+     "media": "France 24",
+     "date": "2026-12-10T09:34:48.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Intelligence artificielle : ce que disent les médias",
-    "origine": "regles"
+    "titre": "Nouvel âge",
+    "origine": "recoupement"
    },
    "rubrique": "International"
   },
@@ -2314,6 +2313,147 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "La Dépêche"
+   ],
+   "derniere": "2026-12-10T19:43:17.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Jean-Luc Mélenchon : quand un lien sur la page Facebook personnelle du candidat à la présidentielle renvoie vers un site de vente de CBD",
+     "url": "https://www.ladepeche.fr/2026/12/10/jean-luc-melenchon-quand-un-lien-sur-la-page-facebook-personnelle-du-candidat-a-la-presidentielle-renvoie-vers-un-site-de-vente-de-cbd-13696634.php",
+     "media": "La Dépêche",
+     "date": "2026-12-10T19:43:17.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Présidentielle 2027 : Jean-Luc Mélenchon (La France insoumise)",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Mélenchon 17–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-10T19:38:28.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Laurent Jacobelli",
+      "photo": "photos/deputes/PA794598.jpg",
+      "photoHd": "photos/deputes/hd/PA794598.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA794598",
+      "credit": "Assemblée nationale"
+     },
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [
+     "RN"
+    ],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Examen du pourvoi en cassation de Marine Le Pen: cela ne change \"rien du tout\" dans la campagne, affirme Laurent Jacobelli, porte-parole du RN",
+     "url": "https://www.bfmtv.com/politique/front-national/video-examen-du-pourvoi-en-cassation-de-marine-le-pen-cela-ne-change-rien-du-tout-dans-la-campagne-affirme-laurent-jacobelli-porte-parole-du-rn_VN-202612100844.html",
+     "media": "BFMTV",
+     "date": "2026-12-10T19:38:28.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Laurent Jacobelli : député RN (Moselle) · Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "La Dépêche"
+   ],
+   "derniere": "2026-12-10T19:33:45.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "DIRECT. Présidentielle 2027 : David Lisnard dans \"L'heure de vérité\", un tournant dans la campagne du candidat Nouvelle Énergie... suivez l'émission dans notre direct",
+     "url": "https://www.ladepeche.fr/2026/12/10/direct-presidentielle-2027-david-lisnard-dans-lheure-de-verite-un-tournant-dans-la-campagne-du-candidat-nouvelle-energie-suivez-lemission-dans-notre-13696483.php",
+     "media": "La Dépêche",
+     "date": "2026-12-10T19:33:45.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "David Lisnard : ce qu'il faut savoir sur la présidentielle de 2027",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "L'Obs"
    ],
    "derniere": "2026-12-10T19:30:07.000Z",
@@ -2532,7 +2672,7 @@
    "sources": [
     "Le Progrès"
    ],
-   "derniere": "2026-12-10T19:19:33.000Z",
+   "derniere": "2026-12-10T19:19:00.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
@@ -2541,17 +2681,19 @@
    },
    "articles": [
     {
-     "titre": "Yssingelais. Jean-Philippe Fons, le nouveau sous-préfet de l’arrondissement",
+     "titre": "Haute-Loire. Jean-Philippe Fons nommé sous-préfet de l’arrondissement d’Yssingeaux",
      "url": "https://www.leprogres.fr/politique/2026/12/10/jean-philippe-fons-le-nouveau-sous-prefet-de-l-arrondissement",
      "media": "Le Progrès",
-     "date": "2026-12-10T19:19:33.000Z"
+     "date": "2026-12-10T19:19:00.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Yssingelais : actualité locale",
+    "titre": "Haute-Loire : actualité locale",
     "origine": "regles",
     "generique": true
    },
+   "fait": "Jean-Philippe Fons nommé sous-préfet de l’arrondissement d’Yssingeaux",
+   "accroche": "Jean-Philippe Fons nommé sous-préfet de l’arrondissement d’Yssingeaux",
    "rubrique": "Politique"
   },
   {
@@ -2719,49 +2861,6 @@
     "generique": true
    },
    "rubrique": "Justice"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "La Dépêche"
-   ],
-   "derniere": "2026-12-10T19:10:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "DIRECT. Présidentielle 2027 : David Lisnard dans \"L'heure de vérité\", un tournant dans la campagne du candidat Nouvelle Énergie... suivez l'émission dans notre direct",
-     "url": "https://www.ladepeche.fr/2026/12/10/direct-presidentielle-2027-david-lisnard-dans-lheure-de-verite-un-tournant-dans-la-campagne-du-candidat-nouvelle-energie-suivez-lemission-dans-notre-13696483.php",
-     "media": "La Dépêche",
-     "date": "2026-12-10T19:10:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
   },
   {
    "medias": 1,
@@ -5152,79 +5251,6 @@
      "source": "Assemblée nationale (open data)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-12-10T17:35:22.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "EN DIRECT, présidentielle 2027 : suivez avec nous l’entretien de David Lisnard sur France 2",
-     "url": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-reactions-se-multiplient-apres-les-revelations-de-mediapart-qui-accuse-jean-luc-melenchon-d-avoir-relaye-des-messages-antisemites-sur-facebook_6819389_823448.html",
-     "media": "Le Monde",
-     "date": "2026-12-10T17:35:22.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Sud Ouest"
-   ],
-   "derniere": "2026-12-10T17:34:32.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "assemblee",
-    "vignette": "assemblee"
-   },
-   "articles": [
-    {
-     "titre": "Incendies de forêt : la proposition de loi rendant obligatoire les extincteurs dans les voitures et revoyant les modalités de débroussaillement a été retirée",
-     "url": "https://www.sudouest.fr/landes/mont-de-marsan/incendies-de-foret-la-proposition-de-loi-rendant-obligatoire-les-extincteurs-dans-les-voitures-et-revoyant-les-modalites-de-debroussaillement-a-ete-retiree-31869529.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-10T17:34:32.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Assemblée nationale : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "La loi proposée par des parlementaires rendant obligatoire les extincteurs",
-   "accroche": "La loi proposée par des parlementaires rendant obligatoire les extincteurs",
-   "rubrique": "Assemblée nationale"
   }
  ]
 }
