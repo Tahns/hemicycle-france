@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-10T22:40:42.888Z",
+ "lastUpdated": "2026-12-10T22:45:41.080Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Parisien",
@@ -162,6 +162,7 @@
     "Le Figaro",
     "La Dépêche",
     "Sud Ouest",
+    "France 24",
     "BFMTV",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
@@ -179,7 +180,6 @@
     "Le JDD",
     "Nice-Matin",
     "Public Sénat",
-    "France 24",
     "La Croix",
     "RFI"
    ],
@@ -188,6 +188,7 @@
     "Le Figaro",
     "La Dépêche",
     "Sud Ouest",
+    "France Médias Monde",
     "BFMTV",
     "EBRA",
     "L'Humanité",
@@ -201,10 +202,9 @@
     "Le Monde",
     "Nice-Matin",
     "Public Sénat",
-    "France Médias Monde",
     "La Croix"
    ],
-   "nb": 114,
+   "nb": 115,
    "derniere": "2026-12-10T22:09:35.000Z",
    "articles": [
     {
@@ -224,6 +224,12 @@
      "titre": "Présidentielle 2027 : économie, immigration, primaire, international… Lisnard expose son programme sur France 2",
      "url": "https://www.sudouest.fr/france/presidentielle-2027-economie-immigration-primaire-international-lisnard-expose-son-programme-sur-france-2-31873395.php",
      "date": "2026-12-10T21:57:26.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Présidentielle en France : David Lisnard se pose en \"meilleur antidote\" contre les extrêmes\"",
+     "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+     "date": "2026-12-10T21:56:10.000Z"
     },
     {
      "media": "BFMTV",
@@ -326,12 +332,6 @@
      "titre": "Présidentielle : les candidats pro-Ukraine ciblés par plus de 200 fake news en cinq mois par la Russie",
      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-les-candidats-pro-ukraine-cibles-par-plus-de-200-fake-news-en-cinq-mois-par-la-russie",
      "date": "2026-12-10T11:36:36.000Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "France : Le gouvernement ouvre la voie à une modification des dates de l'élection présidentielle",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-france-le-gouvernement-ouvre-la-voie-%C3%A0-une-modification-des-dates-de-l-%C3%A9lection-pr%C3%A9sidentielle",
-     "date": "2026-12-10T10:14:27.000Z"
     },
     {
      "media": "La Croix",
@@ -2534,6 +2534,49 @@
     "generique": true
    },
    "rubrique": "Budget"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "France 24"
+   ],
+   "derniere": "2026-12-10T21:56:10.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle en France : David Lisnard se pose en \"meilleur antidote\" contre les extrêmes\"",
+     "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+     "media": "France 24",
+     "date": "2026-12-10T21:56:10.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "David Lisnard : ce qu'il faut savoir sur la présidentielle de 2027",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -5275,35 +5318,6 @@
      "source": "Assemblée nationale (mandats du Gouvernement)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-12-10T18:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Baume-les-Dames. Élue maire le 19 octobre dernier, Laure Thiébaut se livre sur ses premières semaines à la tête de la commune",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/10/elue-maire-le-19-octobre-dernier-laure-thiebaut-se-livre-sur-ses-premieres-semaines-a-la-tete-de-la-commune",
-     "media": "L'Est républicain",
-     "date": "2026-12-10T18:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Baume-les-Dames : vie municipale",
-    "origine": "regles"
-   },
-   "fait": "Élue maire le 19 octobre dernier",
-   "accroche": "Élue maire le 19 octobre dernier",
-   "rubrique": "Politique"
   }
  ]
 }
