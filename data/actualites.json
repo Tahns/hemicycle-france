@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-11T17:50:53.498Z",
+ "lastUpdated": "2026-12-11T17:55:36.225Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -45,7 +45,7 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "RFI",
@@ -159,9 +159,9 @@
     "motions"
    ],
    "medias": [
+    "BFMTV",
     "L'Est républicain",
     "Le Dauphiné libéré",
-    "BFMTV",
     "Dernières Nouvelles d'Alsace",
     "Sud Ouest",
     "L'Obs",
@@ -179,12 +179,13 @@
     "Mediapart",
     "RFI",
     "France Inter",
-    "Le Figaro"
+    "Le Figaro",
+    "France 24"
    ],
    "mediasDistincts": 17,
    "sources": [
-    "EBRA",
     "BFMTV",
+    "EBRA",
     "Sud Ouest",
     "L'Obs",
     "Libération",
@@ -197,13 +198,19 @@
     "20 Minutes",
     "L'Humanité",
     "Mediapart",
-    "RFI",
+    "France Médias Monde",
     "France Inter",
     "Le Figaro"
    ],
-   "nb": 101,
-   "derniere": "2026-12-11T17:49:56.000Z",
+   "nb": 95,
+   "derniere": "2026-12-11T17:52:59.000Z",
    "articles": [
+    {
+     "media": "BFMTV",
+     "titre": "Budget de l'État: après un nouveau 49.3, qui votera la censure du gouvernement?",
+     "url": "https://www.bfmtv.com/politique/gouvernement/budget-de-l-etat-apres-un-nouveau-49-3-qui-votera-la-censure-du-gouvernement_AV-202612110729.html",
+     "date": "2026-12-11T17:52:59.000Z"
+    },
     {
      "media": "L'Est républicain",
      "titre": "Bouconville-sur-Madt. Projet : une salle polyvalente à près de 3,5 millions d’euros",
@@ -215,12 +222,6 @@
      "titre": "Le Bourget-du-Lac. Budget 2027, emploi et convention au menu du conseil municipal",
      "url": "https://www.ledauphine.com/politique/2026/12/11/budget-2027-emploi-et-convention-au-menu-du-conseil-municipal",
      "date": "2026-12-11T17:48:49.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "DIRECT. Budget de l’État: Sébastien Lecornu déclenche un nouveau 49.3, le RN ne censurera pas le gouvernement",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-l-assemblee-nationale-examine-les-deux-motions-de-censure-de-la-gauche-le-gouvernement-joue-sa-survie_LN-202612110118.html",
-     "date": "2026-12-11T17:46:08.000Z"
     },
     {
      "media": "Dernières Nouvelles d'Alsace",
@@ -329,6 +330,12 @@
      "titre": "Guillaume Tabard : « Sébastien Lecornu, le joueur d’échecs de Matignon »",
      "url": "https://www.lefigaro.fr/politique/guillaume-tabard-sebastien-lecornu-le-joueur-d-echecs-de-matignon-20261211",
      "date": "2026-12-11T06:57:06.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Budget de la Sécu : Lecornu active le 49.3, le RN écarte la censure",
+     "url": "https://www.france24.com/fr/france/20261211-budget-lecornu-devrait-%C3%A9chapper-aux-premi%C3%A8res-motions-de-censure-mais-reste-sous-pression",
+     "date": "2026-12-11T00:05:38.000Z"
     }
    ]
   },
@@ -349,6 +356,7 @@
     "Nice-Matin",
     "Europe 1",
     "Ouest-France",
+    "France 24",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
     "L'Est républicain",
@@ -369,6 +377,7 @@
     "Groupe Bolloré",
     "Nice-Matin",
     "Ouest-France",
+    "France Médias Monde",
     "EBRA",
     "Public Sénat",
     "20 Minutes",
@@ -376,10 +385,9 @@
     "L'Obs",
     "La Dépêche",
     "Sud Ouest",
-    "RFI",
     "La Croix"
    ],
-   "nb": 71,
+   "nb": 75,
    "derniere": "2026-12-11T17:31:51.000Z",
    "articles": [
     {
@@ -424,6 +432,12 @@
      "titre": "Marine Le Pen peut-elle être candidate à la présidentielle 2027 ? Parrainages, pourvoi en cassation, bracelet… Un calendrier semé d’embûches",
      "url": "https://www.ouest-france.fr/elections/presidentielle/marine-le-pen-peut-elle-etre-candidate-a-la-presidentielle-2027-parrainages-pourvoi-en-cassation-bracelet-un-calendrier-seme-dembuches-ec44cb10-f546-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
      "date": "2026-12-11T16:46:56.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Présidentielle 2027 : le débat sur les dates du scrutin relancé, premiers tests pour Lisnard, le récap hebdo",
+     "url": "https://www.france24.com/fr/france/20261211-france-presidentielle-2027-debat-dates-du-scrutin-relance-tests-pour-lisnard-recap-hebdo",
+     "date": "2026-12-11T16:08:54.000Z"
     },
     {
      "media": "Le Progrès",
@@ -494,125 +508,282 @@
    ]
   },
   {
-   "id": "comptes",
-   "titre": "Comptes",
+   "id": "national",
+   "titre": "National",
    "motifs": [
-    "comptes"
+    "national",
+    "emploi"
    ],
    "medias": [
-    "BFMTV",
+    "Le Progrès",
+    "Dernières Nouvelles d'Alsace",
+    "Le Dauphiné libéré",
+    "L'Est républicain",
     "Sud Ouest",
-    "RFI",
-    "L'Obs",
-    "Le Figaro",
-    "Libération",
-    "Nice-Matin",
-    "Hugo Décrypte",
+    "BFMTV",
     "Public Sénat",
-    "Le JDD"
+    "Le Monde",
+    "L'Humanité",
+    "La Dépêche",
+    "Europe 1",
+    "France 24",
+    "20 Minutes",
+    "Nice-Matin"
    ],
-   "mediasDistincts": 10,
+   "mediasDistincts": 11,
    "sources": [
-    "BFMTV",
+    "EBRA",
     "Sud Ouest",
-    "RFI",
-    "L'Obs",
-    "Le Figaro",
-    "Libération",
-    "Nice-Matin",
-    "Hugo Décrypte",
+    "BFMTV",
     "Public Sénat",
-    "Le JDD"
+    "Le Monde",
+    "L'Humanité",
+    "La Dépêche",
+    "Europe 1",
+    "France 24",
+    "20 Minutes",
+    "Nice-Matin"
    ],
-   "nb": 13,
-   "derniere": "2026-12-11T17:41:51.000Z",
+   "nb": 19,
+   "derniere": "2026-12-11T17:53:00.000Z",
    "articles": [
     {
-     "media": "BFMTV",
-     "titre": "Budget: David Amiel, ministre de l'Action et des Comptes publics, prend la parole sur BFMTV",
-     "url": "https://www.bfmtv.com/politique/gouvernement/video-budget-david-amiel-ministre-de-l-action-et-des-comptes-publics-prend-la-parole-sur-bfmtv_VN-202612110724.html",
-     "date": "2026-12-11T17:41:51.000Z",
-     "video": true
+     "media": "Le Progrès",
+     "titre": "Seine-Saint-Denis. Emploi à la RATP : le maire de Saint-Denis Bally Bagayoko entendu par le parquet national financier",
+     "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/11/emploi-a-la-ratp-le-maire-de-saint-denis-bally-bagayoko-entendu-par-le-parquet-national-financier",
+     "date": "2026-12-11T17:53:00.000Z"
     },
     {
-     "media": "BFMTV",
-     "titre": "\"Il y a un effort important qui est demandé aux retraités\", estime David Amiel, ministre de l'Action et des Comptes publics",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-y-a-un-effort-important-qui-est-demande-aux-retraites-estime-david-amiel-ministre-de-l-action-et-des-comptes-publics_VN-202612110717.html",
-     "date": "2026-12-11T17:37:17.000Z",
-     "video": true
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Seine-Saint-Denis. Emploi à la RATP : le maire de Saint-Denis Bally Bagayoko entendu par le parquet national financier",
+     "url": "https://www.dna.fr/faits-divers-justice/2026/12/11/emploi-a-la-ratp-le-maire-de-saint-denis-bally-bagayoko-entendu-par-le-parquet-national-financier",
+     "date": "2026-12-11T17:53:00.000Z"
     },
     {
-     "media": "BFMTV",
-     "titre": "Budget: \"Ceux qui croient en leur chance à l'élection présidentielle n'ont pas intérêt à avoir une censure\", estime David Amiel, ministre de l'Action et des Comptes publics",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-ceux-qui-croient-en-leur-chance-a-l-election-presidentielle-n-ont-pas-interet-a-avoir-une-censure-estime-david-amiel-ministre-de-l-action-et-des-comptes-publics_VN-202612110706.html",
-     "date": "2026-12-11T17:31:51.000Z",
-     "video": true
+     "media": "Le Dauphiné libéré",
+     "titre": "Seine-Saint-Denis. Emploi à la RATP : le maire de Saint-Denis Bally Bagayoko entendu par le parquet national financier",
+     "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/11/emploi-a-la-ratp-le-maire-de-saint-denis-bally-bagayoko-entendu-par-le-parquet-national-financier",
+     "date": "2026-12-11T17:53:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Seine-Saint-Denis. Emploi à la RATP : le maire de Saint-Denis Bally Bagayoko entendu par le parquet national financier",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/11/emploi-a-la-ratp-le-maire-de-saint-denis-bally-bagayoko-entendu-par-le-parquet-national-financier",
+     "date": "2026-12-11T17:53:00.000Z"
     },
     {
      "media": "Sud Ouest",
-     "titre": "INFO « SUD OUEST ». Le maire de Biarritz, Serge Blanco, n’a pas déposé ses comptes de campagne à temps",
-     "url": "https://www.sudouest.fr/pyrenees-atlantiques/biarritz/info-sud-ouest-le-maire-de-biarritz-serge-blanco-n-a-pas-depose-ses-comptes-de-campagne-a-temps-31881076.php",
-     "date": "2026-12-11T16:20:00.000Z"
+     "titre": "Bally Bagayoko : le maire de Saint-Denis entendu par la justice concernant son emploi à la RATP",
+     "url": "https://www.sudouest.fr/faits-divers/bally-bagayoko-le-maire-de-saint-denis-entendu-par-la-justice-concernant-son-emploi-a-la-ratp-31883602.php",
+     "date": "2026-12-11T17:30:52.000Z"
     },
     {
-     "media": "RFI",
-     "titre": "Droit de vote à 16 ans: «Il est temps de compter avec les jeunes», défend le sociologue Loïc Blondiaux",
-     "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261211-droit-de-vote-%C3%A0-16-ans-il-est-temps-de-compter-avec-les-jeunes-d%C3%A9fend-le-sociologue-lo%C3%AFc-blondiaux",
-     "date": "2026-12-11T16:08:25.000Z"
-    },
-    {
-     "media": "L'Obs",
-     "titre": "Mediapart révèle des posts antisémites et complotistes partagés sur les comptes Facebook de Mélenchon",
-     "url": "https://www.nouvelobs.com/politique/20261210.OBS192310/mediapart-revele-des-posts-antisemites-et-complotistes-partages-sur-les-comptes-facebook-de-melenchon.html",
-     "date": "2026-12-11T13:44:35.000Z"
-    },
-    {
-     "media": "Le Figaro",
-     "titre": "Frais bancaires supprimés, rémunération des comptes courants… Marine Le Pen peut-elle tenir ses promesses aux épargnants ?",
-     "url": "https://www.lefigaro.fr/societes/frais-bancaires-supprimes-remuneration-des-comptes-courants-marine-le-pen-peut-elle-tenir-ses-promesses-aux-epargnants-20261211",
-     "date": "2026-12-11T10:42:46.000Z"
-    },
-    {
-     "media": "Libération",
-     "titre": "Présidentielle 2027 : quels candidats comptent le plus de macronistes dans leurs équipes de campagne ?",
-     "url": "https://www.liberation.fr/checknews/presidentielle-2027-quels-candidats-comptent-le-plus-de-macronistes-dans-leurs-equipes-de-campagne-20261211_AHVII43FBFBKXBMFTU25QNNCNE/",
-     "date": "2026-12-11T10:10:02.000Z"
-    },
-    {
-     "media": "Nice-Matin",
-     "titre": "« Nous ne laisserons rien ni personne saboter ce pays », « C’est indigne », « Je prends mon indépendance » : règlements de compte et interruption de séance dès le début de l’examen du budget à Monaco",
-     "url": "https://www.nicematin.com/societe/politique/nous-ne-laisserons-rien-ni-personne-saboter-ce-pays-c-est-indigne-je-prends-mon-independance-reglements-de-compte-et-interruption-de-seance-des-le-debut-de-l-examen-du-budget-a-monaco-10774281",
-     "date": "2026-12-10T21:08:56.000Z"
-    },
-    {
-     "media": "Hugo Décrypte",
-     "titre": "Le compte TikTok de V2 à l’origine du 17/10 vient d’être bloqué après un signalement de la police",
-     "url": "https://www.youtube.com/shorts/--iS8pmkYwE",
-     "date": "2026-12-10T17:07:27.000Z",
+     "media": "BFMTV",
+     "titre": "Déchéance de nationalité pour les délinquants récemment naturalisés voulue par David Lisnard: \"Les Français attendent que nous la mettions en œuvre\", estime Étienne Blanc, porte-parole du candidat Nouvelle Énergie",
+     "url": "https://www.bfmtv.com/politique/video-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises-voulue-par-david-lisnard-les-francais-attendent-que-nous-la-mettions-en-uvre-estime-etienne-blanc-porte-parole-du-candidat-nouvelle-energie_VN-202612110671.html",
+     "date": "2026-12-11T17:00:05.000Z",
      "video": true
     },
     {
      "media": "Public Sénat",
-     "titre": "Posts antisémites relayés par le compte Facebook de Jean-Luc Mélenchon : Eric Coquerel affirme qu’il s’agit « d’erreurs »",
-     "url": "https://www.publicsenat.fr/actualites/politique/posts-antisemites-relayes-par-le-compte-facebook-de-jean-luc-melenchon-eric-coquerel-affirme-quil-sagit-derreurs",
-     "date": "2026-12-10T09:29:45.000Z"
+     "titre": "David Lisnard veut étendre la déchéance de nationalité à certains actes de délinquance : « Une rupture conceptuelle majeure », alerte le juriste Nicolas Hervieu",
+     "url": "https://www.publicsenat.fr/actualites/politique/david-lisnard-veut-etendre-la-decheance-de-nationalite-a-certains-actes-de-delinquance-une-rupture-conceptuelle-majeure-alerte-le-juriste-nicolas-hervieu",
+     "date": "2026-12-11T15:56:08.000Z"
     },
     {
-     "media": "Le JDD",
-     "titre": "Des contenus antisémites sur les comptes Facebook de Mélenchon embarrassent LFI",
-     "url": "https://www.lejdd.fr/politique/des-contenus-antisemites-sur-les-comptes-facebook-de-melenchon-embarrassent-lfi-191007",
-     "date": "2026-12-10T06:32:08.000Z"
+     "media": "Le Monde",
+     "titre": "Affaire des assistants parlementaires européens du Front national : quelles suites pour Marine Le Pen maintenant que le calendrier judiciaire est précisé ?",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/11/affaire-des-assistants-parlementaires-europeens-du-front-national-quelles-suites-pour-marine-le-pen-maintenant-que-le-calendrier-judiciaire-est-precise_6820718_3224.html",
+     "date": "2026-12-11T15:30:01.000Z"
     },
     {
-     "media": "Libération",
-     "titre": "Des posts antisémites et complotistes partagés par les comptes Facebook de Jean-Luc Mélenchon, révèle «Mediapart»",
-     "url": "https://www.liberation.fr/politique/des-posts-antisemites-et-complotistes-partages-par-les-comptes-facebook-de-jean-luc-melenchon-revele-mediapart-20261209_S6ZWA3IZBRFWHI73KBUJGVXXUA/",
-     "date": "2026-12-09T20:07:48.000Z"
+     "media": "L'Humanité",
+     "titre": "Hommage national à Ginette Kolinka : après Trappes, le RN récidive aux Invalides",
+     "url": "https://www.humanite.fr/societe/antisemitisme/hommage-national-a-ginette-kolinka-apres-trappes-le-rn-recidive-aux-invalides",
+     "date": "2026-12-11T15:00:00.000Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "Crise chez GiFi : un élu du Rassemblement national veut que l'agglomération de Villeneuve-sur-Lot \"présente ses excuses\" aux salariés et à la direction du groupe",
+     "url": "https://www.ladepeche.fr/2026/12/11/crise-chez-gifi-un-elu-du-rassemblement-national-veut-que-lagglomeration-de-villeneuve-sur-lot-presente-ses-excuses-aux-salaries-et-a-la-direction-du-13697855.php",
+     "date": "2026-12-11T10:03:52.000Z"
+    },
+    {
+     "media": "Europe 1",
+     "titre": "Présidentielle 2027 : déchéance de nationalité, sécurité sociale, école... Ce politologue décrypte le projet de David Lisnard",
+     "url": "https://www.europe1.fr/politique/presidentielle-2027-decheance-de-nationalite-securite-sociale-ecole-ce-politologue-decrypte-le-projet-de-david-lisnard-1255991?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "date": "2026-12-11T09:46:00.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka, infatigable passeuse de mémoire",
+     "url": "https://www.france24.com/fr/france/20261211-emmanuel-macron-hommage-national-ginette-kolinka-infatigable-passeuse-m%C3%A9moire",
+     "date": "2026-12-11T09:12:34.000Z"
+    },
+    {
+     "media": "20 Minutes",
+     "titre": "Présidentielle 2027 : Longtemps repoussoir, le Rassemblement national est-il devenu le parti favori des retraités ?",
+     "url": "https://www.20minutes.fr/politique/4269128-20261211-presidentielle-2027-longtemps-repoussoir-rassemblement-national-devenu-parti-favori-retraites?at_medium=display&at_campaign=149",
+     "date": "2026-12-11T07:30:10.000Z"
+    },
+    {
+     "media": "Nice-Matin",
+     "titre": "Application Carlo : non à la suppression du cashback sur la restauration à Monaco pour le président du Conseil national",
+     "url": "https://www.nicematin.com/economie/application-carlo-non-a-la-suppression-du-cashback-sur-la-restauration-a-monaco-pour-le-president-du-conseil-national-10774143",
+     "date": "2026-12-10T14:22:07.000Z"
     }
    ]
   }
  ],
  "sujets": [
+  {
+   "medias": 5,
+   "mediasDistincts": 4,
+   "sources": [
+    "France Médias Monde",
+    "Nice-Matin",
+    "20 Minutes",
+    "Libération"
+   ],
+   "derniere": "2026-12-10T10:33:15.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Mediapart accuse Mélenchon d'avoir relayé des messages antisémites sur Facebook",
+     "url": "https://www.france24.com/fr/france/20261210-france-presidentielle-jean-luc-melenchon-mediapart-partage-messages-antisemites-facebook-erreurs",
+     "media": "France 24",
+     "date": "2026-12-10T00:29:02.000Z"
+    },
+    {
+     "titre": "Messages antisémites sur Facebook: l'équipe de Mélenchon évoque des «erreurs» après des révélations de Mediapart",
+     "url": "https://www.rfi.fr/fr/france/20261210-messages-antis%C3%A9mites-sur-facebook-l-%C3%A9quipe-de-m%C3%A9lenchon-%C3%A9voque-des-erreurs-apr%C3%A8s-des-r%C3%A9v%C3%A9lations-de-mediapart",
+     "media": "RFI",
+     "date": "2026-12-10T10:33:15.000Z"
+    },
+    {
+     "titre": "Mediapart accuse Jean-Luc Mélenchon d’avoir diffusé des messages antisémites sur Facebook : le tribun se défend, ses équipes plaident des « erreurs de partage »",
+     "url": "https://www.nicematin.com/societe/politique/mediapart-accuse-jean-luc-melenchon-d-avoir-diffuse-des-messages-antisemites-sur-facebook-le-tribun-se-defend-ses-equipes-plaident-des-erreurs-de-partage-10774053",
+     "media": "Nice-Matin",
+     "date": "2026-12-10T08:08:22.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027 : « Mediapart » épingle Mélenchon pour le relais de posts Facebook antisémites",
+     "url": "https://www.20minutes.fr/politique/4269020-20261210-presidentielle-2027-mediapart-epingle-melenchon-relais-posts-facebook-antisemites?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-10T00:46:44.000Z"
+    },
+    {
+     "titre": "Des posts antisémites et complotistes partagés par les comptes Facebook de Jean-Luc Mélenchon, révèle «Mediapart»",
+     "url": "https://www.liberation.fr/politique/des-posts-antisemites-et-complotistes-partages-par-les-comptes-facebook-de-jean-luc-melenchon-revele-mediapart-20261209_S6ZWA3IZBRFWHI73KBUJGVXXUA/",
+     "media": "Libération",
+     "date": "2026-12-09T20:07:48.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Mélenchon 17–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ]
+  },
+  {
+   "medias": 4,
+   "mediasDistincts": 4,
+   "sources": [
+    "BFMTV",
+    "France Inter",
+    "Nice-Matin",
+    "Public Sénat"
+   ],
+   "derniere": "2026-12-11T14:03:26.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Sébastien Lecornu survit aux premières motions de censure déposées sur le budget 2027 de la Sécurité sociale",
+     "url": "https://www.publicsenat.fr/actualites/politique/sebastien-lecornu-survit-aux-premieres-motions-de-censure-deposees-sur-le-budget-2027-de-la-securite-sociale",
+     "media": "Public Sénat",
+     "date": "2026-12-11T10:59:23.000Z"
+    },
+    {
+     "titre": "Budget de la Sécurité sociale : une première motion de censure déjà déposée",
+     "url": "https://www.bfmtv.com/politique/video-budget-de-la-securite-sociale-une-premiere-motion-de-censure-deja-deposee_VN-202612110564.html",
+     "media": "BFMTV",
+     "date": "2026-12-11T14:03:26.000Z",
+     "video": true
+    },
+    {
+     "titre": "Budget de la Sécu: une première motion de censure déjà déposée",
+     "url": "https://www.bfmtv.com/politique/video-budget-de-la-secu-une-premiere-motion-de-censure-deja-deposee_VN-202612110540.html",
+     "media": "BFMTV",
+     "date": "2026-12-11T13:28:27.000Z",
+     "video": true
+    },
+    {
+     "titre": "Budget de la Sécurité sociale : Sébastien Lecornu échappe aux premières motions de censure",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/budget-lecornu-franchit-une-premiere-haie-nouveau-49-3-enclenche-sur-le-budget-de-la-secu-8113654",
+     "media": "France Inter",
+     "date": "2026-12-11T12:00:00.000Z"
+    },
+    {
+     "titre": "Budget de la Sécu 2027 : Sébastien Lecornu échappe à deux premières motions de censure",
+     "url": "https://www.nicematin.com/societe/politique/budget-de-la-secu-2027-sebastien-lecornu-echappe-a-deux-premieres-motions-de-censure-10774468",
+     "media": "Nice-Matin",
+     "date": "2026-12-11T11:24:03.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Premières motions de censure",
+    "origine": "recoupement"
+   },
+   "fait": "Sébastien Lecornu survit aux premières vote pour renverser le Gouvernement, déposées sur le budget 2027 de la Sécurité sociale",
+   "accroche": "Sébastien Lecornu survit aux premières vote pour renverser le Gouvernement, déposées sur le budget 2027 de la Sécurité sociale",
+   "essentiel": "Sébastien Lecornu survit aux premières vote pour renverser le Gouvernement, déposées sur le budget 2027 de la Sécurité sociale. Budget de la Sécu 2027 : Sébastien Lecornu échappe à deux premières vote pour renverser le Gouvernement. Quatre médias en parlent.",
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    },
+    {
+     "type": "agenda",
+     "texte": "À l'ordre du jour de l'Assemblée le 11 décembre",
+     "source": "Assemblée nationale (agenda officiel)"
+    }
+   ]
+  },
   {
    "medias": 4,
    "mediasDistincts": 4,
@@ -685,70 +856,6 @@
    ]
   },
   {
-   "medias": 4,
-   "mediasDistincts": 4,
-   "sources": [
-    "RFI",
-    "Nice-Matin",
-    "20 Minutes",
-    "Libération"
-   ],
-   "derniere": "2026-12-10T10:33:15.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Messages antisémites sur Facebook: l'équipe de Mélenchon évoque des «erreurs» après des révélations de Mediapart",
-     "url": "https://www.rfi.fr/fr/france/20261210-messages-antis%C3%A9mites-sur-facebook-l-%C3%A9quipe-de-m%C3%A9lenchon-%C3%A9voque-des-erreurs-apr%C3%A8s-des-r%C3%A9v%C3%A9lations-de-mediapart",
-     "media": "RFI",
-     "date": "2026-12-10T10:33:15.000Z"
-    },
-    {
-     "titre": "Mediapart accuse Jean-Luc Mélenchon d’avoir diffusé des messages antisémites sur Facebook : le tribun se défend, ses équipes plaident des « erreurs de partage »",
-     "url": "https://www.nicematin.com/societe/politique/mediapart-accuse-jean-luc-melenchon-d-avoir-diffuse-des-messages-antisemites-sur-facebook-le-tribun-se-defend-ses-equipes-plaident-des-erreurs-de-partage-10774053",
-     "media": "Nice-Matin",
-     "date": "2026-12-10T08:08:22.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027 : « Mediapart » épingle Mélenchon pour le relais de posts Facebook antisémites",
-     "url": "https://www.20minutes.fr/politique/4269020-20261210-presidentielle-2027-mediapart-epingle-melenchon-relais-posts-facebook-antisemites?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-10T00:46:44.000Z"
-    },
-    {
-     "titre": "Des posts antisémites et complotistes partagés par les comptes Facebook de Jean-Luc Mélenchon, révèle «Mediapart»",
-     "url": "https://www.liberation.fr/politique/des-posts-antisemites-et-complotistes-partages-par-les-comptes-facebook-de-jean-luc-melenchon-revele-mediapart-20261209_S6ZWA3IZBRFWHI73KBUJGVXXUA/",
-     "media": "Libération",
-     "date": "2026-12-09T20:07:48.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Mélenchon 17–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
-  },
-  {
    "medias": 3,
    "mediasDistincts": 3,
    "sources": [
@@ -782,13 +889,6 @@
      "url": "https://www.rfi.fr/fr/france/20261211-france-s%C3%A9bastien-lecornu-survit-%C3%A0-deux-motions-de-censure-de-la-gauche-sur-le-budget-de-la-s%C3%A9cu",
      "media": "RFI",
      "date": "2026-12-11T12:38:24.000Z"
-    },
-    {
-     "titre": "Sébastien Lecornu engage à nouveau la responsabilité du gouvernement par un 49.3 sur la partie recettes du budget de la Sécurité sociale",
-     "url": "https://www.bfmtv.com/politique/gouvernement/video-sebastien-lecornu-engage-a-nouveau-la-responsabilite-du-gouvernement-par-un-49-3-sur-la-partie-recettes-du-budget-de-la-securite-sociale_VN-202612110483.html",
-     "media": "BFMTV",
-     "date": "2026-12-11T11:47:42.000Z",
-     "video": true
     },
     {
      "titre": "En direct - Budget de l’État 2027 : Sébastien Lecornu déclenche à nouveau le 49.3 sur la partie recettes",
@@ -870,6 +970,59 @@
    "medias": 3,
    "mediasDistincts": 3,
    "sources": [
+    "L'Humanité",
+    "France 24",
+    "BFMTV"
+   ],
+   "derniere": "2026-12-11T14:30:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Delogu",
+      "photo": "photos/deputes/PA793464.jpg",
+      "photoHd": "photos/deputes/hd/PA793464.jpg",
+      "parti": "LFI",
+      "lien": "#depute-PA793464",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [
+     "LFI"
+    ],
+    "theme": "justice",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Affaire des documents volés : le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis",
+     "url": "https://www.humanite.fr/politique/crif/affaire-des-documents-voles-le-depute-lfi-sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis",
+     "media": "L'Humanité",
+     "date": "2026-12-11T14:30:00.000Z"
+    },
+    {
+     "titre": "Diffusion de documents volés : le député LFI Sébastien Delogu condamné à 2 ans de prison avec sursis",
+     "url": "https://www.france24.com/fr/france/20261211-diffusion-de-documents-vol%C3%A9s-le-d%C3%A9put%C3%A9-lfi-s%C3%A9bastien-delogu-condamn%C3%A9-%C3%A0-2-ans-de-prison-avec-sursis",
+     "media": "France 24",
+     "date": "2026-12-11T13:58:35.000Z"
+    },
+    {
+     "titre": "Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et un an d'inéligibilité pour avoir divulguer des documents volés",
+     "url": "https://www.bfmtv.com/politique/le-depute-lfi-sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis-et-un-an-d-ineligibilite-pour-avoir-divulguer-des-documents-voles_AN-202612110544.html",
+     "media": "BFMTV",
+     "date": "2026-12-11T13:35:11.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
     "L'Obs",
     "Libération",
     "Public Sénat"
@@ -912,51 +1065,10 @@
     }
    ],
    "titrePropre": {
-    "titre": "Comptes",
-    "origine": "dossier"
+    "titre": "Posts antisémites",
+    "origine": "recoupement"
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 3,
-   "sources": [
-    "Sud Ouest",
-    "Libération",
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-11T12:23:33.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Le maire de Marseille Benoît Payan entendu en audition libre après une plainte pour «menaces»",
-     "url": "https://www.liberation.fr/societe/police-justice/le-maire-de-marseille-benoit-payan-entendu-en-audition-libre-apres-une-plainte-pour-menaces-20261211_ETH5XA7SBRFV5EOQXAWYAJGFCY/",
-     "media": "Libération",
-     "date": "2026-12-11T12:09:39.000Z"
-    },
-    {
-     "titre": "Marseille : le maire Benoît Payan entendu en audition libre après une plainte pour « menaces » déposée par un élu du Var",
-     "url": "https://www.sudouest.fr/justice/marseille-le-maire-benoit-payan-entendu-en-audition-libre-apres-une-plainte-pour-menaces-deposee-par-un-elu-du-var-31878804.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-11T12:23:33.000Z"
-    },
-    {
-     "titre": "Bouches-du-Rhône. Le maire de Marseille Benoît Payan entendu après une plainte pour menaces",
-     "url": "https://www.leprogres.fr/politique/2026/12/11/le-maire-de-marseille-benoit-payan-entendu-apres-une-plainte-pour-menaces",
-     "media": "Le Progrès",
-     "date": "2026-12-11T11:36:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Justice : ce que disent les médias",
-    "origine": "regles"
-   },
-   "rubrique": "Justice"
   },
   {
    "medias": 3,
@@ -1010,6 +1122,58 @@
    "rubrique": "Gouvernement"
   },
   {
+   "medias": 5,
+   "mediasDistincts": 2,
+   "sources": [
+    "EBRA",
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-11T17:53:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "Seine-Saint-Denis. Emploi à la RATP : le maire de Saint-Denis Bally Bagayoko entendu par le parquet national financier",
+     "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/11/emploi-a-la-ratp-le-maire-de-saint-denis-bally-bagayoko-entendu-par-le-parquet-national-financier",
+     "media": "Le Progrès",
+     "date": "2026-12-11T17:53:00.000Z"
+    },
+    {
+     "titre": "Seine-Saint-Denis. Emploi à la RATP : le maire de Saint-Denis Bally Bagayoko entendu par le parquet national financier",
+     "url": "https://www.dna.fr/faits-divers-justice/2026/12/11/emploi-a-la-ratp-le-maire-de-saint-denis-bally-bagayoko-entendu-par-le-parquet-national-financier",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-11T17:53:00.000Z"
+    },
+    {
+     "titre": "Seine-Saint-Denis. Emploi à la RATP : le maire de Saint-Denis Bally Bagayoko entendu par le parquet national financier",
+     "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/11/emploi-a-la-ratp-le-maire-de-saint-denis-bally-bagayoko-entendu-par-le-parquet-national-financier",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-11T17:53:00.000Z"
+    },
+    {
+     "titre": "Seine-Saint-Denis. Emploi à la RATP : le maire de Saint-Denis Bally Bagayoko entendu par le parquet national financier",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/11/emploi-a-la-ratp-le-maire-de-saint-denis-bally-bagayoko-entendu-par-le-parquet-national-financier",
+     "media": "L'Est républicain",
+     "date": "2026-12-11T17:53:00.000Z"
+    },
+    {
+     "titre": "Bally Bagayoko : le maire de Saint-Denis entendu par la justice concernant son emploi à la RATP",
+     "url": "https://www.sudouest.fr/faits-divers/bally-bagayoko-le-maire-de-saint-denis-entendu-par-la-justice-concernant-son-emploi-a-la-ratp-31883602.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-11T17:30:52.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "National",
+    "origine": "dossier"
+   },
+   "rubrique": "Justice"
+  },
+  {
    "medias": 3,
    "mediasDistincts": 2,
    "sources": [
@@ -1060,6 +1224,115 @@
     "generique": true
    },
    "rubrique": "Justice"
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 2,
+   "sources": [
+    "Europe 1",
+    "France Médias Monde"
+   ],
+   "derniere": "2026-12-11T08:08:55.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : David Lisnard se pose en \"meilleur antidote aux extrêmes\"",
+     "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+     "media": "France 24",
+     "date": "2026-12-10T21:56:10.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027 : Marine Le Pen, électeurs de gauche… Comment David Lisnard se pose en antidote",
+     "url": "https://www.europe1.fr/politique/presidentielle-2027-marine-le-pen-electeurs-de-gauche-comment-david-lisnard-se-pose-en-antidote-1255739?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-11T08:08:55.000Z"
+    },
+    {
+     "titre": "Présidentielle en France: sur France 2, David Lisnard se présente comme un «antidote aux extrêmes»",
+     "url": "https://www.rfi.fr/fr/france/20261211-pr%C3%A9sidentielle-en-france-sur-france-2-david-lisnard-se-pr%C3%A9sente-comme-un-antidote-aux-extr%C3%AAmes",
+     "media": "RFI",
+     "date": "2026-12-11T05:23:14.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "David Lisnard : ce qu'il faut savoir sur la présidentielle de 2027",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ]
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 2,
+   "sources": [
+    "France Médias Monde",
+    "Public Sénat"
+   ],
+   "derniere": "2026-12-10T14:26:25.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Rescapée d’Auschwitz et passeuse de mémoire, Ginette Kolinka est morte à 101 ans",
+     "url": "https://www.rfi.fr/fr/france/20261209-rescap%C3%A9e-d-auschwitz-et-passeuse-de-m%C3%A9moire-ginette-kolinka-est-morte-%C3%A0-101-ans",
+     "media": "RFI",
+     "date": "2026-12-09T19:53:18.000Z"
+    },
+    {
+     "titre": "Les souvenirs de Ginette Kolinka, rescapée de la Shoah, morte à 101 ans",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-les-souvenirs-de-ginette-kolinka-rescap%C3%A9e-de-la-shoah-morte-%C3%A0-101-ans",
+     "media": "France 24",
+     "date": "2026-12-10T14:26:25.000Z"
+    },
+    {
+     "titre": "Ginette Kolinka, survivante d’Auschwitz-Birkenau, est morte à 101 ans",
+     "url": "https://www.publicsenat.fr/actualites/societe/ginette-kolinka-survivante-dauschwitz-birkenau-est-morte-a-101-ans",
+     "media": "Public Sénat",
+     "date": "2026-12-10T08:06:32.000Z"
+    },
+    {
+     "titre": "La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
+     "url": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
+     "media": "France 24",
+     "date": "2026-12-09T19:47:32.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Passeuse de mémoire",
+    "origine": "recoupement"
+   },
+   "fait": "La passeuse de mémoire Ginette Kolinka est morte",
+   "accroche": "La passeuse de mémoire Ginette Kolinka est morte",
+   "essentiel": "La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte. Trois médias en parlent : RFI, France 24 et Public Sénat.",
+   "rubrique": "Politique",
+   "chiffre": {
+    "valeur": "101",
+    "unite": "ans"
+   }
   },
   {
    "medias": 2,
@@ -1325,111 +1598,6 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "L'Humanité",
-    "BFMTV"
-   ],
-   "derniere": "2026-12-11T14:30:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Delogu",
-      "photo": "photos/deputes/PA793464.jpg",
-      "photoHd": "photos/deputes/hd/PA793464.jpg",
-      "parti": "LFI",
-      "lien": "#depute-PA793464",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "LFI"
-    ],
-    "theme": "justice",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Affaire des documents volés : le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis",
-     "url": "https://www.humanite.fr/politique/crif/affaire-des-documents-voles-le-depute-lfi-sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis",
-     "media": "L'Humanité",
-     "date": "2026-12-11T14:30:00.000Z"
-    },
-    {
-     "titre": "Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et un an d'inéligibilité pour avoir divulguer des documents volés",
-     "url": "https://www.bfmtv.com/politique/le-depute-lfi-sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis-et-un-an-d-ineligibilite-pour-avoir-divulguer-des-documents-voles_AN-202612110544.html",
-     "media": "BFMTV",
-     "date": "2026-12-11T13:35:11.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Justice"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "BFMTV",
-    "Public Sénat"
-   ],
-   "derniere": "2026-12-11T14:03:26.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget de la Sécurité sociale : une première motion de censure déjà déposée",
-     "url": "https://www.bfmtv.com/politique/video-budget-de-la-securite-sociale-une-premiere-motion-de-censure-deja-deposee_VN-202612110564.html",
-     "media": "BFMTV",
-     "date": "2026-12-11T14:03:26.000Z",
-     "video": true
-    },
-    {
-     "titre": "Budget de la Sécu: une première motion de censure déjà déposée",
-     "url": "https://www.bfmtv.com/politique/video-budget-de-la-secu-une-premiere-motion-de-censure-deja-deposee_VN-202612110540.html",
-     "media": "BFMTV",
-     "date": "2026-12-11T13:28:27.000Z",
-     "video": true
-    },
-    {
-     "titre": "Sébastien Lecornu survit aux premières motions de censure déposées sur le budget 2027 de la Sécurité sociale",
-     "url": "https://www.publicsenat.fr/actualites/politique/sebastien-lecornu-survit-aux-premieres-motions-de-censure-deposees-sur-le-budget-2027-de-la-securite-sociale",
-     "media": "Public Sénat",
-     "date": "2026-12-11T10:59:23.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Finances publiques : ce que disent les médias",
-    "origine": "regles"
-   },
-   "fait": "Sébastien Lecornu survit aux premières vote pour renverser le Gouvernement, déposées sur le budget 2027 de la Sécurité sociale",
-   "accroche": "Sébastien Lecornu survit aux premières vote pour renverser le Gouvernement, déposées sur le budget 2027 de la Sécurité sociale",
-   "essentiel": "Sébastien Lecornu survit aux premières vote pour renverser le Gouvernement, déposées sur le budget 2027 de la Sécurité sociale. Budget de la Sécu : une première vote pour renverser le Gouvernement déjà déposée. Deux médias en parlent : BFMTV et Public Sénat.",
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
     "Nice-Matin",
     "Sud Ouest"
    ],
@@ -1541,52 +1709,36 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "France Inter",
-    "Nice-Matin"
+    "Sud Ouest",
+    "Libération"
    ],
-   "derniere": "2026-12-11T12:00:00.000Z",
+   "derniere": "2026-12-11T12:23:33.000Z",
    "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
+    "personnes": [],
     "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
+    "theme": "justice",
+    "vignette": "justice"
    },
    "articles": [
     {
-     "titre": "Budget de la Sécurité sociale : Sébastien Lecornu échappe aux premières motions de censure",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/budget-lecornu-franchit-une-premiere-haie-nouveau-49-3-enclenche-sur-le-budget-de-la-secu-8113654",
-     "media": "France Inter",
-     "date": "2026-12-11T12:00:00.000Z"
+     "titre": "Marseille : le maire Benoît Payan entendu en audition libre après une plainte pour « menaces » déposée par un élu du Var",
+     "url": "https://www.sudouest.fr/justice/marseille-le-maire-benoit-payan-entendu-en-audition-libre-apres-une-plainte-pour-menaces-deposee-par-un-elu-du-var-31878804.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-11T12:23:33.000Z"
     },
     {
-     "titre": "Budget de la Sécu 2027 : Sébastien Lecornu échappe à deux premières motions de censure",
-     "url": "https://www.nicematin.com/societe/politique/budget-de-la-secu-2027-sebastien-lecornu-echappe-a-deux-premieres-motions-de-censure-10774468",
-     "media": "Nice-Matin",
-     "date": "2026-12-11T11:24:03.000Z"
+     "titre": "Le maire de Marseille Benoît Payan entendu en audition libre après une plainte pour «menaces»",
+     "url": "https://www.liberation.fr/societe/police-justice/le-maire-de-marseille-benoit-payan-entendu-en-audition-libre-apres-une-plainte-pour-menaces-20261211_ETH5XA7SBRFV5EOQXAWYAJGFCY/",
+     "media": "Libération",
+     "date": "2026-12-11T12:09:39.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
-   "fait": "Sébastien Lecornu échappe aux premières vote pour renverser le Gouvernement",
-   "accroche": "Sébastien Lecornu échappe aux premières vote pour renverser le Gouvernement",
-   "essentiel": "Sur le budget de la Sécu 2027, Sébastien Lecornu échappe à deux premières vote pour renverser le Gouvernement. Deux médias en parlent : France Inter et Nice-Matin.",
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
+   "rubrique": "Justice"
   },
   {
    "medias": 2,
@@ -1750,43 +1902,75 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "Public Sénat",
-    "RFI"
+    "France 24",
+    "L'Obs"
    ],
-   "derniere": "2026-12-10T08:06:32.000Z",
+   "derniere": "2026-12-10T10:14:27.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
-    "theme": "politique",
-    "vignette": null
+    "theme": "election",
+    "vignette": "election"
    },
    "articles": [
     {
-     "titre": "Ginette Kolinka, survivante d’Auschwitz-Birkenau, est morte à 101 ans",
-     "url": "https://www.publicsenat.fr/actualites/societe/ginette-kolinka-survivante-dauschwitz-birkenau-est-morte-a-101-ans",
-     "media": "Public Sénat",
-     "date": "2026-12-10T08:06:32.000Z"
+     "titre": "France : Le gouvernement ouvre la voie à une modification des dates de l'élection présidentielle",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-france-le-gouvernement-ouvre-la-voie-%C3%A0-une-modification-des-dates-de-l-%C3%A9lection-pr%C3%A9sidentielle",
+     "media": "France 24",
+     "date": "2026-12-10T10:14:27.000Z"
     },
     {
-     "titre": "Rescapée d’Auschwitz et passeuse de mémoire, Ginette Kolinka est morte à 101 ans",
-     "url": "https://www.rfi.fr/fr/france/20261209-rescap%C3%A9e-d-auschwitz-et-passeuse-de-m%C3%A9moire-ginette-kolinka-est-morte-%C3%A0-101-ans",
-     "media": "RFI",
-     "date": "2026-12-09T19:53:18.000Z"
+     "titre": "Le gouvernement ouvre la voie à une modification des dates de la présidentielle, les 11 et 25 avril",
+     "url": "https://www.nouvelobs.com/politique/20261209.OBS186842/le-gouvernement-ouvre-la-voie-a-une-modification-des-dates-de-la-presidentielle-les-11-et-25-avril.html",
+     "media": "L'Obs",
+     "date": "2026-12-10T07:28:50.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Gouvernement ouvre la voie",
+    "origine": "recoupement"
    },
-   "fait": "Ginette Kolinka est morte à 101 ans",
-   "accroche": "Ginette Kolinka est morte à 101 ans",
-   "essentiel": "Rescapée d’Auschwitz et passeuse de mémoire, Ginette Kolinka est morte à 101 ans. Deux médias en parlent : Public Sénat et RFI.",
-   "rubrique": "Politique",
-   "chiffre": {
-    "valeur": "101",
-    "unite": "ans"
-   }
+   "fait": "Le gouvernement ouvre la voie à une modification des dates de la présidentielle",
+   "accroche": "Le gouvernement ouvre la voie à une modification des dates de la présidentielle",
+   "essentiel": "Le gouvernement ouvre la voie à une modification des dates de la présidentielle, les 11 et 25 avril. Deux médias en parlent : France 24 et L'Obs.",
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "France 24",
+    "Nice-Matin"
+   ],
+   "derniere": "2026-12-09T12:24:01.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Budget de l'État : le Sénat vote sa copie, en attendant un nouveau 49.3",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261209-budget-de-l-%C3%A9tat-le-s%C3%A9nat-vote-sa-copie-en-attendant-un-nouveau-49-3",
+     "media": "France 24",
+     "date": "2026-12-09T12:24:01.000Z"
+    },
+    {
+     "titre": "« J’espère que notre travail ne sera pas sacrifié sur l’autel du 49.3 » : le Sénat vote sa copie du budget de l’Etat 2027",
+     "url": "https://www.nicematin.com/societe/politique/j-espere-que-notre-travail-ne-sera-pas-sacrifie-sur-l-autel-du-49-3-le-senat-vote-sa-copie-du-budget-de-l-etat-2027-en-attendant-un-nouveau-49-3-10773492",
+     "media": "Nice-Matin",
+     "date": "2026-12-09T06:32:46.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Budget de l Etat",
+    "origine": "recoupement"
+   },
+   "fait": "Sur le budget de l'État, le Sénat vote sa copie",
+   "accroche": "Sur le budget de l'État, le Sénat vote sa copie",
+   "essentiel": "Sur le budget de l'État, le Sénat vote sa copie. Deux médias en parlent : France 24 et Nice-Matin.",
+   "rubrique": "Budget"
   },
   {
    "medias": 3,
@@ -1900,51 +2084,6 @@
    ]
   },
   {
-   "medias": 3,
-   "mediasDistincts": 1,
-   "sources": [
-    "EBRA"
-   ],
-   "derniere": "2026-12-11T14:34:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Social. « Noël, c’est les ténèbres » : le 19 décembre sera-t-il le nouveau 17 octobre ? Les appels à manifester se multiplient",
-     "url": "https://www.leprogres.fr/social/2026/12/11/noel-c-est-les-tenebres-le-19-decembre-sera-t-il-le-nouveau-17-octobre-les-appels-a-manifester-se-multiplient",
-     "media": "Le Progrès",
-     "date": "2026-12-11T14:34:00.000Z"
-    },
-    {
-     "titre": "Social. « Noël, c’est les ténèbres » : le 19 décembre sera-t-il le nouveau 17 octobre ? Les appels à manifester se multiplient",
-     "url": "https://www.dna.fr/social/2026/12/11/noel-c-est-les-tenebres-le-19-decembre-sera-t-il-le-nouveau-17-octobre-les-appels-a-manifester-se-multiplient",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-11T14:34:00.000Z"
-    },
-    {
-     "titre": "Social. « Noël, c’est les ténèbres » : le 19 décembre sera-t-il le nouveau 17 octobre ? Les appels à manifester se multiplient",
-     "url": "https://www.estrepublicain.fr/social/2026/12/11/noel-c-est-les-tenebres-le-19-decembre-sera-t-il-le-nouveau-17-octobre-les-appels-a-manifester-se-multiplient",
-     "media": "L'Est républicain",
-     "date": "2026-12-11T14:34:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Social : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "date": {
-    "iso": "2026-12-19",
-    "jour": 19,
-    "mois": "décembre"
-   }
-  },
-  {
    "medias": 2,
    "mediasDistincts": 1,
    "sources": [
@@ -2039,6 +2178,45 @@
    "sources": [
     "EBRA"
    ],
+   "derniere": "2026-12-11T14:34:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Social. « Noël, c’est les ténèbres » : le 19 décembre sera-t-il le nouveau 17 octobre ? Les appels à manifester se multiplient",
+     "url": "https://www.leprogres.fr/social/2026/12/11/noel-c-est-les-tenebres-le-19-decembre-sera-t-il-le-nouveau-17-octobre-les-appels-a-manifester-se-multiplient",
+     "media": "Le Progrès",
+     "date": "2026-12-11T14:34:00.000Z"
+    },
+    {
+     "titre": "Social. « Noël, c’est les ténèbres » : le 19 décembre sera-t-il le nouveau 17 octobre ? Les appels à manifester se multiplient",
+     "url": "https://www.estrepublicain.fr/social/2026/12/11/noel-c-est-les-tenebres-le-19-decembre-sera-t-il-le-nouveau-17-octobre-les-appels-a-manifester-se-multiplient",
+     "media": "L'Est républicain",
+     "date": "2026-12-11T14:34:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Social : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique",
+   "date": {
+    "iso": "2026-12-19",
+    "jour": 19,
+    "mois": "décembre"
+   }
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "EBRA"
+   ],
    "derniere": "2026-12-11T13:33:00.000Z",
    "illustration": {
     "personnes": [
@@ -2077,6 +2255,332 @@
     "generique": true
    },
    "rubrique": "Justice"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "France Médias Monde"
+   ],
+   "derniere": "2026-12-10T14:11:34.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "LFI",
+     "ECO"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "France: l'accord de coalition avec LFI soumis au vote des Écologistes, entre enthousiasme et résignation",
+     "url": "https://www.rfi.fr/fr/france/20261210-france-l-accord-de-coalition-avec-lfi-soumis-au-vote-des-%C3%A9cologistes-entre-enthousiasme-et-r%C3%A9signation",
+     "media": "RFI",
+     "date": "2026-12-10T14:11:34.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027 : Les Écologistes appelés à se prononcer sur l'accord de coalition avec LFI",
+     "url": "https://www.france24.com/fr/france/20261210-france-presidentielle-2027-les-ecologistes-se-prononcent-accord-coalition-la-france-insoumise-tondelier-melenchon",
+     "media": "France 24",
+     "date": "2026-12-10T09:57:21.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Accord de coalition",
+    "origine": "recoupement"
+   },
+   "fait": "Les Écologistes appelés à se prononcer sur l'accord de coalition avec La France insoumise",
+   "accroche": "Les Écologistes appelés à se prononcer sur l'accord de coalition avec La France insoumise",
+   "essentiel": "Présidentielle 2027 : Les Écologistes appelés à se prononcer sur l'accord de coalition avec La France insoumise. L'accord de coalition avec La France insoumise soumis au vote des Écologistes, entre enthousiasme et résignation. Deux médias en parlent : RFI et France 24.",
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "France Médias Monde"
+   ],
+   "derniere": "2026-12-09T17:41:32.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Édouard Geffray",
+      "photo": "photos/personnalites/edouard-geffray.jpg",
+      "photoHd": "photos/personnalites/hd/edouard-geffray.jpg",
+      "credit": "Ministère de l'Éducation Nationale, Licence Ouverte, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": "education"
+   },
+   "articles": [
+    {
+     "titre": "Mouvement lycéen en France: plus de 1000 élèves exclus définitivement de leurs établissements",
+     "url": "https://www.rfi.fr/fr/france/20261209-mouvement-lyc%C3%A9en-en-france-plus-de-1000-%C3%A9l%C3%A8ves-exclus-d%C3%A9finitivement-de-leurs-%C3%A9tablissements",
+     "media": "RFI",
+     "date": "2026-12-09T17:41:32.000Z"
+    },
+    {
+     "titre": "Mouvement lycéen : 1 000 élèves exclus définitivement de leur établissement, selon Édouard Geffray",
+     "url": "https://www.france24.com/fr/france/20261209-mouvement-lyc%C3%A9en-un-millier-eleves-exclus-definitivement-de-leur-etablissement-selon-edouard-geffray-ministre",
+     "media": "France 24",
+     "date": "2026-12-09T17:05:41.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Lycées : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Édouard Geffray : ministre de l’éducation nationale",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Progrès"
+   ],
+   "derniere": "2026-12-11T17:54:13.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Régny. Une caméra d’identification des plaques bientôt installée",
+     "url": "https://www.leprogres.fr/politique/2026/12/11/une-camera-d-identification-des-plaques-bientot-installee",
+     "media": "Le Progrès",
+     "date": "2026-12-11T17:54:13.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Régny : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Une caméra d’identification des plaques bientôt installée",
+   "accroche": "Une caméra d’identification des plaques bientôt installée",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Progrès"
+   ],
+   "derniere": "2026-12-11T17:53:49.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Roanne. Barrière, chute d’arbre, borne d’accès… La Ville a versé près de 14 000 euros d‘indemnités ces derniers mois",
+     "url": "https://www.leprogres.fr/politique/2026/12/11/barriere-chute-d-arbre-borne-d-acces-la-ville-a-verse-pres-de-14-000-euros-d-indemnites-ces-derniers-mois",
+     "media": "Le Progrès",
+     "date": "2026-12-11T17:53:49.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Roanne : finances locales",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-11T17:52:59.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "gouvernement",
+    "vignette": "gouvernement"
+   },
+   "articles": [
+    {
+     "titre": "Sébastien Lecornu Premier ministre",
+     "url": "https://www.bfmtv.com/politique/gouvernement/sebastien-lecornu-premier-ministre_DN-202509100375.html",
+     "media": "BFMTV",
+     "date": "2026-12-11T17:52:59.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Premier ministre : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Gouvernement",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-11T17:52:59.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Budget de l'État: après un nouveau 49.3, qui votera la censure du gouvernement?",
+     "url": "https://www.bfmtv.com/politique/gouvernement/budget-de-l-etat-apres-un-nouveau-49-3-qui-votera-la-censure-du-gouvernement_AV-202612110729.html",
+     "media": "BFMTV",
+     "date": "2026-12-11T17:52:59.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Budget",
+    "origine": "dossier"
+   },
+   "fait": "Qui votera la censure du gouvernement ?",
+   "accroche": "Qui votera la censure du gouvernement ?",
+   "rubrique": "Budget"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-11T17:52:41.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "La Biolle. Police municipale, réglementations et tarifs 2027 au menu du conseil municipal",
+     "url": "https://www.ledauphine.com/politique/2026/12/11/police-municipale-reglementations-et-tarifs-2027-au-menu-du-conseil-municipal",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-11T17:52:41.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "La Biolle : conseil municipal",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-11T17:52:41.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Entrelacs. Le 17 décembre, Nathalie Schmitt propose une permanence",
+     "url": "https://www.ledauphine.com/politique/2026/12/11/le-17-decembre-nathalie-schmitt-propose-une-permanence",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-11T17:52:41.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Entrelacs : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Le 17 décembre, Nathalie Schmitt propose une permanence",
+   "accroche": "Le 17 décembre, Nathalie Schmitt propose une permanence",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-11T17:52:36.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Autrans-Méaudre-en-Vercors. Ce qu’il faut retenir du conseil municipal du 8 décembre",
+     "url": "https://www.ledauphine.com/politique/2026/12/11/ce-qu-il-faut-retenir-du-conseil-municipal-du-8-decembre",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-11T17:52:36.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Autrans-Méaudre-en-Vercors : conseil municipal",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Public Sénat"
+   ],
+   "derniere": "2026-12-11T17:52:23.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Sens Public — Sens Public",
+     "url": "https://www.publicsenat.fr/emission/sens-public/sens-public-e83",
+     "media": "Public Sénat",
+     "date": "2026-12-11T17:52:23.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2248,8 +2752,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
+    "titre": "Premier ministre : ce qu'il faut savoir sur les finances publiques",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Budget",
    "contexte": [
@@ -2382,8 +2887,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Comptes",
-    "origine": "dossier"
+    "titre": "Gouvernement : ce qu'il faut savoir sur les finances publiques",
+    "origine": "regles",
+    "generique": true
    },
    "fait": "David Amiel, ministre de l'Action et des Comptes publics",
    "accroche": "David Amiel, ministre de l'Action et des Comptes publics",
@@ -2480,8 +2986,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Comptes",
-    "origine": "dossier"
+    "titre": "Gouvernement : déclaration sur le social et l'emploi",
+    "origine": "regles"
    },
    "rubrique": "Budget",
    "contexte": [
@@ -2749,34 +3255,6 @@
     "generique": true
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Sud Ouest"
-   ],
-   "derniere": "2026-12-11T17:30:52.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Bally Bagayoko : le maire de Saint-Denis entendu par la justice concernant son emploi à la RATP",
-     "url": "https://www.sudouest.fr/faits-divers/bally-bagayoko-le-maire-de-saint-denis-entendu-par-la-justice-concernant-son-emploi-a-la-ratp-31883602.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-11T17:30:52.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Justice"
   },
   {
    "medias": 1,
@@ -3711,8 +4189,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "David Lisnard : déclaration sur l'environnement",
-    "origine": "regles"
+    "titre": "National",
+    "origine": "dossier"
    },
    "fait": "Déchéance de nationalité pour les délinquants récemment naturalisés voulue par David Lisnard",
    "accroche": "Déchéance de nationalité pour les délinquants récemment naturalisés voulue par David Lisnard",
@@ -4058,61 +4536,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-11T16:52:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Montélimar. Une nouvelle station d’épuration pour Cléon-d’Andran et Puy-Saint-Martin",
-     "url": "https://www.ledauphine.com/environnement/2026/12/11/une-nouvelle-station-d-epuration-pour-cleon-d-andran-et-puy-saint-martin",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-11T16:52:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Montélimar : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-11T16:50:07.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Moûtiers. Au conseil municipal, le dossier Montagalgan/Combe du Colombier, ce mercredi",
-     "url": "https://www.ledauphine.com/politique/2026/12/11/au-conseil-municipal-le-dossier-montagalgan-combe-du-colombier-ce-mercredi",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-11T16:50:07.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Moûtiers : conseil municipal",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Le Monde"
    ],
    "derniere": "2026-12-11T16:47:49.000Z",
@@ -4136,33 +4559,6 @@
     "titre": "Politique : ce que disent les médias",
     "origine": "regles",
     "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-11T16:47:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Cluses Arve et montagnes. « Il y a un lissage des prix pour certains, une augmentation ou une descente pour d’autres » : l’intercommunalité approuve une évolution des tarifs de l’eau",
-     "url": "https://www.ledauphine.com/politique/2026/12/11/l-intercommunalite-approuve-une-evolution-des-tarifs-de-l-eau",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-11T16:47:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Environnement : ce que disent les médias",
-    "origine": "regles"
    },
    "rubrique": "Politique"
   },
@@ -4305,33 +4701,6 @@
     "titre": "Département : ce qu'il faut savoir sur les finances publiques",
     "origine": "regles",
     "generique": true
-   },
-   "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-11T16:41:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Bourgoin-Jallieu. Conseil municipal : les chiffres du budget 2027 en quatre points",
-     "url": "https://www.ledauphine.com/economie/2026/12/11/isere-bourgoin-jallieu-conseil-municipal-les-chiffres-du-budget-2027-en-quatre-points",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-11T16:41:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Bourgoin-Jallieu : finances locales",
-    "origine": "regles"
    },
    "rubrique": "Budget"
   },
@@ -4711,8 +5080,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Comptes",
-    "origine": "dossier"
+    "titre": "Vie locale : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Politique"
   },
@@ -4757,307 +5127,6 @@
     {
      "type": "personnes",
      "texte": "Jean-Philippe Tanguy : député RN (Somme)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-11T16:16:52.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Gabriel Attal",
-      "photo": "photos/deputes/PA722190.jpg",
-      "photoHd": "photos/deputes/hd/PA722190.jpg",
-      "parti": "EPR",
-      "lien": "#depute-PA722190",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget 2027 : \"Le budget qui va sortir est imparfait mais ça aurait été encore plus catastrophique pour les Français que le gouvernement tombe\", estime Jad Zahab, porte-parole de la campagne de Gabriel Attal",
-     "url": "https://www.bfmtv.com/politique/gouvernement/video-budget-2027-le-budget-qui-va-sortir-est-imparfait-mais-ca-aurait-ete-encore-plus-catastrophique-pour-les-francais-que-le-gouvernement-tombe-estime-jad-zahab-porte-parole-de-la-campagne-de-gabriel-attal_VN-202612110647.html",
-     "media": "BFMTV",
-     "date": "2026-12-11T16:16:52.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Gabriel Attal : déclaration sur les finances publiques",
-    "origine": "regles"
-   },
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Gabriel Attal : secrétaire général de Renaissance",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Sud Ouest"
-   ],
-   "derniere": "2026-12-11T16:16:27.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Paris : enquête pour agressions sexuelles présumées dans une école maternelle du 18e arrondissement",
-     "url": "https://www.sudouest.fr/faits-divers/paris-enquete-pour-agressions-sexuelles-presumees-dans-une-ecole-maternelle-du-18e-arrondissement-31882027.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-11T16:16:27.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Éducation et jeunesse : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Enquête pour agressions sexuelles présumées dans une école maternelle du 18e arrondissement",
-   "accroche": "Enquête pour agressions sexuelles présumées dans une école maternelle du 18e arrondissement",
-   "rubrique": "Justice"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-11T16:14:57.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Philippe Tanguy",
-      "photo": "photos/deputes/PA795778.jpg",
-      "photoHd": "photos/deputes/hd/PA795778.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA795778",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget 2027 : \"Il n'y a plus de ligne rouge pour le Rassemblement national\", déclare Jean-Philippe Tanguy (RN)",
-     "url": "https://www.bfmtv.com/politique/front-national/video-budget-2027-il-n-y-a-plus-de-ligne-rouge-pour-le-rassemblement-national-declare-jean-philippe-tanguy-rn_VN-202612110646.html",
-     "media": "BFMTV",
-     "date": "2026-12-11T16:14:57.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Rassemblement national : déclaration sur les finances publiques",
-    "origine": "regles"
-   },
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Jean-Philippe Tanguy : député RN (Somme)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Sud Ouest"
-   ],
-   "derniere": "2026-12-11T16:10:47.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "assemblee",
-    "vignette": "assemblee"
-   },
-   "articles": [
-    {
-     "titre": "Incendies dans les Landes et en Gironde : une proposition de loi d’urgence pour débloquer la reconstruction déposée",
-     "url": "https://www.sudouest.fr/faits-divers/incendies/incendies-dans-les-landes-et-en-gironde-une-loi-d-urgence-pour-debloquer-la-reconstruction-deposee-par-cinq-senateurs-31880866.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-11T16:10:47.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Assemblée nationale : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Incendies dans les Landes et en Gironde : une loi proposée par des parlementaires d’urgence pour débloquer la reconstruction déposée",
-   "accroche": "Incendies dans les Landes et en Gironde : une loi proposée par des parlementaires d’urgence pour débloquer la reconstruction déposée",
-   "rubrique": "Assemblée nationale"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "RFI"
-   ],
-   "derniere": "2026-12-11T16:08:25.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Droit de vote à 16 ans: «Il est temps de compter avec les jeunes», défend le sociologue Loïc Blondiaux",
-     "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261211-droit-de-vote-%C3%A0-16-ans-il-est-temps-de-compter-avec-les-jeunes-d%C3%A9fend-le-sociologue-lo%C3%AFc-blondiaux",
-     "media": "RFI",
-     "date": "2026-12-11T16:08:25.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Comptes",
-    "origine": "dossier"
-   },
-   "fait": "Droit de vote à 16 ans : défend le sociologue Loïc Blondiaux",
-   "accroche": "Droit de vote à 16 ans : défend le sociologue Loïc Blondiaux",
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-11T16:07:47.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Philippe Tanguy",
-      "photo": "photos/deputes/PA795778.jpg",
-      "photoHd": "photos/deputes/hd/PA795778.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA795778",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget de l'État: \"Nous ne déposons pas de motion de censure\", explique Jean-Philippe Tanguy, député RN, qui se félicite de \"victoires importantes\"",
-     "url": "https://www.bfmtv.com/politique/front-national/video-budget-de-l-etat-nous-ne-deposons-pas-de-motion-de-censure-explique-jean-philippe-tanguy-depute-rn-qui-se-felicite-de-victoires-importantes_VN-202612110638.html",
-     "media": "BFMTV",
-     "date": "2026-12-11T16:07:47.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jean-Philippe Tanguy : ce qu'il faut savoir sur les finances publiques",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Jean-Philippe Tanguy : député RN (Somme)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Libération"
-   ],
-   "derniere": "2026-12-11T16:07:38.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Budget 2027 : comment le patronat a eu la peau de la seule (petite) mesure de justice fiscale",
-     "url": "https://www.liberation.fr/economie/budget-2027-comment-le-patronat-a-eu-la-peau-de-la-seule-petite-mesure-de-justice-fiscale-20261211_KGTUTFQWQZCDJE32GQMCEX4B5Y/",
-     "media": "Libération",
-     "date": "2026-12-11T16:07:38.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Finances publiques : ce que disent les médias",
-    "origine": "regles"
-   },
-   "fait": "Budget 2027 : comment le patronat a eu la peau de la seule mesure de justice fiscale",
-   "accroche": "Budget 2027 : comment le patronat a eu la peau de la seule mesure de justice fiscale",
-   "rubrique": "Justice"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Libération"
-   ],
-   "derniere": "2026-12-11T16:05:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Comment le RN est devenu incontournable à Mayotte, l’archipel musulman où Le Pen bat des records",
-     "url": "https://www.liberation.fr/politique/elections/comment-le-rn-est-devenu-incontournable-a-mayotte-larchipel-musulman-ou-le-pen-bat-des-records-20261211_C4W3AITMCBAA7ASOMO2V5IBTAE/",
-     "media": "Libération",
-     "date": "2026-12-11T16:05:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Rassemblement national : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
      "source": "Assemblée nationale (open data)"
     }
    ]
