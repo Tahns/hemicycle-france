@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-11T21:31:04.184Z",
+ "lastUpdated": "2026-12-11T21:35:36.074Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Parisien",
@@ -159,8 +159,8 @@
     "crise"
    ],
    "medias": [
-    "Sud Ouest",
     "Le Monde",
+    "Sud Ouest",
     "BFMTV",
     "Libération",
     "L'Est républicain",
@@ -184,8 +184,8 @@
    ],
    "mediasDistincts": 17,
    "sources": [
-    "Sud Ouest",
     "Le Monde",
+    "Sud Ouest",
     "BFMTV",
     "Libération",
     "EBRA",
@@ -202,20 +202,20 @@
     "Mediapart",
     "France Médias Monde"
    ],
-   "nb": 62,
-   "derniere": "2026-12-11T21:05:37.000Z",
+   "nb": 63,
+   "derniere": "2026-12-11T21:33:45.000Z",
    "articles": [
+    {
+     "media": "Le Monde",
+     "titre": "Prêt à taux zéro, investissement locatif… Sébastien Lecornu annonce des mesures surprises sur le logement dans le budget 2027",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/11/pret-a-taux-zero-investissement-locatif-sebastien-lecornu-annonce-des-mesures-surprises-sur-le-logement-dans-le-budget-2027_6820775_3224.html",
+     "date": "2026-12-11T21:33:45.000Z"
+    },
     {
      "media": "Sud Ouest",
      "titre": "Éditorial. Budget : des postures et de la lumière",
      "url": "https://www.sudouest.fr/societe/logement/editorial-budget-des-postures-et-de-la-lumiere-31884819.php",
      "date": "2026-12-11T21:05:37.000Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Budget 2027 : le gouvernement évite la censure grâce à un compromis sur l’abattement fiscal des retraités",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/11/budget-2027-le-gouvernement-evite-la-censure-grace-a-un-compromis-sur-l-abattement-fiscal-des-retraites_6820774_823448.html",
-     "date": "2026-12-11T20:30:48.000Z"
     },
     {
      "media": "BFMTV",
@@ -1957,6 +1957,47 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Le Monde"
+   ],
+   "derniere": "2026-12-11T21:33:45.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Prêt à taux zéro, investissement locatif… Sébastien Lecornu annonce des mesures surprises sur le logement dans le budget 2027",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/11/pret-a-taux-zero-investissement-locatif-sebastien-lecornu-annonce-des-mesures-surprises-sur-le-logement-dans-le-budget-2027_6820775_3224.html",
+     "media": "Le Monde",
+     "date": "2026-12-11T21:33:45.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Budget",
+    "origine": "dossier"
+   },
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "BFMTV"
    ],
    "derniere": "2026-12-11T21:22:12.000Z",
@@ -2375,53 +2416,11 @@
     }
    ],
    "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
-   },
-   "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-11T20:26:15.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Édouard Philippe",
-      "photo": "photos/personnalites/edouard-philippe.jpg",
-      "photoHd": "photos/personnalites/hd/edouard-philippe.jpg",
-      "parti": "HOR",
-      "credit": "Wasasaq8, CC0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Edouard Philippe",
-     "url": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
-     "media": "BFMTV",
-     "date": "2026-12-11T20:26:15.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Édouard Philippe (Horizons) : ce que disent les médias",
+    "titre": "Gouvernement : ce qu'il faut savoir sur les finances publiques",
     "origine": "regles",
     "generique": true
    },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Édouard Philippe : président d'Horizons",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
+   "rubrique": "Budget"
   },
   {
    "medias": 1,
@@ -2478,6 +2477,49 @@
      "type": "personnes",
      "texte": "Marine Le Pen : députée RN (Pas-de-Calais) · Édouard Philippe : président d'Horizons",
      "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-11T20:26:15.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Édouard Philippe",
+      "photo": "photos/personnalites/edouard-philippe.jpg",
+      "photoHd": "photos/personnalites/hd/edouard-philippe.jpg",
+      "parti": "HOR",
+      "credit": "Wasasaq8, CC0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Edouard Philippe",
+     "url": "https://www.bfmtv.com/politique/edouard-philippe_DN-202108310657.html",
+     "media": "BFMTV",
+     "date": "2026-12-11T20:26:15.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Édouard Philippe (Horizons) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Édouard Philippe : président d'Horizons",
+     "source": "Wikipédia (infobox du parti)"
     }
    ]
   },
@@ -5171,36 +5213,6 @@
    },
    "fait": "Mathias Leboeuf estime : « C'est Jean-Luc Mélenchon qui est en danger »",
    "accroche": "Mathias Leboeuf estime : « C'est Jean-Luc Mélenchon qui est en danger »",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-11T18:14:51.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Serre Ponçon - Val d’Avance. Ce qu’il fallait (encore) retenir du conseil communautaire",
-     "url": "https://www.ledauphine.com/politique/2026/12/11/ce-qu-il-fallait-(encore)-retenir-du-conseil-communautaire",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-11T18:14:51.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Serre Ponçon - Val d’Avance. Ce qu’il fallait retenir du conseil communautaire",
-   "accroche": "Serre Ponçon - Val d’Avance. Ce qu’il fallait retenir du conseil communautaire",
    "rubrique": "Politique"
   }
  ]
