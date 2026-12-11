@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-12-11T02:10:57.812Z",
+ "lastUpdated": "2026-12-11T02:15:57.689Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
    "nom": "franceinfo",
    "site": "https://www.francetvinfo.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Monde",
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Parisien",
@@ -90,7 +90,7 @@
   {
    "nom": "L'Est républicain",
    "site": "https://www.estrepublicain.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Nice-Matin",
@@ -155,13 +155,14 @@
    "motifs": [
     "présidentielle",
     "candidat",
-    "programme",
+    "national",
     "sondage"
    ],
    "medias": [
     "BFMTV",
     "20 Minutes",
     "Nice-Matin",
+    "Libération",
     "Le Figaro",
     "La Dépêche",
     "Sud Ouest",
@@ -169,38 +170,40 @@
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
+    "L'Est républicain",
     "L'Humanité",
-    "Libération",
     "L'Obs",
     "Europe 1",
     "France Inter",
     "Valeurs actuelles",
     "Le Monde",
     "Le JDD",
+    "Mediapart",
     "Public Sénat",
     "La Croix",
     "RFI"
    ],
-   "mediasDistincts": 16,
+   "mediasDistincts": 17,
    "sources": [
-    "BFMTV / Le Progrès / Dernières Nouvelles d'Alsace / Le Dauphiné libéré",
+    "BFMTV / Le Progrès / Dernières Nouvelles d'Alsace / Le Dauphiné libéré / L'Est républicain",
     "20 Minutes",
     "Nice-Matin",
+    "Libération",
     "Le Figaro",
     "La Dépêche",
     "Sud Ouest",
     "France Médias Monde",
     "L'Humanité",
-    "Libération",
     "L'Obs",
     "Groupe Bolloré",
     "France Inter",
     "Valeurs actuelles",
     "Le Monde",
+    "Mediapart",
     "Public Sénat",
     "La Croix"
    ],
-   "nb": 99,
+   "nb": 115,
    "derniere": "2026-12-10T23:21:00.000Z",
    "articles": [
     {
@@ -220,6 +223,12 @@
      "titre": "Chasse aux surnormes, retraites, sécurité, éducation, conflits internationaux : le candidat de la droite libérale David Lisnard détaille son programme dans sa première grande émission de campagne",
      "url": "https://www.nicematin.com/societe/politique/chasse-aux-surnormes-retraites-securite-education-conflits-internationaux-le-candidat-de-la-droite-liberale-david-lisnard-detaille-son-programme-dans-sa-premiere-grande-emission-de-campagne-10774285",
      "date": "2026-12-10T22:50:41.000Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "«Si je suis élu, je serai le président du bon sens» : ce qu’il faut retenir de l’interview de David Lisnard à «l’Heure de vérité»",
+     "url": "https://www.liberation.fr/politique/si-je-suis-elu-je-serai-le-president-du-bon-sens-ce-quil-faut-retenir-de-linterview-de-david-lisnard-a-lheure-de-verite-20261210_RAF7CCT53NDA5B6FLRTD4LMK44/",
+     "date": "2026-12-10T22:33:43.000Z"
     },
     {
      "media": "Le Figaro",
@@ -264,16 +273,16 @@
      "date": "2026-12-10T20:27:00.000Z"
     },
     {
+     "media": "L'Est républicain",
+     "titre": "Présidentielle 2027. David Lisnard veut la déchéance de nationalité pour les délinquants récemment naturalisés",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/10/rien-a-faire-en-france-lisnard-veut-la-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises",
+     "date": "2026-12-10T20:27:00.000Z"
+    },
+    {
      "media": "L'Humanité",
      "titre": "Procès RN : l’examen du pourvoi de Le Pen pourrait se tenir le 4 mars, avec une décision avant la présidentielle",
      "url": "https://www.humanite.fr/politique/marine-le-pen/proces-rn-lexamen-du-pourvoi-de-le-pen-pourrait-se-tenir-le-4-mars-avec-une-decision-avant-la-presidentielle-2",
      "date": "2026-12-10T19:58:01.000Z"
-    },
-    {
-     "media": "Libération",
-     "titre": "L’examen du pourvoi en cassation de Marine Le Pen «devrait se tenir» le 4 mars 2027, avant la présidentielle",
-     "url": "https://www.liberation.fr/societe/police-justice/lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210_OTPBCPSNBRHZPOMSX3WEBPIHDQ/",
-     "date": "2026-12-10T19:50:27.000Z"
     },
     {
      "media": "L'Obs",
@@ -312,6 +321,12 @@
      "date": "2026-12-10T16:42:50.000Z"
     },
     {
+     "media": "Mediapart",
+     "titre": "Marine Le Pen déroule sa vision du pouvoir, plébiscitaire et nationaliste",
+     "url": "https://www.mediapart.fr/journal/international/101226/marine-le-pen-deroule-sa-vision-du-pouvoir-plebiscitaire-et-nationaliste",
+     "date": "2026-12-10T14:09:55.000Z"
+    },
+    {
      "media": "Public Sénat",
      "titre": "Présidentielle : les candidats pro-Ukraine ciblés par plus de 200 fake news en cinq mois par la Russie",
      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-les-candidats-pro-ukraine-cibles-par-plus-de-200-fake-news-en-cinq-mois-par-la-russie",
@@ -347,6 +362,7 @@
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
+    "L'Est républicain",
     "Mediapart",
     "BFMTV",
     "L'Humanité",
@@ -381,7 +397,7 @@
     "20 Minutes",
     "L'Obs"
    ],
-   "nb": 65,
+   "nb": 69,
    "derniere": "2026-12-10T21:57:26.000Z",
    "articles": [
     {
@@ -418,6 +434,12 @@
      "media": "Le Dauphiné libéré",
      "titre": "Politique. Budget 2027 : Sébastien Lecornu annonce quatre milliards d'euros d'économies supplémentaires",
      "url": "https://www.ledauphine.com/economie/2026/12/10/ecarter-toute-perspective-de-crise-financiere-lecornu-annonce-4-milliards-d-economies-supplementaires",
+     "date": "2026-12-10T20:02:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Politique. Budget 2027 : Sébastien Lecornu annonce quatre milliards d'euros d'économies supplémentaires",
+     "url": "https://www.estrepublicain.fr/economie/2026/12/10/ecarter-toute-perspective-de-crise-financiere-lecornu-annonce-4-milliards-d-economies-supplementaires",
      "date": "2026-12-10T20:02:00.000Z"
     },
     {
@@ -528,6 +550,7 @@
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
+    "L'Est républicain",
     "Europe 1",
     "Sud Ouest",
     "Public Sénat"
@@ -547,7 +570,7 @@
     "Sud Ouest",
     "Public Sénat"
    ],
-   "nb": 17,
+   "nb": 18,
    "derniere": "2026-12-10T21:45:49.000Z",
    "articles": [
     {
@@ -618,6 +641,12 @@
      "date": "2026-12-10T19:06:00.000Z"
     },
     {
+     "media": "L'Est républicain",
+     "titre": "Justice. Procès du RN : l'examen du pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars 2027",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/10/proces-du-rn-le-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027",
+     "date": "2026-12-10T19:06:00.000Z"
+    },
+    {
      "media": "Europe 1",
      "titre": "Procès du RN : l'examen du pourvoi de Marine Le Pen «devrait se tenir» le 4 mars 2027",
      "url": "https://www.europe1.fr/politique/proces-du-rn-lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-1255568?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
@@ -640,7 +669,7 @@
  ],
  "sujets": [
   {
-   "medias": 8,
+   "medias": 9,
    "mediasDistincts": 6,
    "sources": [
     "La Dépêche",
@@ -712,6 +741,12 @@
      "date": "2026-12-10T19:06:00.000Z"
     },
     {
+     "titre": "Justice. Procès du RN : l'examen du pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars 2027",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/10/proces-du-rn-le-pourvoi-en-cassation-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T19:06:00.000Z"
+    },
+    {
      "titre": "Procès du RN : l'examen du pourvoi de Marine Le Pen «devrait se tenir» le 4 mars 2027",
      "url": "https://www.europe1.fr/politique/proces-du-rn-lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-1255568?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
      "media": "Europe 1",
@@ -724,7 +759,7 @@
    },
    "fait": "L’examen de son pourvoi en cassation « devrait se tenir » le 4 mars, pour une décision avant le scrutin",
    "accroche": "L’examen de son pourvoi en cassation « devrait se tenir » le 4 mars, pour une décision avant le scrutin",
-   "essentiel": "L’examen de son pourvoi en cassation « devrait se tenir » le 4 mars, pour une décision avant le scrutin. Huit médias en parlent.",
+   "essentiel": "L’examen de son pourvoi en cassation « devrait se tenir » le 4 mars, pour une décision avant le scrutin. Neuf médias en parlent.",
    "rubrique": "Justice",
    "date": {
     "iso": "2027-03-04",
@@ -1299,7 +1334,7 @@
    "rubrique": "Assemblée nationale"
   },
   {
-   "medias": 4,
+   "medias": 5,
    "mediasDistincts": 2,
    "sources": [
     "Libération",
@@ -1343,6 +1378,12 @@
      "url": "https://www.ledauphine.com/economie/2026/12/10/ecarter-toute-perspective-de-crise-financiere-lecornu-annonce-4-milliards-d-economies-supplementaires",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-10T20:02:00.000Z"
+    },
+    {
+     "titre": "Politique. Budget 2027 : Sébastien Lecornu annonce quatre milliards d'euros d'économies supplémentaires",
+     "url": "https://www.estrepublicain.fr/economie/2026/12/10/ecarter-toute-perspective-de-crise-financiere-lecornu-annonce-4-milliards-d-economies-supplementaires",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T20:02:00.000Z"
     }
    ],
    "titrePropre": {
@@ -1351,7 +1392,7 @@
    },
    "fait": "Sébastien Lecornu annonce quatre milliards d'euros d'économies supplémentaires",
    "accroche": "Sébastien Lecornu annonce quatre milliards d'euros d'économies supplémentaires",
-   "essentiel": "Sur le budget 2027, Sébastien Lecornu annonce quatre milliards d'euros d'économies supplémentaires. Quatre médias en parlent : Le Progrès, Libération, Dernières Nouvelles d'Alsace et Le Dauphiné libéré.",
+   "essentiel": "Sur le budget 2027, Sébastien Lecornu annonce quatre milliards d'euros d'économies supplémentaires. Cinq médias en parlent : Le Progrès, Libération, Dernières Nouvelles d'Alsace, Le Dauphiné libéré et L'Est républicain.",
    "rubrique": "Budget",
    "contexte": [
     {
@@ -1952,10 +1993,10 @@
    ]
   },
   {
-   "medias": 4,
+   "medias": 5,
    "mediasDistincts": 1,
    "sources": [
-    "BFMTV / Le Progrès / Dernières Nouvelles d'Alsace / Le Dauphiné libéré"
+    "BFMTV / Le Progrès / Dernières Nouvelles d'Alsace / Le Dauphiné libéré / L'Est républicain"
    ],
    "derniere": "2026-12-10T23:21:00.000Z",
    "illustration": {
@@ -2002,6 +2043,12 @@
      "url": "https://www.ledauphine.com/politique/2026/12/10/rien-a-faire-en-france-lisnard-veut-la-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-10T20:27:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. David Lisnard veut la déchéance de nationalité pour les délinquants récemment naturalisés",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/10/rien-a-faire-en-france-lisnard-veut-la-decheance-de-nationalite-pour-les-delinquants-recemment-naturalises",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T20:27:00.000Z"
     }
    ],
    "titrePropre": {
@@ -2010,7 +2057,7 @@
    },
    "fait": "David Lisnard veut la déchéance de nationalité pour les délinquants récemment naturalisés",
    "accroche": "David Lisnard veut la déchéance de nationalité pour les délinquants récemment naturalisés",
-   "essentiel": "Pour la présidentielle, David Lisnard veut la déchéance de nationalité pour les délinquants récemment naturalisés. Quatre médias en parlent : Le Progrès, BFMTV, Dernières Nouvelles d'Alsace et Le Dauphiné libéré.",
+   "essentiel": "Pour la présidentielle, David Lisnard veut la déchéance de nationalité pour les délinquants récemment naturalisés. Cinq médias en parlent : Le Progrès, BFMTV, Dernières Nouvelles d'Alsace, Le Dauphiné libéré et L'Est républicain.",
    "rubrique": "Élysée 2027",
    "contexte": [
     {
@@ -2021,7 +2068,7 @@
    ]
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2051,6 +2098,12 @@
      "url": "https://www.ledauphine.com/elections/2026/12/10/ca-m-aide-a-m-y-retrouver-l-ia-le-nouveau-conseiller-politique-des-francais",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-10T19:20:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. « Ça m’aide à m’y retrouver » : l’IA, le nouveau « conseiller politique » des Français ?",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/10/ca-m-aide-a-m-y-retrouver-l-ia-le-nouveau-conseiller-politique-des-francais",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T19:20:00.000Z"
     }
    ],
    "titrePropre": {
@@ -2060,7 +2113,7 @@
    "rubrique": "Élysée 2027"
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2090,6 +2143,12 @@
      "url": "https://www.ledauphine.com/societe/2026/12/10/quotidien-l-emission-de-yann-barthes-confond-les-presidents-suisses-et-s-attire-les-moqueries",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-10T19:00:00.000Z"
+    },
+    {
+     "titre": "Télévision. “Quotidien” : l'émission de Yann Barthès confond les présidents suisses et s’attire les moqueries",
+     "url": "https://www.estrepublicain.fr/societe/2026/12/10/quotidien-l-emission-de-yann-barthes-confond-les-presidents-suisses-et-s-attire-les-moqueries",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T19:00:00.000Z"
     }
    ],
    "titrePropre": {
@@ -2099,11 +2158,11 @@
    },
    "fait": "L'émission de Yann Barthès confond les présidents suisses et s’attire les moqueries",
    "accroche": "L'émission de Yann Barthès confond les présidents suisses et s’attire les moqueries",
-   "essentiel": "L'émission de Yann Barthès confond les présidents suisses et s’attire les moqueries. Trois médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace et Le Dauphiné libéré.",
+   "essentiel": "L'émission de Yann Barthès confond les présidents suisses et s’attire les moqueries. Quatre médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace, Le Dauphiné libéré et L'Est républicain.",
    "rubrique": "Politique"
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2147,6 +2206,12 @@
      "titre": "Présidentielle 2027. Un sondage place David Lisnard au coude-à-coude avec Jean-Luc Mélenchon au premier tour",
      "url": "https://www.ledauphine.com/politique/2026/12/10/un-sondage-place-david-lisnard-au-coude-a-coude-avec-jean-luc-melenchon",
      "media": "Le Dauphiné libéré",
+     "date": "2026-12-10T18:42:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. Un sondage place David Lisnard au coude-à-coude avec Jean-Luc Mélenchon au premier tour",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/10/un-sondage-place-david-lisnard-au-coude-a-coude-avec-jean-luc-melenchon",
+     "media": "L'Est républicain",
      "date": "2026-12-10T18:42:00.000Z"
     }
    ],
@@ -3191,6 +3256,33 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-10T19:47:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "region"
+   },
+   "articles": [
+    {
+     "titre": "Bourgogne-Franche-Comté. Conseil régional : un budget de rigueur forcée sous le feu nourri des oppositions",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/10/conseil-regional-un-budget-de-rigueur-forcee-sous-le-feu-nourri-des-oppositions",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T19:47:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Bourgogne-Franche-Comté : finances locales",
+    "origine": "regles"
+   },
+   "rubrique": "Budget"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Sud Ouest"
    ],
    "derniere": "2026-12-10T19:45:00.000Z",
@@ -3343,6 +3435,34 @@
    ],
    "titrePropre": {
     "titre": "David Lisnard : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-10T19:30:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Besançon. Panneaux publicitaires : Paysages de France et Alternatiba s’interrogent sur la volonté de GBM de faire respecter son règlement",
+     "url": "https://www.estrepublicain.fr/economie/2026/12/10/panneaux-publicitaires-paysages-de-france-et-alternatiba-s-interrogent-sur-la-volonte-de-gbm-de-faire-respecter-son-reglement",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T19:30:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Besançon : actualité locale",
     "origine": "regles",
     "generique": true
    },
@@ -3756,6 +3876,35 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-10T19:04:47.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Bavans. Les élus valident une subvention exceptionnelle à l'association « Les Jardins d'Idées »",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/10/les-elus-valident-une-subvention-exceptionnelle-a-l-association-les-jardins-d-idees",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T19:04:47.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Bavans : actualité sociale",
+    "origine": "regles"
+   },
+   "fait": "Les élus valident une subvention exceptionnelle à l'association",
+   "accroche": "Les élus valident une subvention exceptionnelle à l'association",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Le Dauphiné libéré"
    ],
    "derniere": "2026-12-10T19:03:00.000Z",
@@ -3780,6 +3929,34 @@
    },
    "fait": "Boris Ithier organise quatre thés dansants à Aubenas",
    "accroche": "Boris Ithier organise quatre thés dansants à Aubenas",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-10T19:02:11.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Dampierre-les-Bois. Une convention pour le réseau de chaleur",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/10/une-convention-pour-le-reseau-de-chaleur",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T19:02:11.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Dampierre-les-Bois : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
    "rubrique": "Politique"
   },
   {
@@ -4344,6 +4521,34 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-10T18:38:28.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Belleherbe. Une cloche à Belleherbe et un abat-sons à La Violette",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/10/une-cloche-a-belleherbe-et-un-abat-sons-a-la-violette",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T18:38:28.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Belleherbe : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Le Dauphiné libéré"
    ],
    "derniere": "2026-12-10T18:38:00.000Z",
@@ -4388,6 +4593,121 @@
      "source": "Wikipédia (infobox du parti)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-10T18:37:27.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Grandvillars. Les anciens ateliers municipaux vont être vendus",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/10/les-anciens-ateliers-municipaux-vont-etre-vendus",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T18:37:27.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Grandvillars : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Les anciens ateliers municipaux vont être vendus",
+   "accroche": "Les anciens ateliers municipaux vont être vendus",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-10T18:37:27.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Delle. Ouverture dominicale des commerces en 2027",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/10/ouverture-dominicale-des-commerces-en-2027",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T18:37:27.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Delle : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-10T18:37:17.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Grand Besançon. Sept titulaires en plus, huit contractuels non reconduits, le sort des agents débattu à GBM",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/10/sept-titulaires-en-plus-huit-contractuels-non-reconduits-le-sort-des-agents-debattu-a-gbm",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T18:37:17.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Grand Besançon : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-10T18:34:07.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Réuni le 13 novembre sous la présidence de Marc Saulnier, le conseil municipal a évoqué les points ...",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/10/reuni-le-13-novembre-sous-la-presidence-de-marc-saulnier-le-conseil-municipal-a-evoque-les-points",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T18:34:07.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Conseil municipal : déclaration sur le conseil municipal",
+    "origine": "regles"
+   },
+   "fait": "Réuni le 13 novembre sous la présidence de Marc Saulnier",
+   "accroche": "Réuni le 13 novembre sous la présidence de Marc Saulnier",
+   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -4450,6 +4770,42 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-10T18:25:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Territoire de Belfort. Les chiffres à retenir du budget primitif 2027 du département",
+     "url": "https://www.estrepublicain.fr/economie/2026/12/10/les-chiffres-a-retenir-du-budget-primitif-2027-du-departement",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T18:25:00.000Z"
+    },
+    {
+     "titre": "Territoire de Belfort. Budget primitif 2027 : pourquoi l’opposition reproche au département de s’être désengagé auprès des pompiers ?",
+     "url": "https://www.estrepublicain.fr/economie/2026/12/10/budget-primitif-2027-pourquoi-l-opposition-reproche-au-departement-de-s-etre-desengage-aupres-des-pompiers",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T18:00:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Département : ce qu'il faut savoir sur les finances publiques",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Les chiffres à retenir du budget primitif 2027 du département",
+   "accroche": "Les chiffres à retenir du budget primitif 2027 du département",
+   "rubrique": "Budget"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "France Inter"
    ],
    "derniere": "2026-12-10T18:19:00.000Z",
@@ -4472,6 +4828,33 @@
     "origine": "regles"
    },
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-10T18:18:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Grand Nancy. Les tarifs de l’eau en augmentation l’an prochain dans la Métropole",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/10/les-tarifs-de-l-eau-en-augmentation-l-an-prochain-dans-la-metropole",
+     "media": "L'Est républicain",
+     "date": "2026-12-10T18:18:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Grand Nancy : environnement",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -4933,406 +5316,6 @@
     "generique": true
    },
    "rubrique": "Gouvernement"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "France 24"
-   ],
-   "derniere": "2026-12-10T18:04:35.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "\"Sale juif, sale Arabe\" : Sabyl Ghoussoub dénonce la montée du racisme en France",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-sale-juif-sale-arabe-sabyl-ghoussoub-d%C3%A9nonce-la-mont%C3%A9e-du-racisme-en-france",
-     "media": "France 24",
-     "date": "2026-12-10T18:04:35.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-10T18:00:09.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "international",
-    "vignette": "international"
-   },
-   "articles": [
-    {
-     "titre": "Guerre en Ukraine: la France se dit \"prête\" à la reprise des négociations et regrette que la Russie \"continue pour sa part de se dérober\"",
-     "url": "https://www.bfmtv.com/politique/elysee/guerre-en-ukraine-la-france-se-dit-prete-a-la-reprise-des-negociations-et-regrette-que-la-russie-continue-pour-sa-part-de-se-derober_AD-202612100760.html",
-     "media": "BFMTV",
-     "date": "2026-12-10T18:00:09.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Guerre en Ukraine : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "International"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Sud Ouest"
-   ],
-   "derniere": "2026-12-10T18:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Vensac : élu maire après la démission de Régis Lucenet, Patrick Sourdoulaud dévoile ses priorités",
-     "url": "https://www.sudouest.fr/gironde/vensac/vensac-elu-maire-apres-la-demission-de-regis-lucenet-patrick-sourdoulaud-devoile-ses-priorites-31860708.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-10T18:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Vensac : vie municipale",
-    "origine": "regles"
-   },
-   "fait": "Élu maire après la démission de Régis Lucenet",
-   "accroche": "Élu maire après la démission de Régis Lucenet",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-10T18:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Saverne. Trottinettes bannies en centre-ville : « Le pragmatisme m’a conduit à prendre cette décision », déclare le maire",
-     "url": "https://www.dna.fr/politique/2026/12/10/trottinettes-bannies-en-centre-ville-le-pragmatisme-m-a-conduit-a-prendre-cette-decision-declare-le-maire",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-10T18:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Saverne : vie municipale",
-    "origine": "regles"
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-10T18:00:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Édouard Geffray",
-      "photo": "photos/personnalites/edouard-geffray.jpg",
-      "photoHd": "photos/personnalites/hd/edouard-geffray.jpg",
-      "credit": "Ministère de l'Éducation Nationale, Licence Ouverte, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "gouvernement",
-    "vignette": "education"
-   },
-   "articles": [
-    {
-     "titre": "Interview. Mouvement lycéen : blessés, retard scolaire... le ministre de l'Éducation Édouard Geffray revient sur la crise",
-     "url": "https://www.dna.fr/education/2026/12/10/mouvement-lyceen-blesses-retard-scolaire-le-ministre-de-l-education-edouard-geffray-revient-sur-la-crise",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-10T18:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Gouvernement : ce qu'il faut savoir sur la mobilisation lycéenne",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Gouvernement",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Édouard Geffray : ministre de l’éducation nationale",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "La Dépêche"
-   ],
-   "derniere": "2026-12-10T17:58:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "François Hollande",
-      "photo": "photos/deputes/PA1654.jpg",
-      "photoHd": "photos/deputes/hd/PA1654.jpg",
-      "parti": "SOC",
-      "lien": "#depute-PA1654",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : \"Je suis candidat... À la dictée\", François Hollande entretient toujours le flou sur ses intentions",
-     "url": "https://www.ladepeche.fr/2026/12/10/presidentielle-2027-je-suis-candidat-a-la-dictee-francois-hollande-entretient-toujours-le-flou-sur-ses-intentions-13696558.php",
-     "media": "La Dépêche",
-     "date": "2026-12-10T17:58:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "François Hollande : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "François Hollande : député SOC (Corrèze)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "20 Minutes"
-   ],
-   "derniere": "2026-12-10T17:57:02.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : Les nouvelles accusations d’antisémitisme peuvent-elles affaiblir Jean-Luc Mélenchon ?",
-     "url": "https://www.20minutes.fr/politique/4269129-20261210-presidentielle-2027-nouvelles-accusations-antisemitisme-peuvent-elles-affaiblir-jean-luc-melenchon?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-10T17:57:02.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Présidentielle 2027 : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Mélenchon 17–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Libération"
-   ],
-   "derniere": "2026-12-10T17:56:18.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Raphaël Glucksmann",
-      "photo": "photos/personnalites/raphael-glucksmann.jpg",
-      "photoHd": "photos/personnalites/hd/raphael-glucksmann.jpg",
-      "parti": "PP",
-      "credit": "Librairie Mollat, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "SOC"
-    ],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget 2027 : face à des députés socialistes divisés sur la censure, Raphaël Glucksmann préfère rester au sec",
-     "url": "https://www.liberation.fr/politique/raphael-glucksmann-est-contre-la-censure-du-gouvernement-lecornu-sur-le-budget-au-motif-de-la-stabilite-20261210_QJ5YDEGEOFA7VHPQZBFIZ3OIEY/",
-     "media": "Libération",
-     "date": "2026-12-10T17:56:18.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Assemblée nationale : réponse sur les finances publiques",
-    "origine": "regles"
-   },
-   "fait": "Face à des députés socialistes divisés sur la censure",
-   "accroche": "Face à des députés socialistes divisés sur la censure",
-   "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Mediapart"
-   ],
-   "derniere": "2026-12-10T17:55:45.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "«Lisnard, c’est la France des héritiers»",
-     "url": "https://www.mediapart.fr/journal/economie-et-social/101226/lisnard-c-est-la-france-des-heritiers",
-     "media": "Mediapart",
-     "date": "2026-12-10T17:55:45.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Valeurs actuelles"
-   ],
-   "derniere": "2026-12-10T17:55:29.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     },
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Sondage : « Percée spectaculaire » de David Lisnard, qui séduit l’électorat de Marine Le Pen",
-     "url": "https://www.valeursactuelles.com/politique/sondage-percee-spectaculaire-de-david-lisnard-qui-seduit-lelectorat-de-marine-le-pen",
-     "media": "Valeurs actuelles",
-     "date": "2026-12-10T17:55:29.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Pen 31–33 %, Lisnard 16–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "RFI"
-   ],
-   "derniere": "2026-12-10T17:53:08.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Après le grand arrachage, les viticulteurs français face à l'inconnu",
-     "url": "https://www.rfi.fr/fr/podcasts/grand-reportage/20261210-apr%C3%A8s-le-grand-arrachage-les-viticulteurs-fran%C3%A7ais-face-%C3%A0-l-inconnu",
-     "media": "RFI",
-     "date": "2026-12-10T17:53:08.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
   }
  ]
 }
