@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-12-11T19:35:35.250Z",
+ "lastUpdated": "2026-12-11T19:40:50.247Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
    "nom": "franceinfo",
    "site": "https://www.francetvinfo.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Monde",
@@ -159,6 +159,7 @@
     "motions"
    ],
    "medias": [
+    "Sud Ouest",
     "Le Progrès",
     "L'Est républicain",
     "Le Monde",
@@ -168,7 +169,6 @@
     "Le Dauphiné libéré",
     "BFMTV",
     "France Inter",
-    "Sud Ouest",
     "Dernières Nouvelles d'Alsace",
     "Libération",
     "Public Sénat",
@@ -184,6 +184,7 @@
    ],
    "mediasDistincts": 17,
    "sources": [
+    "Sud Ouest",
     "EBRA",
     "Le Monde",
     "La Dépêche",
@@ -191,7 +192,6 @@
     "Le Figaro",
     "BFMTV",
     "France Inter",
-    "Sud Ouest",
     "Libération",
     "Public Sénat",
     "Groupe Bolloré",
@@ -202,9 +202,15 @@
     "Mediapart",
     "France Médias Monde"
    ],
-   "nb": 86,
-   "derniere": "2026-12-11T19:25:14.000Z",
+   "nb": 85,
+   "derniere": "2026-12-11T19:26:35.000Z",
    "articles": [
+    {
+     "media": "Sud Ouest",
+     "titre": "Budget 2027 : le gouvernement écarte le risque de crise financière après un compromis sur les retraites",
+     "url": "https://www.sudouest.fr/politique/sebastien-lecornu/budget-2027-le-gouvernement-ecarte-le-risque-de-crise-financiere-apres-un-compromis-sur-les-retraites-31884723.php",
+     "date": "2026-12-11T19:26:35.000Z"
+    },
     {
      "media": "Le Progrès",
      "titre": "Feyzin. Le budget 2027 au menu du dernier conseil municipal",
@@ -259,12 +265,6 @@
      "titre": "Budget 2027, la France sous 49.3",
      "url": "https://www.radiofrance.fr/franceinter/podcasts/le-telephone-sonne/le-18-20-le-telephone-sonne-du-vendredi-11-decembre-2026-8379004",
      "date": "2026-12-11T18:19:00.000Z"
-    },
-    {
-     "media": "Sud Ouest",
-     "titre": "Île de Ré : logement, climat, budget… les grandes orientations de la Communauté de communes jusqu’en 2032",
-     "url": "https://www.sudouest.fr/charente-maritime/ile-de-re/ile-de-re-logement-climat-budget-les-grandes-orientations-de-la-communaute-de-communes-jusqu-en-2032-31872899.php",
-     "date": "2026-12-11T18:15:00.000Z"
     },
     {
      "media": "Dernières Nouvelles d'Alsace",
@@ -387,14 +387,15 @@
     "L'Obs",
     "La Croix"
    ],
-   "nb": 72,
-   "derniere": "2026-12-11T19:34:02.000Z",
+   "nb": 74,
+   "derniere": "2026-12-11T19:37:36.000Z",
    "articles": [
     {
      "media": "BFMTV",
-     "titre": "DIRECT. Présidentielle: suivez l'entretien d'Édouard Philippe sur BFMTV",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-l-assemblee-nationale-examine-les-deux-motions-de-censure-de-la-gauche-le-gouvernement-joue-sa-survie_LN-202612110118.html",
-     "date": "2026-12-11T19:34:02.000Z"
+     "titre": "\"Je n'ai qu'une société qui est en France\", assure Dominique de Villepin, candidat à la présidentielle, à propos de l'enquête du journal Le Point",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-n-ai-qu-une-societe-qui-est-en-france-assure-dominique-de-villepin-candidat-a-la-presidentielle-a-propos-de-l-enquete-du-journal-le-point_VN-202612110806.html",
+     "date": "2026-12-11T19:37:36.000Z",
+     "video": true
     },
     {
      "media": "Sud Ouest",
@@ -501,39 +502,39 @@
    ]
   },
   {
-   "id": "maire",
-   "titre": "Maire",
+   "id": "comptes",
+   "titre": "Comptes",
    "motifs": [
-    "maire",
-    "entendu",
-    "emploi"
+    "comptes"
    ],
    "medias": [
     "La Dépêche",
-    "Sud Ouest",
-    "Le Monde",
-    "Libération",
-    "Dernières Nouvelles d'Alsace",
     "Nice-Matin",
-    "Le Dauphiné libéré",
-    "L'Est républicain",
-    "Mediapart",
+    "BFMTV",
+    "Sud Ouest",
     "RFI",
+    "L'Obs",
+    "Le Figaro",
+    "Libération",
+    "Hugo Décrypte",
+    "Public Sénat",
     "Le JDD"
    ],
-   "mediasDistincts": 9,
+   "mediasDistincts": 11,
    "sources": [
     "La Dépêche",
-    "Sud Ouest",
-    "Le Monde",
-    "Libération",
-    "EBRA",
     "Nice-Matin",
-    "Mediapart",
+    "BFMTV",
+    "Sud Ouest",
     "RFI",
+    "L'Obs",
+    "Le Figaro",
+    "Libération",
+    "Hugo Décrypte",
+    "Public Sénat",
     "Le JDD"
    ],
-   "nb": 22,
+   "nb": 15,
    "derniere": "2026-12-11T19:05:35.000Z",
    "articles": [
     {
@@ -543,36 +544,6 @@
      "date": "2026-12-11T19:05:35.000Z"
     },
     {
-     "media": "Sud Ouest",
-     "titre": "Réseau postal : le gouvernement promet aux maires une hausse de la compensation financière",
-     "url": "https://www.sudouest.fr/france/reseau-postal-le-gouvernement-promet-aux-maires-une-hausse-de-la-compensation-financiere-31884486.php",
-     "date": "2026-12-11T18:40:13.000Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Le maire de Saint-Denis, Bally Bagayoko, entendu dans l’enquête du Parquet national financier sur son emploi à la RATP",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-maire-de-saint-denis-bally-bagayoko-entendu-dans-l-enquete-du-parquet-national-financier-sur-son-emploi-a-la-ratp_6820766_823448.html",
-     "date": "2026-12-11T18:39:25.000Z"
-    },
-    {
-     "media": "Libération",
-     "titre": "Bally Bagayoko entendu par la justice sur son emploi à la RATP",
-     "url": "https://www.liberation.fr/societe/police-justice/bally-bagayoko-entendu-par-la-justice-sur-son-emploi-a-la-ratp-20261211_KYZAIJTPFZDH5FOJ3JDJA5UFXY/",
-     "date": "2026-12-11T18:15:42.000Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Présidentielle 2027 : Edouard Philippe, en visite à Berlin, joue de sa germanophilie et entend renforcer sa stature d’homme d’Etat",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/11/presidentielle-2027-edouard-philippe-en-visite-a-berlin-joue-de-sa-germanophilie-et-entend-renforcer-sa-stature-d-homme-d-etat_6820760_823448.html",
-     "date": "2026-12-11T18:03:22.000Z"
-    },
-    {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Mulhouse. Le maire et sa majorité « élaguent » ou décalent les gros projets portés lors du précédent mandat",
-     "url": "https://www.dna.fr/politique/2026/12/11/le-maire-et-sa-majorite-elaguent-ou-decalent-les-gros-projets-portes-lors-du-precedent-mandat",
-     "date": "2026-12-11T18:03:00.000Z"
-    },
-    {
      "media": "Nice-Matin",
      "titre": "« Il a vidé le compte en banque avant d’engager les travaux » : l’élue écologiste Juliette Chesnel-Le Roux juge les premiers mois de mandat du maire de Nice Éric Ciotti",
      "url": "https://www.nicematin.com/societe/politique/video-il-a-vide-le-compte-en-banque-avant-d-engager-les-travaux-l-elue-ecologiste-juliette-chesnel-le-roux-juge-les-premiers-mois-de-mandat-d-eric-ciotti-10774450",
@@ -580,53 +551,87 @@
      "video": true
     },
     {
-     "media": "Le Monde",
-     "titre": "Le maire de Marseille, Benoît Payan, entendu par la gendarmerie après une plainte pour « acte d’intimidation à l’égard d’un élu » varois",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-maire-de-marseille-benoit-payan-entendu-par-la-gendarmerie-apres-une-plainte-pour-acte-d-intimidation-a-l-egard-d-un-elu-varois_6820754_823448.html",
-     "date": "2026-12-11T17:58:07.000Z"
+     "media": "BFMTV",
+     "titre": "Budget: David Amiel, ministre de l'Action et des Comptes publics, prend la parole sur BFMTV",
+     "url": "https://www.bfmtv.com/politique/gouvernement/video-budget-david-amiel-ministre-de-l-action-et-des-comptes-publics-prend-la-parole-sur-bfmtv_VN-202612110724.html",
+     "date": "2026-12-11T17:41:51.000Z",
+     "video": true
     },
     {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Seine-Saint-Denis. Emploi à la RATP : le maire LFI de Saint-Denis Bally Bagayoko entendu par le parquet national financier",
-     "url": "https://www.dna.fr/faits-divers-justice/2026/12/11/emploi-a-la-ratp-le-maire-de-saint-denis-bally-bagayoko-entendu-par-le-parquet-national-financier",
-     "date": "2026-12-11T17:53:00.000Z"
+     "media": "BFMTV",
+     "titre": "\"Il y a un effort important qui est demandé aux retraités\", estime David Amiel, ministre de l'Action et des Comptes publics",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-y-a-un-effort-important-qui-est-demande-aux-retraites-estime-david-amiel-ministre-de-l-action-et-des-comptes-publics_VN-202612110717.html",
+     "date": "2026-12-11T17:37:17.000Z",
+     "video": true
     },
     {
-     "media": "Le Dauphiné libéré",
-     "titre": "Seine-Saint-Denis. Emploi à la RATP : le maire LFI de Saint-Denis Bally Bagayoko entendu par le parquet national financier",
-     "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/11/emploi-a-la-ratp-le-maire-de-saint-denis-bally-bagayoko-entendu-par-le-parquet-national-financier",
-     "date": "2026-12-11T17:53:00.000Z"
+     "media": "BFMTV",
+     "titre": "Budget: \"Ceux qui croient en leur chance à l'élection présidentielle n'ont pas intérêt à avoir une censure\", estime David Amiel, ministre de l'Action et des Comptes publics",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-budget-ceux-qui-croient-en-leur-chance-a-l-election-presidentielle-n-ont-pas-interet-a-avoir-une-censure-estime-david-amiel-ministre-de-l-action-et-des-comptes-publics_VN-202612110706.html",
+     "date": "2026-12-11T17:31:51.000Z",
+     "video": true
     },
     {
-     "media": "L'Est républicain",
-     "titre": "Seine-Saint-Denis. Emploi à la RATP : le maire LFI de Saint-Denis Bally Bagayoko entendu par le parquet national financier",
-     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/11/emploi-a-la-ratp-le-maire-de-saint-denis-bally-bagayoko-entendu-par-le-parquet-national-financier",
-     "date": "2026-12-11T17:53:00.000Z"
-    },
-    {
-     "media": "Mediapart",
-     "titre": "Un droit de réponse de la maire du Grand-Bornand",
-     "url": "https://www.mediapart.fr/journal/ecologie/111226/un-droit-de-reponse-de-la-maire-du-grand-bornand",
-     "date": "2026-12-11T15:22:01.000Z"
+     "media": "Sud Ouest",
+     "titre": "INFO « SUD OUEST ». Le maire de Biarritz, Serge Blanco, n’a pas déposé ses comptes de campagne à temps",
+     "url": "https://www.sudouest.fr/pyrenees-atlantiques/biarritz/info-sud-ouest-le-maire-de-biarritz-serge-blanco-n-a-pas-depose-ses-comptes-de-campagne-a-temps-31881076.php",
+     "date": "2026-12-11T16:20:00.000Z"
     },
     {
      "media": "RFI",
-     "titre": "Caroline Knecht: juger, traduire et entendre les voix des exilés, dans le livre «Ainsi la Cour décide»",
-     "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-culture/20261210-caroline-knecht-juger-traduire-et-entendre-les-voix-des-exil%C3%A9s-dans-le-livre-ainsi-la-cour-d%C3%A9cide",
-     "date": "2026-12-10T23:05:12.000Z"
+     "titre": "Droit de vote à 16 ans: «Il est temps de compter avec les jeunes», défend le sociologue Loïc Blondiaux",
+     "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261211-droit-de-vote-%C3%A0-16-ans-il-est-temps-de-compter-avec-les-jeunes-d%C3%A9fend-le-sociologue-lo%C3%AFc-blondiaux",
+     "date": "2026-12-11T16:08:25.000Z"
+    },
+    {
+     "media": "L'Obs",
+     "titre": "Mediapart révèle des posts antisémites et complotistes partagés sur les comptes Facebook de Mélenchon",
+     "url": "https://www.nouvelobs.com/politique/20261210.OBS192310/mediapart-revele-des-posts-antisemites-et-complotistes-partages-sur-les-comptes-facebook-de-melenchon.html",
+     "date": "2026-12-11T13:44:35.000Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Frais bancaires supprimés, rémunération des comptes courants… Marine Le Pen peut-elle tenir ses promesses aux épargnants ?",
+     "url": "https://www.lefigaro.fr/societes/frais-bancaires-supprimes-remuneration-des-comptes-courants-marine-le-pen-peut-elle-tenir-ses-promesses-aux-epargnants-20261211",
+     "date": "2026-12-11T10:42:46.000Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Présidentielle 2027 : quels candidats comptent le plus de macronistes dans leurs équipes de campagne ?",
+     "url": "https://www.liberation.fr/checknews/presidentielle-2027-quels-candidats-comptent-le-plus-de-macronistes-dans-leurs-equipes-de-campagne-20261211_AHVII43FBFBKXBMFTU25QNNCNE/",
+     "date": "2026-12-11T10:10:02.000Z"
+    },
+    {
+     "media": "Nice-Matin",
+     "titre": "« Nous ne laisserons rien ni personne saboter ce pays », « C’est indigne », « Je prends mon indépendance » : règlements de compte et interruption de séance dès le début de l’examen du budget à Monaco",
+     "url": "https://www.nicematin.com/societe/politique/nous-ne-laisserons-rien-ni-personne-saboter-ce-pays-c-est-indigne-je-prends-mon-independance-reglements-de-compte-et-interruption-de-seance-des-le-debut-de-l-examen-du-budget-a-monaco-10774281",
+     "date": "2026-12-10T21:08:56.000Z"
+    },
+    {
+     "media": "Hugo Décrypte",
+     "titre": "Le compte TikTok de V2 à l’origine du 17/10 vient d’être bloqué après un signalement de la police",
+     "url": "https://www.youtube.com/shorts/--iS8pmkYwE",
+     "date": "2026-12-10T17:07:27.000Z",
+     "video": true
+    },
+    {
+     "media": "Public Sénat",
+     "titre": "Posts antisémites relayés par le compte Facebook de Jean-Luc Mélenchon : Eric Coquerel affirme qu’il s’agit « d’erreurs »",
+     "url": "https://www.publicsenat.fr/actualites/politique/posts-antisemites-relayes-par-le-compte-facebook-de-jean-luc-melenchon-eric-coquerel-affirme-quil-sagit-derreurs",
+     "date": "2026-12-10T09:29:45.000Z"
     },
     {
      "media": "Le JDD",
-     "titre": "Marche blanche pour Valentin, Emmanuel Macron aux Antilles... Les 4 infos dont vous allez entendre parler demain",
-     "url": "https://www.lejdd.fr/Societe/marche-blanche-pour-valentin-emmanuel-macron-aux-antilles-les-4-infos-dont-vous-allez-entendre-parler-demain-a-publier-le-10-decembre-190989",
-     "date": "2026-12-10T14:59:22.000Z"
+     "titre": "Des contenus antisémites sur les comptes Facebook de Mélenchon embarrassent LFI",
+     "url": "https://www.lejdd.fr/politique/des-contenus-antisemites-sur-les-comptes-facebook-de-melenchon-embarrassent-lfi-191007",
+     "date": "2026-12-10T06:32:08.000Z"
     }
    ]
   }
  ],
  "sujets": [
   {
-   "medias": 6,
+   "medias": 5,
    "mediasDistincts": 4,
    "sources": [
     "Le Monde",
@@ -664,12 +669,6 @@
     },
     {
      "titre": "Seine-Saint-Denis. Emploi à la RATP : le maire LFI de Saint-Denis Bally Bagayoko entendu par le parquet national financier",
-     "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/11/emploi-a-la-ratp-le-maire-de-saint-denis-bally-bagayoko-entendu-par-le-parquet-national-financier",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-11T17:53:00.000Z"
-    },
-    {
-     "titre": "Seine-Saint-Denis. Emploi à la RATP : le maire LFI de Saint-Denis Bally Bagayoko entendu par le parquet national financier",
      "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/11/emploi-a-la-ratp-le-maire-de-saint-denis-bally-bagayoko-entendu-par-le-parquet-national-financier",
      "media": "L'Est républicain",
      "date": "2026-12-11T17:53:00.000Z"
@@ -682,8 +681,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Maire",
-    "origine": "dossier"
+    "titre": "National financier",
+    "origine": "recoupement"
    },
    "rubrique": "Justice"
   },
@@ -856,61 +855,10 @@
     }
    ],
    "titrePropre": {
-    "titre": "Posts antisémites",
-    "origine": "recoupement"
+    "titre": "Comptes",
+    "origine": "dossier"
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 3,
-   "sources": [
-    "Libération",
-    "France 24",
-    "Europe 1"
-   ],
-   "derniere": "2026-12-11T10:53:29.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "gouvernement",
-    "vignette": "elysee"
-   },
-   "articles": [
-    {
-     "titre": "Mort de Ginette Kolinka : Emmanuel Macron va présider une cérémonie d'hommage national à la survivante d'Auschwitz",
-     "url": "https://www.europe1.fr/societe/mort-de-ginette-kolinka-emmanuel-macron-va-presider-une-ceremonie-dhommage-national-a-la-survivante-dauschwitz-1255754?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-11T06:56:45.000Z"
-    },
-    {
-     "titre": "Mort de Ginette Kolinka, survivante d’Auschwitz : l’Elysée annonce une cérémonie d’hommage national présidée par Macron",
-     "url": "https://www.liberation.fr/sciences/histoire/mort-de-ginette-kolinka-survivante-dauschwitz-lelysee-annonce-une-ceremonie-dhommage-national-presidee-par-macron-20261211_HFBIT3PX35AK3IAGIG6GK7LGSY/",
-     "media": "Libération",
-     "date": "2026-12-11T10:53:29.000Z"
-    },
-    {
-     "titre": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka, infatigable passeuse de mémoire",
-     "url": "https://www.france24.com/fr/france/20261211-emmanuel-macron-hommage-national-ginette-kolinka-infatigable-passeuse-m%C3%A9moire",
-     "media": "France 24",
-     "date": "2026-12-11T09:12:34.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Hommage national",
-    "origine": "recoupement"
-   },
-   "fait": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka",
-   "accroche": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka",
-   "essentiel": "Mort de Ginette Kolinka : Emmanuel Macron va présider une cérémonie d'hommage national à la survivante d'Auschwitz. Trois médias en parlent : Europe 1, Libération et France 24.",
-   "rubrique": "Gouvernement"
   },
   {
    "medias": 3,
@@ -1125,58 +1073,6 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "BFMTV",
-    "Le Monde"
-   ],
-   "derniere": "2026-12-11T19:22:11.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Emmanuel Macron arrive en Martinique, première étape d'un déplacement de trois jours aux Antilles",
-     "url": "https://www.bfmtv.com/politique/video-emmanuel-macron-arrive-en-martinique-premiere-etape-d-un-deplacement-de-trois-jours-aux-antilles_VN-202612110711.html",
-     "media": "BFMTV",
-     "date": "2026-12-11T17:34:17.000Z",
-     "video": true
-    },
-    {
-     "titre": "Emmanuel Macron est arrivé en Martinique ce vendredi pour une tournée de trois jours aux Antilles",
-     "url": "https://www.bfmtv.com/politique/video-emmanuel-macron-est-arrive-en-martinique-ce-vendredi-pour-une-tournee-de-trois-jours-aux-antilles_VN-202612110800.html",
-     "media": "BFMTV",
-     "date": "2026-12-11T19:22:11.000Z",
-     "video": true
-    },
-    {
-     "titre": "EN DIRECT : en déplacement aux Antilles, Emmanuel Macron doit prononcer un discours",
-     "url": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-en-deplacement-aux-antilles-emmanuel-macron-doit-prononcer-un-discours_6819389_823448.html",
-     "media": "Le Monde",
-     "date": "2026-12-11T19:17:13.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Trois jours",
-    "origine": "recoupement"
-   },
-   "fait": "Emmanuel Macron doit prononcer un discours",
-   "accroche": "Emmanuel Macron doit prononcer un discours",
-   "essentiel": "Emmanuel Macron doit prononcer un discours. Emmanuel Macron arrive en Martinique, première étape d'un déplacement de trois jours aux Antilles. Deux médias en parlent : BFMTV et Le Monde.",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
     "Le Monde",
     "BFMTV"
    ],
@@ -1252,66 +1148,6 @@
     "generique": true
    },
    "rubrique": "Justice"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "La Dépêche",
-    "BFMTV"
-   ],
-   "derniere": "2026-12-11T19:02:13.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "LFI",
-     "SOC"
-    ],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "DIRECT. Budget 2027 : troisième 49.3 déclenché en deux jours par Sébastien Lecornu, LFI et le PS déposent une nouvelle motion de censure",
-     "url": "https://www.ladepeche.fr/2026/12/11/direct-presidentielle-2027-david-lisnard-cest-javier-milei-en-personne-avec-lui-ce-sera-la-fin-de-lecole-publique-declare-jean-luc-melenchon-13697782.php",
-     "media": "La Dépêche",
-     "date": "2026-12-11T19:02:13.000Z"
-    },
-    {
-     "titre": "Budget 2027 : LFI et le PS déposent chacun une nouvelle motion de censure après le recours au 49.3 sur la première partie du projet de loi de finances",
-     "url": "https://www.bfmtv.com/politique/parti-socialiste/video-budget-2027-lfi-et-le-ps-deposent-chacun-une-nouvelle-motion-de-censure-apres-le-recours-au-49-3-sur-la-premiere-partie-du-projet-de-loi-de-finances_VN-202612110628.html",
-     "media": "BFMTV",
-     "date": "2026-12-11T15:57:14.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Nouvelle motion de censure",
-    "origine": "recoupement"
-   },
-   "accroche": "Sébastien Lecornu, La France insoumise et le Parti socialiste déposent une nouvelle vote pour renverser le Gouvernement",
-   "essentiel": "Sébastien Lecornu, La France insoumise et le Parti socialiste déposent une nouvelle vote pour renverser le Gouvernement. Deux médias en parlent : La Dépêche et BFMTV.",
-   "fait": "Sébastien Lecornu, La France insoumise et le Parti socialiste déposent une nouvelle vote pour renverser le Gouvernement",
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    },
-    {
-     "type": "agenda",
-     "texte": "À l'ordre du jour de l'Assemblée le 11 décembre",
-     "source": "Assemblée nationale (agenda officiel)"
-    }
-   ]
   },
   {
    "medias": 2,
@@ -1801,6 +1637,50 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
+    "Libération",
+    "France 24"
+   ],
+   "derniere": "2026-12-11T10:53:29.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "gouvernement",
+    "vignette": "elysee"
+   },
+   "articles": [
+    {
+     "titre": "Mort de Ginette Kolinka, survivante d’Auschwitz : l’Elysée annonce une cérémonie d’hommage national présidée par Macron",
+     "url": "https://www.liberation.fr/sciences/histoire/mort-de-ginette-kolinka-survivante-dauschwitz-lelysee-annonce-une-ceremonie-dhommage-national-presidee-par-macron-20261211_HFBIT3PX35AK3IAGIG6GK7LGSY/",
+     "media": "Libération",
+     "date": "2026-12-11T10:53:29.000Z"
+    },
+    {
+     "titre": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka, infatigable passeuse de mémoire",
+     "url": "https://www.france24.com/fr/france/20261211-emmanuel-macron-hommage-national-ginette-kolinka-infatigable-passeuse-m%C3%A9moire",
+     "media": "France 24",
+     "date": "2026-12-11T09:12:34.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Hommage national",
+    "origine": "recoupement"
+   },
+   "fait": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka",
+   "accroche": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka",
+   "essentiel": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka, infatigable passeuse de mémoire. Mort de Ginette Kolinka, survivante d’Auschwitz : l’Elysée annonce une cérémonie d’hommage national présidée par Macron. Deux médias en parlent : Libération et France 24.",
+   "rubrique": "Gouvernement"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
     "20 Minutes",
     "Libération"
    ],
@@ -2072,51 +1952,6 @@
    "medias": 2,
    "mediasDistincts": 1,
    "sources": [
-    "Valeurs actuelles / Sud Ouest"
-   ],
-   "derniere": "2026-12-11T18:00:19.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Delogu",
-      "photo": "photos/deputes/PA793464.jpg",
-      "photoHd": "photos/deputes/hd/PA793464.jpg",
-      "parti": "LFI",
-      "lien": "#depute-PA793464",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "LFI"
-    ],
-    "theme": "justice",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et un an d’inéligibilité",
-     "url": "https://www.valeursactuelles.com/regions/provence-alpes-cote-dazur/bouches-du-rhone/marseille/politique/le-depute-lfi-sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis-et-un-an-dineligibilite",
-     "media": "Valeurs actuelles",
-     "date": "2026-12-11T18:00:19.000Z"
-    },
-    {
-     "titre": "Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et un an d’inéligibilité",
-     "url": "https://www.sudouest.fr/justice/le-depute-lfi-sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis-et-un-an-d-ineligibilite-31880033.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-11T14:25:15.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Justice : actualité de la justice",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Justice"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 1,
-   "sources": [
     "Groupe Bolloré"
    ],
    "derniere": "2026-12-11T17:00:06.000Z",
@@ -2258,6 +2093,207 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-11T19:39:02.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "assemblee",
+    "vignette": "education"
+   },
+   "articles": [
+    {
+     "titre": "Assemblée plénière de la Région Sud. La Région Sud ne lâche pas ses lycées",
+     "url": "https://www.ledauphine.com/politique/2026/12/11/la-region-sud-ne-lache-pas-ses-lycees",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-11T19:39:02.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Région : ce qu'il faut savoir sur la mobilisation lycéenne",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Assemblée nationale"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-11T19:37:36.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Dominique de Villepin",
+      "photo": "photos/personnalites/dominique-de-villepin.jpg",
+      "photoHd": "photos/personnalites/hd/dominique-de-villepin.jpg",
+      "parti": "LFH",
+      "credit": "Georges Seguin (Okki), CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "justice",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "\"Je n'ai qu'une société qui est en France\", assure Dominique de Villepin, candidat à la présidentielle, à propos de l'enquête du journal Le Point",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-je-n-ai-qu-une-societe-qui-est-en-france-assure-dominique-de-villepin-candidat-a-la-presidentielle-a-propos-de-l-enquete-du-journal-le-point_VN-202612110806.html",
+     "media": "BFMTV",
+     "date": "2026-12-11T19:37:36.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Présidentielle 2027 : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-11T19:35:25.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Visan. La création d’une zone refuge en cas d’inondation est prévue au camping de l’Hérein",
+     "url": "https://www.ledauphine.com/politique/2026/12/11/la-creation-d-une-zone-refuge-en-cas-d-inondation-est-prevue-au-camping-de-l-herein",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-11T19:35:25.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Visan : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "La création d’une zone refuge en cas d’inondation est prévue au camping de l’Hérein",
+   "accroche": "La création d’une zone refuge en cas d’inondation est prévue au camping de l’Hérein",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-11T19:35:25.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Valréas. Le Syndicat mixte du Lez prévoit 120 km de travaux le long des cours d’eau",
+     "url": "https://www.ledauphine.com/politique/2026/12/11/le-syndicat-mixte-du-lez-prevoit-120-km-de-travaux-le-long-des-cours-d-eau",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-11T19:35:25.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Syndicats : ce qu'il faut savoir sur l'environnement",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Le Syndicat mixte du Lez prévoit 120 km de travaux le long des cours d’eau",
+   "accroche": "Le Syndicat mixte du Lez prévoit 120 km de travaux le long des cours d’eau",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-11T19:35:25.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Grillon. Le projet de loi de finances de l’État pourrait entraîner 70 000 € de perte",
+     "url": "https://www.ledauphine.com/politique/2026/12/11/le-projet-de-loi-de-finances-de-l-etat-pourrait-entrainer-70-000-de-perte",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-11T19:35:25.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Grillon : finances locales",
+    "origine": "regles"
+   },
+   "rubrique": "Budget"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-11T19:34:23.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     },
+     {
+      "nom": "Dominique de Villepin",
+      "photo": "photos/personnalites/dominique-de-villepin.jpg",
+      "photoHd": "photos/personnalites/hd/dominique-de-villepin.jpg",
+      "parti": "LFH",
+      "credit": "Georges Seguin (Okki), CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Dominique de Villepin, candidat à la présidentielle, estime que \"nous tournerons une page sur le plan de la politique étrangère avec le départ d'Emmanuel Macron\"",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dominique-de-villepin-candidat-a-la-presidentielle-estime-que-nous-tournerons-une-page-sur-le-plan-de-la-politique-etrangere-avec-le-depart-d-emmanuel-macron_VN-202612110803.html",
+     "media": "BFMTV",
+     "date": "2026-12-11T19:34:23.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Dominique de Villepin : déclaration sur la présidentielle de 2027",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Villepin 2 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "BFMTV"
    ],
    "derniere": "2026-12-11T19:34:02.000Z",
@@ -2301,6 +2337,35 @@
      "source": "Wikipédia (infobox du parti)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-11T19:26:35.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Budget 2027 : le gouvernement écarte le risque de crise financière après un compromis sur les retraites",
+     "url": "https://www.sudouest.fr/politique/sebastien-lecornu/budget-2027-le-gouvernement-ecarte-le-risque-de-crise-financiere-apres-un-compromis-sur-les-retraites-31884723.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-11T19:26:35.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Budget",
+    "origine": "dossier"
+   },
+   "fait": "Le gouvernement écarte le risque de crise financière après un compromis sur les retraites",
+   "accroche": "Le gouvernement écarte le risque de crise financière après un compromis sur les retraites",
+   "rubrique": "Budget"
   },
   {
    "medias": 1,
@@ -2357,6 +2422,49 @@
    "fait": "Deux nouveaux pôles de santé annoncés d’ici le printemps 2027",
    "accroche": "Deux nouveaux pôles de santé annoncés d’ici le printemps 2027",
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-11T19:22:11.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Emmanuel Macron est arrivé en Martinique ce vendredi pour une tournée de trois jours aux Antilles",
+     "url": "https://www.bfmtv.com/politique/video-emmanuel-macron-est-arrive-en-martinique-ce-vendredi-pour-une-tournee-de-trois-jours-aux-antilles_VN-202612110800.html",
+     "media": "BFMTV",
+     "date": "2026-12-11T19:22:11.000Z",
+     "video": true
+    },
+    {
+     "titre": "Emmanuel Macron arrive en Martinique, première étape d'un déplacement de trois jours aux Antilles",
+     "url": "https://www.bfmtv.com/politique/video-emmanuel-macron-arrive-en-martinique-premiere-etape-d-un-deplacement-de-trois-jours-aux-antilles_VN-202612110711.html",
+     "media": "BFMTV",
+     "date": "2026-12-11T17:34:17.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2480,6 +2588,41 @@
     "origine": "regles"
    },
    "rubrique": "Justice"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Monde"
+   ],
+   "derniere": "2026-12-11T19:17:13.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "EN DIRECT : en déplacement aux Antilles, Emmanuel Macron appelle à intensifier la lutte contre le narcotrafic dans les territoires ultramarins",
+     "url": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-en-deplacement-aux-antilles-emmanuel-macron-doit-prononcer-un-discours_6819389_823448.html",
+     "media": "Le Monde",
+     "date": "2026-12-11T19:17:13.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2842,6 +2985,51 @@
      "type": "personnes",
      "texte": "Olivier Becht : député EPR (Haut-Rhin)",
      "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "La Dépêche"
+   ],
+   "derniere": "2026-12-11T19:02:13.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [
+     "LFI",
+     "SOC"
+    ],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "DIRECT. Budget 2027 : troisième 49.3 déclenché en deux jours par Sébastien Lecornu, LFI et le PS déposent une nouvelle motion de censure",
+     "url": "https://www.ladepeche.fr/2026/12/11/direct-presidentielle-2027-david-lisnard-cest-javier-milei-en-personne-avec-lui-ce-sera-la-fin-de-lecole-publique-declare-jean-luc-melenchon-13697782.php",
+     "media": "La Dépêche",
+     "date": "2026-12-11T19:02:13.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Premier ministre : ce qu'il faut savoir sur les finances publiques",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
     }
    ]
   },
@@ -3371,8 +3559,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Maire",
-    "origine": "dossier"
+    "titre": "Gouvernement : ce que disent les médias",
+    "origine": "regles"
    },
    "fait": "Le gouvernement promet aux maires une hausse de la compensation financière",
    "accroche": "Le gouvernement promet aux maires une hausse de la compensation financière",
@@ -4112,8 +4300,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
+    "titre": "Île de Ré : finances locales",
+    "origine": "regles"
    },
    "rubrique": "Budget"
   },
@@ -4498,64 +4686,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-11T18:09:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Annonay Rhône Agglo. « Nous avançons depuis sa disparition avec un vide » : les élus et agents rendent hommage à Romain Le Borgne",
-     "url": "https://www.ledauphine.com/politique/2026/12/11/nous-avancons-depuis-sa-disparition-avec-un-vide-les-elus-et-agents-rendent-hommage-a-romain-le-borgne",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-11T18:09:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Annonay Rhône Agglo : vie municipale",
-    "origine": "regles"
-   },
-   "fait": "Les élus et agents rendent hommage à Romain Le Borgne",
-   "accroche": "Les élus et agents rendent hommage à Romain Le Borgne",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-11T18:05:39.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Fini la redevance ordures, ce sera désormais la taxe",
-     "url": "https://www.ledauphine.com/politique/2026/12/11/fini-la-redevance-ordures-ce-sera-desormais-la-taxe",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-11T18:05:39.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Finances publiques : ce que disent les médias",
-    "origine": "regles"
-   },
-   "fait": "Fini la redevance ordures, ce sera la taxe",
-   "accroche": "Fini la redevance ordures, ce sera la taxe",
-   "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Dernières Nouvelles d'Alsace"
    ],
    "derniere": "2026-12-11T18:05:00.000Z",
@@ -4667,10 +4797,49 @@
     }
    ],
    "titrePropre": {
-    "titre": "Maire",
-    "origine": "dossier"
+    "titre": "Mulhouse : vie municipale",
+    "origine": "regles"
    },
    "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Valeurs actuelles"
+   ],
+   "derniere": "2026-12-11T18:00:19.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Delogu",
+      "photo": "photos/deputes/PA793464.jpg",
+      "photoHd": "photos/deputes/hd/PA793464.jpg",
+      "parti": "LFI",
+      "lien": "#depute-PA793464",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [
+     "LFI"
+    ],
+    "theme": "justice",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et un an d’inéligibilité",
+     "url": "https://www.valeursactuelles.com/regions/provence-alpes-cote-dazur/bouches-du-rhone/marseille/politique/le-depute-lfi-sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis-et-un-an-dineligibilite",
+     "media": "Valeurs actuelles",
+     "date": "2026-12-11T18:00:19.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Justice : actualité de la justice",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Justice"
   },
   {
    "medias": 1,
@@ -4706,7 +4875,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Maire",
+    "titre": "Comptes",
     "origine": "dossier"
    },
    "fait": "L’élue écologiste Juliette Chesnel-Le Roux juge les premiers mois de mandat du maire de Nice Éric Ciotti",
@@ -4828,39 +4997,10 @@
     }
    ],
    "titrePropre": {
-    "titre": "Maire",
-    "origine": "dossier"
-   },
-   "rubrique": "Justice"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-11T17:58:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "securite",
-    "vignette": "securite"
-   },
-   "articles": [
-    {
-     "titre": "Saint-Montan. Contre l’insalubrité des logements, une police de l’habitat pourra désormais intervenir",
-     "url": "https://www.ledauphine.com/politique/2026/12/11/contre-l-insalubrite-des-logements-une-police-de-l-habitat-pourra-desormais-intervenir",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-11T17:58:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Saint-Montan : sécurité",
+    "titre": "Justice : ce que disent les médias",
     "origine": "regles"
    },
-   "fait": "Contre l’insalubrité des logements, une police de l’habitat pourra intervenir",
-   "accroche": "Contre l’insalubrité des logements, une police de l’habitat pourra intervenir",
-   "rubrique": "Sécurité"
+   "rubrique": "Justice"
   },
   {
    "medias": 1,
@@ -4889,188 +5029,6 @@
      "media": "BFMTV",
      "date": "2026-12-11T17:56:45.000Z",
      "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "20 Minutes"
-   ],
-   "derniere": "2026-12-11T17:56:33.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Clémence Guetté",
-      "photo": "photos/deputes/PA795310.jpg",
-      "photoHd": "photos/deputes/hd/PA795310.jpg",
-      "parti": "LFI",
-      "lien": "#depute-PA795310",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "LFI"
-    ],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : Pas de « Grand Oral » pour Clémence Guetté… Les relations entre BFMTV et LFI se tendent à nouveau",
-     "url": "https://www.20minutes.fr/politique/4269510-20261211-presidentielle-2027-grand-oral-clemence-guette-relations-entre-bfmtv-lfi-tendent-nouveau?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-11T17:56:33.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Clémence Guetté : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Clémence Guetté : députée LFI (Val-de-Marne)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-11T17:52:59.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "gouvernement",
-    "vignette": "gouvernement"
-   },
-   "articles": [
-    {
-     "titre": "Sébastien Lecornu Premier ministre",
-     "url": "https://www.bfmtv.com/politique/gouvernement/sebastien-lecornu-premier-ministre_DN-202509100375.html",
-     "media": "BFMTV",
-     "date": "2026-12-11T17:52:59.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Premier ministre : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Gouvernement",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-11T17:52:59.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget de l'État: après un nouveau 49.3, qui votera la censure du gouvernement?",
-     "url": "https://www.bfmtv.com/politique/gouvernement/budget-de-l-etat-apres-un-nouveau-49-3-qui-votera-la-censure-du-gouvernement_AV-202612110729.html",
-     "media": "BFMTV",
-     "date": "2026-12-11T17:52:59.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Gouvernement : ce qu'il faut savoir sur les finances publiques",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Qui votera la censure du gouvernement ?",
-   "accroche": "Qui votera la censure du gouvernement ?",
-   "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Obs"
-   ],
-   "derniere": "2026-12-11T17:52:59.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Comment expliquer l’ascension de David Lisnard sur les réseaux sociaux ?",
-     "url": "https://www.nouvelobs.com/politique/20261211.OBS205112/comment-expliquer-l-ascension-de-david-lisnard-sur-les-reseaux-sociaux.html",
-     "media": "L'Obs",
-     "date": "2026-12-11T17:52:59.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Public Sénat"
-   ],
-   "derniere": "2026-12-11T17:52:23.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Sens Public — Sens Public",
-     "url": "https://www.publicsenat.fr/emission/sens-public/sens-public-e83",
-     "media": "Public Sénat",
-     "date": "2026-12-11T17:52:23.000Z"
     }
    ],
    "titrePropre": {
