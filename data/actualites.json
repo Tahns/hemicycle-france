@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-12-12T15:40:48.789Z",
+ "lastUpdated": "2026-12-12T15:45:50.570Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
    "nom": "franceinfo",
    "site": "https://www.francetvinfo.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Monde",
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Parisien",
@@ -461,15 +461,13 @@
    "id": "crise",
    "titre": "Crise",
    "motifs": [
-    "crise",
-    "département"
+    "crise"
    ],
    "medias": [
     "Sud Ouest",
     "Le Monde",
-    "Le Progrès",
     "Mediapart",
-    "Le Dauphiné libéré",
+    "Le Progrès",
     "Dernières Nouvelles d'Alsace",
     "L'Est républicain",
     "Libération",
@@ -481,14 +479,14 @@
    "sources": [
     "Sud Ouest",
     "Le Monde",
-    "EBRA",
     "Mediapart",
+    "EBRA",
     "Libération",
     "Le JDD",
     "France 24",
     "20 Minutes"
    ],
-   "nb": 13,
+   "nb": 10,
    "derniere": "2026-12-12T14:45:42.000Z",
    "articles": [
     {
@@ -504,22 +502,10 @@
      "date": "2026-12-12T13:53:24.000Z"
     },
     {
-     "media": "Le Progrès",
-     "titre": "Jura. Budgets : la chape de plomb nationale épargne pour l’heure le Département",
-     "url": "https://www.leprogres.fr/politique/2026/12/12/budgets-la-chape-de-plomb-nationale-epargne-pour-l-heure-le-departement",
-     "date": "2026-12-12T11:00:00.000Z"
-    },
-    {
      "media": "Mediapart",
      "titre": "En Allemagne, la crise de l’automobile emporte le «modèle rhénan»",
      "url": "https://www.mediapart.fr/journal/economie-et-social/121226/en-allemagne-la-crise-de-l-automobile-emporte-le-modele-rhenan",
      "date": "2026-12-12T08:29:12.000Z"
-    },
-    {
-     "media": "Le Dauphiné libéré",
-     "titre": "Hautes-Alpes. « Faire skier un enfant sur deux du Buëch » : à 11 €, le Département veut donner le goût de la glisse",
-     "url": "https://www.ledauphine.com/economie/2026/12/12/faire-skier-un-enfant-sur-deux-du-buech-a-11-le-departement-veut-donner-le-gout-de-la-glisse",
-     "date": "2026-12-12T07:30:00.000Z"
     },
     {
      "media": "Le Progrès",
@@ -544,12 +530,6 @@
      "titre": "Budget : le risque de censure s’éloigne, Sébastien Lecornu estime que la «crise financière» aussi",
      "url": "https://www.liberation.fr/international/moyen-orient/en-direct-examens-des-motions-de-censure-et-nouveaux-493-suivez-la-journee-chargee-du-gouvernement-lecornu-20261211_LJXKNDFWTJH6FD2D6LNAKVAXPM/",
      "date": "2026-12-11T20:17:07.000Z"
-    },
-    {
-     "media": "Libération",
-     "titre": "Comment le RN est devenu incontournable à Mayotte, le département le plus pauvre de France où Le Pen bat des records",
-     "url": "https://www.liberation.fr/politique/elections/comment-le-rn-est-devenu-incontournable-a-mayotte-le-departement-le-plus-pauvre-de-france-ou-le-pen-bat-des-records-20261212_C4W3AITMCBAA7ASOMO2V5IBTAE/",
-     "date": "2026-12-11T16:05:00.000Z"
     },
     {
      "media": "Le JDD",
@@ -2029,6 +2009,35 @@
     "generique": true
    },
    "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-12T15:39:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Chambéry. « C’est catastrophique pour les Italiens d’ici » : le Comité des Italiens à l‘étranger ferme définitivement ses portes",
+     "url": "https://www.ledauphine.com/societe/2026/12/12/c-est-catastrophique-pour-les-italiens-d-ici-le-comite-des-italiens-a-l-etranger-ferme-definitivement-ses-portes",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-12T15:39:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Chambéry : affaire internationale",
+    "origine": "regles"
+   },
+   "fait": "Le Comité des Italiens à l‘étranger ferme définitivement ses portes",
+   "accroche": "Le Comité des Italiens à l‘étranger ferme définitivement ses portes",
+   "rubrique": "International"
   },
   {
    "medias": 1,
@@ -5184,61 +5193,6 @@
    "fait": "Un salon des maires qui décoiffe et un David Lisnard qui a des puces",
    "accroche": "Un salon des maires qui décoiffe et un David Lisnard qui a des puces",
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "20 Minutes"
-   ],
-   "derniere": "2026-12-12T07:55:14.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     },
-     {
-      "nom": "Édouard Philippe",
-      "photo": "photos/personnalites/edouard-philippe.jpg",
-      "photoHd": "photos/personnalites/hd/edouard-philippe.jpg",
-      "parti": "HOR",
-      "credit": "Wasasaq8, CC0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "EN DIRECT Présidentielle 2027 : Marine Le Pen dénonce la migration comorienne à Mayotte, Édouard Philippe ne lâche rien en Mayenne…",
-     "url": "https://www.20minutes.fr/politique/4269547-20261212-direct-presidentielle-2027-lecornu-salue-eloignement-crise-financiere-denonce-fuite-avant-candidats?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-12T07:55:14.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Marine Le Pen : déclaration sur la présidentielle de 2027",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Pen 31–33 %, Philippe 6–8 %",
-     "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais) · Édouard Philippe : président d'Horizons",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
   }
  ]
 }
