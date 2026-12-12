@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-12T09:25:32.422Z",
+ "lastUpdated": "2026-12-12T09:31:04.320Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -45,7 +45,7 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "RFI",
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Parisien",
@@ -176,8 +176,7 @@
     "Ouest-France",
     "Europe 1",
     "20 Minutes",
-    "RFI",
-    "France 24"
+    "RFI"
    ],
    "mediasDistincts": 14,
    "sources": [
@@ -194,9 +193,9 @@
     "Groupe Bolloré",
     "Ouest-France",
     "20 Minutes",
-    "France Médias Monde"
+    "RFI"
    ],
-   "nb": 61,
+   "nb": 60,
    "derniere": "2026-12-12T09:01:57.000Z",
    "articles": [
     {
@@ -307,12 +306,6 @@
      "titre": "France: après avoir survécu à deux motions de censure sur la Sécu, Lecornu dégaine le 49.3 sur le budget de l'État",
      "url": "https://www.rfi.fr/fr/france/20261211-france-s%C3%A9bastien-lecornu-survit-%C3%A0-deux-motions-de-censure-de-la-gauche-sur-le-budget-de-la-s%C3%A9cu",
      "date": "2026-12-11T12:38:24.000Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Budget de la Sécu : Lecornu active le 49.3, le RN écarte la censure",
-     "url": "https://www.france24.com/fr/france/20261211-budget-lecornu-devrait-%C3%A9chapper-aux-premi%C3%A8res-motions-de-censure-mais-reste-sous-pression",
-     "date": "2026-12-11T00:05:38.000Z"
     }
    ]
   },
@@ -327,17 +320,16 @@
    ],
    "medias": [
     "Le Monde",
+    "BFMTV",
     "La Dépêche",
     "Europe 1",
     "Sud Ouest",
     "Le Progrès",
     "20 Minutes",
-    "BFMTV",
     "L'Humanité",
     "Le JDD",
     "Nice-Matin",
     "Ouest-France",
-    "France 24",
     "Public Sénat",
     "Libération",
     "L'Obs",
@@ -346,21 +338,21 @@
    "mediasDistincts": 14,
    "sources": [
     "Le Monde",
+    "BFMTV",
     "La Dépêche",
     "Groupe Bolloré",
     "Sud Ouest",
     "Le Progrès",
     "20 Minutes",
-    "BFMTV",
     "L'Humanité",
     "Nice-Matin",
     "Ouest-France",
-    "France Médias Monde",
     "Public Sénat",
     "Libération",
-    "L'Obs"
+    "L'Obs",
+    "RFI"
    ],
-   "nb": 69,
+   "nb": 64,
    "derniere": "2026-12-12T09:00:21.000Z",
    "articles": [
     {
@@ -368,6 +360,13 @@
      "titre": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
      "url": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html",
      "date": "2026-12-12T09:00:21.000Z"
+    },
+    {
+     "media": "BFMTV",
+     "titre": "Présidentielle : Marine Le Pen est arrivée à Mayotte",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-marine-le-pen-est-arrivee-a-mayotte_VN-202612120155.html",
+     "date": "2026-12-12T08:51:43.000Z",
+     "video": true
     },
     {
      "media": "La Dépêche",
@@ -400,12 +399,6 @@
      "date": "2026-12-12T05:17:36.000Z"
     },
     {
-     "media": "BFMTV",
-     "titre": "Présidentielle: Édouard Philippe juge sur BFMTV que ne plus soutenir l’Ukraine face à la Russie serait “indigne” de la France",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-l-assemblee-nationale-examine-les-deux-motions-de-censure-de-la-gauche-le-gouvernement-joue-sa-survie_LN-202612110118.html",
-     "date": "2026-12-11T23:12:39.000Z"
-    },
-    {
      "media": "L'Humanité",
      "titre": "Présidentielle 2027 : de Tel-Aviv à Paris, des réseaux d’influence israéliens appuient la campagne de David Lisnard",
      "url": "https://www.humanite.fr/politique/david-lisnard/presidentielle-2027-de-tel-aviv-a-paris-des-reseaux-dinfluence-israeliens-appuient-la-campagne-de-david-lisnard",
@@ -428,12 +421,6 @@
      "titre": "Marine Le Pen peut-elle être candidate à la présidentielle 2027 ? Parrainages, pourvoi en cassation, bracelet… Un calendrier semé d’embûches",
      "url": "https://www.ouest-france.fr/elections/presidentielle/marine-le-pen-peut-elle-etre-candidate-a-la-presidentielle-2027-parrainages-pourvoi-en-cassation-bracelet-un-calendrier-seme-dembuches-ec44cb10-f546-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
      "date": "2026-12-11T16:46:56.000Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Présidentielle 2027 : le débat sur les dates du scrutin relancé, premiers tests pour Lisnard, le récap hebdo",
-     "url": "https://www.france24.com/fr/france/20261211-france-presidentielle-2027-debat-dates-du-scrutin-relance-tests-pour-lisnard-recap-hebdo",
-     "date": "2026-12-11T16:08:54.000Z"
     },
     {
      "media": "Public Sénat",
@@ -462,130 +449,229 @@
    ]
   },
   {
-   "id": "crise",
-   "titre": "Crise",
+   "id": "national",
+   "titre": "National",
    "motifs": [
-    "crise",
-    "répondre",
-    "départ"
+    "national"
    ],
    "medias": [
-    "Mediapart",
-    "Le Dauphiné libéré",
-    "Le Progrès",
-    "Dernières Nouvelles d'Alsace",
-    "L'Est républicain",
+    "Le Monde",
+    "Europe 1",
     "BFMTV",
-    "Libération",
-    "Sud Ouest",
-    "Le JDD",
-    "France 24",
-    "20 Minutes"
+    "Dernières Nouvelles d'Alsace",
+    "Public Sénat",
+    "L'Humanité",
+    "20 Minutes",
+    "Nice-Matin"
    ],
    "mediasDistincts": 8,
    "sources": [
-    "Mediapart",
-    "EBRA",
+    "Le Monde",
+    "Europe 1",
     "BFMTV",
-    "Libération",
-    "Sud Ouest",
-    "Le JDD",
-    "France 24",
-    "20 Minutes"
+    "Dernières Nouvelles d'Alsace",
+    "Public Sénat",
+    "L'Humanité",
+    "20 Minutes",
+    "Nice-Matin"
    ],
-   "nb": 18,
-   "derniere": "2026-12-12T08:29:12.000Z",
+   "nb": 11,
+   "derniere": "2026-12-12T09:24:53.000Z",
    "articles": [
     {
-     "media": "Mediapart",
-     "titre": "En Allemagne, la crise de l’automobile emporte le «modèle rhénan»",
-     "url": "https://www.mediapart.fr/journal/economie-et-social/121226/en-allemagne-la-crise-de-l-automobile-emporte-le-modele-rhenan",
-     "date": "2026-12-12T08:29:12.000Z"
+     "media": "Le Monde",
+     "titre": "L’hommage national à Ginette Kolinka aura lieu jeudi matin",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/12/l-hommage-national-a-ginette-kolinka-aura-lieu-jeudi-matin_6820672_823449.html",
+     "date": "2026-12-12T09:24:53.000Z"
     },
     {
-     "media": "Le Dauphiné libéré",
-     "titre": "Buëch. « Faire skier un enfant sur deux du Buëch » : à 11 €, le Département veut donner le goût de la glisse",
-     "url": "https://www.ledauphine.com/economie/2026/12/12/faire-skier-un-enfant-sur-deux-du-buech-a-11-le-departement-veut-donner-le-gout-de-la-glisse",
-     "date": "2026-12-12T07:30:00.000Z"
+     "media": "Europe 1",
+     "titre": "Marine le Pen à Mayotte : un déplacement à fort enjeu pour la candidate du Rassemblement national",
+     "url": "https://www.europe1.fr/politique/marine-le-pen-a-mayotte-un-deplacement-a-fort-enjeu-pour-la-candidate-du-rassemblement-national-1256588?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "date": "2026-12-12T08:20:00.000Z"
     },
     {
-     "media": "Le Progrès",
-     "titre": "Politique. Aux Antilles, Emmanuel Macron multiplie les annonces pour tenter de répondre aux crises avant son départ",
-     "url": "https://www.leprogres.fr/politique/2026/12/12/aux-antilles-emmanuel-macron-multiplie-les-annonces-pour-tenter-de-repondre-aux-crises-avant-son-depart",
-     "date": "2026-12-12T07:03:00.000Z"
+     "media": "BFMTV",
+     "titre": "\"Un électorat symbolique\": pourquoi Mayotte est-il un territoire stratégique pour le Rassemblement national?",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/un-electorat-symbolique-pourquoi-mayotte-est-il-un-territoire-strategique-pour-le-rassemblement-national_AN-202612120047.html",
+     "date": "2026-12-12T06:07:00.000Z"
+    },
+    {
+     "media": "BFMTV",
+     "titre": "Le projet de déchéance de nationalité pour les délinquants récidivistes voulue par David Lisnard pourrait-il vraiment voir le jour?",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-projet-de-decheance-de-nationalite-pour-les-delinquants-recidivistes-voulue-par-david-lisnard-pourrait-il-vraiment-voir-le-jour_AN-202612110879.html",
+     "date": "2026-12-11T21:37:56.000Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Le maire de Saint-Denis, Bally Bagayoko, entendu dans l’enquête du Parquet national financier sur son emploi à la RATP",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/11/le-maire-de-saint-denis-bally-bagayoko-entendu-dans-l-enquete-du-parquet-national-financier-sur-son-emploi-a-la-ratp_6820766_823448.html",
+     "date": "2026-12-11T18:39:23.000Z"
     },
     {
      "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Politique. Aux Antilles, Emmanuel Macron multiplie les annonces pour tenter de répondre aux crises avant son départ",
-     "url": "https://www.dna.fr/politique/2026/12/12/aux-antilles-emmanuel-macron-multiplie-les-annonces-pour-tenter-de-repondre-aux-crises-avant-son-depart",
-     "date": "2026-12-12T07:03:00.000Z"
+     "titre": "Seine-Saint-Denis. Emploi à la RATP : le maire LFI de Saint-Denis Bally Bagayoko entendu par le parquet national financier",
+     "url": "https://www.dna.fr/faits-divers-justice/2026/12/11/emploi-a-la-ratp-le-maire-de-saint-denis-bally-bagayoko-entendu-par-le-parquet-national-financier",
+     "date": "2026-12-11T17:53:00.000Z"
     },
     {
-     "media": "Le Dauphiné libéré",
-     "titre": "Politique. Aux Antilles, Emmanuel Macron multiplie les annonces pour tenter de répondre aux crises avant son départ",
-     "url": "https://www.ledauphine.com/politique/2026/12/12/aux-antilles-emmanuel-macron-multiplie-les-annonces-pour-tenter-de-repondre-aux-crises-avant-son-depart",
-     "date": "2026-12-12T07:03:00.000Z"
+     "media": "Public Sénat",
+     "titre": "David Lisnard veut étendre la déchéance de nationalité à certains actes de délinquance : « Une rupture conceptuelle majeure », alerte le juriste Nicolas Hervieu",
+     "url": "https://www.publicsenat.fr/actualites/politique/david-lisnard-veut-etendre-la-decheance-de-nationalite-a-certains-actes-de-delinquance-une-rupture-conceptuelle-majeure-alerte-le-juriste-nicolas-hervieu",
+     "date": "2026-12-11T15:56:08.000Z"
     },
     {
-     "media": "L'Est républicain",
-     "titre": "Politique. Aux Antilles, Emmanuel Macron multiplie les annonces pour tenter de répondre aux crises avant son départ",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/12/aux-antilles-emmanuel-macron-multiplie-les-annonces-pour-tenter-de-repondre-aux-crises-avant-son-depart",
-     "date": "2026-12-12T07:03:00.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Édouard Philippe répond à David Lisnard qu''un débat entre candidats\" n'est pas \"la Star Ac'\"",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-repond-a-david-lisnard-qu-un-debat-entre-candidats-n-est-pas-la-star-ac_VN-202612110868.html",
-     "date": "2026-12-11T21:22:12.000Z",
-     "video": true
-    },
-    {
-     "media": "Le Dauphiné libéré",
-     "titre": "Ardèche. Malgré une mobilisation importante, la baisse de la subvention à la Chambre d’agriculture votée par le Département",
-     "url": "https://www.ledauphine.com/politique/2026/12/11/chambre-d-agriculture-la-baisse-decriee-de-l-aide-departementale-votee",
-     "date": "2026-12-11T21:00:00.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Édouard Philippe répond à David Lisnard qu\"un débat entre des candidats\" n'est pas \"la Star Ac'\"",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-edouard-philippe-repond-a-david-lisnard-qu-un-debat-entre-des-candidats-n-est-pas-la-star-ac_VN-202612110850.html",
-     "date": "2026-12-11T20:44:46.000Z",
-     "video": true
-    },
-    {
-     "media": "Libération",
-     "titre": "Budget : le risque de censure s’éloigne, Sébastien Lecornu estime que la «crise financière» aussi",
-     "url": "https://www.liberation.fr/international/moyen-orient/en-direct-examens-des-motions-de-censure-et-nouveaux-493-suivez-la-journee-chargee-du-gouvernement-lecornu-20261211_LJXKNDFWTJH6FD2D6LNAKVAXPM/",
-     "date": "2026-12-11T20:17:07.000Z"
-    },
-    {
-     "media": "Sud Ouest",
-     "titre": "Budget 2027 : le gouvernement écarte le risque de crise financière après un compromis sur les retraites",
-     "url": "https://www.sudouest.fr/politique/sebastien-lecornu/budget-2027-le-gouvernement-ecarte-le-risque-de-crise-financiere-apres-un-compromis-sur-les-retraites-31884723.php",
-     "date": "2026-12-11T19:26:35.000Z"
-    },
-    {
-     "media": "Le JDD",
-     "titre": "Crise des lycées : Sébastien Lecornu ou la démagogie pour politique",
-     "url": "https://www.lejdd.fr/politique/crise-des-lycees-sebastien-lecornu-ou-la-demagogie-pour-politique-191088",
-     "date": "2026-12-11T15:22:13.000Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Macron entame aux Antilles sa tournée-bilan, sur fond de crises non réglées",
-     "url": "https://www.france24.com/fr/france/20261211-macron-attendu-aux-antilles-pour-une-tourn%C3%A9e-bilan-sur-fond-de-crises-non-r%C3%A9gl%C3%A9es",
-     "date": "2026-12-11T06:47:40.000Z"
+     "media": "L'Humanité",
+     "titre": "Hommage national à Ginette Kolinka : après Trappes, le RN récidive aux Invalides",
+     "url": "https://www.humanite.fr/societe/antisemitisme/hommage-national-a-ginette-kolinka-apres-trappes-le-rn-recidive-aux-invalides",
+     "date": "2026-12-11T15:00:00.000Z"
     },
     {
      "media": "20 Minutes",
-     "titre": "Présidentielle 2027 : Le RN va encore s'abstenir de censurer Lecornu, « la perspective d'une crise financière écartée »",
-     "url": "https://www.20minutes.fr/politique/4269205-20261211-direct-presidentielle-2027-pourvoi-cassation-pen-examine-4-mars-lisnard-veut-antidote-extremes?at_medium=display&at_campaign=149",
-     "date": "2026-12-11T06:09:59.000Z"
+     "titre": "Présidentielle 2027 : Longtemps repoussoir, le Rassemblement national est-il devenu le parti favori des retraités ?",
+     "url": "https://www.20minutes.fr/politique/4269128-20261211-presidentielle-2027-longtemps-repoussoir-rassemblement-national-devenu-parti-favori-retraites?at_medium=display&at_campaign=149",
+     "date": "2026-12-11T07:30:10.000Z"
+    },
+    {
+     "media": "Nice-Matin",
+     "titre": "Application Carlo : non à la suppression du cashback sur la restauration à Monaco pour le président du Conseil national",
+     "url": "https://www.nicematin.com/economie/application-carlo-non-a-la-suppression-du-cashback-sur-la-restauration-a-monaco-pour-le-president-du-conseil-national-10774143",
+     "date": "2026-12-10T14:22:07.000Z"
+    },
+    {
+     "media": "Nice-Matin",
+     "titre": "« Monaco s’est construit sur l’audace » : le président du Conseil national Thomas Brezzo incite le gouvernement à moins de frilosité avant l’examen du budget primitif",
+     "url": "https://www.nicematin.com/societe/politique/monaco-s-est-construit-sur-l-audace-le-president-du-conseil-national-thomas-brezzo-incite-le-gouvernement-a-moins-de-frilosite-avant-l-examen-du-budget-primitif-10774123",
+     "date": "2026-12-10T09:49:05.000Z"
     }
    ]
   }
  ],
  "sujets": [
+  {
+   "medias": 4,
+   "mediasDistincts": 4,
+   "sources": [
+    "L'Obs",
+    "Libération",
+    "Public Sénat",
+    "Le JDD"
+   ],
+   "derniere": "2026-12-11T13:44:35.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [
+     "LFI",
+     "ECO"
+    ],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Mediapart révèle des posts antisémites et complotistes partagés sur les comptes Facebook de Mélenchon",
+     "url": "https://www.nouvelobs.com/politique/20261210.OBS192310/mediapart-revele-des-posts-antisemites-et-complotistes-partages-sur-les-comptes-facebook-de-melenchon.html",
+     "media": "L'Obs",
+     "date": "2026-12-11T13:44:35.000Z"
+    },
+    {
+     "titre": "Chez Les Ecologistes, sidération devant les posts antisémites partagés sur les pages Facebook de Jean-Luc Mélenchon",
+     "url": "https://www.liberation.fr/politique/les-ecologistes-sideres-devant-les-posts-antisemites-partages-sur-les-pages-facebook-de-jean-luc-melenchon-20261210_T4ZHRVNBD5FRVGWGJDMOA2ZRCU/",
+     "media": "Libération",
+     "date": "2026-12-10T18:12:07.000Z"
+    },
+    {
+     "titre": "Posts antisémites relayés par le compte Facebook de Jean-Luc Mélenchon : Eric Coquerel affirme qu’il s’agit « d’erreurs »",
+     "url": "https://www.publicsenat.fr/actualites/politique/posts-antisemites-relayes-par-le-compte-facebook-de-jean-luc-melenchon-eric-coquerel-affirme-quil-sagit-derreurs",
+     "media": "Public Sénat",
+     "date": "2026-12-10T09:29:45.000Z"
+    },
+    {
+     "titre": "Des contenus antisémites sur les comptes Facebook de Mélenchon embarrassent LFI",
+     "url": "https://www.lejdd.fr/politique/des-contenus-antisemites-sur-les-comptes-facebook-de-melenchon-embarrassent-lfi-191007",
+     "media": "Le JDD",
+     "date": "2026-12-10T06:32:08.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 6,
+   "mediasDistincts": 3,
+   "sources": [
+    "Le Monde",
+    "EBRA",
+    "L'Humanité"
+   ],
+   "derniere": "2026-12-12T09:24:53.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "RN"
+    ],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Disparition. Ginette Kolinka sera honorée jeudi lors d'un hommage national aux Invalides",
+     "url": "https://www.leprogres.fr/societe/2026/12/12/ginette-kolinka-sera-honoree-jeudi-lors-d-un-hommage-national-aux-invalides",
+     "media": "Le Progrès",
+     "date": "2026-12-12T09:23:00.000Z"
+    },
+    {
+     "titre": "L’hommage national à Ginette Kolinka aura lieu jeudi matin",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/12/l-hommage-national-a-ginette-kolinka-aura-lieu-jeudi-matin_6820672_823449.html",
+     "media": "Le Monde",
+     "date": "2026-12-12T09:24:53.000Z"
+    },
+    {
+     "titre": "Disparition. Ginette Kolinka sera honorée jeudi lors d'un hommage national aux Invalides",
+     "url": "https://www.dna.fr/societe/2026/12/12/ginette-kolinka-sera-honoree-jeudi-lors-d-un-hommage-national-aux-invalides",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-12T09:23:00.000Z"
+    },
+    {
+     "titre": "Disparition. Ginette Kolinka sera honorée jeudi lors d'un hommage national aux Invalides",
+     "url": "https://www.ledauphine.com/societe/2026/12/12/ginette-kolinka-sera-honoree-jeudi-lors-d-un-hommage-national-aux-invalides",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-12T09:23:00.000Z"
+    },
+    {
+     "titre": "Disparition. Ginette Kolinka sera honorée jeudi lors d'un hommage national aux Invalides",
+     "url": "https://www.estrepublicain.fr/societe/2026/12/12/ginette-kolinka-sera-honoree-jeudi-lors-d-un-hommage-national-aux-invalides",
+     "media": "L'Est républicain",
+     "date": "2026-12-12T09:23:00.000Z"
+    },
+    {
+     "titre": "Hommage national à Ginette Kolinka : après Trappes, le RN récidive aux Invalides",
+     "url": "https://www.humanite.fr/societe/antisemitisme/hommage-national-a-ginette-kolinka-apres-trappes-le-rn-recidive-aux-invalides",
+     "media": "L'Humanité",
+     "date": "2026-12-11T15:00:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Hommage national",
+    "origine": "recoupement"
+   },
+   "fait": "Ginette Kolinka sera honorée lors d'un hommage national aux Invalides",
+   "accroche": "Ginette Kolinka sera honorée lors d'un hommage national aux Invalides",
+   "essentiel": "Ginette Kolinka sera honorée lors d'un hommage national aux Invalides. L’hommage national à Ginette Kolinka aura lieu. Six médias en parlent : Le Progrès, Le Monde, Dernières Nouvelles d'Alsace, Le Dauphiné libéré, L'Est républicain et L'Humanité.",
+   "rubrique": "Politique"
+  },
   {
    "medias": 3,
    "mediasDistincts": 3,
@@ -676,8 +762,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "National financier",
-    "origine": "recoupement"
+    "titre": "National",
+    "origine": "dossier"
    },
    "rubrique": "Justice"
   },
@@ -752,57 +838,6 @@
    }
   },
   {
-   "medias": 3,
-   "mediasDistincts": 3,
-   "sources": [
-    "L'Obs",
-    "Libération",
-    "Public Sénat"
-   ],
-   "derniere": "2026-12-11T13:44:35.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "ECO"
-    ],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Mediapart révèle des posts antisémites et complotistes partagés sur les comptes Facebook de Mélenchon",
-     "url": "https://www.nouvelobs.com/politique/20261210.OBS192310/mediapart-revele-des-posts-antisemites-et-complotistes-partages-sur-les-comptes-facebook-de-melenchon.html",
-     "media": "L'Obs",
-     "date": "2026-12-11T13:44:35.000Z"
-    },
-    {
-     "titre": "Chez Les Ecologistes, sidération devant les posts antisémites partagés sur les pages Facebook de Jean-Luc Mélenchon",
-     "url": "https://www.liberation.fr/politique/les-ecologistes-sideres-devant-les-posts-antisemites-partages-sur-les-pages-facebook-de-jean-luc-melenchon-20261210_T4ZHRVNBD5FRVGWGJDMOA2ZRCU/",
-     "media": "Libération",
-     "date": "2026-12-10T18:12:07.000Z"
-    },
-    {
-     "titre": "Posts antisémites relayés par le compte Facebook de Jean-Luc Mélenchon : Eric Coquerel affirme qu’il s’agit « d’erreurs »",
-     "url": "https://www.publicsenat.fr/actualites/politique/posts-antisemites-relayes-par-le-compte-facebook-de-jean-luc-melenchon-eric-coquerel-affirme-quil-sagit-derreurs",
-     "media": "Public Sénat",
-     "date": "2026-12-10T09:29:45.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Posts antisémites",
-    "origine": "recoupement"
-   },
-   "rubrique": "Politique"
-  },
-  {
    "medias": 5,
    "mediasDistincts": 2,
    "sources": [
@@ -858,152 +893,6 @@
    "rubrique": "Budget"
   },
   {
-   "medias": 3,
-   "mediasDistincts": 2,
-   "sources": [
-    "EBRA",
-    "L'Humanité"
-   ],
-   "derniere": "2026-12-12T09:23:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [
-     "RN"
-    ],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Disparition. Ginette Kolinka sera honorée jeudi lors d'un hommage national aux Invalides",
-     "url": "https://www.dna.fr/societe/2026/12/12/ginette-kolinka-sera-honoree-jeudi-lors-d-un-hommage-national-aux-invalides",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-12T09:23:00.000Z"
-    },
-    {
-     "titre": "Disparition. Ginette Kolinka sera honorée jeudi lors d'un hommage national aux Invalides",
-     "url": "https://www.estrepublicain.fr/societe/2026/12/12/ginette-kolinka-sera-honoree-jeudi-lors-d-un-hommage-national-aux-invalides",
-     "media": "L'Est républicain",
-     "date": "2026-12-12T09:23:00.000Z"
-    },
-    {
-     "titre": "Hommage national à Ginette Kolinka : après Trappes, le RN récidive aux Invalides",
-     "url": "https://www.humanite.fr/societe/antisemitisme/hommage-national-a-ginette-kolinka-apres-trappes-le-rn-recidive-aux-invalides",
-     "media": "L'Humanité",
-     "date": "2026-12-11T15:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Hommage national",
-    "origine": "recoupement"
-   },
-   "fait": "Ginette Kolinka sera honorée lors d'un hommage national aux Invalides",
-   "accroche": "Ginette Kolinka sera honorée lors d'un hommage national aux Invalides",
-   "essentiel": "Ginette Kolinka sera honorée lors d'un hommage national aux Invalides. Trois médias en parlent : Dernières Nouvelles d'Alsace, L'Est républicain et L'Humanité.",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 2,
-   "sources": [
-    "France Médias Monde",
-    "Public Sénat"
-   ],
-   "derniere": "2026-12-10T14:26:25.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Rescapée d’Auschwitz et passeuse de mémoire, Ginette Kolinka est morte à 101 ans",
-     "url": "https://www.rfi.fr/fr/france/20261209-rescap%C3%A9e-d-auschwitz-et-passeuse-de-m%C3%A9moire-ginette-kolinka-est-morte-%C3%A0-101-ans",
-     "media": "RFI",
-     "date": "2026-12-09T19:53:18.000Z"
-    },
-    {
-     "titre": "Les souvenirs de Ginette Kolinka, rescapée de la Shoah, morte à 101 ans",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-les-souvenirs-de-ginette-kolinka-rescap%C3%A9e-de-la-shoah-morte-%C3%A0-101-ans",
-     "media": "France 24",
-     "date": "2026-12-10T14:26:25.000Z"
-    },
-    {
-     "titre": "Ginette Kolinka, survivante d’Auschwitz-Birkenau, est morte à 101 ans",
-     "url": "https://www.publicsenat.fr/actualites/societe/ginette-kolinka-survivante-dauschwitz-birkenau-est-morte-a-101-ans",
-     "media": "Public Sénat",
-     "date": "2026-12-10T08:06:32.000Z"
-    },
-    {
-     "titre": "La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
-     "url": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
-     "media": "France 24",
-     "date": "2026-12-09T19:47:32.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Passeuse de mémoire",
-    "origine": "recoupement"
-   },
-   "fait": "La passeuse de mémoire Ginette Kolinka est morte",
-   "accroche": "La passeuse de mémoire Ginette Kolinka est morte",
-   "essentiel": "La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte. Trois médias en parlent : RFI, France 24 et Public Sénat.",
-   "rubrique": "Politique",
-   "chiffre": {
-    "valeur": "101",
-    "unite": "ans"
-   }
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 2,
-   "sources": [
-    "France Médias Monde",
-    "Nice-Matin"
-   ],
-   "derniere": "2026-12-10T10:33:15.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Messages antisémites sur Facebook: l'équipe de Mélenchon évoque des «erreurs» après des révélations de Mediapart",
-     "url": "https://www.rfi.fr/fr/france/20261210-messages-antis%C3%A9mites-sur-facebook-l-%C3%A9quipe-de-m%C3%A9lenchon-%C3%A9voque-des-erreurs-apr%C3%A8s-des-r%C3%A9v%C3%A9lations-de-mediapart",
-     "media": "RFI",
-     "date": "2026-12-10T10:33:15.000Z"
-    },
-    {
-     "titre": "Mediapart accuse Jean-Luc Mélenchon d’avoir diffusé des messages antisémites sur Facebook : le tribun se défend, ses équipes plaident des « erreurs de partage »",
-     "url": "https://www.nicematin.com/societe/politique/mediapart-accuse-jean-luc-melenchon-d-avoir-diffuse-des-messages-antisemites-sur-facebook-le-tribun-se-defend-ses-equipes-plaident-des-erreurs-de-partage-10774053",
-     "media": "Nice-Matin",
-     "date": "2026-12-10T08:08:22.000Z"
-    },
-    {
-     "titre": "Mediapart accuse Mélenchon d'avoir relayé des messages antisémites sur Facebook",
-     "url": "https://www.france24.com/fr/france/20261210-france-presidentielle-jean-luc-melenchon-mediapart-partage-messages-antisemites-facebook-erreurs",
-     "media": "France 24",
-     "date": "2026-12-10T00:29:02.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Messages antisémites",
-    "origine": "recoupement"
-   },
-   "rubrique": "Politique"
-  },
-  {
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
@@ -1039,12 +928,6 @@
      "url": "https://www.ladepeche.fr/2026/12/12/direct-presidentielle-2027-jean-luc-melenchon-en-martinique-emmanuel-macron-en-guadeloupe-le-leader-lfi-tacle-la-tournee-dexcuses-du-chef-de-letat-13698407.php",
      "media": "La Dépêche",
      "date": "2026-12-12T08:31:06.000Z"
-    },
-    {
-     "titre": "DIRECT. Emmanuel Macron en déplacement en Guadeloupe, Jean-Luc Mélenchon en Martinique",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
-     "media": "BFMTV",
-     "date": "2026-12-12T05:40:12.000Z"
     },
     {
      "titre": "Jean-Luc Mélenchon souhaite \"bonne chance\" à Emmanuel Macron pour sa \"tournée d'excuses\" aux Antilles",
@@ -1110,10 +993,10 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "BFMTV",
-    "France 24"
+    "Le Monde",
+    "BFMTV"
    ],
-   "derniere": "2026-12-12T05:44:43.000Z",
+   "derniere": "2026-12-12T07:11:29.000Z",
    "illustration": {
     "personnes": [
      {
@@ -1129,26 +1012,26 @@
    },
    "articles": [
     {
+     "titre": "Aux Antilles, Emmanuel Macron fait son mea culpa et annonce des mesures contre le narcotrafic",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/12/aux-antilles-emmanuel-macron-fait-son-mea-culpa-et-annonce-de-nouvelles-mesures_6821134_823448.html",
+     "media": "Le Monde",
+     "date": "2026-12-12T07:11:29.000Z"
+    },
+    {
      "titre": "Emmanuel Macron fait son mea culpa lors d'une tournée-bilan aux Antilles",
      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-emmanuel-macron-fait-son-mea-culpa-lors-d-une-tournee-bilan-aux-antilles_VN-202612120084.html",
      "media": "BFMTV",
      "date": "2026-12-12T05:44:43.000Z",
      "video": true
-    },
-    {
-     "titre": "Macron entame aux Antilles sa tournée-bilan, sur fond de crises non réglées",
-     "url": "https://www.france24.com/fr/france/20261211-macron-attendu-aux-antilles-pour-une-tourn%C3%A9e-bilan-sur-fond-de-crises-non-r%C3%A9gl%C3%A9es",
-     "media": "France 24",
-     "date": "2026-12-11T06:47:40.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Crise",
-    "origine": "dossier"
+    "titre": "Mea culpa",
+    "origine": "recoupement"
    },
-   "fait": "Macron entame aux Antilles sa tournée-bilan",
-   "accroche": "Macron entame aux Antilles sa tournée-bilan",
-   "essentiel": "Macron entame aux Antilles sa tournée-bilan, sur fond de crises non réglées. Emmanuel Macron fait son mea culpa lors d'une tournée-bilan aux Antilles. Deux médias en parlent : BFMTV et France 24.",
+   "accroche": "Emmanuel Macron fait son mea culpa lors d'une tournée-bilan aux Antilles",
+   "essentiel": "Emmanuel Macron fait son mea culpa lors d'une tournée-bilan aux Antilles. Deux médias en parlent : Le Monde et BFMTV.",
+   "fait": "Emmanuel Macron fait son mea culpa lors d'une tournée-bilan aux Antilles",
    "rubrique": "Politique"
   },
   {
@@ -1246,52 +1129,6 @@
      "source": "Commission des sondages (notice Harris)"
     }
    ]
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "L'Humanité",
-    "France 24"
-   ],
-   "derniere": "2026-12-11T14:30:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Delogu",
-      "photo": "photos/deputes/PA793464.jpg",
-      "photoHd": "photos/deputes/hd/PA793464.jpg",
-      "parti": "LFI",
-      "lien": "#depute-PA793464",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "LFI"
-    ],
-    "theme": "justice",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Affaire des documents volés : le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis",
-     "url": "https://www.humanite.fr/politique/crif/affaire-des-documents-voles-le-depute-lfi-sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis",
-     "media": "L'Humanité",
-     "date": "2026-12-11T14:30:00.000Z"
-    },
-    {
-     "titre": "Diffusion de documents volés : le député LFI Sébastien Delogu condamné à 2 ans de prison avec sursis",
-     "url": "https://www.france24.com/fr/france/20261211-diffusion-de-documents-vol%C3%A9s-le-d%C3%A9put%C3%A9-lfi-s%C3%A9bastien-delogu-condamn%C3%A9-%C3%A0-2-ans-de-prison-avec-sursis",
-     "media": "France 24",
-     "date": "2026-12-11T13:58:35.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Justice"
   },
   {
    "medias": 2,
@@ -1395,45 +1232,52 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "Libération",
-    "France 24"
+    "RFI",
+    "Nice-Matin"
    ],
-   "derniere": "2026-12-11T10:53:29.000Z",
+   "derniere": "2026-12-11T12:38:24.000Z",
    "illustration": {
     "personnes": [
      {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
      }
     ],
     "partis": [],
-    "theme": "gouvernement",
-    "vignette": "elysee"
+    "theme": "budget",
+    "vignette": "budget"
    },
    "articles": [
     {
-     "titre": "Mort de Ginette Kolinka, survivante d’Auschwitz : l’Elysée annonce une cérémonie d’hommage national présidée par Macron",
-     "url": "https://www.liberation.fr/sciences/histoire/mort-de-ginette-kolinka-survivante-dauschwitz-lelysee-annonce-une-ceremonie-dhommage-national-presidee-par-macron-20261211_HFBIT3PX35AK3IAGIG6GK7LGSY/",
-     "media": "Libération",
-     "date": "2026-12-11T10:53:29.000Z"
+     "titre": "France: après avoir survécu à deux motions de censure sur la Sécu, Lecornu dégaine le 49.3 sur le budget de l'État",
+     "url": "https://www.rfi.fr/fr/france/20261211-france-s%C3%A9bastien-lecornu-survit-%C3%A0-deux-motions-de-censure-de-la-gauche-sur-le-budget-de-la-s%C3%A9cu",
+     "media": "RFI",
+     "date": "2026-12-11T12:38:24.000Z"
     },
     {
-     "titre": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka, infatigable passeuse de mémoire",
-     "url": "https://www.france24.com/fr/france/20261211-emmanuel-macron-hommage-national-ginette-kolinka-infatigable-passeuse-m%C3%A9moire",
-     "media": "France 24",
-     "date": "2026-12-11T09:12:34.000Z"
+     "titre": "Budget de la Sécu 2027 : Sébastien Lecornu échappe à deux premières motions de censure",
+     "url": "https://www.nicematin.com/societe/politique/budget-de-la-secu-2027-sebastien-lecornu-echappe-a-deux-premieres-motions-de-censure-10774468",
+     "media": "Nice-Matin",
+     "date": "2026-12-11T11:24:03.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Hommage national",
-    "origine": "recoupement"
+    "titre": "Budget",
+    "origine": "dossier"
    },
-   "fait": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka",
-   "accroche": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka",
-   "essentiel": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka, infatigable passeuse de mémoire. Mort de Ginette Kolinka, survivante d’Auschwitz : l’Elysée annonce une cérémonie d’hommage national présidée par Macron. Deux médias en parlent : Libération et France 24.",
-   "rubrique": "Gouvernement"
+   "fait": "Budget de la Sécu 2027 : Sébastien Lecornu échappe à deux premières vote pour renverser le Gouvernement",
+   "accroche": "Budget de la Sécu 2027 : Sébastien Lecornu échappe à deux premières vote pour renverser le Gouvernement",
+   "essentiel": "Sur le budget de la Sécu 2027, Sébastien Lecornu échappe à deux premières vote pour renverser le Gouvernement. Deux médias en parlent : RFI et Nice-Matin.",
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
   },
   {
    "medias": 2,
@@ -1534,38 +1378,85 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "France 24",
-    "L'Obs"
+    "RFI",
+    "Nice-Matin"
    ],
-   "derniere": "2026-12-10T10:14:27.000Z",
+   "derniere": "2026-12-10T10:33:15.000Z",
    "illustration": {
-    "personnes": [],
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
     "partis": [],
-    "theme": "election",
-    "vignette": "election"
+    "theme": "politique",
+    "vignette": null
    },
    "articles": [
     {
-     "titre": "France : Le gouvernement ouvre la voie à une modification des dates de l'élection présidentielle",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-france-le-gouvernement-ouvre-la-voie-%C3%A0-une-modification-des-dates-de-l-%C3%A9lection-pr%C3%A9sidentielle",
-     "media": "France 24",
-     "date": "2026-12-10T10:14:27.000Z"
+     "titre": "Messages antisémites sur Facebook: l'équipe de Mélenchon évoque des «erreurs» après des révélations de Mediapart",
+     "url": "https://www.rfi.fr/fr/france/20261210-messages-antis%C3%A9mites-sur-facebook-l-%C3%A9quipe-de-m%C3%A9lenchon-%C3%A9voque-des-erreurs-apr%C3%A8s-des-r%C3%A9v%C3%A9lations-de-mediapart",
+     "media": "RFI",
+     "date": "2026-12-10T10:33:15.000Z"
     },
     {
-     "titre": "Le gouvernement ouvre la voie à une modification des dates de la présidentielle, les 11 et 25 avril",
-     "url": "https://www.nouvelobs.com/politique/20261209.OBS186842/le-gouvernement-ouvre-la-voie-a-une-modification-des-dates-de-la-presidentielle-les-11-et-25-avril.html",
-     "media": "L'Obs",
-     "date": "2026-12-10T07:28:50.000Z"
+     "titre": "Mediapart accuse Jean-Luc Mélenchon d’avoir diffusé des messages antisémites sur Facebook : le tribun se défend, ses équipes plaident des « erreurs de partage »",
+     "url": "https://www.nicematin.com/societe/politique/mediapart-accuse-jean-luc-melenchon-d-avoir-diffuse-des-messages-antisemites-sur-facebook-le-tribun-se-defend-ses-equipes-plaident-des-erreurs-de-partage-10774053",
+     "media": "Nice-Matin",
+     "date": "2026-12-10T08:08:22.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Gouvernement ouvre la voie",
+    "titre": "Messages antisémites",
     "origine": "recoupement"
    },
-   "fait": "Le gouvernement ouvre la voie à une modification des dates de la présidentielle",
-   "accroche": "Le gouvernement ouvre la voie à une modification des dates de la présidentielle",
-   "essentiel": "Le gouvernement ouvre la voie à une modification des dates de la présidentielle, les 11 et 25 avril. Deux médias en parlent : France 24 et L'Obs.",
-   "rubrique": "Élysée 2027"
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "Public Sénat",
+    "RFI"
+   ],
+   "derniere": "2026-12-10T08:06:32.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Ginette Kolinka, survivante d’Auschwitz-Birkenau, est morte à 101 ans",
+     "url": "https://www.publicsenat.fr/actualites/societe/ginette-kolinka-survivante-dauschwitz-birkenau-est-morte-a-101-ans",
+     "media": "Public Sénat",
+     "date": "2026-12-10T08:06:32.000Z"
+    },
+    {
+     "titre": "Rescapée d’Auschwitz et passeuse de mémoire, Ginette Kolinka est morte à 101 ans",
+     "url": "https://www.rfi.fr/fr/france/20261209-rescap%C3%A9e-d-auschwitz-et-passeuse-de-m%C3%A9moire-ginette-kolinka-est-morte-%C3%A0-101-ans",
+     "media": "RFI",
+     "date": "2026-12-09T19:53:18.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Ginette Kolinka est morte à 101 ans",
+   "accroche": "Ginette Kolinka est morte à 101 ans",
+   "essentiel": "Rescapée d’Auschwitz et passeuse de mémoire, Ginette Kolinka est morte à 101 ans. Deux médias en parlent : Public Sénat et RFI.",
+   "rubrique": "Politique",
+   "chiffre": {
+    "valeur": "101",
+    "unite": "ans"
+   }
   },
   {
    "medias": 4,
@@ -1614,8 +1505,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Crise",
-    "origine": "dossier"
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Politique"
   },
@@ -1909,138 +1801,86 @@
    }
   },
   {
-   "medias": 2,
+   "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "France Médias Monde"
+    "BFMTV"
    ],
-   "derniere": "2026-12-11T05:23:14.000Z",
+   "derniere": "2026-12-12T09:25:32.000Z",
    "illustration": {
     "personnes": [
      {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle en France: sur France 2, David Lisnard se présente comme un «antidote aux extrêmes»",
-     "url": "https://www.rfi.fr/fr/france/20261211-pr%C3%A9sidentielle-en-france-sur-france-2-david-lisnard-se-pr%C3%A9sente-comme-un-antidote-aux-extr%C3%AAmes",
-     "media": "RFI",
-     "date": "2026-12-11T05:23:14.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027 : David Lisnard se pose en \"meilleur antidote aux extrêmes\"",
-     "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
-     "media": "France 24",
-     "date": "2026-12-10T21:56:10.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : annonces sur la présidentielle de 2027",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 1,
-   "sources": [
-    "France Médias Monde"
-   ],
-   "derniere": "2026-12-10T14:11:34.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [
-     "LFI",
-     "ECO"
-    ],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "France: l'accord de coalition avec LFI soumis au vote des Écologistes, entre enthousiasme et résignation",
-     "url": "https://www.rfi.fr/fr/france/20261210-france-l-accord-de-coalition-avec-lfi-soumis-au-vote-des-%C3%A9cologistes-entre-enthousiasme-et-r%C3%A9signation",
-     "media": "RFI",
-     "date": "2026-12-10T14:11:34.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027 : Les Écologistes appelés à se prononcer sur l'accord de coalition avec LFI",
-     "url": "https://www.france24.com/fr/france/20261210-france-presidentielle-2027-les-ecologistes-se-prononcent-accord-coalition-la-france-insoumise-tondelier-melenchon",
-     "media": "France 24",
-     "date": "2026-12-10T09:57:21.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Accord de coalition",
-    "origine": "recoupement"
-   },
-   "fait": "Les Écologistes appelés à se prononcer sur l'accord de coalition avec La France insoumise",
-   "accroche": "Les Écologistes appelés à se prononcer sur l'accord de coalition avec La France insoumise",
-   "essentiel": "Présidentielle 2027 : Les Écologistes appelés à se prononcer sur l'accord de coalition avec La France insoumise. L'accord de coalition avec La France insoumise soumis au vote des Écologistes, entre enthousiasme et résignation. Deux médias en parlent : RFI et France 24.",
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 1,
-   "sources": [
-    "France Médias Monde"
-   ],
-   "derniere": "2026-12-09T17:41:32.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Édouard Geffray",
-      "photo": "photos/personnalites/edouard-geffray.jpg",
-      "photoHd": "photos/personnalites/hd/edouard-geffray.jpg",
-      "credit": "Ministère de l'Éducation Nationale, Licence Ouverte, Wikimedia Commons"
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
      }
     ],
     "partis": [],
     "theme": "politique",
-    "vignette": "education"
+    "vignette": null
    },
    "articles": [
     {
-     "titre": "Mouvement lycéen en France: plus de 1000 élèves exclus définitivement de leurs établissements",
-     "url": "https://www.rfi.fr/fr/france/20261209-mouvement-lyc%C3%A9en-en-france-plus-de-1000-%C3%A9l%C3%A8ves-exclus-d%C3%A9finitivement-de-leurs-%C3%A9tablissements",
-     "media": "RFI",
-     "date": "2026-12-09T17:41:32.000Z"
-    },
-    {
-     "titre": "Mouvement lycéen : 1 000 élèves exclus définitivement de leur établissement, selon Édouard Geffray",
-     "url": "https://www.france24.com/fr/france/20261209-mouvement-lyc%C3%A9en-un-millier-eleves-exclus-definitivement-de-leur-etablissement-selon-edouard-geffray-ministre",
-     "media": "France 24",
-     "date": "2026-12-09T17:05:41.000Z"
+     "titre": "Marine Le Pen à Mayotte : un déplacement en terrain conquis ?",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-marine-le-pen-a-mayotte-un-deplacement-en-terrain-conquis_VN-202612120166.html",
+     "media": "BFMTV",
+     "date": "2026-12-12T09:25:32.000Z",
+     "video": true
     }
    ],
    "titrePropre": {
-    "titre": "Lycées : ce que disent les médias",
-    "origine": "regles"
+    "titre": "Marine Le Pen : ce qu'il faut savoir sur l'aménagement du territoire",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Politique",
    "contexte": [
     {
      "type": "personnes",
-     "texte": "Édouard Geffray : ministre de l’éducation nationale",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Libération"
+   ],
+   "derniere": "2026-12-12T09:24:53.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Mort de Ginette Kolinka, survivante d’Auschwitz : une cérémonie d’hommage national sera présidée jeudi par Macron",
+     "url": "https://www.liberation.fr/sciences/histoire/mort-de-ginette-kolinka-survivante-dauschwitz-lelysee-annonce-une-ceremonie-dhommage-national-presidee-par-macron-20261211_HFBIT3PX35AK3IAGIG6GK7LGSY/",
+     "media": "Libération",
+     "date": "2026-12-12T09:24:53.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Une cérémonie d’hommage national sera présidée jeudi par Macron",
+   "accroche": "Une cérémonie d’hommage national sera présidée jeudi par Macron",
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2187,6 +2027,64 @@
     "origine": "regles"
    },
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-12T08:51:43.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle : Marine Le Pen est arrivée à Mayotte",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-marine-le-pen-est-arrivee-a-mayotte_VN-202612120155.html",
+     "media": "BFMTV",
+     "date": "2026-12-12T08:51:43.000Z",
+     "video": true
+    },
+    {
+     "titre": "DIRECT. Présidentielle: Marine Le Pen est arrivée à Mayotte",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
+     "media": "BFMTV",
+     "date": "2026-12-12T08:25:42.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Marine Le Pen : ce qu'il faut savoir sur la présidentielle de 2027",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Pour la présidentielle, Marine Le Pen est arrivée à Mayotte",
+   "accroche": "Pour la présidentielle, Marine Le Pen est arrivée à Mayotte",
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Pen 31–33 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -2469,7 +2367,7 @@
    },
    "articles": [
     {
-     "titre": "Le point de vue. « Pour nos enfants, la tombée de la neige relève pour eux du miracle »",
+     "titre": "Le point de vue. « Pour nos enfants, la tombée de la neige relève du miracle »",
      "url": "https://www.ledauphine.com/societe/2026/12/12/pour-nos-enfants-la-tombee-de-la-neige-releve-pour-eux-du-miracle",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-12T07:47:00.000Z"
@@ -2693,78 +2591,6 @@
    "fait": "Passage en force ou outil constitutionnel ?",
    "accroche": "Passage en force ou outil constitutionnel ?",
    "rubrique": "Assemblée nationale"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-12-12T07:11:29.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Aux Antilles, Emmanuel Macron fait son mea culpa et annonce des mesures contre le narcotrafic",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/12/aux-antilles-emmanuel-macron-fait-son-mea-culpa-et-annonce-de-nouvelles-mesures_6821134_823448.html",
-     "media": "Le Monde",
-     "date": "2026-12-12T07:11:29.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel Macron : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "France 24"
-   ],
-   "derniere": "2026-12-12T07:00:53.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "\"Pas à la hauteur\" : aux Antilles, Macron fait son mea culpa et promet de nouveaux moyens",
-     "url": "https://www.france24.com/fr/france/20261212-pas-%C3%A0-la-hauteur-aux-antilles-macron-fait-son-mea-culpa-et-promet-de-nouveaux-moyens",
-     "media": "France 24",
-     "date": "2026-12-12T07:00:53.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel Macron : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Macron fait son mea culpa et promet de nouveaux moyens",
-   "accroche": "Macron fait son mea culpa et promet de nouveaux moyens",
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -3158,9 +2984,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "National",
+    "origine": "dossier"
    },
    "rubrique": "Politique"
   },
@@ -3783,6 +3608,77 @@
    "illustration": {
     "personnes": [
      {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Emmanuel Macron",
+     "url": "https://www.bfmtv.com/politique/emmanuel-macron_DN-201609010121.html",
+     "media": "BFMTV",
+     "date": "2026-12-12T05:24:19.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-12T05:24:19.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Jean-Luc Mélenchon",
+     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+     "media": "BFMTV",
+     "date": "2026-12-12T05:24:19.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-12T05:24:19.000Z",
+   "illustration": {
+    "personnes": [
+     {
       "nom": "Gabriel Attal",
       "photo": "photos/deputes/PA722190.jpg",
       "photoHd": "photos/deputes/hd/PA722190.jpg",
@@ -3859,77 +3755,6 @@
      "source": "Wikipédia (infobox du parti)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-12T05:24:19.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Emmanuel Macron",
-     "url": "https://www.bfmtv.com/politique/emmanuel-macron_DN-201609010121.html",
-     "media": "BFMTV",
-     "date": "2026-12-12T05:24:19.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel Macron : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-12T05:24:19.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Jean-Luc Mélenchon",
-     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-     "media": "BFMTV",
-     "date": "2026-12-12T05:24:19.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -4970,9 +4795,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "David Lisnard : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "National",
+    "origine": "dossier"
    },
    "fait": "Le projet de déchéance de nationalité pour les délinquants récidivistes voulue par David Lisnard pourrait-il voir le jour ?",
    "accroche": "Le projet de déchéance de nationalité pour les délinquants récidivistes voulue par David Lisnard pourrait-il voir le jour ?",
@@ -5124,6 +4948,141 @@
      "source": "Wikipédia (infobox du parti)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-11T21:15:59.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Bouconville-sur-Madt. Projet : une salle polyvalente à près de 3,5 millions d’euros",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/11/projet-une-salle-polyvalente-a-pres-de-3-5-millions-d-euros",
+     "media": "L'Est républicain",
+     "date": "2026-12-11T21:15:59.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Bouconville-sur-Madt : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-11T21:10:58.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     },
+     {
+      "nom": "Dominique de Villepin",
+      "photo": "photos/personnalites/dominique-de-villepin.jpg",
+      "photoHd": "photos/personnalites/hd/dominique-de-villepin.jpg",
+      "parti": "LFH",
+      "credit": "Georges Seguin (Okki), CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Dominique de Villepin estime que David Lisnard représente “un monde d’inégalités”",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dominique-de-villepin-estime-que-david-lisnard-represente-un-monde-d-inegalites_VN-202612110860.html",
+     "media": "BFMTV",
+     "date": "2026-12-11T21:10:58.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Dominique de Villepin : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-11T21:10:29.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "\"On protège la France ici\": la mise au point d'Emmanuel Macron sur la lutte contre le narcotrafic aux Antilles",
+     "url": "https://www.bfmtv.com/politique/video-on-protege-la-france-ici-la-mise-au-point-d-emmanuel-macron-sur-la-lutte-contre-le-narcotrafic-aux-antilles_VN-202612110859.html",
+     "media": "BFMTV",
+     "date": "2026-12-11T21:10:29.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-11T21:05:37.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Éditorial. Budget : des postures et de la lumière",
+     "url": "https://www.sudouest.fr/societe/logement/editorial-budget-des-postures-et-de-la-lumiere-31884819.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-11T21:05:37.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Budget",
+    "origine": "dossier"
+   },
+   "rubrique": "Budget"
   }
  ]
 }
