@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-12T10:31:00.904Z",
+ "lastUpdated": "2026-12-12T10:35:35.280Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Parisien",
@@ -325,11 +325,11 @@
     "sondages"
    ],
    "medias": [
+    "Le Monde",
     "Sud Ouest",
     "BFMTV",
     "La Dépêche",
     "Le Dauphiné libéré",
-    "Le Monde",
     "Europe 1",
     "Le Progrès",
     "20 Minutes",
@@ -345,11 +345,11 @@
    ],
    "mediasDistincts": 14,
    "sources": [
+    "Le Monde",
     "Sud Ouest",
     "BFMTV",
     "La Dépêche",
     "EBRA",
-    "Le Monde",
     "Groupe Bolloré",
     "20 Minutes",
     "L'Humanité",
@@ -361,8 +361,14 @@
     "L'Obs"
    ],
    "nb": 64,
-   "derniere": "2026-12-12T10:16:55.000Z",
+   "derniere": "2026-12-12T10:30:02.000Z",
    "articles": [
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : une rupture libérale floue et démagogique",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/12/presidentielle-2027-une-rupture-liberale-floue-et-demagogique_6821154_3232.html",
+     "date": "2026-12-12T10:30:02.000Z"
+    },
     {
      "media": "Sud Ouest",
      "titre": "La présidentielle, une élection toujours compliquée pour les Ecologistes",
@@ -386,12 +392,6 @@
      "titre": "Présidentielles 2027. Le premier adjoint de Laurence Ruffin, Abdelwaheb Kismoune, soutiendra Jean-Luc Mélenchon",
      "url": "https://www.ledauphine.com/elections/2026/12/12/le-premier-adjoint-de-laurence-ruffin-abdelwaheb-kismoune-soutiendra-jean-luc-melenchon",
      "date": "2026-12-12T09:49:00.000Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Jean Pisani-Ferry : « L’objectif de neutralité climatique fait consensus parmi les candidats à la présidentielle 2027, mais ils divergent sur les priorités, les moyens et la stratégie pour l’atteindre »",
-     "url": "https://www.lemonde.fr/idees/article/2026/12/12/jean-pisani-ferry-l-objectif-de-neutralite-climatique-fait-consensus-parmi-les-candidats-a-la-presidentielle-2027-mais-ils-divergent-sur-les-priorites-les-moyens-et-la-strategie-pour-l-atteindre_6821145_3232.html",
-     "date": "2026-12-12T09:00:21.000Z"
     },
     {
      "media": "Europe 1",
@@ -1872,6 +1872,33 @@
      "source": "Assemblée nationale (mandats du Gouvernement)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Monde"
+   ],
+   "derniere": "2026-12-12T10:30:02.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : une rupture libérale floue et démagogique",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/12/presidentielle-2027-une-rupture-liberale-floue-et-demagogique_6821154_3232.html",
+     "media": "Le Monde",
+     "date": "2026-12-12T10:30:02.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Présidentielle 2027 : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -4317,42 +4344,6 @@
    "illustration": {
     "personnes": [
      {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Jean-Luc Mélenchon",
-     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-     "media": "BFMTV",
-     "date": "2026-12-12T05:24:19.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-12T05:24:19.000Z",
-   "illustration": {
-    "personnes": [
-     {
       "nom": "Gabriel Attal",
       "photo": "photos/deputes/PA722190.jpg",
       "photoHd": "photos/deputes/hd/PA722190.jpg",
@@ -4429,6 +4420,42 @@
      "source": "Wikipédia (infobox du parti)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-12T05:24:19.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Jean-Luc Mélenchon",
+     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+     "media": "BFMTV",
+     "date": "2026-12-12T05:24:19.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -5061,36 +5088,6 @@
     "origine": "regles",
     "generique": true
    },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Nice-Matin"
-   ],
-   "derniere": "2026-12-12T04:45:05.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Elle faisait polémique depuis son installation sur le port de La Seyne : cette statue priée d’aller voir ailleurs ?",
-     "url": "https://www.nicematin.com/societe/polemique/elle-faisait-polemique-depuis-son-installation-sur-le-port-de-la-seyne-cette-statue-priee-d-aller-voir-ailleurs-10774522",
-     "media": "Nice-Matin",
-     "date": "2026-12-12T04:45:05.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Cette statue priée d’aller voir ailleurs ?",
-   "accroche": "Cette statue priée d’aller voir ailleurs ?",
    "rubrique": "Politique"
   }
  ]
