@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-12T14:25:34.461Z",
+ "lastUpdated": "2026-12-12T14:31:05.864Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Parisien",
@@ -333,11 +333,11 @@
     "évite"
    ],
    "medias": [
+    "Europe 1",
     "Ouest-France",
     "Mediapart",
     "BFMTV",
     "Le Progrès",
-    "Europe 1",
     "Le Monde",
     "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
@@ -355,11 +355,11 @@
    ],
    "mediasDistincts": 14,
    "sources": [
+    "Groupe Bolloré",
     "Ouest-France",
     "Mediapart",
     "BFMTV",
     "EBRA",
-    "Groupe Bolloré",
     "Le Monde",
     "Sud Ouest",
     "Libération",
@@ -370,9 +370,15 @@
     "20 Minutes",
     "France Médias Monde"
    ],
-   "nb": 58,
-   "derniere": "2026-12-12T12:51:54.000Z",
+   "nb": 59,
+   "derniere": "2026-12-12T13:49:00.000Z",
    "articles": [
+    {
+     "media": "Europe 1",
+     "titre": "Budget : les chefs de la majorité sénatoriale fustigent les premiers arbitrages de Lecornu",
+     "url": "https://www.europe1.fr/politique/budget-les-chefs-de-la-majorite-senatoriale-fustigent-les-premiers-arbitrages-de-lecornu-1256762?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "date": "2026-12-12T13:49:00.000Z"
+    },
     {
      "media": "Ouest-France",
      "titre": "Rugby. En déficit depuis l’organisation du Mondial 2023, le budget de la FFR repasse dans le vert après la saison 2025-2026",
@@ -397,12 +403,6 @@
      "titre": "Jura. Budgets : la chape de plomb nationale épargne pour l’heure le Département",
      "url": "https://www.leprogres.fr/politique/2026/12/12/budgets-la-chape-de-plomb-nationale-epargne-pour-l-heure-le-departement",
      "date": "2026-12-12T11:00:00.000Z"
-    },
-    {
-     "media": "Europe 1",
-     "titre": "Sciences : Vénus a probablement été une planète habitable pendant 130 millions d'années",
-     "url": "https://www.europe1.fr/sciences/sciences-venus-a-probablement-ete-une-planete-habitable-pendant-130-millions-dannees-1256693?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "date": "2026-12-12T10:23:00.000Z"
     },
     {
      "media": "Le Monde",
@@ -1988,6 +1988,42 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "L'Obs"
+   ],
+   "derniere": "2026-12-12T14:30:10.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "« Depuis cinq ans, combien de fois sont venus Mélenchon et les autres ? » : à la Martinique, conversations nocturnes entre désabusés de la politique",
+     "url": "https://www.nouvelobs.com/politique/20261212.OBS213194/depuis-cinq-ans-combien-de-fois-sont-venus-melenchon-et-les-autres-a-la-martinique-conversations-nocturnes-entre-desabuses-de-la-politique.html",
+     "media": "L'Obs",
+     "date": "2026-12-12T14:30:10.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Le Dauphiné libéré"
    ],
    "derniere": "2026-12-12T14:15:00.000Z",
@@ -2296,6 +2332,47 @@
     "origine": "dossier"
    },
    "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Europe 1"
+   ],
+   "derniere": "2026-12-12T13:49:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Budget : les chefs de la majorité sénatoriale fustigent les premiers arbitrages de Lecornu",
+     "url": "https://www.europe1.fr/politique/budget-les-chefs-de-la-majorite-senatoriale-fustigent-les-premiers-arbitrages-de-lecornu-1256762?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-12T13:49:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Budget",
+    "origine": "dossier"
+   },
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -3196,8 +3273,8 @@
    },
    "articles": [
     {
-     "titre": "Explosions en Serbie: Emmanuel Macron déplore un \"très lourd bilan\" et assure que \"la France est prête à apporter assistance\"",
-     "url": "https://www.bfmtv.com/politique/elysee/explosions-en-serbie-emmanuel-macron-deplore-un-tres-lourd-bilan-et-assure-que-la-france-est-prete-a-apporter-assistance_AN-202612120214.html",
+     "titre": "Emmanuel Macron",
+     "url": "https://www.bfmtv.com/politique/emmanuel-macron_DN-201609010121.html",
      "media": "BFMTV",
      "date": "2026-12-12T11:11:20.000Z"
     }
@@ -3231,8 +3308,8 @@
    },
    "articles": [
     {
-     "titre": "Emmanuel Macron",
-     "url": "https://www.bfmtv.com/politique/emmanuel-macron_DN-201609010121.html",
+     "titre": "Explosions en Serbie: Emmanuel Macron déplore un \"très lourd bilan\" et assure que \"la France est prête à apporter assistance\"",
+     "url": "https://www.bfmtv.com/politique/elysee/explosions-en-serbie-emmanuel-macron-deplore-un-tres-lourd-bilan-et-assure-que-la-france-est-prete-a-apporter-assistance_AN-202612120214.html",
      "media": "BFMTV",
      "date": "2026-12-12T11:11:20.000Z"
     }
@@ -5158,62 +5235,6 @@
     "generique": true
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-12T06:04:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Colmar Agglomération. La constitution de la SPL « Colmar Attractivité », qui gérera le parc-expo, est actée",
-     "url": "https://www.dna.fr/politique/2026/12/12/la-constitution-de-la-spl-colmar-attractivite-qui-gerera-le-parc-expo-est-actee",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-12T06:04:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Colmar Agglomération : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "La Dépêche"
-   ],
-   "derniere": "2026-12-12T06:02:02.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Miss France 2027 : candidates, déroulé et thème de la soirée, favorites... tout ce qu'il faut savoir sur l'élection ce samedi soir",
-     "url": "https://www.ladepeche.fr/2026/12/12/miss-france-2027-candidates-deroule-et-theme-de-la-soiree-favorites-tout-ce-quil-faut-savoir-sur-lelection-ce-samedi-soir-13696074.php",
-     "media": "La Dépêche",
-     "date": "2026-12-12T06:02:02.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Vie locale : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027"
   }
  ]
 }
