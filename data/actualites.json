@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-12T11:15:52.802Z",
+ "lastUpdated": "2026-12-12T11:20:44.464Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Parisien",
@@ -325,9 +325,9 @@
     "sondages"
    ],
    "medias": [
+    "BFMTV",
     "Europe 1",
     "Ouest-France",
-    "BFMTV",
     "Le Monde",
     "Sud Ouest",
     "La Dépêche",
@@ -344,9 +344,9 @@
    ],
    "mediasDistincts": 13,
    "sources": [
+    "BFMTV",
     "Groupe Bolloré",
     "Ouest-France",
-    "BFMTV",
     "Le Monde",
     "Sud Ouest",
     "La Dépêche",
@@ -359,8 +359,15 @@
     "L'Obs"
    ],
    "nb": 63,
-   "derniere": "2026-12-12T11:02:00.000Z",
+   "derniere": "2026-12-12T11:16:44.000Z",
    "articles": [
+    {
+     "media": "BFMTV",
+     "titre": "Présidentielle : Teddy Riner annonce un déplacement \"sur l'Outre-mer en janvier\"",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-teddy-riner-annonce-un-deplacement-sur-l-outre-mer-en-janvier_VN-202612120216.html",
+     "date": "2026-12-12T11:16:44.000Z",
+     "video": true
+    },
     {
      "media": "Europe 1",
      "titre": "Sondage favorable à la démission de Raphaël Arnault : « LFI est acculée, Raphaël Arnault a menti », pointe Arthur de Watrigant",
@@ -372,12 +379,6 @@
      "titre": "QUIZ. Miss France 2027 : rugby, occitan, cambriolage… Connaissez-vous vraiment les 31 candidates ?",
      "url": "https://www.ouest-france.fr/le-mag/quiz/quiz-miss-france-2027-rugby-occitan-cambriolage-connaissez-vous-vraiment-les-31-candidates-116ff938-f613-11f1-b219-3f5f3696a494?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
      "date": "2026-12-12T10:48:33.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "DIRECT. Présidentielle: Marine Le Pen est arrivée à Mayotte",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html",
-     "date": "2026-12-12T10:46:15.000Z"
     },
     {
      "media": "Le Monde",
@@ -491,7 +492,7 @@
     "France 24",
     "20 Minutes"
    ],
-   "nb": 18,
+   "nb": 17,
    "derniere": "2026-12-12T11:00:00.000Z",
    "articles": [
     {
@@ -1830,6 +1831,79 @@
      "source": "Assemblée nationale (mandats du Gouvernement)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-12T11:16:44.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Teddy Riner",
+      "photo": "photos/personnalites/teddy-riner.jpg",
+      "photoHd": "photos/personnalites/hd/teddy-riner.jpg",
+      "parti": "SE",
+      "credit": "Georges Biard, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle : Teddy Riner annonce un déplacement \"sur l'Outre-mer en janvier\"",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-teddy-riner-annonce-un-deplacement-sur-l-outre-mer-en-janvier_VN-202612120216.html",
+     "media": "BFMTV",
+     "date": "2026-12-12T11:16:44.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Teddy Riner : annonces sur la présidentielle de 2027",
+    "origine": "regles"
+   },
+   "fait": "Pour la présidentielle, Teddy Riner annonce un déplacement",
+   "accroche": "Pour la présidentielle, Teddy Riner annonce un déplacement",
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Riner 1 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Monde"
+   ],
+   "derniere": "2026-12-12T11:15:09.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "De plus en plus critiqué pour ses prises de position, le Syndicat de la magistrature se prépare au pire",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/12/de-plus-en-plus-critique-pour-ses-prises-de-position-le-syndicat-de-la-magistrature-se-prepare-au-pire_6821157_3224.html",
+     "media": "Le Monde",
+     "date": "2026-12-12T11:15:09.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Social : actualité de la justice",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Justice"
   },
   {
    "medias": 1,
@@ -5037,61 +5111,6 @@
    ],
    "titrePropre": {
     "titre": "Ardèche : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-12T05:02:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Métropole de Grenoble. Un grand plan de sauvegarde lancé pour « favoriser la présence du hérisson » dans les jardins",
-     "url": "https://www.ledauphine.com/environnement/2026/12/12/un-grand-plan-de-sauvegarde-lance-pour-favoriser-la-presence-du-herisson-dans-les-jardins",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-12T05:02:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Métropole de Grenoble : organisation territoriale",
-    "origine": "regles"
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Sud Ouest"
-   ],
-   "derniere": "2026-12-12T05:01:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Pays basque : les Brouillarta du 12 décembre 2026 sont servis !",
-     "url": "https://www.sudouest.fr/politique/pays-basque-les-brouillarta-du-12-decembre-2026-sont-servis-31879602.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-12T05:01:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
     "origine": "regles",
     "generique": true
    },
