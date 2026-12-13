@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-13T00:01:10.611Z",
+ "lastUpdated": "2026-12-13T00:05:45.799Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Parisien",
@@ -155,10 +155,11 @@
    "motifs": [
     "budget",
     "censure",
-    "suppressions",
-    "sébastien"
+    "sébastien",
+    "suppressions"
    ],
    "medias": [
+    "Le JDD",
     "Sud Ouest",
     "Europe 1",
     "Le Monde",
@@ -173,16 +174,14 @@
     "Libération",
     "L'Obs",
     "Le Figaro",
-    "Le JDD",
     "Nice-Matin",
     "20 Minutes",
-    "RFI",
-    "France 24"
+    "RFI"
    ],
    "mediasDistincts": 14,
    "sources": [
-    "Sud Ouest",
     "Groupe Bolloré",
+    "Sud Ouest",
     "Le Monde",
     "EBRA",
     "BFMTV",
@@ -194,11 +193,17 @@
     "Le Figaro",
     "Nice-Matin",
     "20 Minutes",
-    "France Médias Monde"
+    "RFI"
    ],
    "nb": 48,
-   "derniere": "2026-12-12T22:07:12.000Z",
+   "derniere": "2026-12-13T00:00:31.000Z",
    "articles": [
+    {
+     "media": "Le JDD",
+     "titre": "Budget 2027 : pourquoi le bras de fer entre Marine Le Pen et Sébastien Lecornu arrange les deux camps",
+     "url": "https://www.lejdd.fr/politique/budget-2027-pourquoi-le-bras-de-fer-entre-marine-le-pen-et-sebastien-lecornu-arrange-les-deux-camps-191229",
+     "date": "2026-12-13T00:00:31.000Z"
+    },
     {
      "media": "Sud Ouest",
      "titre": "Budget : le gouvernement annonce la suppression de 4 800 postes pour maintenir l’objectif de déficit public à 5 % du PIB",
@@ -285,12 +290,6 @@
      "date": "2026-12-11T19:01:07.000Z"
     },
     {
-     "media": "Le JDD",
-     "titre": "SONDAGE. 82 % des Français estiment que le député LFI Raphaël Arnault doit démissionner",
-     "url": "https://www.lejdd.fr/politique/sondage-82-des-francais-estiment-que-le-depute-lfi-raphael-arnault-doit-demissionner-191097",
-     "date": "2026-12-11T17:00:06.000Z"
-    },
-    {
      "media": "Nice-Matin",
      "titre": "Le député LFI Sébastien Delogu condamné à Marseille pour recel et publication de documents privés",
      "url": "https://www.nicematin.com/societe/justice/le-depute-lfi-sebastien-delogu-condamne-pour-recel-et-publication-de-documents-prives-10774505",
@@ -307,12 +306,6 @@
      "titre": "France: après avoir survécu à deux motions de censure sur la Sécu, Lecornu dégaine le 49.3 sur le budget de l'État",
      "url": "https://www.rfi.fr/fr/france/20261211-france-s%C3%A9bastien-lecornu-survit-%C3%A0-deux-motions-de-censure-de-la-gauche-sur-le-budget-de-la-s%C3%A9cu",
      "date": "2026-12-11T12:38:24.000Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Budget de la Sécu : Lecornu active le 49.3, le RN écarte la censure",
-     "url": "https://www.france24.com/fr/france/20261211-budget-lecornu-devrait-%C3%A9chapper-aux-premi%C3%A8res-motions-de-censure-mais-reste-sous-pression",
-     "date": "2026-12-11T00:05:38.000Z"
     }
    ]
   },
@@ -719,6 +712,54 @@
     "generique": true
    },
    "rubrique": "Justice"
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
+    "Le Monde",
+    "Ouest-France",
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-13T00:00:31.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Le fils aîné de François Mitterrand, Jean-Christophe, meurt à 79 ans, annonce l’AFP",
+     "url": "https://www.ouest-france.fr/politique/francois-mitterrand/le-fils-aine-de-francois-mitterrand-jean-christophe-meurt-a-79-ans-annonce-lafp-22a871a8-f67c-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "media": "Ouest-France",
+     "date": "2026-12-12T22:50:17.000Z"
+    },
+    {
+     "titre": "Jean-Christophe Mitterrand, ex-conseiller aux affaires africaines et fils ainé de François Mitterrand, meurt à 79 ans",
+     "url": "https://www.lemonde.fr/disparitions/article/2026/12/13/jean-christophe-mitterrand-ex-conseiller-aux-affaires-africaines-et-fils-aine-de-francois-mitterrand-meurt-a-79-ans_6821236_3382.html",
+     "media": "Le Monde",
+     "date": "2026-12-13T00:00:31.000Z"
+    },
+    {
+     "titre": "Mort de Jean-Christophe Mitterrand : le fils aîné de l'ancien président est décédé à l'âge de 79 ans",
+     "url": "https://www.sudouest.fr/necrologies/mort-de-jean-christophe-mitterrand-le-fils-aine-de-l-ancien-president-est-decede-a-l-age-de-79-ans-31897963.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-12T22:41:18.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Fils aîné",
+    "origine": "recoupement"
+   },
+   "fait": "Le fils aîné de l'ancien président est décédé à l'âge de 79 ans",
+   "accroche": "Le fils aîné de l'ancien président est décédé à l'âge de 79 ans",
+   "essentiel": "Mort de Jean-Christophe Mitterrand : le fils aîné de l'ancien président est décédé à l'âge de 79 ans. Trois médias en parlent : Ouest-France, Le Monde et Sud Ouest.",
+   "rubrique": "Politique",
+   "chiffre": {
+    "valeur": "79",
+    "unite": "ans"
+   }
   },
   {
    "medias": 3,
@@ -1170,47 +1211,6 @@
     "origine": "recoupement"
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "Ouest-France",
-    "Sud Ouest"
-   ],
-   "derniere": "2026-12-12T22:50:17.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Le fils aîné de François Mitterrand, Jean-Christophe, meurt à 79 ans, annonce l’AFP",
-     "url": "https://www.ouest-france.fr/politique/francois-mitterrand/le-fils-aine-de-francois-mitterrand-jean-christophe-meurt-a-79-ans-annonce-lafp-22a871a8-f67c-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-     "media": "Ouest-France",
-     "date": "2026-12-12T22:50:17.000Z"
-    },
-    {
-     "titre": "Mort de Jean-Christophe Mitterrand : le fils aîné de l'ancien président est décédé à l'âge de 79 ans",
-     "url": "https://www.sudouest.fr/necrologies/mort-de-jean-christophe-mitterrand-le-fils-aine-de-l-ancien-president-est-decede-a-l-age-de-79-ans-31897963.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-12T22:41:18.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Fils aîné",
-    "origine": "recoupement"
-   },
-   "fait": "Le fils aîné de l'ancien président est décédé à l'âge de 79 ans",
-   "accroche": "Le fils aîné de l'ancien président est décédé à l'âge de 79 ans",
-   "essentiel": "Mort de Jean-Christophe Mitterrand : le fils aîné de l'ancien président est décédé à l'âge de 79 ans. Deux médias en parlent : Ouest-France et Sud Ouest.",
-   "rubrique": "Politique",
-   "chiffre": {
-    "valeur": "79",
-    "unite": "ans"
-   }
   },
   {
    "medias": 2,
@@ -2058,6 +2058,55 @@
      "type": "personnes",
      "texte": "Édouard Geffray : ministre de l’éducation nationale",
      "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le JDD"
+   ],
+   "derniere": "2026-12-13T00:00:31.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     },
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Budget 2027 : pourquoi le bras de fer entre Marine Le Pen et Sébastien Lecornu arrange les deux camps",
+     "url": "https://www.lejdd.fr/politique/budget-2027-pourquoi-le-bras-de-fer-entre-marine-le-pen-et-sebastien-lecornu-arrange-les-deux-camps-191229",
+     "media": "Le JDD",
+     "date": "2026-12-13T00:00:31.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Budget",
+    "origine": "dossier"
+   },
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais) · Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (open data)"
     }
    ]
   },
@@ -5151,36 +5200,6 @@
     "origine": "regles",
     "generique": true
    },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Mediapart"
-   ],
-   "derniere": "2026-12-12T17:32:44.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Grippe aviaire: le confinement généralisé des animaux est contesté par les éleveurs",
-     "url": "https://www.mediapart.fr/journal/ecologie/121226/grippe-aviaire-le-confinement-generalise-des-animaux-est-conteste-par-les-eleveurs",
-     "media": "Mediapart",
-     "date": "2026-12-12T17:32:44.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Le confinement généralisé des animaux est contesté par les éleveurs",
-   "accroche": "Le confinement généralisé des animaux est contesté par les éleveurs",
    "rubrique": "Politique"
   }
  ]
