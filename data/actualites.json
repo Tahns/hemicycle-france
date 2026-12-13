@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-13T19:05:40.911Z",
+ "lastUpdated": "2026-12-13T19:10:46.017Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -45,7 +45,7 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "RFI",
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Parisien",
@@ -177,6 +177,7 @@
     "Ouest-France",
     "Nice-Matin",
     "Le JDD",
+    "France 24",
     "RFI"
    ],
    "mediasDistincts": 15,
@@ -195,9 +196,9 @@
     "Public Sénat",
     "Ouest-France",
     "Nice-Matin",
-    "RFI"
+    "France Médias Monde"
    ],
-   "nb": 107,
+   "nb": 112,
    "derniere": "2026-12-13T19:00:00.000Z",
    "articles": [
     {
@@ -307,6 +308,12 @@
      "titre": "Fonctionnaires, taxe foncière, référendum… L’Institut Montaigne bouscule les candidats à la présidentielle",
      "url": "https://www.lejdd.fr/politique/fonctionnaires-taxe-fonciere-referendum-linstitut-montaigne-bouscule-les-candidats-a-la-presidentielle-191160",
      "date": "2026-12-13T10:13:03.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Présidentielle 2027 : les Écologistes actent leur ralliement à la candidature de Mélenchon",
+     "url": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier",
+     "date": "2026-12-13T09:32:30.000Z"
     },
     {
      "media": "RFI",
@@ -608,7 +615,7 @@
    "mediasDistincts": 3,
    "sources": [
     "EBRA",
-    "BFMTV",
+    "Sud Ouest",
     "20 Minutes"
    ],
    "derniere": "2026-12-13T16:48:00.000Z",
@@ -639,10 +646,10 @@
      "date": "2026-12-13T16:48:00.000Z"
     },
     {
-     "titre": "Emmanuel Macron réfléchirait à une réforme constitutionnelle incluant le statut de l'autonomie de la Corse et l'indépendance du parquet, selon Yaël Braun-Pivet",
-     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-reflechirait-a-une-reforme-constitutionnelle-incluant-le-statut-de-l-autonomie-de-la-corse-et-l-independance-du-parquet-selon-yael-braun-pivet_AD-202612130327.html",
-     "media": "BFMTV",
-     "date": "2026-12-13T15:53:20.000Z"
+     "titre": "Corse, indépendance du parquet, règle d’or budgétaire… Que contient le « pack constitutionnel » auquel réfléchirait Emmanuel Macron ?",
+     "url": "https://www.sudouest.fr/justice/corse-independance-du-parquet-regle-d-or-budgetaire-que-contient-le-pack-constitutionnel-auquel-reflechirait-emmanuel-macron-31902961.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-13T14:34:57.000Z"
     },
     {
      "titre": "Outre la règle d’or, Macron réfléchirait à une réforme constitutionnelle sur la Corse et l’indépendance du parquet",
@@ -652,9 +659,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Règle d or",
+    "origine": "recoupement"
    },
    "rubrique": "Justice"
   },
@@ -906,6 +912,105 @@
    "rubrique": "Politique"
   },
   {
+   "medias": 3,
+   "mediasDistincts": 2,
+   "sources": [
+    "France Médias Monde",
+    "Libération"
+   ],
+   "derniere": "2026-12-12T07:00:53.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Attendu aux Antilles, Emmanuel Macron reconnaît que son bilan n’est pas «à la hauteur»",
+     "url": "https://www.liberation.fr/politique/attendu-aux-antilles-emmanuel-macron-reconnait-que-son-bilan-nest-pas-a-la-hauteur-20261211_L2HSVJFP4FDRVA6OMTP7PG7PTQ/",
+     "media": "Libération",
+     "date": "2026-12-11T07:44:03.000Z"
+    },
+    {
+     "titre": "\"Pas à la hauteur\" : aux Antilles, Macron fait son mea culpa et promet de nouveaux moyens",
+     "url": "https://www.france24.com/fr/france/20261212-pas-%C3%A0-la-hauteur-aux-antilles-macron-fait-son-mea-culpa-et-promet-de-nouveaux-moyens",
+     "media": "France 24",
+     "date": "2026-12-12T07:00:53.000Z"
+    },
+    {
+     "titre": "France: attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
+     "url": "https://www.rfi.fr/fr/france/20261211-france-attendu-aux-antilles-macron-reconna%C3%AEt-que-les-r%C3%A9sultats-ne-sont-pas-%C3%A0-la-hauteur",
+     "media": "RFI",
+     "date": "2026-12-11T06:04:12.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
+   "accroche": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
+   "essentiel": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur». Macron fait son mea culpa et promet de nouveaux moyens. Trois médias en parlent : Libération, France 24 et RFI.",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 2,
+   "sources": [
+    "France Médias Monde",
+    "Nice-Matin"
+   ],
+   "derniere": "2026-12-10T10:33:15.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Messages antisémites sur Facebook: l'équipe de Mélenchon évoque des «erreurs» après des révélations de Mediapart",
+     "url": "https://www.rfi.fr/fr/france/20261210-messages-antis%C3%A9mites-sur-facebook-l-%C3%A9quipe-de-m%C3%A9lenchon-%C3%A9voque-des-erreurs-apr%C3%A8s-des-r%C3%A9v%C3%A9lations-de-mediapart",
+     "media": "RFI",
+     "date": "2026-12-10T10:33:15.000Z"
+    },
+    {
+     "titre": "Mediapart accuse Jean-Luc Mélenchon d’avoir diffusé des messages antisémites sur Facebook : le tribun se défend, ses équipes plaident des « erreurs de partage »",
+     "url": "https://www.nicematin.com/societe/politique/mediapart-accuse-jean-luc-melenchon-d-avoir-diffuse-des-messages-antisemites-sur-facebook-le-tribun-se-defend-ses-equipes-plaident-des-erreurs-de-partage-10774053",
+     "media": "Nice-Matin",
+     "date": "2026-12-10T08:08:22.000Z"
+    },
+    {
+     "titre": "Mediapart accuse Mélenchon d'avoir relayé des messages antisémites sur Facebook",
+     "url": "https://www.france24.com/fr/france/20261210-france-presidentielle-jean-luc-melenchon-mediapart-partage-messages-antisemites-facebook-erreurs",
+     "media": "France 24",
+     "date": "2026-12-10T00:29:02.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Messages antisémites",
+    "origine": "recoupement"
+   },
+   "rubrique": "Politique"
+  },
+  {
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
@@ -989,56 +1094,6 @@
     "generique": true
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "Europe 1",
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-13T15:58:49.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Élection présidentielle 2027 : pour son premier grand meeting, David Lisnard salue «le vent de liberté» qui souffle sur sa candidature",
-     "url": "https://www.europe1.fr/politique/election-presidentielle-2027-pour-son-premier-grand-meeting-david-lisnard-salue-le-vent-de-liberte-qui-souffle-sur-sa-candidature-1257176?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-13T15:58:49.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027. À Lyon, Lisnard célèbre le « vent de la liberté » et s'attaque aux 35 heures pour son premier meeting",
-     "url": "https://www.dna.fr/elections/2026/12/13/a-lyon-lisnard-celebre-le-vent-de-la-liberte-et-l-esprit-d-independance-devant-15-000-personnes",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-13T15:33:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
   },
   {
    "medias": 2,
@@ -1583,6 +1638,133 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
+    "20 Minutes",
+    "France 24"
+   ],
+   "derniere": "2026-12-12T13:32:58.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "CNews : Des manifestations pour « débrancher » la chaîne d’information en continu dans plusieurs villes de France",
+     "url": "https://www.20minutes.fr/societe/4269579-20261212-cnews-manifestations-debrancher-chaine-information-continu-plusieurs-villes-france?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-12T13:32:58.000Z"
+    },
+    {
+     "titre": "En France, des manifestations dans plusieurs villes pour \"débrancher CNews\"",
+     "url": "https://www.france24.com/fr/france/20261211-en-france-des-manifestations-pour-d%C3%A9brancher-cnews-dans-plusieurs-villes",
+     "media": "France 24",
+     "date": "2026-12-11T23:35:38.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Plusieurs villes",
+    "origine": "recoupement"
+   },
+   "fait": "Des manifestations pour « débrancher » la chaîne d’information en continu dans plusieurs villes de France",
+   "accroche": "Des manifestations pour « débrancher » la chaîne d’information en continu dans plusieurs villes de France",
+   "essentiel": "Des manifestations pour « débrancher » la chaîne d’information en continu dans plusieurs villes de France. Deux médias en parlent : 20 Minutes et France 24.",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "Libération",
+    "France 24"
+   ],
+   "derniere": "2026-12-12T09:24:53.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Mort de Ginette Kolinka, survivante d’Auschwitz : une cérémonie d’hommage national sera présidée jeudi par Macron",
+     "url": "https://www.liberation.fr/sciences/histoire/mort-de-ginette-kolinka-survivante-dauschwitz-lelysee-annonce-une-ceremonie-dhommage-national-presidee-par-macron-20261211_HFBIT3PX35AK3IAGIG6GK7LGSY/",
+     "media": "Libération",
+     "date": "2026-12-12T09:24:53.000Z"
+    },
+    {
+     "titre": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka, infatigable passeuse de mémoire",
+     "url": "https://www.france24.com/fr/france/20261211-emmanuel-macron-hommage-national-ginette-kolinka-infatigable-passeuse-m%C3%A9moire",
+     "media": "France 24",
+     "date": "2026-12-11T09:12:34.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Hommage national",
+    "origine": "recoupement"
+   },
+   "fait": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka",
+   "accroche": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka",
+   "essentiel": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka, infatigable passeuse de mémoire. Mort de Ginette Kolinka, survivante d’Auschwitz : une cérémonie d’hommage national sera présidée jeudi par Macron. Deux médias en parlent : Libération et France 24.",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "France 24",
+    "Libération"
+   ],
+   "derniere": "2026-12-11T13:58:35.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Delogu",
+      "photo": "photos/deputes/PA793464.jpg",
+      "photoHd": "photos/deputes/hd/PA793464.jpg",
+      "parti": "LFI",
+      "lien": "#depute-PA793464",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [
+     "LFI"
+    ],
+    "theme": "justice",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Diffusion de documents volés : le député LFI Sébastien Delogu condamné à 2 ans de prison avec sursis",
+     "url": "https://www.france24.com/fr/france/20261211-diffusion-de-documents-vol%C3%A9s-le-d%C3%A9put%C3%A9-lfi-s%C3%A9bastien-delogu-condamn%C3%A9-%C3%A0-2-ans-de-prison-avec-sursis",
+     "media": "France 24",
+     "date": "2026-12-11T13:58:35.000Z"
+    },
+    {
+     "titre": "Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et une inéligibilité d’un an sans exécution immédiate",
+     "url": "https://www.liberation.fr/societe/police-justice/jugement-attendu-ce-vendredi-pour-le-depute-lfi-sebastien-delogu-qui-risque-cinq-ans-dineligibilite-20261211_VCPYSUOGIJBV5NJKMBRKTOD6II/",
+     "media": "Libération",
+     "date": "2026-12-11T13:39:40.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
     "RFI",
     "Nice-Matin"
    ],
@@ -1695,88 +1877,86 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "Libération",
-    "RFI"
+    "France 24",
+    "Public Sénat"
    ],
-   "derniere": "2026-12-11T07:44:03.000Z",
+   "derniere": "2026-12-10T14:26:25.000Z",
    "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
+    "personnes": [],
     "partis": [],
     "theme": "politique",
     "vignette": null
    },
    "articles": [
     {
-     "titre": "Attendu aux Antilles, Emmanuel Macron reconnaît que son bilan n’est pas «à la hauteur»",
-     "url": "https://www.liberation.fr/politique/attendu-aux-antilles-emmanuel-macron-reconnait-que-son-bilan-nest-pas-a-la-hauteur-20261211_L2HSVJFP4FDRVA6OMTP7PG7PTQ/",
-     "media": "Libération",
-     "date": "2026-12-11T07:44:03.000Z"
+     "titre": "Ginette Kolinka, survivante d’Auschwitz-Birkenau, est morte à 101 ans",
+     "url": "https://www.publicsenat.fr/actualites/societe/ginette-kolinka-survivante-dauschwitz-birkenau-est-morte-a-101-ans",
+     "media": "Public Sénat",
+     "date": "2026-12-10T08:06:32.000Z"
     },
     {
-     "titre": "France: attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
-     "url": "https://www.rfi.fr/fr/france/20261211-france-attendu-aux-antilles-macron-reconna%C3%AEt-que-les-r%C3%A9sultats-ne-sont-pas-%C3%A0-la-hauteur",
-     "media": "RFI",
-     "date": "2026-12-11T06:04:12.000Z"
+     "titre": "Les souvenirs de Ginette Kolinka, rescapée de la Shoah, morte à 101 ans",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-les-souvenirs-de-ginette-kolinka-rescap%C3%A9e-de-la-shoah-morte-%C3%A0-101-ans",
+     "media": "France 24",
+     "date": "2026-12-10T14:26:25.000Z"
+    },
+    {
+     "titre": "La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte",
+     "url": "https://www.france24.com/fr/france/20261209-la-passeuse-de-memoire-ginette-kolinka-une-des-dernieres-survivantes-auschwitz-est-morte-101-ans",
+     "media": "France 24",
+     "date": "2026-12-09T19:47:32.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Emmanuel Macron : ce que disent les médias",
+    "titre": "Politique : ce que disent les médias",
     "origine": "regles",
     "generique": true
    },
-   "fait": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
-   "accroche": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
-   "essentiel": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur». Deux médias en parlent : Libération et RFI.",
-   "rubrique": "Politique"
+   "fait": "Ginette Kolinka est morte à 101 ans",
+   "accroche": "Ginette Kolinka est morte à 101 ans",
+   "essentiel": "La passeuse de mémoire Ginette Kolinka, l'une des dernières survivantes d'Auschwitz, est morte. Deux médias en parlent : Public Sénat et France 24.",
+   "rubrique": "Politique",
+   "chiffre": {
+    "valeur": "101",
+    "unite": "ans"
+   }
   },
   {
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "RFI",
-    "Nice-Matin"
+    "France 24",
+    "L'Obs"
    ],
-   "derniere": "2026-12-10T10:33:15.000Z",
+   "derniere": "2026-12-10T10:14:27.000Z",
    "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
+    "personnes": [],
     "partis": [],
-    "theme": "politique",
-    "vignette": null
+    "theme": "election",
+    "vignette": "election"
    },
    "articles": [
     {
-     "titre": "Messages antisémites sur Facebook: l'équipe de Mélenchon évoque des «erreurs» après des révélations de Mediapart",
-     "url": "https://www.rfi.fr/fr/france/20261210-messages-antis%C3%A9mites-sur-facebook-l-%C3%A9quipe-de-m%C3%A9lenchon-%C3%A9voque-des-erreurs-apr%C3%A8s-des-r%C3%A9v%C3%A9lations-de-mediapart",
-     "media": "RFI",
-     "date": "2026-12-10T10:33:15.000Z"
+     "titre": "France : Le gouvernement ouvre la voie à une modification des dates de l'élection présidentielle",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-france-le-gouvernement-ouvre-la-voie-%C3%A0-une-modification-des-dates-de-l-%C3%A9lection-pr%C3%A9sidentielle",
+     "media": "France 24",
+     "date": "2026-12-10T10:14:27.000Z"
     },
     {
-     "titre": "Mediapart accuse Jean-Luc Mélenchon d’avoir diffusé des messages antisémites sur Facebook : le tribun se défend, ses équipes plaident des « erreurs de partage »",
-     "url": "https://www.nicematin.com/societe/politique/mediapart-accuse-jean-luc-melenchon-d-avoir-diffuse-des-messages-antisemites-sur-facebook-le-tribun-se-defend-ses-equipes-plaident-des-erreurs-de-partage-10774053",
-     "media": "Nice-Matin",
-     "date": "2026-12-10T08:08:22.000Z"
+     "titre": "Le gouvernement ouvre la voie à une modification des dates de la présidentielle, les 11 et 25 avril",
+     "url": "https://www.nouvelobs.com/politique/20261209.OBS186842/le-gouvernement-ouvre-la-voie-a-une-modification-des-dates-de-la-presidentielle-les-11-et-25-avril.html",
+     "media": "L'Obs",
+     "date": "2026-12-10T07:28:50.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Messages antisémites",
+    "titre": "Gouvernement ouvre la voie",
     "origine": "recoupement"
    },
-   "rubrique": "Politique"
+   "fait": "Le gouvernement ouvre la voie à une modification des dates de la présidentielle",
+   "accroche": "Le gouvernement ouvre la voie à une modification des dates de la présidentielle",
+   "essentiel": "Le gouvernement ouvre la voie à une modification des dates de la présidentielle, les 11 et 25 avril. Deux médias en parlent : France 24 et L'Obs.",
+   "rubrique": "Élysée 2027"
   },
   {
    "medias": 4,
@@ -1826,6 +2006,123 @@
     "generique": true
    },
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "France Médias Monde"
+   ],
+   "derniere": "2026-12-11T05:23:14.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle en France: sur France 2, David Lisnard se présente comme un «antidote aux extrêmes»",
+     "url": "https://www.rfi.fr/fr/france/20261211-pr%C3%A9sidentielle-en-france-sur-france-2-david-lisnard-se-pr%C3%A9sente-comme-un-antidote-aux-extr%C3%AAmes",
+     "media": "RFI",
+     "date": "2026-12-11T05:23:14.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027 : David Lisnard se pose en \"meilleur antidote aux extrêmes\"",
+     "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+     "media": "France 24",
+     "date": "2026-12-10T21:56:10.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "David Lisnard : annonces sur la présidentielle de 2027",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-13T19:08:50.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Jonquières. Parking, circulation, aménagements : les comités de quartiers continuent",
+     "url": "https://www.ledauphine.com/politique/2026/12/13/parking-circulation-amenagements-les-comites-de-quartiers-continuent",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-13T19:08:50.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jonquières : projet d'aménagement",
+    "origine": "regles"
+   },
+   "fait": "Parking, circulation, aménagements : les comités de quartiers continuent",
+   "accroche": "Parking, circulation, aménagements : les comités de quartiers continuent",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-13T19:04:27.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Yannick Jadot",
+      "photo": "photos/senateurs/21093M.jpg",
+      "photoHd": "photos/senateurs/hd/21093M.jpg",
+      "parti": "GEST",
+      "lien": "#senateur-21093M",
+      "credit": "Sénat"
+     }
+    ],
+    "partis": [
+     "LFI",
+     "ECO"
+    ],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Coalition Les Écologistes/LFI: Yannick Jadot dénonce un \"naufrage politique, moral\"",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-coalition-les-ecologistes-lfi-yannick-jadot-denonce-un-naufrage-politique-moral_VN-202612130408.html",
+     "media": "BFMTV",
+     "date": "2026-12-13T19:04:27.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Yannick Jadot : déclaration sur l'environnement",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2464,35 +2761,6 @@
     "origine": "regles"
    },
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-13T18:49:29.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Jonquières. Parking, circulation, aménagements : les comités de quartiers continuent",
-     "url": "https://www.ledauphine.com/politique/2026/12/13/parking-circulation-amenagements-les-comites-de-quartiers-continuent",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-13T18:49:29.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jonquières : projet d'aménagement",
-    "origine": "regles"
-   },
-   "fait": "Parking, circulation, aménagements : les comités de quartiers continuent",
-   "accroche": "Parking, circulation, aménagements : les comités de quartiers continuent",
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -4205,22 +4473,23 @@
      }
     ],
     "partis": [],
-    "theme": "securite",
-    "vignette": "securite"
+    "theme": "politique",
+    "vignette": null
    },
    "articles": [
     {
-     "titre": "Travail, immigration, référendums... Pour son premier grand meeting, David Lisnard veut replacer le \"bon sens\" au coeur du pays",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/travail-immigration-referendums-pour-son-premier-grand-meeting-david-lisnard-veut-replacer-le-bon-sens-au-coeur-du-pays_AV-202612130377.html",
+     "titre": "David Lisnard",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
      "media": "BFMTV",
      "date": "2026-12-13T17:43:21.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Meeting",
-    "origine": "dossier"
+    "titre": "David Lisnard : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
-   "rubrique": "Sécurité"
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -4240,23 +4509,22 @@
      }
     ],
     "partis": [],
-    "theme": "politique",
-    "vignette": null
+    "theme": "securite",
+    "vignette": "securite"
    },
    "articles": [
     {
-     "titre": "David Lisnard",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+     "titre": "Travail, immigration, référendums... Pour son premier grand meeting, David Lisnard veut replacer le \"bon sens\" au coeur du pays",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/travail-immigration-referendums-pour-son-premier-grand-meeting-david-lisnard-veut-replacer-le-bon-sens-au-coeur-du-pays_AV-202612130377.html",
      "media": "BFMTV",
      "date": "2026-12-13T17:43:21.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "David Lisnard : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Meeting",
+    "origine": "dossier"
    },
-   "rubrique": "Politique"
+   "rubrique": "Sécurité"
   },
   {
    "medias": 1,
@@ -4697,256 +4965,6 @@
      "source": "Assemblée nationale (open data)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-13T17:15:36.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Édouard Philippe",
-      "photo": "photos/personnalites/edouard-philippe.jpg",
-      "photoHd": "photos/personnalites/hd/edouard-philippe.jpg",
-      "parti": "HOR",
-      "credit": "Wasasaq8, CC0, Wikimedia Commons"
-     },
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "\"Il y a des divergences importantes qui montrent bien que nous ne sommes pas la même droite\", assure Julie Boillot, porte-parole d'Édouard Philippe, après le meeting de David Lisnard",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-il-y-a-des-divergences-importantes-qui-montrent-bien-que-nous-ne-sommes-pas-la-meme-droite-assure-julie-boillot-porte-parole-d-edouard-philippe-apres-le-meeting-de-david-lisnard_VN-202612130368.html",
-     "media": "BFMTV",
-     "date": "2026-12-13T17:15:36.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Meeting",
-    "origine": "dossier"
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Édouard Philippe : président d'Horizons",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-13T17:11:01.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Max Brisson",
-      "photo": "photos/senateurs/19621T.jpg",
-      "photoHd": "photos/senateurs/hd/19621T.jpg",
-      "parti": "LR",
-      "lien": "#senateur-19621T",
-      "credit": "Sénat"
-     },
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "LR"
-    ],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "\"J'ai entendu un David Lisnard qui a dit des choses intéressantes avec lesquelles je suis en phase\", assure Max Brisson, sénateur LR, après le meeting du candidat Nouvelle Énergie",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-j-ai-entendu-un-david-lisnard-qui-a-dit-des-choses-interessantes-avec-lesquelles-je-suis-en-phase-assure-max-brisson-senateur-lr-apres-le-meeting-du-candidat-nouvelle-energie_VN-202612130365.html",
-     "media": "BFMTV",
-     "date": "2026-12-13T17:11:01.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Meeting",
-    "origine": "dossier"
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-13T17:10:42.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Le premier meeting de David Lisnard, candidat Nouvelle Énergie à la présidentielle",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-le-premier-meeting-de-david-lisnard-candidat-nouvelle-energie-a-la-presidentielle_VN-202612130376.html",
-     "media": "BFMTV",
-     "date": "2026-12-13T17:10:42.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Meeting",
-    "origine": "dossier"
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-13T17:09:34.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "assemblee",
-    "vignette": "assemblee"
-   },
-   "articles": [
-    {
-     "titre": "\"Quand on regarde le programme dans le détail, ça s'effondre\", réagit Matthieu Valet, députée européen Rassemblement national, après le meeting de David Lisnard",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-quand-on-regarde-le-programme-dans-le-detail-ca-s-effondre-reagit-matthieu-valet-deputee-europeen-rassemblement-national-apres-le-meeting-de-david-lisnard_VN-202612130364.html",
-     "media": "BFMTV",
-     "date": "2026-12-13T17:09:34.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Assemblée nationale"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-12-13T17:06:12.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Entre la préférence nationale et l’égalité des droits, une longue bataille qui jalonne l’histoire française",
-     "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/entre-la-preference-nationale-et-l-egalite-des-droits-une-longue-bataille-qui-jalonne-l-histoire-francaise_6821403_4355770.html",
-     "media": "Le Monde",
-     "date": "2026-12-13T17:06:12.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-13T17:02:20.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "\"Ils ne m'ont pas vu venir\", assure David Lisnard lors de son meeting de campagne à Lyon",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-ils-ne-m-ont-pas-vu-venir-assure-david-lisnard-lors-de-son-meeting-de-campagne-a-lyon_VN-202612130360.html",
-     "media": "BFMTV",
-     "date": "2026-12-13T17:02:20.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
   }
  ]
 }
