@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-13T04:35:44.685Z",
+ "lastUpdated": "2026-12-13T04:40:44.311Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -145,7 +145,7 @@
   {
    "nom": "Europe 1",
    "site": "https://www.europe1.fr/",
-   "lu": true
+   "lu": false
   }
  ],
  "dossiers": [
@@ -161,7 +161,6 @@
    "medias": [
     "Le JDD",
     "Sud Ouest",
-    "Europe 1",
     "Le Monde",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
@@ -180,7 +179,7 @@
    ],
    "mediasDistincts": 14,
    "sources": [
-    "Groupe Bolloré",
+    "Le JDD",
     "Sud Ouest",
     "Le Monde",
     "EBRA",
@@ -195,7 +194,7 @@
     "20 Minutes",
     "RFI"
    ],
-   "nb": 47,
+   "nb": 40,
    "derniere": "2026-12-13T00:00:31.000Z",
    "articles": [
     {
@@ -209,12 +208,6 @@
      "titre": "Budget : le gouvernement annonce la suppression de 4 800 postes pour maintenir l’objectif de déficit public à 5 % du PIB",
      "url": "https://www.sudouest.fr/politique/sebastien-lecornu/budget-le-gouvernement-annonce-la-suppression-de-4-800-postes-pour-maintenir-l-objectif-de-deficit-public-a-5-du-pib-31897507.php",
      "date": "2026-12-12T22:07:12.000Z"
-    },
-    {
-     "media": "Europe 1",
-     "titre": "Budget 2027 : L'État et ses opérateurs fourniront «plus de la moitié» de l'effort supplémentaire de 4 milliards d'euros annoncé",
-     "url": "https://www.europe1.fr/politique/budget-2027-letat-et-ses-operateurs-fourniront-plus-de-la-moitie-de-leffort-supplementaire-de-4-milliards-deuros-annonce-1256882?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "date": "2026-12-12T21:42:00.000Z"
     },
     {
      "media": "Le Monde",
@@ -955,6 +948,72 @@
    "medias": 3,
    "mediasDistincts": 3,
    "sources": [
+    "Le JDD",
+    "Sud Ouest",
+    "France 24"
+   ],
+   "derniere": "2026-12-12T13:51:23.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : Marine Le Pen est arrivée ce samedi à Mayotte et place l’immigration au cœur de sa campagne",
+     "url": "https://www.sudouest.fr/politique/marine-le-pen/presidentielle-2027-marine-le-pen-est-arrivee-ce-samedi-a-mayotte-et-place-l-immigration-au-coeur-de-sa-campagne-31889327.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-12T11:42:51.000Z"
+    },
+    {
+     "titre": "Marine Le Pen prise à partie par des manifestants hostiles dès son arrivée à Mayotte",
+     "url": "https://www.lejdd.fr/politique/marine-le-pen-prise-a-partie-par-des-manifestants-hostiles-des-son-arrivee-a-mayotte-191136",
+     "media": "Le JDD",
+     "date": "2026-12-12T13:51:23.000Z"
+    },
+    {
+     "titre": "Marine Le Pen en déplacement à Mayotte pour relancer le thème de l'immigration",
+     "url": "https://www.france24.com/fr/france/20261212-marine-le-pen-en-d%C3%A9placement-%C3%A0-mayotte-pour-relancer-le-th%C3%A8me-de-l-immigration",
+     "media": "France 24",
+     "date": "2026-12-12T10:55:40.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Pour la présidentielle 2027, Marine Le Pen est arrivée ce samedi",
+   "accroche": "Pour la présidentielle 2027, Marine Le Pen est arrivée ce samedi",
+   "essentiel": "Pour la présidentielle 2027, Marine Le Pen est arrivée ce samedi à Mayotte et place l’immigration au cœur de sa campagne. Marine Le Pen prise à partie par des manifestants hostiles dès son arrivée à Mayotte. Trois médias en parlent.",
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Pen 31–33 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
     "L'Obs",
     "Libération",
     "Public Sénat"
@@ -1301,58 +1360,6 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "Europe 1",
-    "Le Monde"
-   ],
-   "derniere": "2026-12-12T21:42:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Roland Lescure",
-      "photo": "photos/personnalites/roland-lescure.jpg",
-      "photoHd": "photos/personnalites/hd/roland-lescure.jpg",
-      "credit": "Lukasz Kobus / European Union, 2022 / EC - Audiovisual Service, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget 2027 : L'État et ses opérateurs fourniront «plus de la moitié» de l'effort supplémentaire de 4 milliards d'euros annoncé",
-     "url": "https://www.europe1.fr/politique/budget-2027-letat-et-ses-operateurs-fourniront-plus-de-la-moitie-de-leffort-supplementaire-de-4-milliards-deuros-annonce-1256882?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-12T21:42:00.000Z"
-    },
-    {
-     "titre": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
-     "media": "Le Monde",
-     "date": "2026-12-12T20:05:45.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
-   },
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Roland Lescure : ministre de l’économie, des finances et de la souveraineté industrielle, énergétique et numérique",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ],
-   "chiffre": {
-    "valeur": "4",
-    "unite": "milliards d'euros"
-   }
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
     "20 Minutes",
     "Nice-Matin"
    ],
@@ -1386,58 +1393,6 @@
    "accroche": "Fondateur de Cacharel et ex-maire de Nîmes, Jean Bousquet est mort à 94 ans",
    "essentiel": "On l’appelait « boulard », le fondateur de Cacharel et ancien maire de Nîmes Jean Bousquet est mort. Deux médias en parlent : 20 Minutes et Nice-Matin.",
    "rubrique": "Politique"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "Europe 1",
-    "Le Monde"
-   ],
-   "derniere": "2026-12-12T19:54:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "justice",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Marine Le Pen à Mayotte : la candidate du RN appelle à «élever la voix» contre les Comores qui «organisent l'immigration clandestine»",
-     "url": "https://www.europe1.fr/politique/marine-le-pen-a-mayotte-la-candidate-du-rn-appelle-a-elever-la-voix-contre-les-comores-qui-organisent-limmigration-clandestine-1256807?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-12T19:54:00.000Z"
-    },
-    {
-     "titre": "En déplacement à Mayotte, Marine Le Pen juge nécessaire « d’élever la voix à l’égard des Comores » pour lutter contre l’immigration clandestine",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/12/en-deplacement-a-mayotte-marine-le-pen-juge-necessaire-d-elever-la-voix-a-l-egard-des-comores-pour-lutter-contre-l-immigration-clandestine_6821153_823449.html",
-     "media": "Le Monde",
-     "date": "2026-12-12T14:56:44.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Marine Le Pen : appel sur le logement et l'accueil",
-    "origine": "regles"
-   },
-   "rubrique": "Justice",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
   },
   {
    "medias": 2,
@@ -1519,78 +1474,6 @@
     "generique": true
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "Europe 1",
-    "Ouest-France"
-   ],
-   "derniere": "2026-12-12T17:22:56.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Le ministre de l'Économie et des Finances victime d'une nouvelle cyberattaque visant la direction générale du Trésor",
-     "url": "https://www.europe1.fr/faits-divers/le-ministre-de-leconomie-et-des-finances-victime-dune-nouvelle-cyberattaque-visant-la-direction-generale-du-tresor-1256795?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-12T17:22:56.000Z"
-    },
-    {
-     "titre": "Le ministère de l’Économie de nouveau victime d’une cyberattaque, la direction générale du Trésor visée",
-     "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-bercy-de-nouveau-victime-dun-piratage-la-direction-generale-du-tresor-visee-b9fde1ec-f649-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-     "media": "Ouest-France",
-     "date": "2026-12-12T16:50:28.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Direction générale",
-    "origine": "recoupement"
-   },
-   "rubrique": "Budget"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "Sud Ouest",
-    "Europe 1"
-   ],
-   "derniere": "2026-12-12T15:40:05.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Rénovation énergétique : les réformes du DPE auront fait sortir 1,15 million de logements du statut de passoire thermique d’ici 2027",
-     "url": "https://www.sudouest.fr/societe/logement/renovation-energetique-les-reformes-du-dpe-auront-fait-sortir-1-15-million-de-logements-du-statut-de-passoire-thermique-d-ici-2027-31891693.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-12T15:40:05.000Z"
-    },
-    {
-     "titre": "Logement : 1,15 million de passoires thermiques supprimées grâce aux réformes du DPE",
-     "url": "https://www.europe1.fr/immobilier/logement-115-million-de-passoires-thermiques-supprimees-grace-aux-reformes-du-dpe-1256765?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-12T14:57:51.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Logement et accueil : ce que disent les médias",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027",
-   "chiffre": {
-    "valeur": "1,15",
-    "unite": "million"
-   }
   },
   {
    "medias": 2,
@@ -1980,51 +1863,6 @@
     "valeur": "80",
     "unite": "ans"
    }
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 1,
-   "sources": [
-    "Groupe Bolloré"
-   ],
-   "derniere": "2026-12-12T11:02:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Raphaël Arnault",
-      "photo": "photos/deputes/PA842105.jpg",
-      "photoHd": "photos/deputes/hd/PA842105.jpg",
-      "parti": "LFI",
-      "lien": "#depute-PA842105",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "LFI"
-    ],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Sondage favorable à la démission de Raphaël Arnault : « LFI est acculée, Raphaël Arnault a menti », pointe Arthur de Watrigant",
-     "url": "https://www.europe1.fr/societe/sondage-favorable-a-la-demission-de-raphael-arnault-lfi-est-acculee-raphael-arnault-a-menti-pointe-arthur-de-watrigant-1256699?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-12T11:02:00.000Z"
-    },
-    {
-     "titre": "SONDAGE. 82 % des Français estiment que le député LFI Raphaël Arnault doit démissionner",
-     "url": "https://www.lejdd.fr/politique/sondage-82-des-francais-estiment-que-le-depute-lfi-raphael-arnault-doit-demissionner-191097",
-     "media": "Le JDD",
-     "date": "2026-12-11T17:00:06.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027"
   },
   {
    "medias": 2,
@@ -3236,59 +3074,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Europe 1"
-   ],
-   "derniere": "2026-12-12T21:03:02.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Marine Le Pen à Mayotte : des militants antifascistes venus de métropole ont perturbé l'arrivée de la candidate RN",
-     "url": "https://www.europe1.fr/politique/marine-le-pen-a-mayotte-des-militants-antifascistes-venus-de-metropole-ont-perturbe-larrivee-de-la-candidate-rn-1256849?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-12T21:03:02.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Collectivités locales : Marine Le Pen (Rassemblement national)",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Marine Le Pen à Mayotte : des militants antifascistes venus de métropole ont perturbé l'arrivée de la candidate Rassemblement national",
-   "accroche": "Marine Le Pen à Mayotte : des militants antifascistes venus de métropole ont perturbé l'arrivée de la candidate Rassemblement national",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Pen 31–33 %",
-     "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Nice-Matin"
    ],
    "derniere": "2026-12-12T21:00:08.000Z",
@@ -3375,36 +3160,6 @@
      "source": "Commission des sondages (notice Harris)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Europe 1"
-   ],
-   "derniere": "2026-12-12T20:42:53.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [
-     "SOC"
-    ],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "L'ancienne figure du Parti socialiste Gérard Filoche est décédé à 80 ans",
-     "url": "https://www.europe1.fr/politique/lancienne-figure-du-parti-socialiste-gerard-filoche-est-decede-a-80-ans-1256873?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-12T20:42:53.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -3498,33 +3253,6 @@
    "fait": "Gérard Filoche, ancien syndicaliste et figure du Parti socialiste",
    "accroche": "Gérard Filoche, ancien syndicaliste et figure du Parti socialiste",
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Europe 1"
-   ],
-   "derniere": "2026-12-12T20:18:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Retraites, taxe «sucres», frais de scolarité... Ce que le budget 2027 va changer pour les ménages",
-     "url": "https://www.europe1.fr/economie/retraites-taxe-sucres-frais-de-scolarite-ce-que-le-budget-2027-va-changer-pour-les-menages-1256840?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-12T20:18:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Finances publiques : ce que disent les médias",
-    "origine": "regles"
-   },
-   "rubrique": "Budget"
   },
   {
    "medias": 1,
@@ -3650,6 +3378,47 @@
      "type": "personnes",
      "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
      "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Monde"
+   ],
+   "derniere": "2026-12-12T20:05:45.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Roland Lescure",
+      "photo": "photos/personnalites/roland-lescure.jpg",
+      "photoHd": "photos/personnalites/hd/roland-lescure.jpg",
+      "credit": "Lukasz Kobus / European Union, 2022 / EC - Audiovisual Service, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
+     "media": "Le Monde",
+     "date": "2026-12-12T20:05:45.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Budget",
+    "origine": "dossier"
+   },
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Roland Lescure : ministre de l’économie, des finances et de la souveraineté industrielle, énergétique et numérique",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
     }
    ]
   },
@@ -4040,51 +3809,6 @@
     "generique": true
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Europe 1"
-   ],
-   "derniere": "2026-12-12T19:26:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Élection présidentielle 2027 : à Lyon ce dimanche, David Lisnard veut marquer les esprits pour son premier grand meeting",
-     "url": "https://www.europe1.fr/politique/election-presidentielle-2027-a-lyon-ce-dimanche-david-lisnard-veut-marquer-les-esprits-pour-son-premier-grand-meeting-1256816?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-12T19:26:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Élection présidentielle 2027 : à Lyon, David Lisnard veut marquer les esprits pour son premier grand meeting",
-   "accroche": "Élection présidentielle 2027 : à Lyon, David Lisnard veut marquer les esprits pour son premier grand meeting",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
   },
   {
    "medias": 1,
@@ -5365,6 +5089,273 @@
    "fait": "Les enfants élus se sont installés : tout retenir de ce conseil municipal",
    "accroche": "Les enfants élus se sont installés : tout retenir de ce conseil municipal",
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Dernières Nouvelles d'Alsace"
+   ],
+   "derniere": "2026-12-12T18:03:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Schiltigheim. Une réunion publique le 14 décembre sur l’avenir de la brasserie Espérance",
+     "url": "https://www.dna.fr/culture-loisirs/2026/12/12/une-reunion-publique-le-14-decembre-sur-l-avenir-de-la-brasserie-esperance",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-12T18:03:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Schiltigheim : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Une réunion publique le 14 décembre sur l’avenir de la brasserie Espérance",
+   "accroche": "Une réunion publique le 14 décembre sur l’avenir de la brasserie Espérance",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Monde"
+   ],
+   "derniere": "2026-12-12T18:02:56.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Édouard Philippe",
+      "photo": "photos/personnalites/edouard-philippe.jpg",
+      "photoHd": "photos/personnalites/hd/edouard-philippe.jpg",
+      "parti": "HOR",
+      "credit": "Wasasaq8, CC0, Wikimedia Commons"
+     },
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : Edouard Philippe, en déplacement en Mayenne, appelle David Lisnard à débattre",
+     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/12/presidentielle-2027-edouard-philippe-en-deplacement-en-mayenne-appelle-david-lisnard-a-debattre_6821196_6205049.html",
+     "media": "Le Monde",
+     "date": "2026-12-12T18:02:56.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Édouard Philippe (Horizons) : appel sur la présidentielle de 2027",
+    "origine": "regles"
+   },
+   "fait": "Pour la présidentielle 2027, Edouard Philippe appelle David Lisnard à débattre",
+   "accroche": "Pour la présidentielle 2027, Edouard Philippe appelle David Lisnard à débattre",
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Philippe 6–8 %, Lisnard 16–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Édouard Philippe : président d'Horizons",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-12T18:01:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Pays de Montbéliard. Annie Daval élue maire de Raynans après l’étrange démission de Gilles Rigoulot",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/12/annie-daval-elue-maire-de-raynans-apres-l-etrange-demission-de-gilles-rigoulot",
+     "media": "L'Est républicain",
+     "date": "2026-12-12T18:01:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Maire",
+    "origine": "dossier"
+   },
+   "fait": "Annie Daval élue maire de Raynans après l’étrange démission de Gilles Rigoulot",
+   "accroche": "Annie Daval élue maire de Raynans après l’étrange démission de Gilles Rigoulot",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Progrès"
+   ],
+   "derniere": "2026-12-12T18:00:34.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Saint-Didier-au-Mont-d'Or. Un conseil municipal prévu le 16 décembre",
+     "url": "https://www.leprogres.fr/politique/2026/12/12/un-conseil-municipal-prevu-le-16-decembre",
+     "media": "Le Progrès",
+     "date": "2026-12-12T18:00:34.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Conseil municipal : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Un conseil municipal prévu le 16 décembre",
+   "accroche": "Un conseil municipal prévu le 16 décembre",
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Dernières Nouvelles d'Alsace"
+   ],
+   "derniere": "2026-12-12T17:45:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Édouard Philippe",
+      "photo": "photos/personnalites/edouard-philippe.jpg",
+      "photoHd": "photos/personnalites/hd/edouard-philippe.jpg",
+      "parti": "HOR",
+      "credit": "Wasasaq8, CC0, Wikimedia Commons"
+     },
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027. « Pas de divisions » : Édouard Philippe affiche l'unité de ses soutiens et appelle David Lisnard au débat",
+     "url": "https://www.dna.fr/elections/2026/12/12/pas-de-divisions-edouard-philippe-affiche-l-unite-de-ses-soutiens-et-appelle-david-lisnard-au-debat",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-12T17:45:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Édouard Philippe (Horizons) : appel sur la présidentielle de 2027",
+    "origine": "regles"
+   },
+   "fait": "Édouard Philippe affiche l'unité de ses soutiens et appelle David Lisnard au débat",
+   "accroche": "Édouard Philippe affiche l'unité de ses soutiens et appelle David Lisnard au débat",
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Philippe 6–8 %, Lisnard 16–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Édouard Philippe : président d'Horizons",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Obs"
+   ],
+   "derniere": "2026-12-12T17:41:58.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "« Depuis cinq ans, combien de fois sont venus Mélenchon et les autres ? » : à la Martinique, conversations nocturnes entre désabusés de la politique",
+     "url": "https://www.nouvelobs.com/politique/20261212.OBS213194/depuis-cinq-ans-combien-de-fois-sont-venus-melenchon-et-les-autres-a-la-martinique-conversations-nocturnes-entre-desabuses-de-la-politique.html",
+     "media": "L'Obs",
+     "date": "2026-12-12T17:41:58.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Mediapart"
+   ],
+   "derniere": "2026-12-12T17:32:44.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Grippe aviaire: le confinement généralisé des animaux est contesté par les éleveurs",
+     "url": "https://www.mediapart.fr/journal/ecologie/121226/grippe-aviaire-le-confinement-generalise-des-animaux-est-conteste-par-les-eleveurs",
+     "media": "Mediapart",
+     "date": "2026-12-12T17:32:44.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Le confinement généralisé des animaux est contesté par les éleveurs",
+   "accroche": "Le confinement généralisé des animaux est contesté par les éleveurs",
+   "rubrique": "Politique"
   }
  ]
 }
