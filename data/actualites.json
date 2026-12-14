@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-12-14T16:10:50.931Z",
+ "lastUpdated": "2026-12-14T16:15:49.857Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
    "nom": "franceinfo",
    "site": "https://www.francetvinfo.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Monde",
@@ -159,6 +159,7 @@
     "sébastien"
    ],
    "medias": [
+    "Sud Ouest",
     "Valeurs actuelles",
     "Le Progrès",
     "Libération",
@@ -167,13 +168,11 @@
     "Le Monde",
     "20 Minutes",
     "La Dépêche",
-    "Sud Ouest",
     "France 24",
     "BFMTV",
     "Dernières Nouvelles d'Alsace",
     "L'Est républicain",
     "L'Obs",
-    "France Inter",
     "L'Humanité",
     "Le Figaro",
     "Europe 1",
@@ -181,8 +180,9 @@
     "Le JDD",
     "Public Sénat"
    ],
-   "mediasDistincts": 16,
+   "mediasDistincts": 15,
    "sources": [
+    "Sud Ouest",
     "Valeurs actuelles",
     "EBRA",
     "Libération",
@@ -190,19 +190,23 @@
     "Le Monde",
     "20 Minutes",
     "La Dépêche",
-    "Sud Ouest",
     "BFMTV",
     "L'Obs",
-    "France Inter",
     "L'Humanité",
     "Le Figaro",
     "Groupe Bolloré",
     "Nice-Matin",
     "Public Sénat"
    ],
-   "nb": 62,
-   "derniere": "2026-12-14T16:00:00.000Z",
+   "nb": 59,
+   "derniere": "2026-12-14T16:10:53.000Z",
    "articles": [
+    {
+     "media": "Sud Ouest",
+     "titre": "Bordeaux : les élus d’opposition socialistes ont quitté le conseil municipal à la pause",
+     "url": "https://www.sudouest.fr/gironde/bordeaux/bordeaux-les-elus-d-opposition-socialistes-ont-quitte-le-conseil-municipal-a-la-pause-31918445.php",
+     "date": "2026-12-14T16:10:53.000Z"
+    },
     {
      "media": "Valeurs actuelles",
      "titre": "Belgique : faute d’accord budgétaire, le Premier ministre Bart De Wever démissionne",
@@ -252,12 +256,6 @@
      "date": "2026-12-14T15:05:32.000Z"
     },
     {
-     "media": "Sud Ouest",
-     "titre": "Présidentielle 2027 : Mélenchon n’a « plus le droit à l’erreur » sur l’antisémitisme dit Tondelier, qui participera mardi à un premier meeting avec LFI",
-     "url": "https://www.sudouest.fr/politique/jean-luc-melenchon/presidentielle-2027-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme-dit-tondelier-qui-participera-mardi-a-un-premier-meeting-avec-lfi-31916548.php",
-     "date": "2026-12-14T15:01:25.000Z"
-    },
-    {
      "media": "France 24",
      "titre": "Budget 2027 en France : le pas de deux avec le Rassemblement National continue",
      "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-budget-2027-en-france-le-pas-de-deux-avec-le-rassemblement-national-continue",
@@ -287,12 +285,6 @@
      "titre": "Budget : Lecornu résiste à quatre motions de censure, les « recettes » de l’Etat et de la Sécurité sociale adoptées",
      "url": "https://www.nouvelobs.com/politique/20261214.OBS226995/budget-quatre-motions-de-censure-pour-le-prix-d-une-deux-nouveaux-49-3-lecornu-attendu-ce-lundi-sur-les-depenses.html",
      "date": "2026-12-14T14:12:12.000Z"
-    },
-    {
-     "media": "France Inter",
-     "titre": "Budget 2027 : \"tout se règlera devant les tribunaux\", l'État veut augmenter les taxes sur les gestionnaires d'autoroutes",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/augmentation-de-la-taxe-autoroute-1574008",
-     "date": "2026-12-14T13:29:00.000Z"
     },
     {
      "media": "L'Humanité",
@@ -1055,8 +1047,8 @@
      }
     ],
     "partis": [],
-    "theme": "justice",
-    "vignette": null
+    "theme": "gouvernement",
+    "vignette": "elysee"
    },
    "articles": [
     {
@@ -1076,19 +1068,13 @@
      "url": "https://www.nicematin.com/faits-divers/marion-wagon-interpelle-par-le-pere-de-la-disparue-emmanuel-macron-demande-un-point-aux-ministeres-10775589",
      "media": "Nice-Matin",
      "date": "2026-12-13T19:25:09.000Z"
-    },
-    {
-     "titre": "Disparition de Marion Wagon : son père sort du silence et lance un appel à Emmanuel Macron pour débloquer l'enquête, \"il n'y a que le président qui puisse m'aider\"",
-     "url": "https://www.ladepeche.fr/2026/12/13/disparition-de-marion-wagon-son-pere-sort-du-silence-et-lance-un-appel-a-emmanuel-macron-pour-debloquer-lenquete-il-ny-a-que-le-president-qui-puisse-13701037.php",
-     "media": "La Dépêche",
-     "date": "2026-12-13T07:48:49.000Z"
     }
    ],
    "titrePropre": {
     "titre": "Appel à l aide",
     "origine": "recoupement"
    },
-   "rubrique": "Justice"
+   "rubrique": "Gouvernement"
   },
   {
    "medias": 3,
@@ -2238,7 +2224,7 @@
    "rubrique": "Élysée 2027"
   },
   {
-   "medias": 4,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2261,12 +2247,6 @@
      "titre": "Corentin, 29 ans. Pour cet élu CGT, « les Français ne sont pas représentés » par les candidats",
      "url": "https://www.dna.fr/elections/2026/12/14/pour-cet-elu-cgt-les-francais-ne-sont-pas-representes-par-les-candidats",
      "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-14T05:25:00.000Z"
-    },
-    {
-     "titre": "Corentin, 29 ans. Pour cet élu CGT, « les Français ne sont pas représentés » par les candidats",
-     "url": "https://www.ledauphine.com/elections/2026/12/13/corentin-29-ans-les-francais-ne-sont-pas-representes",
-     "media": "Le Dauphiné libéré",
      "date": "2026-12-14T05:25:00.000Z"
     },
     {
@@ -2428,6 +2408,147 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-14T16:13:53.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Vallée de Chamonix. Deux audits en ouverture du conseil communautaire",
+     "url": "https://www.ledauphine.com/politique/2026/12/14/deux-audits-en-ouverture-du-conseil-communautaire",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-14T16:13:53.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Vallée de Chamonix : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-14T16:13:20.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Sampigny. Zone artisanale : la municipalité avance avec prudence",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/14/zone-artisanale-la-municipalite-avance-avec-prudence",
+     "media": "L'Est républicain",
+     "date": "2026-12-14T16:13:20.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Sampigny : vie municipale",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-14T16:13:12.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "L. Les tarifs communaux ne changeront pas en 2027",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/14/les-tarifs-communaux-ne-changeront-pas-en-2027",
+     "media": "L'Est républicain",
+     "date": "2026-12-14T16:13:12.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-14T16:11:55.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "« Nous ne laisserons pas décider de l’avenir de notre territoire sans nous battre » : en Alsace, plusieurs recours déposés contre un projet de centre de données Microsoft",
+     "url": "https://www.sudouest.fr/economie/economie-du-numerique/nous-ne-laisserons-pas-decider-de-l-avenir-de-notre-territoire-sans-nous-battre-en-alsace-plusieurs-recours-deposes-contre-un-projet-de-centre-de-donnees-microsoft-31918296.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-14T16:11:55.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Numérique : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-14T16:10:53.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "SOC"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Bordeaux : les élus d’opposition socialistes ont quitté le conseil municipal à la pause",
+     "url": "https://www.sudouest.fr/gironde/bordeaux/bordeaux-les-elus-d-opposition-socialistes-ont-quitte-le-conseil-municipal-a-la-pause-31918445.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-14T16:10:53.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Bordeaux : conseil municipal",
+    "origine": "regles"
+   },
+   "fait": "Les élus d’opposition socialistes ont quitté le conseil municipal à la pause",
+   "accroche": "Les élus d’opposition socialistes ont quitté le conseil municipal à la pause",
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "RFI"
    ],
    "derniere": "2026-12-14T16:10:04.000Z",
@@ -2485,6 +2606,92 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-14T16:09:27.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "gouvernement",
+    "vignette": "elysee"
+   },
+   "articles": [
+    {
+     "titre": "INFO « SUD OUEST ». Affaire Marion Wagon : l’Elysée a appelé Michel Wagon, vers une signature du décret ?",
+     "url": "https://www.sudouest.fr/faits-divers/affaire-marion-wagon/info-sud-ouest-affaire-marion-wagon-l-elysee-a-appele-michel-wagon-vers-une-signature-du-decret-31918415.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-14T16:09:27.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Justice : ce que disent les médias",
+    "origine": "regles"
+   },
+   "fait": "L’Elysée a appelé Michel Wagon, vers une signature du décret ?",
+   "accroche": "L’Elysée a appelé Michel Wagon, vers une signature du décret ?",
+   "rubrique": "Gouvernement"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le JDD"
+   ],
+   "derniere": "2026-12-14T16:08:46.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Notre-Dame, Louvre, Beaubourg : cette obsession des présidents de laisser leur trace dans l’Histoire",
+     "url": "https://www.lejdd.fr/politique/notre-dame-louvre-beaubourg-cette-obsession-des-presidents-de-laisser-leur-trace-dans-lhistoire-191359",
+     "media": "Le JDD",
+     "date": "2026-12-14T16:08:46.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Cette obsession des présidents de laisser leur trace dans l’Histoire",
+   "accroche": "Cette obsession des présidents de laisser leur trace dans l’Histoire",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "France Inter"
+   ],
+   "derniere": "2026-12-14T16:07:50.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Les sondages font-ils la Présidentielle ?",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/zoom-zoom-zen/zoom-zoom-zen-du-lundi-14-decembre-2026-2885963",
+     "media": "France Inter",
+     "date": "2026-12-14T16:07:50.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Présidentielle 2027 : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Le Dauphiné libéré"
    ],
    "derniere": "2026-12-14T16:07:00.000Z",
@@ -2507,34 +2714,6 @@
     "origine": "regles"
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-12-14T16:04:25.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "L. Les tarifs communaux ne changeront pas en 2027",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/14/les-tarifs-communaux-ne-changeront-pas-en-2027",
-     "media": "L'Est républicain",
-     "date": "2026-12-14T16:04:25.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -2764,33 +2943,6 @@
     "origine": "regles"
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-12-14T15:51:23.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Sampigny. Zone artisanale : la municipalité avance avec prudence",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/14/zone-artisanale-la-municipalite-avance-avec-prudence",
-     "media": "L'Est républicain",
-     "date": "2026-12-14T15:51:23.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Sampigny : vie municipale",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -4478,35 +4630,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "France Inter"
-   ],
-   "derniere": "2026-12-14T13:29:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget 2027 : \"tout se règlera devant les tribunaux\", l'État veut augmenter les taxes sur les gestionnaires d'autoroutes",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/augmentation-de-la-taxe-autoroute-1574008",
-     "media": "France Inter",
-     "date": "2026-12-14T13:29:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
-   },
-   "fait": "Sur le budget 2027, l'État veut augmenter les taxes sur les gestionnaires d'autoroutes",
-   "accroche": "Sur le budget 2027, l'État veut augmenter les taxes sur les gestionnaires d'autoroutes",
-   "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Europe 1"
    ],
    "derniere": "2026-12-14T13:29:00.000Z",
@@ -5067,165 +5190,6 @@
     "generique": true
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-14T12:10:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Feldkirch. Le stade porte dorénavant le nom de Bernard Nguyen",
-     "url": "https://www.dna.fr/politique/2026/12/14/le-stade-porte-dorenavant-le-nom-de-bernard-nguyen",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-14T12:10:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Feldkirch : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Libération"
-   ],
-   "derniere": "2026-12-14T12:09:19.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Gestion des autoroutes : il y a urgence à ouvrir le chemin d’une renationalisation",
-     "url": "https://www.liberation.fr/politique/gestion-des-autoroutes-il-y-a-urgence-a-ouvrir-le-chemin-dune-renationalisation-20261214_VSN7A2BW6ZE7LKPTYQ6NF7MTZA/",
-     "media": "Libération",
-     "date": "2026-12-14T12:09:19.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Il y a urgence à ouvrir le chemin d’une renationalisation",
-   "accroche": "Il y a urgence à ouvrir le chemin d’une renationalisation",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Valeurs actuelles"
-   ],
-   "derniere": "2026-12-14T12:00:28.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : « Aurons-nous enfin un président ? », le cri d’alarme d’Henri Guaino face au déclin français.",
-     "url": "https://www.valeursactuelles.com/clubvaleurs/politique/presidentielle-2027-aurons-nous-enfin-un-president-le-cri-dalarme-dhenri-guaino-face-au-declin-francais",
-     "media": "Valeurs actuelles",
-     "date": "2026-12-14T12:00:28.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Présidentielle 2027 : ce que disent les médias",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Nice-Matin"
-   ],
-   "derniere": "2026-12-14T12:00:03.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [
-     "LR"
-    ],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "« Je serais ravi d’accueillir des élus de gauche » : Louis Sarkozy a reçu à Menton le porte-parole des LR pour évoquer son livre « C’est Nicolas qui paie »",
-     "url": "https://www.nicematin.com/societe/politique/je-serais-ravi-d-accueillir-des-elus-de-gauche-louis-sarkozy-a-recu-a-menton-le-porte-parole-des-lr-pour-evoquer-son-livre-c-est-nicolas-qui-paie-10775596",
-     "media": "Nice-Matin",
-     "date": "2026-12-14T12:00:03.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Les Républicains : déclaration sur la vie locale",
-    "origine": "regles"
-   },
-   "fait": "Louis Sarkozy a reçu à Menton le porte-parole des Les Républicains pour évoquer son livre",
-   "accroche": "Louis Sarkozy a reçu à Menton le porte-parole des Les Républicains pour évoquer son livre",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Humanité"
-   ],
-   "derniere": "2026-12-14T11:51:14.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget 2027 : Lecornu et le RN, entre « lâcheté et l’irresponsabilité »",
-     "url": "https://www.humanite.fr/en-debat/le-billet-de-maurice-ulrich/budget-2027-lecornu-et-le-rn-entre-lachete-et-lirresponsabilite",
-     "media": "L'Humanité",
-     "date": "2026-12-14T11:51:14.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
-   },
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
   }
  ]
 }
