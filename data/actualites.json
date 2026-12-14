@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-14T11:20:40.983Z",
+ "lastUpdated": "2026-12-14T11:25:37.066Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Parisien",
@@ -154,7 +154,7 @@
    "titre": "Présidentielle",
    "motifs": [
     "présidentielle",
-    "candidats",
+    "candidature",
     "meeting",
     "ralliement"
    ],
@@ -202,7 +202,7 @@
     "Public Sénat",
     "Le Figaro"
    ],
-   "nb": 136,
+   "nb": 135,
    "derniere": "2026-12-14T11:16:36.000Z",
    "articles": [
     {
@@ -500,47 +500,92 @@
    ]
   },
   {
-   "id": "parlez-nous",
-   "titre": "Parlez-nous",
+   "id": "maire",
+   "titre": "Maire",
    "motifs": [
-    "parlez-nous",
-    "pouvoir",
-    "sortir"
+    "maire"
    ],
    "medias": [
-    "France Inter",
-    "Public Sénat",
+    "Le JDD",
+    "BFMTV",
+    "Europe 1",
     "Nice-Matin",
     "Le Progrès",
-    "Dernières Nouvelles d'Alsace",
-    "Le Dauphiné libéré",
+    "La Dépêche",
     "L'Est républicain",
-    "Sud Ouest",
-    "Europe 1"
+    "Le Monde"
    ],
    "mediasDistincts": 6,
    "sources": [
-    "France Inter",
-    "Public Sénat",
+    "Groupe Bolloré",
+    "BFMTV",
     "Nice-Matin",
     "EBRA",
-    "Sud Ouest",
-    "Europe 1"
+    "La Dépêche",
+    "Le Monde"
    ],
-   "nb": 12,
-   "derniere": "2026-12-14T07:22:10.000Z",
+   "nb": 16,
+   "derniere": "2026-12-14T11:12:47.000Z",
    "articles": [
     {
-     "media": "France Inter",
-     "titre": "À Noël, la politique au menu des repas de famille : \"On arrive quand même à se parler\", estime l'historien Marc Lazar",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/l-invite-de-8h20-le-grand-entretien-du-lundi-14-decembre-2026-5630149",
-     "date": "2026-12-14T07:22:10.000Z"
+     "media": "Le JDD",
+     "titre": "«Il faut remettre en cause l’emploi à vie» : Bruno Le Maire veut réformer la fonction publique",
+     "url": "https://www.lejdd.fr/politique/il-faut-remettre-en-cause-lemploi-a-vie-bruno-le-maire-veut-reformer-la-fonction-publique-191320",
+     "date": "2026-12-14T11:12:47.000Z"
     },
     {
-     "media": "Public Sénat",
-     "titre": "Parlement hebdo — Parlement hebdo",
-     "url": "https://www.publicsenat.fr/emission/parlement-hebdo/parlement-hebdo-e13",
-     "date": "2026-12-14T07:14:50.000Z"
+     "media": "BFMTV",
+     "titre": "Jean-François Copé, maire LR de Meaux, assure \"ne pas savoir encore dire\" si David Lisnard est un candidat populiste",
+     "url": "https://www.bfmtv.com/politique/video-jean-francois-cope-maire-lr-de-meaux-assure-ne-pas-savoir-encore-dire-si-david-lisnard-est-un-candidat-populiste_VN-202612140273.html",
+     "date": "2026-12-14T08:01:15.000Z",
+     "video": true
+    },
+    {
+     "media": "BFMTV",
+     "titre": "Les Écologistes se rallient à LFI pour la présidentielle: \"C'est une arnaque depuis toujours\", estime Jean-François Copé, maire LR de Meaux, qui juge que \"les Verts\" sont \"pour beaucoup d'essence d'extrême gauche\"",
+     "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-les-ecologistes-se-rallient-a-lfi-pour-la-presidentielle-c-est-une-arnaque-depuis-toujours-estime-jean-francois-cope-maire-lr-de-meaux-qui-juge-que-les-verts-sont-pour-beaucoup-d-essence-d-extreme-gauche_VN-202612140270.html",
+     "date": "2026-12-14T07:59:24.000Z",
+     "video": true
+    },
+    {
+     "media": "BFMTV",
+     "titre": "Candidat pour la droite à l'élection présidentielle: \"On n'a pas de général de Gaulle en stock donc on fait avec ce qu'on a\", déclare Jean-François Copé, maire LR de Meaux",
+     "url": "https://www.bfmtv.com/politique/video-candidat-pour-la-droite-a-l-election-presidentielle-on-n-a-pas-de-general-de-gaulle-en-stock-donc-on-fait-avec-ce-qu-on-a-declare-jean-francois-cope-maire-lr-de-meaux_VN-202612140263.html",
+     "date": "2026-12-14T07:56:28.000Z",
+     "video": true
+    },
+    {
+     "media": "Europe 1",
+     "titre": "Bruno Le Maire dénonce un budget « qui n'a ni queue ni tête » et critique la gestion des finances publiques",
+     "url": "https://www.europe1.fr/politique/bruno-le-maire-denonce-un-budget-qui-na-ni-queue-ni-tete-et-critique-la-gestion-des-finances-publiques-1257467?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "date": "2026-12-14T07:53:02.000Z"
+    },
+    {
+     "media": "BFMTV",
+     "titre": "\"Je veux que notre pays échappe au cauchemar\" d'un second tour entre Marine Le Pen et Jean-Luc Mélenchon, espère Jean-François Copé, maire LR de Meaux",
+     "url": "https://www.bfmtv.com/politique/video-je-veux-que-notre-pays-echappe-au-cauchemar-d-un-second-tour-entre-marine-le-pen-et-jean-luc-melenchon-espere-jean-francois-cope-maire-lr-de-meaux_VN-202612140253.html",
+     "date": "2026-12-14T07:48:38.000Z",
+     "video": true
+    },
+    {
+     "media": "BFMTV",
+     "titre": "Emmanuel Macron aura été \"le pire des présidents de la République\", juge Jean-François Copé, maire LR de Meaux",
+     "url": "https://www.bfmtv.com/politique/video-emmanuel-macron-aura-ete-le-pire-des-presidents-de-la-republique-juge-jean-francois-cope-maire-lr-de-meaux_VN-202612140247.html",
+     "date": "2026-12-14T07:43:37.000Z",
+     "video": true
+    },
+    {
+     "media": "BFMTV",
+     "titre": "\"Tout l'enjeu de David Lisnard et des autres candidats de droite\" est de rendre \"crédible ce qu'ils annoncent\", estime Jean-François Copé, maire de Meaux",
+     "url": "https://www.bfmtv.com/politique/video-tout-l-enjeu-de-david-lisnard-et-des-autres-candidats-de-droite-est-de-rendre-credible-ce-qu-ils-annoncent-estime-jean-francois-cope-maire-de-meaux_VN-202612140243.html",
+     "date": "2026-12-14T07:40:56.000Z",
+     "video": true
+    },
+    {
+     "media": "Europe 1",
+     "titre": "Présidentielle 2027 : «Nous avons besoin d'un nouvel État», assure Bruno Le Maire",
+     "url": "https://www.europe1.fr/politique/presidentielle-2027-nous-avons-besoin-dun-nouvel-etat-assure-bruno-le-maire-1257464?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "date": "2026-12-14T07:40:51.000Z"
     },
     {
      "media": "Nice-Matin",
@@ -550,39 +595,15 @@
     },
     {
      "media": "Le Progrès",
-     "titre": "Mourad, 64 ans. Boucher de métier : « Parlez-nous de pouvoir d’achat, de comment s’en sortir… »",
-     "url": "https://www.leprogres.fr/elections/2026/12/14/mourad-slimani-64-ans-parlez-nous-de-pouvoir-d-achat-de-comment-s-en-sortir",
+     "titre": "Affaire Perdriau. L’ancien maire de Saint-Étienne libre pour Noël ? Sa demande de mise en liberté examinée ce lundi",
+     "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/14/affaire-de-la-sextape-l-ancien-maire-gael-perdriau-libre-pour-noel",
      "date": "2026-12-14T05:00:00.000Z"
     },
     {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Mourad, 64 ans. Boucher de métier : « Parlez-nous de pouvoir d’achat, de comment s’en sortir… »",
-     "url": "https://www.dna.fr/elections/2026/12/14/boucher-de-metier-parlez-nous-de-pouvoir-d-achat-de-comment-s-en-sortir",
-     "date": "2026-12-14T05:00:00.000Z"
-    },
-    {
-     "media": "Le Dauphiné libéré",
-     "titre": "Mourad, 64 ans. Boucher de métier : « Parlez-nous de pouvoir d’achat, de comment s’en sortir… »",
-     "url": "https://www.ledauphine.com/elections/2026/12/14/boucher-de-metier-parlez-nous-de-pouvoir-d-achat-de-comment-s-en-sortir",
-     "date": "2026-12-14T05:00:00.000Z"
-    },
-    {
-     "media": "L'Est républicain",
-     "titre": "Mourad, 64 ans. Boucher de métier : « Parlez-nous de pouvoir d’achat, de comment s’en sortir… »",
-     "url": "https://www.estrepublicain.fr/elections/2026/12/14/boucher-de-metier-parlez-nous-de-pouvoir-d-achat-de-comment-s-en-sortir",
-     "date": "2026-12-14T05:00:00.000Z"
-    },
-    {
-     "media": "Sud Ouest",
-     "titre": "Présidentielle : salaires, cotisations, TVA… Quelles sont les propositions des candidats en faveur du pouvoir d’achat ?",
-     "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-salaires-cotisations-tva-quelles-sont-les-propositions-des-candidats-pour-le-pouvoir-d-achat-31838812.php",
-     "date": "2026-12-13T19:00:00.000Z"
-    },
-    {
-     "media": "Le Progrès",
-     "titre": "Replonges. Un programme immobilier de 27 logements va sortir de terre",
-     "url": "https://www.leprogres.fr/politique/2026/12/13/un-programme-immobilier-de-27-logements-va-sortir-de-terre",
-     "date": "2026-12-13T18:58:22.000Z"
+     "media": "La Dépêche",
+     "titre": "\"Ça fait 13 ans qu'on fait que me faire des procès, qu'on essaye de m'avoir à l'usure\" : après l'annulation de son élection par le Conseil d'État, un maire réélu dès le premier tour en Ariège",
+     "url": "https://www.ladepeche.fr/2026/12/13/ca-fait-13-ans-quon-fait-que-me-faire-des-proces-quon-essaye-de-mavoir-a-lusure-apres-lannulation-de-son-election-par-le-conseil-detat-un-maire-reelu-13701810.php",
+     "date": "2026-12-13T22:22:19.000Z"
     },
     {
      "media": "L'Est républicain",
@@ -591,16 +612,10 @@
      "date": "2026-12-13T18:46:30.000Z"
     },
     {
-     "media": "Nice-Matin",
-     "titre": "Indépendance des magistrats : les procureurs de Toulon et Draguignan interpellent les parlementaires varois",
-     "url": "https://www.nicematin.com/societe/justice/independance-des-magistrats-les-procureurs-de-toulon-et-draguignan-interpellent-les-parlementaires-varois-10774147",
-     "date": "2026-12-13T10:45:00.000Z"
-    },
-    {
-     "media": "Europe 1",
-     "titre": "Retraites : «Nous ne nous en sortirons pas sans travailler plus», assure Sébastien Martin",
-     "url": "https://www.europe1.fr/politique/retraites-nous-ne-nous-en-sortirons-pas-sans-travailler-plus-assure-sebastien-martin-1257068?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "date": "2026-12-13T09:18:00.000Z"
+     "media": "Le Monde",
+     "titre": "En Seine-Maritime et dans l’Eure, des maires mettent en place une aide au carburant : « J’ai déjà fait un plein avec, c’est toujours bon à prendre »",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/13/en-seine-maritime-et-dans-l-eure-deux-maires-mettent-en-place-une-aide-au-carburant-j-ai-deja-fait-un-plein-avec-c-est-toujours-bon-a-prendre_6821336_823448.html",
+     "date": "2026-12-13T04:00:09.000Z"
     }
    ]
   }
@@ -1223,6 +1238,43 @@
    "accroche": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
    "essentiel": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur». Macron fait son mea culpa et promet de nouveaux moyens. Trois médias en parlent : Libération, France 24 et RFI.",
    "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "Sud Ouest",
+    "La Croix"
+   ],
+   "derniere": "2026-12-14T11:22:23.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Parcoursup : les choix d’orientation sont « difficilement réversibles », admet le Haut-commissariat au plan",
+     "url": "https://www.sudouest.fr/politique/education/parcoursup-les-choix-d-orientation-sont-difficilement-reversibles-admet-le-haut-commissariat-au-plan-31914414.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-14T11:22:23.000Z"
+    },
+    {
+     "titre": "Sélection, réorientation… Les défauts de Parcoursup pointés par le Haut-commissariat au Plan",
+     "url": "https://www.la-croix.com/societe/selection-reorientation-les-defauts-de-parcoursup-pointes-par-le-haut-commissariat-au-plan-20261214",
+     "media": "La Croix",
+     "date": "2026-12-14T11:10:40.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Parcoursup : mobilisation lycéenne",
+    "origine": "regles"
+   },
+   "fait": "Les choix d’orientation sont « difficilement réversibles », admet le Haut-commissariat au plan",
+   "accroche": "Les choix d’orientation sont « difficilement réversibles », admet le Haut-commissariat au plan",
+   "essentiel": "Les choix d’orientation sont « difficilement réversibles », admet le Haut-commissariat au plan. Deux médias en parlent : Sud Ouest et La Croix.",
+   "rubrique": "Élysée 2027"
   },
   {
    "medias": 2,
@@ -1926,48 +1978,6 @@
    "rubrique": "Politique"
   },
   {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "Libération",
-    "France 24"
-   ],
-   "derniere": "2026-12-10T18:04:42.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "gouvernement",
-    "vignette": "education"
-   },
-   "articles": [
-    {
-     "titre": "Gouvernement en Israël, Macron à l’Ecole de guerre, vers un rachat de M6 par TF1… L’actu de ce jeudi 10 décembre",
-     "url": "https://www.liberation.fr/international/moyen-orient/gouvernement-en-israel-macron-a-lecole-de-guerre-vers-un-rachat-de-m6-par-tf1-lactu-de-ce-jeudi-10-decembre-20261210_RBIWKPP5IZGATDCLY4RCN36DSE/",
-     "media": "Libération",
-     "date": "2026-12-10T18:04:42.000Z"
-    },
-    {
-     "titre": "REPLAY : le discours d'Emmanuel Macron à l'occasion des 150 ans des l'École de Guerre",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-le-discours-d-emmanuel-macron-%C3%A0-l-occasion-des-150-ans-des-l-%C3%A9cole-de-guerre",
-     "media": "France 24",
-     "date": "2026-12-10T11:20:54.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel Macron : ce qu'il faut savoir sur l'éducation et la jeunesse",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Gouvernement"
-  },
-  {
    "medias": 4,
    "mediasDistincts": 1,
    "sources": [
@@ -2257,8 +2267,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Parlez-nous",
-    "origine": "dossier"
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "fait": "Mourad, 64 ans. Boucher de métier",
    "accroche": "Mourad, 64 ans. Boucher de métier",
@@ -2394,6 +2405,33 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-14T11:22:25.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": "education"
+   },
+   "articles": [
+    {
+     "titre": "À Bergerac, le comédien Baptiste Gonthier revient dans son collège pour délivrer « un message d’espoir » aux élèves",
+     "url": "https://www.sudouest.fr/politique/education/a-bergerac-le-comedien-baptiste-gonthier-revient-dans-son-college-pour-delivrer-un-message-d-espoir-aux-eleves-31914117.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-14T11:22:25.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Éducation et jeunesse : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Libération"
    ],
    "derniere": "2026-12-14T11:16:36.000Z",
@@ -2432,6 +2470,43 @@
     "generique": true
    },
    "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Obs"
+   ],
+   "derniere": "2026-12-14T11:16:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "international",
+    "vignette": "international"
+   },
+   "articles": [
+    {
+     "titre": "Au golf de Trump, un G20 « épuisé » et bling-bling : Macron face au délitement accéléré de l’ordre international",
+     "url": "https://www.nouvelobs.com/monde/20261214.OBS226688/au-golf-de-trump-un-g20-epuise-et-bling-bling-macron-face-au-delitement-accelere-de-l-ordre-international.html",
+     "media": "L'Obs",
+     "date": "2026-12-14T11:16:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel Macron : ce qu'il faut savoir sur une affaire internationale",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Macron face au délitement accéléré de l’ordre international",
+   "accroche": "Macron face au délitement accéléré de l’ordre international",
+   "rubrique": "International"
   },
   {
    "medias": 1,
@@ -2556,9 +2631,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Bruno Le Maire : ce qu'il faut savoir sur le social et l'emploi",
-    "origine": "regles",
-    "generique": true
+    "titre": "Maire",
+    "origine": "dossier"
    },
    "fait": "Bruno Le Maire veut réformer la fonction publique",
    "accroche": "Bruno Le Maire veut réformer la fonction publique",
@@ -2606,33 +2680,6 @@
      "source": "Commission des sondages (notice Harris)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "La Croix"
-   ],
-   "derniere": "2026-12-14T11:10:40.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Sélection, réorientation… Les défauts de Parcoursup pointés par le Haut-commissariat au Plan",
-     "url": "https://www.la-croix.com/societe/selection-reorientation-les-defauts-de-parcoursup-pointes-par-le-haut-commissariat-au-plan-20261214",
-     "media": "La Croix",
-     "date": "2026-12-14T11:10:40.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Lycées : ce que disent les médias",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -4234,43 +4281,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "L'Obs"
-   ],
-   "derniere": "2026-12-14T09:21:09.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "international",
-    "vignette": "international"
-   },
-   "articles": [
-    {
-     "titre": "Au golf de Trump, un G20 « épuisé » et bling-bling : Macron face au délitement accéléré de l’ordre international",
-     "url": "https://www.nouvelobs.com/monde/20261214.OBS226688/au-golf-de-trump-un-g20-epuise-et-bling-bling-macron-face-au-delitement-accelere-de-l-ordre-international.html",
-     "media": "L'Obs",
-     "date": "2026-12-14T09:21:09.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel Macron : ce qu'il faut savoir sur une affaire internationale",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Macron face au délitement accéléré de l’ordre international",
-   "accroche": "Macron face au délitement accéléré de l’ordre international",
-   "rubrique": "International"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Le JDD"
    ],
    "derniere": "2026-12-14T09:15:16.000Z",
@@ -5319,9 +5329,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "David Lisnard : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Maire",
+    "origine": "dossier"
    },
    "rubrique": "Élysée 2027",
    "contexte": [
@@ -5386,8 +5395,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Présidentielle 2027 : déclaration sur la présidentielle de 2027",
-    "origine": "regles"
+    "titre": "Maire",
+    "origine": "dossier"
    },
    "rubrique": "Justice"
   },
@@ -5416,8 +5425,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Les Républicains : déclaration sur la présidentielle de 2027",
-    "origine": "regles"
+    "titre": "Maire",
+    "origine": "dossier"
    },
    "rubrique": "Élysée 2027"
   },
@@ -5450,8 +5459,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Bruno Le Maire : déclaration sur les finances publiques",
-    "origine": "regles"
+    "titre": "Maire",
+    "origine": "dossier"
    },
    "rubrique": "Budget"
   },
