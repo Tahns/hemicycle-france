@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-12-14T07:30:53.368Z",
+ "lastUpdated": "2026-12-14T07:35:41.127Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
    "nom": "franceinfo",
    "site": "https://www.francetvinfo.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Monde",
@@ -159,6 +159,7 @@
     "ralliement"
    ],
    "medias": [
+    "Le Monde",
     "La Dépêche",
     "Libération",
     "Valeurs actuelles",
@@ -172,7 +173,6 @@
     "Sud Ouest",
     "Ouest-France",
     "Nice-Matin",
-    "Le Monde",
     "Europe 1",
     "20 Minutes",
     "France 24",
@@ -185,6 +185,7 @@
    ],
    "mediasDistincts": 18,
    "sources": [
+    "Le Monde",
     "La Dépêche",
     "Libération",
     "Valeurs actuelles",
@@ -195,7 +196,6 @@
     "Sud Ouest",
     "Ouest-France",
     "Nice-Matin",
-    "Le Monde",
     "Groupe Bolloré",
     "20 Minutes",
     "L'Obs",
@@ -204,9 +204,15 @@
     "Public Sénat",
     "Le Figaro"
    ],
-   "nb": 127,
-   "derniere": "2026-12-14T07:22:31.000Z",
+   "nb": 128,
+   "derniere": "2026-12-14T07:30:04.000Z",
    "articles": [
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : à La Réunion, le RN veut croire à un « cyclone Marine »",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-la-reunion-le-rn-veut-croire-a-un-cyclone-marine_6821530_823448.html",
+     "date": "2026-12-14T07:30:04.000Z"
+    },
     {
      "media": "La Dépêche",
      "titre": "REPLAY. Présidentielle 2027 : à Lyon, David Lisnard présente un programme prévoyant la suppression des 35 heures, de 450 000 postes de fonctionnaires ou encore des ARS",
@@ -285,12 +291,6 @@
      "titre": "« J’aime la politique de liberté prônée par David Lisnard » : le maire de ce village de l’arrière-pays de Nice défend la décentralisation des pouvoirs",
      "url": "https://www.nicematin.com/societe/politique/j-aime-la-politique-de-liberte-pronee-par-david-lisnard-le-maire-de-ce-village-de-l-arriere-pays-de-nice-defend-la-decentralisation-des-pouvoirs-10773360",
      "date": "2026-12-14T05:30:07.000Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Présidentielle 2027 : à Mayotte, Marine Le Pen répète ses fondamentaux sur l’immigration et la sécurité en terrain conquis",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-mayotte-marine-le-pen-repete-ses-fondamentaux-sur-l-immigration-et-la-securite-en-terrain-conquis_6821518_823448.html",
-     "date": "2026-12-14T05:20:05.000Z"
     },
     {
      "media": "Europe 1",
@@ -2349,6 +2349,81 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-14T07:30:45.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "François Bayrou",
+      "photo": "photos/personnalites/francois-bayrou.jpg",
+      "photoHd": "photos/personnalites/hd/francois-bayrou.jpg",
+      "parti": "DEM",
+      "credit": "Service photographique de Matignon, Licence Ouverte, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "DIRECT. François Bayrou n'est \"pas pour\" que l’on passe le Code du travail \"à la broyeuse\" mais appelle à \"le rendre lisible\"",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
+     "media": "BFMTV",
+     "date": "2026-12-14T07:30:45.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "François Bayrou (Mouvement démocrate) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "François Bayrou : président du MoDem",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Monde"
+   ],
+   "derniere": "2026-12-14T07:30:04.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "RN"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : à La Réunion, le RN veut croire à un « cyclone Marine »",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-la-reunion-le-rn-veut-croire-a-un-cyclone-marine_6821530_823448.html",
+     "media": "Le Monde",
+     "date": "2026-12-14T07:30:04.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Rassemblement national : ce qu'il faut savoir sur présidentielle 2027",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Présidentielle 2027 : à La Réunion, le Rassemblement national veut croire à un « cyclone Marine »",
+   "accroche": "Présidentielle 2027 : à La Réunion, le Rassemblement national veut croire à un « cyclone Marine »",
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "La Dépêche"
    ],
    "derniere": "2026-12-14T07:22:31.000Z",
@@ -2918,49 +2993,6 @@
     "generique": true
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-14T07:03:47.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "François Bayrou",
-      "photo": "photos/personnalites/francois-bayrou.jpg",
-      "photoHd": "photos/personnalites/hd/francois-bayrou.jpg",
-      "parti": "DEM",
-      "credit": "Service photographique de Matignon, Licence Ouverte, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "DIRECT. François Bayrou n'est \"pas pour\" que l’on passe le Code du travail \"à la broyeuse\" mais appelle à \"le rendre lisible\"",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-de-la-secu-sebastien-lecornu-et-son-gouvernement-face-a-deux-nouvelles-motions-de-censure_LN-202612140101.html",
-     "media": "BFMTV",
-     "date": "2026-12-14T07:03:47.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "François Bayrou (Mouvement démocrate) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "François Bayrou : président du MoDem",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
   },
   {
    "medias": 1,
@@ -3715,6 +3747,42 @@
    "illustration": {
     "personnes": [
      {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Jean-Luc Mélenchon",
+     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+     "media": "BFMTV",
+     "date": "2026-12-14T05:56:39.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-14T05:56:39.000Z",
+   "illustration": {
+    "personnes": [
+     {
       "nom": "David Lisnard",
       "photo": "photos/personnalites/david-lisnard.jpg",
       "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
@@ -3787,11 +3855,11 @@
    "illustration": {
     "personnes": [
      {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+      "nom": "Éric Zemmour",
+      "photo": "photos/personnalites/eric-zemmour.jpg",
+      "photoHd": "photos/personnalites/hd/eric-zemmour.jpg",
+      "parti": "REC",
+      "credit": "Anh De France, CC0, Wikimedia Commons"
      }
     ],
     "partis": [],
@@ -3800,14 +3868,93 @@
    },
    "articles": [
     {
-     "titre": "Jean-Luc Mélenchon",
-     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+     "titre": "Eric Zemmour",
+     "url": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
      "media": "BFMTV",
      "date": "2026-12-14T05:56:39.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
+    "titre": "Éric Zemmour : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-14T05:56:39.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Fabien Roussel",
+      "photo": "photos/personnalites/fabien-roussel.jpg",
+      "photoHd": "photos/personnalites/hd/fabien-roussel.jpg",
+      "parti": "GDR",
+      "credit": "Zouhair NAKARA, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Fabien Roussel",
+     "url": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
+     "media": "BFMTV",
+     "date": "2026-12-14T05:56:39.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Fabien Roussel : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Fabien Roussel : secrétaire national du Parti communiste français",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-14T05:56:39.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Nathalie Arthaud",
+      "photo": "photos/personnalites/nathalie-arthaud.jpg",
+      "photoHd": "photos/personnalites/hd/nathalie-arthaud.jpg",
+      "parti": "LO",
+      "credit": "Kokluts, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Nathalie Arthaud",
+     "url": "https://www.bfmtv.com/politique/nathalie-arthaud_DN-201701010042.html",
+     "media": "BFMTV",
+     "date": "2026-12-14T05:56:39.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Nathalie Arthaud : ce que disent les médias",
     "origine": "regles",
     "generique": true
    },
@@ -4015,121 +4162,6 @@
      "source": "Assemblée nationale (open data)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-14T05:56:39.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Éric Zemmour",
-      "photo": "photos/personnalites/eric-zemmour.jpg",
-      "photoHd": "photos/personnalites/hd/eric-zemmour.jpg",
-      "parti": "REC",
-      "credit": "Anh De France, CC0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Eric Zemmour",
-     "url": "https://www.bfmtv.com/politique/eric-zemmour_DN-202110270595.html",
-     "media": "BFMTV",
-     "date": "2026-12-14T05:56:39.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Éric Zemmour : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-14T05:56:39.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Fabien Roussel",
-      "photo": "photos/personnalites/fabien-roussel.jpg",
-      "photoHd": "photos/personnalites/hd/fabien-roussel.jpg",
-      "parti": "GDR",
-      "credit": "Zouhair NAKARA, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Fabien Roussel",
-     "url": "https://www.bfmtv.com/politique/fabien-roussel_DN-202105090296.html",
-     "media": "BFMTV",
-     "date": "2026-12-14T05:56:39.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Fabien Roussel : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Fabien Roussel : secrétaire national du Parti communiste français",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-14T05:56:39.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Nathalie Arthaud",
-      "photo": "photos/personnalites/nathalie-arthaud.jpg",
-      "photoHd": "photos/personnalites/hd/nathalie-arthaud.jpg",
-      "parti": "LO",
-      "credit": "Kokluts, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Nathalie Arthaud",
-     "url": "https://www.bfmtv.com/politique/nathalie-arthaud_DN-201701010042.html",
-     "media": "BFMTV",
-     "date": "2026-12-14T05:56:39.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Nathalie Arthaud : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -5434,66 +5466,6 @@
      "type": "sondage",
      "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
      "source": "Commission des sondages (notice Harris)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-13T22:29:02.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Gabriel Attal",
-      "photo": "photos/deputes/PA722190.jpg",
-      "photoHd": "photos/deputes/hd/PA722190.jpg",
-      "parti": "EPR",
-      "lien": "#depute-PA722190",
-      "credit": "Assemblée nationale"
-     },
-     {
-      "nom": "Prisca Thevenot",
-      "photo": "photos/deputes/PA795920.jpg",
-      "photoHd": "photos/deputes/hd/PA795920.jpg",
-      "parti": "EPR",
-      "lien": "#depute-PA795920",
-      "credit": "Assemblée nationale"
-     },
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Premier meeting de David Lisnard: \"Tout ça est quand même très flou\", observe Prisca Thévenot, soutien de Gabriel Attal",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-premier-meeting-de-david-lisnard-tout-ca-est-quand-meme-tres-flou-observe-prisca-thevenot-soutien-de-gabriel-attal_VN-202612130467.html",
-     "media": "BFMTV",
-     "date": "2026-12-13T22:29:02.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Gabriel Attal : secrétaire général de Renaissance · Prisca Thevenot : députée EPR (Hauts-de-Seine)",
-     "source": "Wikipédia (infobox du parti)"
     }
    ]
   }
