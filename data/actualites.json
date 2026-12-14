@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-14T08:30:56.185Z",
+ "lastUpdated": "2026-12-14T08:35:30.242Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Parisien",
@@ -506,6 +506,7 @@
     "énergie"
    ],
    "medias": [
+    "Nice-Matin",
     "Le Dauphiné libéré",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
@@ -513,21 +514,26 @@
     "BFMTV",
     "Europe 1",
     "La Dépêche",
-    "Le Monde",
-    "Nice-Matin"
+    "Le Monde"
    ],
    "mediasDistincts": 6,
    "sources": [
+    "Nice-Matin",
     "EBRA",
     "BFMTV",
     "Europe 1",
     "La Dépêche",
-    "Le Monde",
-    "Nice-Matin"
+    "Le Monde"
    ],
-   "nb": 15,
-   "derniere": "2026-12-14T06:05:00.000Z",
+   "nb": 16,
+   "derniere": "2026-12-14T08:33:13.000Z",
    "articles": [
+    {
+     "media": "Nice-Matin",
+     "titre": "Forte hausse des tarifs des péages : Vinci Autoroutes se dit prêt à batailler en justice contre l’État",
+     "url": "https://www.nicematin.com/societe/transports/forte-hausse-des-tarifs-des-peages-vinci-autoroutes-se-dit-pret-a-batailler-en-justice-contre-l-etat-10775807",
+     "date": "2026-12-14T08:33:13.000Z"
+    },
     {
      "media": "Le Dauphiné libéré",
      "titre": "Lac d'Aiguebelette. Hausse de 76 % des tarifs des ports : « Un beau cadeau de Noël » ironisent les usagers en colère, l’Agglo assume",
@@ -606,12 +612,6 @@
      "titre": "« En période de campagne électorale, le mauvais algorithme, c’est bien sûr toujours celui qui pousse les messages du camp d’en face »",
      "url": "https://www.lemonde.fr/idees/article/2026/12/13/en-periode-de-campagne-electorale-le-mauvais-algorithme-c-est-bien-sur-toujours-celui-qui-pousse-les-messages-du-camp-d-en-face_6821413_3232.html",
      "date": "2026-12-13T18:52:49.000Z"
-    },
-    {
-     "media": "Nice-Matin",
-     "titre": "À Monaco, le gouvernement acte la fin de la gratuité totale pour le rechargement des véhicules électriques",
-     "url": "https://www.nicematin.com/societe/a-monaco-le-gouvernement-acte-la-fin-de-la-gratuite-totale-pour-le-rechargement-des-vehicules-electriques-10775374",
-     "date": "2026-12-13T09:30:08.000Z"
     }
    ]
   }
@@ -2451,6 +2451,36 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Nice-Matin"
+   ],
+   "derniere": "2026-12-14T08:33:13.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "Forte hausse des tarifs des péages : Vinci Autoroutes se dit prêt à batailler en justice contre l’État",
+     "url": "https://www.nicematin.com/societe/transports/forte-hausse-des-tarifs-des-peages-vinci-autoroutes-se-dit-pret-a-batailler-en-justice-contre-l-etat-10775807",
+     "media": "Nice-Matin",
+     "date": "2026-12-14T08:33:13.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Forte hausse des tarifs des péages",
+   "accroche": "Forte hausse des tarifs des péages",
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Europe 1"
    ],
    "derniere": "2026-12-14T08:23:00.000Z",
@@ -2761,6 +2791,42 @@
      }
     ],
     "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "David Lisnard",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+     "media": "BFMTV",
+     "date": "2026-12-14T08:03:40.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "David Lisnard : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-14T08:03:40.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
     "theme": "election",
     "vignette": "election"
    },
@@ -2785,42 +2851,6 @@
      "source": "Commission des sondages (notice Harris)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-14T08:03:40.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "David Lisnard",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-     "media": "BFMTV",
-     "date": "2026-12-14T08:03:40.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -4429,6 +4459,78 @@
    "illustration": {
     "personnes": [
      {
+      "nom": "Raphaël Glucksmann",
+      "photo": "photos/personnalites/raphael-glucksmann.jpg",
+      "photoHd": "photos/personnalites/hd/raphael-glucksmann.jpg",
+      "parti": "PP",
+      "credit": "Librairie Mollat, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Raphaël Glucksmann",
+     "url": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+     "media": "BFMTV",
+     "date": "2026-12-14T05:56:39.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Raphaël Glucksmann : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-14T05:56:39.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Jean-Luc Mélenchon",
+     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+     "media": "BFMTV",
+     "date": "2026-12-14T05:56:39.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-14T05:56:39.000Z",
+   "illustration": {
+    "personnes": [
+     {
       "nom": "Éric Zemmour",
       "photo": "photos/personnalites/eric-zemmour.jpg",
       "photoHd": "photos/personnalites/hd/eric-zemmour.jpg",
@@ -4736,78 +4838,6 @@
      "source": "Assemblée nationale (open data)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-14T05:56:39.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Jean-Luc Mélenchon",
-     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-     "media": "BFMTV",
-     "date": "2026-12-14T05:56:39.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-14T05:56:39.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Raphaël Glucksmann",
-      "photo": "photos/personnalites/raphael-glucksmann.jpg",
-      "photoHd": "photos/personnalites/hd/raphael-glucksmann.jpg",
-      "parti": "PP",
-      "credit": "Librairie Mollat, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Raphaël Glucksmann",
-     "url": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-     "media": "BFMTV",
-     "date": "2026-12-14T05:56:39.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Raphaël Glucksmann : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -5541,34 +5571,6 @@
    ],
    "titrePropre": {
     "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-14T05:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Affaire Perdriau. L’ancien maire de Saint-Étienne libre pour Noël ? Sa demande de mise en liberté examinée ce lundi",
-     "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/14/affaire-de-la-sextape-l-ancien-maire-gael-perdriau-libre-pour-noel",
-     "media": "Le Progrès",
-     "date": "2026-12-14T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Vie locale : ce que disent les médias",
     "origine": "regles",
     "generique": true
    },
