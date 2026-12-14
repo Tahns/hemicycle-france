@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-14T12:40:44.272Z",
+ "lastUpdated": "2026-12-14T12:45:45.153Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -45,7 +45,7 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "RFI",
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Parisien",
@@ -154,7 +154,7 @@
    "titre": "Présidentielle",
    "motifs": [
     "présidentielle",
-    "candidats",
+    "candidat",
     "meeting",
     "ralliement"
    ],
@@ -163,6 +163,7 @@
     "Europe 1",
     "Valeurs actuelles",
     "France Inter",
+    "France 24",
     "20 Minutes",
     "BFMTV",
     "Le JDD",
@@ -188,6 +189,7 @@
     "Groupe Bolloré",
     "Valeurs actuelles",
     "France Inter",
+    "France Médias Monde",
     "20 Minutes",
     "BFMTV",
     "Libération",
@@ -198,12 +200,11 @@
     "EBRA",
     "Ouest-France",
     "Le Monde",
-    "RFI",
     "Mediapart",
     "Public Sénat",
     "Le Figaro"
    ],
-   "nb": 140,
+   "nb": 145,
    "derniere": "2026-12-14T12:28:23.000Z",
    "articles": [
     {
@@ -229,6 +230,12 @@
      "titre": "Assurance maladie : décryptage des propositions des candidats à l'élection présidentielle",
      "url": "https://www.radiofrance.fr/franceinter/podcasts/le-13-14/le-13-14-du-lundi-14-decembre-2026-2007369",
      "date": "2026-12-14T12:00:00.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Présidentielle 2027 : quand l'intelligence artificielle s'invite en campagne",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-quand-l-intelligence-artificielle-s-invite-en-campagne",
+     "date": "2026-12-14T11:49:36.000Z"
     },
     {
      "media": "20 Minutes",
@@ -347,13 +354,14 @@
     "budget",
     "censure",
     "motions",
-    "sociale"
+    "sébastien"
    ],
    "medias": [
     "BFMTV",
     "L'Obs",
     "La Dépêche",
     "Le Progrès",
+    "France 24",
     "Le Dauphiné libéré",
     "L'Humanité",
     "Le Figaro",
@@ -369,12 +377,13 @@
     "Le JDD",
     "Public Sénat"
    ],
-   "mediasDistincts": 14,
+   "mediasDistincts": 15,
    "sources": [
     "BFMTV",
     "L'Obs",
     "La Dépêche",
     "EBRA",
+    "France 24",
     "L'Humanité",
     "Le Figaro",
     "Valeurs actuelles",
@@ -386,7 +395,7 @@
     "20 Minutes",
     "Public Sénat"
    ],
-   "nb": 47,
+   "nb": 52,
    "derniere": "2026-12-14T12:36:51.000Z",
    "articles": [
     {
@@ -412,6 +421,12 @@
      "titre": "Roannais. Renvoi d'Yves Nicolin devant la justice : les élus costellois ne participeront pas au vote du budget de l’agglo",
      "url": "https://www.leprogres.fr/politique/2026/12/14/les-elus-costellois-ne-participeront-pas-au-vote-du-budget-de-l-agglo",
      "date": "2026-12-14T12:26:00.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "France : Sébastien Lecornu face à quatre motions de censures déposées par la gauche",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-france-s%C3%A9bastien-lecornu-face-%C3%A0-quatre-motions-de-censures-d%C3%A9pos%C3%A9es-par-la-gauche",
+     "date": "2026-12-14T12:15:48.000Z"
     },
     {
      "media": "Le Dauphiné libéré",
@@ -616,14 +631,15 @@
  ],
  "sujets": [
   {
-   "medias": 5,
-   "mediasDistincts": 5,
+   "medias": 6,
+   "mediasDistincts": 6,
    "sources": [
     "L'Obs",
     "BFMTV",
     "Libération",
     "Europe 1",
-    "Le Monde"
+    "Le Monde",
+    "France 24"
    ],
    "derniere": "2026-12-14T12:31:27.000Z",
    "illustration": {
@@ -676,85 +692,34 @@
      "url": "https://www.lemonde.fr/politique/live/2026/12/14/en-direct-budget-2027-suivez-la-discussion-des-quatre-motions-de-censure-deposees-par-la-gauche_6821351_823448.html",
      "media": "Le Monde",
      "date": "2026-12-14T08:16:13.000Z"
+    },
+    {
+     "titre": "Budget : l'Assemblée repousse deux motions de censure, Lecornu active un nouveau 49.3",
+     "url": "https://www.france24.com/fr/france/20261214-budget-2027-s%C3%A9bastien-lecornu-affronte-quatre-nouvelles-motions-de-censure-lundi",
+     "media": "France 24",
+     "date": "2026-12-14T02:17:41.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
+    "titre": "Motions de censure",
+    "origine": "recoupement"
    },
    "fait": "Budget 2027 : deux vote pour renverser le Gouvernement rejetées",
    "accroche": "Budget 2027 : deux vote pour renverser le Gouvernement rejetées",
-   "essentiel": "Budget de la Sécurité sociale : les deux vote pour renverser le Gouvernement de la gauche rejetées. Cinq médias en parlent : Libération, L'Obs, BFMTV, Europe 1 et Le Monde.",
+   "essentiel": "Sur le budget, l'Assemblée repousse deux vote pour renverser le Gouvernement. Six médias en parlent : Libération, L'Obs, BFMTV, Europe 1, Le Monde et France 24.",
    "rubrique": "Budget",
    "contexte": [
     {
      "type": "personnes",
      "texte": "Sébastien Lecornu : premier ministre",
      "source": "Assemblée nationale (mandats du Gouvernement)"
+    },
+    {
+     "type": "agenda",
+     "texte": "À l'ordre du jour de l'Assemblée le 14 décembre",
+     "source": "Assemblée nationale (agenda officiel)"
     }
    ]
-  },
-  {
-   "medias": 5,
-   "mediasDistincts": 5,
-   "sources": [
-    "La Dépêche",
-    "Nice-Matin",
-    "Libération",
-    "RFI",
-    "20 Minutes"
-   ],
-   "derniere": "2026-12-14T06:23:05.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Mort de Jean-Christophe Mitterrand, le fils aîné de l'ancien président de la République, à l'âge de 79 ans",
-     "url": "https://www.ladepeche.fr/2026/12/14/mort-de-jean-christophe-mitterrand-le-fils-aine-de-lancien-president-de-la-republique-a-lage-de-79-ans-13701295.php",
-     "media": "La Dépêche",
-     "date": "2026-12-14T06:23:05.000Z"
-    },
-    {
-     "titre": "Jean-Christophe Mitterrand, fils aîné de l’ancien président, est décédé à l’âge de 79 ans",
-     "url": "https://www.nicematin.com/societe/politique/jean-christophe-mitterrand-fils-aine-de-l-ancien-president-est-decede-a-l-age-de-79-ans-10775543",
-     "media": "Nice-Matin",
-     "date": "2026-12-13T08:00:31.000Z"
-    },
-    {
-     "titre": "Mort à 79 ans de Jean-Christophe Mitterrand, le fils aîné de l’ancien président de la République",
-     "url": "https://www.liberation.fr/politique/mort-a-79-ans-de-jean-christophe-mitterrand-le-fils-aine-de-lancien-president-de-la-republique-20261213_CFTKK7DBKJFPZHJWFAN4L6ZGVA/",
-     "media": "Libération",
-     "date": "2026-12-13T07:12:44.000Z"
-    },
-    {
-     "titre": "Fils aîné et ancien conseiller aux affaires africaines de François Mitterrand, Jean-Christophe Mitterrand est mort",
-     "url": "https://www.rfi.fr/fr/france/20261213-fils-a%C3%AEn%C3%A9-et-ancien-conseiller-aux-affaires-africaines-de-fran%C3%A7ois-mitterrand-jean-christophe-mitterrand-est-mort",
-     "media": "RFI",
-     "date": "2026-12-13T03:59:26.000Z"
-    },
-    {
-     "titre": "Jean-Christophe Mitterrand, fils aîné de l’ex-président François Mitterrand, est mort à 79 ans",
-     "url": "https://www.20minutes.fr/politique/4269636-20261213-jean-christophe-mitterrand-fils-aine-ex-president-francois-mitterrand-mort-79-ans?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-13T01:14:45.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Fils aîné",
-    "origine": "recoupement"
-   },
-   "fait": "Jean-Christophe Mitterrand est mort à 79 ans",
-   "accroche": "Jean-Christophe Mitterrand est mort à 79 ans",
-   "essentiel": "Fils aîné et ancien conseiller aux affaires africaines de François Mitterrand, Jean-Christophe Mitterrand est mort. Cinq médias en parlent : La Dépêche, Nice-Matin, Libération, RFI et 20 Minutes.",
-   "rubrique": "Politique",
-   "chiffre": {
-    "valeur": "79",
-    "unite": "ans"
-   }
   },
   {
    "medias": 7,
@@ -838,6 +803,61 @@
      "source": "Assemblée nationale (mandats du Gouvernement)"
     }
    ]
+  },
+  {
+   "medias": 4,
+   "mediasDistincts": 4,
+   "sources": [
+    "La Dépêche",
+    "Nice-Matin",
+    "Libération",
+    "RFI"
+   ],
+   "derniere": "2026-12-14T06:23:05.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Mort de Jean-Christophe Mitterrand, le fils aîné de l'ancien président de la République, à l'âge de 79 ans",
+     "url": "https://www.ladepeche.fr/2026/12/14/mort-de-jean-christophe-mitterrand-le-fils-aine-de-lancien-president-de-la-republique-a-lage-de-79-ans-13701295.php",
+     "media": "La Dépêche",
+     "date": "2026-12-14T06:23:05.000Z"
+    },
+    {
+     "titre": "Jean-Christophe Mitterrand, fils aîné de l’ancien président, est décédé à l’âge de 79 ans",
+     "url": "https://www.nicematin.com/societe/politique/jean-christophe-mitterrand-fils-aine-de-l-ancien-president-est-decede-a-l-age-de-79-ans-10775543",
+     "media": "Nice-Matin",
+     "date": "2026-12-13T08:00:31.000Z"
+    },
+    {
+     "titre": "Mort à 79 ans de Jean-Christophe Mitterrand, le fils aîné de l’ancien président de la République",
+     "url": "https://www.liberation.fr/politique/mort-a-79-ans-de-jean-christophe-mitterrand-le-fils-aine-de-lancien-president-de-la-republique-20261213_CFTKK7DBKJFPZHJWFAN4L6ZGVA/",
+     "media": "Libération",
+     "date": "2026-12-13T07:12:44.000Z"
+    },
+    {
+     "titre": "Fils aîné et ancien conseiller aux affaires africaines de François Mitterrand, Jean-Christophe Mitterrand est mort",
+     "url": "https://www.rfi.fr/fr/france/20261213-fils-a%C3%AEn%C3%A9-et-ancien-conseiller-aux-affaires-africaines-de-fran%C3%A7ois-mitterrand-jean-christophe-mitterrand-est-mort",
+     "media": "RFI",
+     "date": "2026-12-13T03:59:26.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Fils aîné",
+    "origine": "recoupement"
+   },
+   "fait": "Jean-Christophe Mitterrand est décédé à l’âge de 79 ans",
+   "accroche": "Jean-Christophe Mitterrand est décédé à l’âge de 79 ans",
+   "essentiel": "Jean-Christophe Mitterrand, fils aîné de l’ancien président, est décédé à l’âge de 79 ans. Fils aîné et ancien conseiller aux affaires africaines de François Mitterrand, Jean-Christophe Mitterrand est mort. Quatre médias en parlent : La Dépêche, Nice-Matin, Libération et RFI.",
+   "rubrique": "Politique",
+   "chiffre": {
+    "valeur": "79",
+    "unite": "ans"
+   }
   },
   {
    "medias": 3,
@@ -1027,79 +1047,6 @@
    ]
   },
   {
-   "medias": 3,
-   "mediasDistincts": 3,
-   "sources": [
-    "20 Minutes",
-    "Nice-Matin",
-    "RFI"
-   ],
-   "derniere": "2026-12-13T10:21:14.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Tondelier",
-      "photo": "photos/personnalites/marine-tondelier.jpg",
-      "photoHd": "photos/personnalites/hd/marine-tondelier.jpg",
-      "parti": "ECO",
-      "credit": "Greenbox, CC BY-SA 4.0, Wikimedia Commons"
-     },
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "ECO"
-    ],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : les Écologistes votent à 67 % en faveur d’une alliance avec Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
-     "url": "https://www.nicematin.com/societe/politique/presidentielle-2027-les-ecologistes-votent-a-67-en-faveur-d-une-alliance-avec-jean-luc-melenchon-marine-tondelier-retire-sa-candidature-10775550",
-     "media": "Nice-Matin",
-     "date": "2026-12-13T09:41:07.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027 : « Je quitte la course… » Marine Tondelier retire sa candidature au profit de Jean-Luc Mélenchon",
-     "url": "https://www.20minutes.fr/politique/4269661-20261213-presidentielle-2027-quitte-course-marine-tondelier-retire-candidature-profit-jean-luc-melenchon?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-13T10:21:14.000Z"
-    },
-    {
-     "titre": "Présidentielle en France: les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
-     "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
-     "media": "RFI",
-     "date": "2026-12-13T09:26:59.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Écologistes : vote sur la présidentielle de 2027",
-    "origine": "regles"
-   },
-   "fait": "Présidentielle 2027 : Marine Tondelier retire sa candidature au profit de Jean-Luc Mélenchon",
-   "accroche": "Présidentielle 2027 : Marine Tondelier retire sa candidature au profit de Jean-Luc Mélenchon",
-   "essentiel": "Pour la présidentielle 2027, les Écologistes votent à 67 % en faveur d’une alliance avec Jean-Luc Mélenchon, Marine Tondelier retire sa candidature. Les militants écologistes valident le ralliement à Jean-Luc Mélenchon. Trois médias en parlent : Nice-Matin, 20 Minutes et RFI.",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Tondelier 1 %, Mélenchon 17–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Marine Tondelier : secrétaire nationale des Écologistes",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
-  },
-  {
    "medias": 5,
    "mediasDistincts": 2,
    "sources": [
@@ -1169,6 +1116,96 @@
    ]
   },
   {
+   "medias": 3,
+   "mediasDistincts": 2,
+   "sources": [
+    "France Médias Monde",
+    "Libération"
+   ],
+   "derniere": "2026-12-12T07:00:53.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Attendu aux Antilles, Emmanuel Macron reconnaît que son bilan n’est pas «à la hauteur»",
+     "url": "https://www.liberation.fr/politique/attendu-aux-antilles-emmanuel-macron-reconnait-que-son-bilan-nest-pas-a-la-hauteur-20261211_L2HSVJFP4FDRVA6OMTP7PG7PTQ/",
+     "media": "Libération",
+     "date": "2026-12-11T07:44:03.000Z"
+    },
+    {
+     "titre": "\"Pas à la hauteur\" : aux Antilles, Macron fait son mea culpa et promet de nouveaux moyens",
+     "url": "https://www.france24.com/fr/france/20261212-pas-%C3%A0-la-hauteur-aux-antilles-macron-fait-son-mea-culpa-et-promet-de-nouveaux-moyens",
+     "media": "France 24",
+     "date": "2026-12-12T07:00:53.000Z"
+    },
+    {
+     "titre": "France: attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
+     "url": "https://www.rfi.fr/fr/france/20261211-france-attendu-aux-antilles-macron-reconna%C3%AEt-que-les-r%C3%A9sultats-ne-sont-pas-%C3%A0-la-hauteur",
+     "media": "RFI",
+     "date": "2026-12-11T06:04:12.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
+   "accroche": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
+   "essentiel": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur». Macron fait son mea culpa et promet de nouveaux moyens. Trois médias en parlent : Libération, France 24 et RFI.",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "20 Minutes",
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-14T12:40:52.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "international",
+    "vignette": "international"
+   },
+   "articles": [
+    {
+     "titre": "Réseaux sociaux : Bruxelles laisse la voie libre à la France pour les interdire aux moins de 15 ans",
+     "url": "https://www.20minutes.fr/politique/4269965-20261214-reseaux-sociaux-bruxelles-laisse-voie-libre-france-interdire-moins-15-ans?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-14T12:40:52.000Z"
+    },
+    {
+     "titre": "Réseaux sociaux : la Commission européenne laisse la voie libre à la France pour l’interdiction aux moins de 15 ans",
+     "url": "https://www.sudouest.fr/societe/reseaux-sociaux-la-commission-europeenne-laisse-la-voie-libre-a-la-france-pour-l-interdiction-aux-moins-de-15-ans-31915452.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-14T12:25:01.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "International",
+   "chiffre": {
+    "valeur": "15",
+    "unite": "ans"
+   }
+  },
+  {
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
@@ -1223,6 +1260,115 @@
      "type": "agenda",
      "texte": "À l'ordre du jour de l'Assemblée le 14 décembre",
      "source": "Assemblée nationale (agenda officiel)"
+    }
+   ]
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "France 24",
+    "BFMTV"
+   ],
+   "derniere": "2026-12-14T12:15:48.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "France : Sébastien Lecornu face à quatre motions de censures déposées par la gauche",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-france-s%C3%A9bastien-lecornu-face-%C3%A0-quatre-motions-de-censures-d%C3%A9pos%C3%A9es-par-la-gauche",
+     "media": "France 24",
+     "date": "2026-12-14T12:15:48.000Z"
+    },
+    {
+     "titre": "Budget: Sébastien Lecornu s'exprime avant le vote des motions de censure déposées par la gauche",
+     "url": "https://www.bfmtv.com/politique/gouvernement/video-budget-sebastien-lecornu-s-exprime-avant-le-vote-des-motions-de-censure-deposees-par-la-gauche_VN-202612140383.html",
+     "media": "BFMTV",
+     "date": "2026-12-14T10:14:26.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Budget",
+    "origine": "dossier"
+   },
+   "fait": "Sébastien Lecornu face à quatre motions de censures déposées par la gauche",
+   "accroche": "Sébastien Lecornu face à quatre motions de censures déposées par la gauche",
+   "essentiel": "Sébastien Lecornu face à quatre motions de censures déposées par la gauche. Deux médias en parlent : France 24 et BFMTV.",
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "France 24",
+    "Ouest-France"
+   ],
+   "derniere": "2026-12-14T11:32:21.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     },
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "En meeting depuis la Martinique, Jean-Luc Mélenchon adresse un \"0/20\" à Lisnard",
+     "url": "https://www.france24.com/fr/france/20261214-france-presidentielle-2027-meeting-martinique-jean-luc-melenchon-repond-a-david-lisnard",
+     "media": "France 24",
+     "date": "2026-12-14T11:32:21.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027 : Mélenchon adresse un « 0/20 » à Lisnard, lors de son grand meeting en Martinique",
+     "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-melenchon-adresse-un-0-20-a-lisnard-lors-de-son-grand-meeting-en-martinique-35ee2186-f744-11f1-b219-3f5f3696a494?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "media": "Ouest-France",
+     "date": "2026-12-14T01:25:57.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Mélenchon 17–18 %, Lisnard 16–18 %",
+     "source": "Commission des sondages (notice Harris)"
     }
    ]
   },
@@ -1611,6 +1757,72 @@
    "mediasDistincts": 2,
    "sources": [
     "Nice-Matin",
+    "RFI"
+   ],
+   "derniere": "2026-12-13T09:41:07.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Tondelier",
+      "photo": "photos/personnalites/marine-tondelier.jpg",
+      "photoHd": "photos/personnalites/hd/marine-tondelier.jpg",
+      "parti": "ECO",
+      "credit": "Greenbox, CC BY-SA 4.0, Wikimedia Commons"
+     },
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [
+     "ECO"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : les Écologistes votent à 67 % en faveur d’une alliance avec Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
+     "url": "https://www.nicematin.com/societe/politique/presidentielle-2027-les-ecologistes-votent-a-67-en-faveur-d-une-alliance-avec-jean-luc-melenchon-marine-tondelier-retire-sa-candidature-10775550",
+     "media": "Nice-Matin",
+     "date": "2026-12-13T09:41:07.000Z"
+    },
+    {
+     "titre": "Présidentielle en France: les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
+     "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
+     "media": "RFI",
+     "date": "2026-12-13T09:26:59.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Écologistes : vote sur la présidentielle de 2027",
+    "origine": "regles"
+   },
+   "fait": "Les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
+   "accroche": "Les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
+   "essentiel": "Pour la présidentielle en France, les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature. Présidentielle 2027 : les Écologistes votent à 67 % en faveur d’une alliance avec Jean-Luc Mélenchon. Deux médias en parlent : Nice-Matin et RFI.",
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Tondelier 1 %, Mélenchon 17–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Marine Tondelier : secrétaire nationale des Écologistes",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "Nice-Matin",
     "Le JDD"
    ],
    "derniere": "2026-12-13T08:50:05.000Z",
@@ -1723,6 +1935,96 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
+    "Libération",
+    "France 24"
+   ],
+   "derniere": "2026-12-12T09:24:53.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Mort de Ginette Kolinka, survivante d’Auschwitz : une cérémonie d’hommage national sera présidée jeudi par Macron",
+     "url": "https://www.liberation.fr/sciences/histoire/mort-de-ginette-kolinka-survivante-dauschwitz-lelysee-annonce-une-ceremonie-dhommage-national-presidee-par-macron-20261211_HFBIT3PX35AK3IAGIG6GK7LGSY/",
+     "media": "Libération",
+     "date": "2026-12-12T09:24:53.000Z"
+    },
+    {
+     "titre": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka, infatigable passeuse de mémoire",
+     "url": "https://www.france24.com/fr/france/20261211-emmanuel-macron-hommage-national-ginette-kolinka-infatigable-passeuse-m%C3%A9moire",
+     "media": "France 24",
+     "date": "2026-12-11T09:12:34.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Hommage national",
+    "origine": "recoupement"
+   },
+   "fait": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka",
+   "accroche": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka",
+   "essentiel": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka, infatigable passeuse de mémoire. Mort de Ginette Kolinka, survivante d’Auschwitz : une cérémonie d’hommage national sera présidée jeudi par Macron. Deux médias en parlent : Libération et France 24.",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "France 24",
+    "Libération"
+   ],
+   "derniere": "2026-12-11T13:58:35.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Delogu",
+      "photo": "photos/deputes/PA793464.jpg",
+      "photoHd": "photos/deputes/hd/PA793464.jpg",
+      "parti": "LFI",
+      "lien": "#depute-PA793464",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [
+     "LFI"
+    ],
+    "theme": "justice",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Diffusion de documents volés : le député LFI Sébastien Delogu condamné à 2 ans de prison avec sursis",
+     "url": "https://www.france24.com/fr/france/20261211-diffusion-de-documents-vol%C3%A9s-le-d%C3%A9put%C3%A9-lfi-s%C3%A9bastien-delogu-condamn%C3%A9-%C3%A0-2-ans-de-prison-avec-sursis",
+     "media": "France 24",
+     "date": "2026-12-11T13:58:35.000Z"
+    },
+    {
+     "titre": "Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et une inéligibilité d’un an sans exécution immédiate",
+     "url": "https://www.liberation.fr/societe/police-justice/jugement-attendu-ce-vendredi-pour-le-depute-lfi-sebastien-delogu-qui-risque-cinq-ans-dineligibilite-20261211_VCPYSUOGIJBV5NJKMBRKTOD6II/",
+     "media": "Libération",
+     "date": "2026-12-11T13:39:40.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Justice"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
     "L'Obs",
     "Libération"
    ],
@@ -1761,51 +2063,6 @@
     "titre": "Posts antisémites",
     "origine": "recoupement"
    },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "Libération",
-    "RFI"
-   ],
-   "derniere": "2026-12-11T07:44:03.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Attendu aux Antilles, Emmanuel Macron reconnaît que son bilan n’est pas «à la hauteur»",
-     "url": "https://www.liberation.fr/politique/attendu-aux-antilles-emmanuel-macron-reconnait-que-son-bilan-nest-pas-a-la-hauteur-20261211_L2HSVJFP4FDRVA6OMTP7PG7PTQ/",
-     "media": "Libération",
-     "date": "2026-12-11T07:44:03.000Z"
-    },
-    {
-     "titre": "France: attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
-     "url": "https://www.rfi.fr/fr/france/20261211-france-attendu-aux-antilles-macron-reconna%C3%AEt-que-les-r%C3%A9sultats-ne-sont-pas-%C3%A0-la-hauteur",
-     "media": "RFI",
-     "date": "2026-12-11T06:04:12.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel Macron : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
-   "accroche": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
-   "essentiel": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur». Deux médias en parlent : Libération et RFI.",
    "rubrique": "Politique"
   },
   {
@@ -2176,6 +2433,54 @@
    ]
   },
   {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "France Médias Monde"
+   ],
+   "derniere": "2026-12-11T05:23:14.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle en France: sur France 2, David Lisnard se présente comme un «antidote aux extrêmes»",
+     "url": "https://www.rfi.fr/fr/france/20261211-pr%C3%A9sidentielle-en-france-sur-france-2-david-lisnard-se-pr%C3%A9sente-comme-un-antidote-aux-extr%C3%AAmes",
+     "media": "RFI",
+     "date": "2026-12-11T05:23:14.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027 : David Lisnard se pose en \"meilleur antidote aux extrêmes\"",
+     "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
+     "media": "France 24",
+     "date": "2026-12-10T21:56:10.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "David Lisnard : annonces sur la présidentielle de 2027",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ]
+  },
+  {
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
@@ -2301,34 +2606,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Sud Ouest"
-   ],
-   "derniere": "2026-12-14T12:25:01.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "international",
-    "vignette": "international"
-   },
-   "articles": [
-    {
-     "titre": "Réseaux sociaux : la Commission européenne laisse la voie libre à la France pour l’interdiction aux moins de 15 ans",
-     "url": "https://www.sudouest.fr/societe/reseaux-sociaux-la-commission-europeenne-laisse-la-voie-libre-a-la-france-pour-l-interdiction-aux-moins-de-15-ans-31915452.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-14T12:25:01.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "International : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "International"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Europe 1"
    ],
    "derniere": "2026-12-14T12:15:00.000Z",
@@ -2409,6 +2686,34 @@
      "source": "Assemblée nationale (mandats du Gouvernement)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "France 24"
+   ],
+   "derniere": "2026-12-14T12:10:15.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "France : après 126 ans d'existence, la RATP met fin au ticket de métro en carton",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-france-apr%C3%A8s-126-ans-d-existence-la-ratp-met-fin-au-ticket-de-m%C3%A9tro-en-carton",
+     "media": "France 24",
+     "date": "2026-12-14T12:10:15.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2663,6 +2968,33 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "France 24"
+   ],
+   "derniere": "2026-12-14T11:49:36.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : quand l'intelligence artificielle s'invite en campagne",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-quand-l-intelligence-artificielle-s-invite-en-campagne",
+     "media": "France 24",
+     "date": "2026-12-14T11:49:36.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Présidentielle 2027 : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Dernières Nouvelles d'Alsace"
    ],
    "derniere": "2026-12-14T11:49:00.000Z",
@@ -2685,6 +3017,51 @@
     "origine": "regles"
    },
    "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "France 24"
+   ],
+   "derniere": "2026-12-14T11:48:10.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [
+     "LFI"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : le candidat de droite libérale David Lisnard, cible LFI",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-pr%C3%A9sidentielle-2027-le-candidat-de-droite-lib%C3%A9rale-david-lisnard-cible-lfi",
+     "media": "France 24",
+     "date": "2026-12-14T11:48:10.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "David Lisnard : ce qu'il faut savoir sur la présidentielle de 2027",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -2846,6 +3223,42 @@
    "illustration": {
     "personnes": [
      {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Jean-Luc Mélenchon",
+     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+     "media": "BFMTV",
+     "date": "2026-12-14T11:36:19.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-14T11:36:19.000Z",
+   "illustration": {
+    "personnes": [
+     {
       "nom": "Sébastien Lecornu",
       "photo": "photos/personnalites/sebastien-lecornu.jpg",
       "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
@@ -2922,42 +3335,6 @@
      "source": "Assemblée nationale (mandats du Gouvernement)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-14T11:36:19.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Jean-Luc Mélenchon",
-     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-     "media": "BFMTV",
-     "date": "2026-12-14T11:36:19.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -4136,51 +4513,6 @@
    "sources": [
     "BFMTV"
    ],
-   "derniere": "2026-12-14T10:14:26.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget: Sébastien Lecornu s'exprime avant le vote des motions de censure déposées par la gauche",
-     "url": "https://www.bfmtv.com/politique/gouvernement/video-budget-sebastien-lecornu-s-exprime-avant-le-vote-des-motions-de-censure-deposees-par-la-gauche_VN-202612140383.html",
-     "media": "BFMTV",
-     "date": "2026-12-14T10:14:26.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Premier ministre : ce qu'il faut savoir sur les finances publiques",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Sébastien Lecornu s'exprime avant le vote des vote pour renverser le Gouvernement, déposées par la gauche",
-   "accroche": "Sébastien Lecornu s'exprime avant le vote des vote pour renverser le Gouvernement, déposées par la gauche",
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
    "derniere": "2026-12-14T10:05:54.000Z",
    "illustration": {
     "personnes": [
@@ -5046,6 +5378,42 @@
    "illustration": {
     "personnes": [
      {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "David Lisnard",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+     "media": "BFMTV",
+     "date": "2026-12-14T09:01:22.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "David Lisnard : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-14T09:01:22.000Z",
+   "illustration": {
+    "personnes": [
+     {
       "nom": "François Bayrou",
       "photo": "photos/personnalites/francois-bayrou.jpg",
       "photoHd": "photos/personnalites/hd/francois-bayrou.jpg",
@@ -5078,42 +5446,6 @@
      "source": "Wikipédia (infobox du parti)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-14T09:01:22.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "David Lisnard",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-     "media": "BFMTV",
-     "date": "2026-12-14T09:01:22.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -5226,286 +5558,6 @@
     "generique": true
    },
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Obs"
-   ],
-   "derniere": "2026-12-14T08:59:51.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "« Ce qui se manifeste dans les propos de Mélenchon, c’est de “l’antisémitisme nié” : tenir des propos hostiles aux juifs tout en affirmant qu’ils ne sont pas antisémites »",
-     "url": "https://www.nouvelobs.com/politique/20261213.OBS219912/ce-qui-se-manifeste-dans-les-propos-de-melenchon-c-est-de-l-antisemitisme-nie-tenir-des-propos-hostiles-aux-juifs-tout-en-affirmant-qu-ils-ne-sont-pas-antisemites.html",
-     "media": "L'Obs",
-     "date": "2026-12-14T08:59:51.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-14T08:59:34.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Delphine Batho",
-      "photo": "photos/deputes/PA335999.jpg",
-      "photoHd": "photos/deputes/hd/PA335999.jpg",
-      "parti": "ECO",
-      "lien": "#depute-PA335999",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Parrainages: \"Ça avance bien sur la collecte des signatures\", détaille Delphine Batho, candidate Génération Écologie à l'élection présidentielle",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-parrainages-ca-avance-bien-sur-la-collecte-des-signatures-detaille-delphine-batho-candidate-generation-ecologie-a-l-election-presidentielle_VN-202612140327.html",
-     "media": "BFMTV",
-     "date": "2026-12-14T08:59:34.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Delphine Batho (Écologistes) : annonces sur la présidentielle de 2027",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Delphine Batho : députée ECO (Deux-Sèvres)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Europe 1"
-   ],
-   "derniere": "2026-12-14T08:49:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "international",
-    "vignette": "international"
-   },
-   "articles": [
-    {
-     "titre": "Sommet du G20 à Miami : Emmanuel Macron, un président fragilisé face à Donald Trump",
-     "url": "https://www.europe1.fr/international/sommet-du-g20-a-miami-emmanuel-macron-un-president-fragilise-face-a-donald-trump-1257389?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-14T08:49:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel Macron : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "International"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "France Inter"
-   ],
-   "derniere": "2026-12-14T08:34:20.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Les partis politiques font-ils de la place aux jeunes ?",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/le-debat/le-debat-de-la-grand-matinale-du-lundi-14-decembre-2026-7961885",
-     "media": "France Inter",
-     "date": "2026-12-14T08:34:20.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-14T08:34:17.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     },
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle: Jean-Luc Mélenchon répond aux propositions de David Lisnard",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-jean-luc-melenchon-repond-aux-propositions-de-david-lisnard_VN-202612140307.html",
-     "media": "BFMTV",
-     "date": "2026-12-14T08:34:17.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jean-Luc Mélenchon : réponse sur la présidentielle de 2027",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Mélenchon 17–18 %, Lisnard 16–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "La Dépêche"
-   ],
-   "derniere": "2026-12-14T08:34:16.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "REPORTAGE. Présidentielle 2027 : \"On n’a pas vu autant de monde et une telle ferveur depuis Sarko\", les soutiens de David Lisnard répondent présents pour son premier meeting à Lyon",
-     "url": "https://www.ladepeche.fr/2026/12/14/reportage-presidentielle-2027-on-na-pas-vu-autant-de-monde-et-une-telle-ferveur-depuis-sarko-les-soutiens-de-david-lisnard-repondent-presents-pour-son-13701815.php",
-     "media": "La Dépêche",
-     "date": "2026-12-14T08:34:16.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : réponse sur la présidentielle de 2027",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Europe 1"
-   ],
-   "derniere": "2026-12-14T08:34:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "«Ils ne m'ont pas vu venir» : à Lyon, David Lisnard veut convaincre qu'il est un candidat présidentiable",
-     "url": "https://www.europe1.fr/politique/ils-ne-mont-pas-vu-venir-a-lyon-david-lisnard-veut-convaincre-quil-est-un-candidat-presidentiable-1257536?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-14T08:34:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "À Lyon, David Lisnard veut convaincre qu'il est un candidat présidentiable",
-   "accroche": "À Lyon, David Lisnard veut convaincre qu'il est un candidat présidentiable",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
   }
  ]
 }
