@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-12-14T11:05:44.861Z",
+ "lastUpdated": "2026-12-14T11:10:42.395Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
    "nom": "franceinfo",
    "site": "https://www.francetvinfo.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Monde",
@@ -45,7 +45,7 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "RFI",
@@ -155,16 +155,16 @@
    "motifs": [
     "présidentielle",
     "candidats",
-    "meeting",
-    "ralliement"
+    "écologistes",
+    "meeting"
    ],
    "medias": [
+    "La Dépêche",
     "L'Humanité",
     "Libération",
-    "La Dépêche",
     "L'Obs",
-    "20 Minutes",
     "BFMTV",
+    "20 Minutes",
     "Nice-Matin",
     "Sud Ouest",
     "Le Progrès",
@@ -179,17 +179,16 @@
     "Mediapart",
     "Le JDD",
     "Public Sénat",
-    "France 24",
     "Le Figaro"
    ],
    "mediasDistincts": 17,
    "sources": [
+    "La Dépêche",
     "L'Humanité",
     "Libération",
-    "La Dépêche",
     "L'Obs",
-    "20 Minutes",
     "BFMTV",
+    "20 Minutes",
     "Nice-Matin",
     "Sud Ouest",
     "EBRA",
@@ -197,14 +196,20 @@
     "Ouest-France",
     "Le Monde",
     "Valeurs actuelles",
-    "France Médias Monde",
+    "RFI",
     "Mediapart",
     "Public Sénat",
     "Le Figaro"
    ],
-   "nb": 134,
-   "derniere": "2026-12-14T10:52:29.000Z",
+   "nb": 137,
+   "derniere": "2026-12-14T11:04:48.000Z",
    "articles": [
+    {
+     "media": "La Dépêche",
+     "titre": "DIRECT. Présidentielle 2027 : 49.3 sur le volet \"dépenses\" de la Sécu... Après les recettes, Sébastien Lecornu passe de nouveau en force à l'Assemblée",
+     "url": "https://www.ladepeche.fr/2026/12/14/direct-presidentielle-2027-traite-de-neofasciste-par-lisnard-melenchon-replique-depuis-la-martinique-et-oppose-notre-collectivisme-a-la-propriete-13702264.php",
+     "date": "2026-12-14T11:04:48.000Z"
+    },
     {
      "media": "L'Humanité",
      "titre": "Libéral, autoritaire, très à droite : ce qu’il faut retenir du meeting de Lisnard",
@@ -218,28 +223,23 @@
      "date": "2026-12-14T10:50:31.000Z"
     },
     {
-     "media": "La Dépêche",
-     "titre": "DIRECT. Présidentielle 2027 : traité de \"néofasciste\" par Lisnard, Mélenchon réplique depuis la Martinique et oppose \"notre collectivisme\" à la propriété privée",
-     "url": "https://www.ladepeche.fr/2026/12/14/direct-presidentielle-2027-traite-de-neofasciste-par-lisnard-melenchon-replique-depuis-la-martinique-et-oppose-notre-collectivisme-a-la-propriete-13702264.php",
-     "date": "2026-12-14T10:48:57.000Z"
-    },
-    {
      "media": "L'Obs",
      "titre": "Qui est le collectif qui a perturbé la conférence de presse de Tondelier lors de l’annonce du ralliement des écolos à Mélenchon ?",
      "url": "https://www.nouvelobs.com/politique/20261213.OBS221229/qui-est-le-collectif-qui-a-perturbe-la-conference-de-presse-de-tondelier-lors-de-l-annonce-du-ralliement-des-ecolos-a-melenchon.html",
      "date": "2026-12-14T10:40:18.000Z"
     },
     {
+     "media": "BFMTV",
+     "titre": "Budget de la Sécurité sociale: la motion de censure des insoumis, écologistes et communistes a été rejetée",
+     "url": "https://www.bfmtv.com/politique/video-budget-de-la-securite-sociale-la-motion-de-censure-des-insoumis-ecologistes-et-communistes-a-ete-rejetee_VN-202612140403.html",
+     "date": "2026-12-14T10:38:17.000Z",
+     "video": true
+    },
+    {
      "media": "20 Minutes",
      "titre": "Présidentielle 2027 : Morin, Galzi, Pauget… Quels politiques ont assisté au meeting de David Lisnard à Lyon ?",
      "url": "https://www.20minutes.fr/politique/4269905-20261214-presidentielle-2027-morin-galzi-pauget-politiques-assiste-meeting-david-lisnard-lyon?at_medium=display&at_campaign=149",
      "date": "2026-12-14T10:35:33.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Présidentielle 2027: la candidate Delphine Batho fustige le vote d'un accord \"révoltant\" entre Les Écologistes et la France insoumise",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-delphine-batho-fustige-le-vote-d-un-accord-revoltant-entre-les-ecologistes-et-la-france-insoumise_AV-202612140378.html",
-     "date": "2026-12-14T10:05:54.000Z"
     },
     {
      "media": "Nice-Matin",
@@ -326,12 +326,6 @@
      "date": "2026-12-13T13:30:00.000Z"
     },
     {
-     "media": "France 24",
-     "titre": "Présidentielle 2027 : Les Écologistes actent leur ralliement à la candidature de Mélenchon",
-     "url": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier",
-     "date": "2026-12-13T09:32:30.000Z"
-    },
-    {
      "media": "Le Figaro",
      "titre": "Au premier meeting de Natacha Polony, l’inattendue rencontre des déçus de la droite et de la gauche",
      "url": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212",
@@ -344,12 +338,14 @@
    "titre": "Budget",
    "motifs": [
     "budget",
-    "censure",
     "sébastien",
+    "censure",
     "motions"
    ],
    "medias": [
+    "La Dépêche",
     "BFMTV",
+    "L'Obs",
     "Valeurs actuelles",
     "Libération",
     "Europe 1",
@@ -358,41 +354,49 @@
     "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
     "L'Est républicain",
-    "L'Obs",
     "Nice-Matin",
     "Sud Ouest",
     "Le Monde",
     "20 Minutes",
-    "La Dépêche",
-    "France 24",
     "Le JDD",
     "Public Sénat"
    ],
-   "mediasDistincts": 14,
+   "mediasDistincts": 13,
    "sources": [
+    "La Dépêche",
     "BFMTV",
+    "L'Obs",
     "Valeurs actuelles",
     "Libération",
     "Groupe Bolloré",
     "L'Humanité",
     "EBRA",
-    "L'Obs",
     "Nice-Matin",
     "Sud Ouest",
     "Le Monde",
     "20 Minutes",
-    "La Dépêche",
-    "France 24",
     "Public Sénat"
    ],
    "nb": 41,
-   "derniere": "2026-12-14T11:04:43.000Z",
+   "derniere": "2026-12-14T11:04:48.000Z",
    "articles": [
+    {
+     "media": "La Dépêche",
+     "titre": "DIRECT. Présidentielle 2027 : 49.3 sur le volet \"dépenses\" de la Sécu... Après les recettes, Sébastien Lecornu passe de nouveau en force à l'Assemblée",
+     "url": "https://www.ladepeche.fr/2026/12/14/direct-presidentielle-2027-traite-de-neofasciste-par-lisnard-melenchon-replique-depuis-la-martinique-et-oppose-notre-collectivisme-a-la-propriete-13702264.php",
+     "date": "2026-12-14T11:04:48.000Z"
+    },
     {
      "media": "BFMTV",
      "titre": "Budget de la Sécurité sociale: l'Assemblée repousse largement deux nouvelles motions de censure, Sébastien Lecornu dégaine un nouveau 49.3",
      "url": "https://www.bfmtv.com/politique/parlement/budget-de-la-securite-sociale-l-assemblee-repousse-largement-deux-nouvelles-motions-de-censure-sebastien-lecornu-degaine-un-nouveau-49-3_AD-202612140424.html",
      "date": "2026-12-14T11:04:43.000Z"
+    },
+    {
+     "media": "L'Obs",
+     "titre": "Budget : quatre motions de censure pour le prix d’une, deux nouveaux 49.3… Lecornu attendu ce lundi sur les dépenses",
+     "url": "https://www.nouvelobs.com/politique/20261214.OBS226995/budget-quatre-motions-de-censure-pour-le-prix-d-une-deux-nouveaux-49-3-lecornu-attendu-ce-lundi-sur-les-depenses.html",
+     "date": "2026-12-14T11:02:40.000Z"
     },
     {
      "media": "Valeurs actuelles",
@@ -443,12 +447,6 @@
      "date": "2026-12-14T10:51:00.000Z"
     },
     {
-     "media": "L'Obs",
-     "titre": "Budget : quatre motions de censure pour le prix d’une, deux nouveaux 49.3… Lecornu attendu ce lundi sur les dépenses",
-     "url": "https://www.nouvelobs.com/politique/20261214.OBS226995/budget-quatre-motions-de-censure-pour-le-prix-d-une-deux-nouveaux-49-3-lecornu-attendu-ce-lundi-sur-les-depenses.html",
-     "date": "2026-12-14T10:43:35.000Z"
-    },
-    {
      "media": "Nice-Matin",
      "titre": "Budget 2027 : une nouvelle motion de censure repoussée par les députés ce lundi, un nouveau 49.3 attendu",
      "url": "https://www.nicematin.com/economie/finance/budget-de-la-secu-une-nouvelle-motion-de-censure-repoussee-par-les-deputes-ce-lundi-un-nouveau-49-3-attendu-10775854",
@@ -471,18 +469,6 @@
      "titre": "Toute l’info en 2 minutes : Un G20 chez Trump, gros meeting de Lisnard et bataille du budget",
      "url": "https://www.20minutes.fr/societe/4269891-20261214-toute-info-2-minutes-g20-chez-trump-gros-meeting-lisnard-bataille-budget?at_medium=display&at_campaign=149",
      "date": "2026-12-14T06:59:18.000Z"
-    },
-    {
-     "media": "La Dépêche",
-     "titre": "George Russell : le pilote s'offre une voiture qui coûte près d'un million d'euros et annonce à sa fiancée qu'ils vont devoir réduire le budget du mariage",
-     "url": "https://www.ladepeche.fr/2026/12/14/george-russell-le-pilote-soffre-une-voiture-qui-coute-pres-dun-million-deuros-et-annonce-a-sa-fiancee-quils-vont-devoir-reduire-le-budget-du-mariage-13701719.php",
-     "date": "2026-12-14T05:16:02.000Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Budget : l'Assemblée repousse deux nouvelles motions de censure, Lecornu active un nouveau 49.3",
-     "url": "https://www.france24.com/fr/france/20261214-budget-2027-s%C3%A9bastien-lecornu-affronte-quatre-nouvelles-motions-de-censure-lundi",
-     "date": "2026-12-14T02:17:41.000Z"
     },
     {
      "media": "Le JDD",
@@ -606,102 +592,6 @@
  ],
  "sujets": [
   {
-   "medias": 9,
-   "mediasDistincts": 6,
-   "sources": [
-    "BFMTV",
-    "Libération",
-    "Europe 1",
-    "EBRA",
-    "20 Minutes",
-    "France 24"
-   ],
-   "derniere": "2026-12-14T11:04:43.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget 2027. Sébastien Lecornu dégaine un nouveau 49.3 après le rejet de deux motions de censure de la gauche",
-     "url": "https://www.leprogres.fr/politique/2026/12/14/sebastien-lecornu-affronte-ce-lundi-quatre-motions-de-censure-de-la-gauche",
-     "media": "Le Progrès",
-     "date": "2026-12-14T10:51:00.000Z"
-    },
-    {
-     "titre": "Budget de la Sécurité sociale: l'Assemblée repousse largement deux nouvelles motions de censure, Sébastien Lecornu dégaine un nouveau 49.3",
-     "url": "https://www.bfmtv.com/politique/parlement/budget-de-la-securite-sociale-l-assemblee-repousse-largement-deux-nouvelles-motions-de-censure-sebastien-lecornu-degaine-un-nouveau-49-3_AD-202612140424.html",
-     "media": "BFMTV",
-     "date": "2026-12-14T11:04:43.000Z"
-    },
-    {
-     "titre": "EN DIRECT – Budget 2027 : deux motions de censure rejetées, Lecornu dégaine un nouveau 49.3",
-     "url": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
-     "media": "Libération",
-     "date": "2026-12-14T10:56:29.000Z"
-    },
-    {
-     "titre": "En direct - Budget de la Sécu : Sébastien Lecornu dégaine un nouveau 49.3 sur la partie «dépenses»",
-     "url": "https://www.europe1.fr/politique/en-direct-budget-de-la-secu-sebastien-lecornu-degaine-un-nouveau-493-sur-la-partie-depenses-1257602?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-14T10:54:06.000Z"
-    },
-    {
-     "titre": "Budget 2027. Sébastien Lecornu dégaine un nouveau 49.3 après le rejet de deux motions de censure de la gauche",
-     "url": "https://www.dna.fr/politique/2026/12/14/sebastien-lecornu-affronte-ce-lundi-quatre-motions-de-censure-de-la-gauche",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-14T10:51:00.000Z"
-    },
-    {
-     "titre": "Budget 2027. Sébastien Lecornu dégaine un nouveau 49.3 après le rejet de deux motions de censure de la gauche",
-     "url": "https://www.ledauphine.com/politique/2026/12/14/sebastien-lecornu-affronte-ce-lundi-quatre-motions-de-censure-de-la-gauche",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-14T10:51:00.000Z"
-    },
-    {
-     "titre": "Budget 2027. Sébastien Lecornu dégaine un nouveau 49.3 après le rejet de deux motions de censure de la gauche",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/14/sebastien-lecornu-affronte-ce-lundi-quatre-motions-de-censure-de-la-gauche",
-     "media": "L'Est républicain",
-     "date": "2026-12-14T10:51:00.000Z"
-    },
-    {
-     "titre": "EN DIRECT Présidentielle 2027 : Lecornu dénonce un « bal des faux-culs » sur le budget et dégaine un nouveau 49.3...",
-     "url": "https://www.20minutes.fr/politique/4269856-20261214-direct-presidentielle-2027-melenchon-adresse-0-20-lisnard?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-14T05:04:32.000Z"
-    },
-    {
-     "titre": "Budget : l'Assemblée repousse deux nouvelles motions de censure, Lecornu active un nouveau 49.3",
-     "url": "https://www.france24.com/fr/france/20261214-budget-2027-s%C3%A9bastien-lecornu-affronte-quatre-nouvelles-motions-de-censure-lundi",
-     "media": "France 24",
-     "date": "2026-12-14T02:17:41.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
-   },
-   "fait": "Budget 2027 : deux vote pour renverser le Gouvernement rejetées",
-   "accroche": "Budget 2027 : deux vote pour renverser le Gouvernement rejetées",
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
-  },
-  {
    "medias": 6,
    "mediasDistincts": 6,
    "sources": [
@@ -769,6 +659,95 @@
     "valeur": "79",
     "unite": "ans"
    }
+  },
+  {
+   "medias": 8,
+   "mediasDistincts": 5,
+   "sources": [
+    "BFMTV",
+    "Libération",
+    "Europe 1",
+    "EBRA",
+    "20 Minutes"
+   ],
+   "derniere": "2026-12-14T11:04:43.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Budget 2027. Sébastien Lecornu dégaine un nouveau 49.3 après le rejet de deux motions de censure de la gauche",
+     "url": "https://www.leprogres.fr/politique/2026/12/14/sebastien-lecornu-affronte-ce-lundi-quatre-motions-de-censure-de-la-gauche",
+     "media": "Le Progrès",
+     "date": "2026-12-14T10:51:00.000Z"
+    },
+    {
+     "titre": "Budget de la Sécurité sociale: l'Assemblée repousse largement deux nouvelles motions de censure, Sébastien Lecornu dégaine un nouveau 49.3",
+     "url": "https://www.bfmtv.com/politique/parlement/budget-de-la-securite-sociale-l-assemblee-repousse-largement-deux-nouvelles-motions-de-censure-sebastien-lecornu-degaine-un-nouveau-49-3_AD-202612140424.html",
+     "media": "BFMTV",
+     "date": "2026-12-14T11:04:43.000Z"
+    },
+    {
+     "titre": "EN DIRECT – Budget 2027 : deux motions de censure rejetées, Lecornu dégaine un nouveau 49.3",
+     "url": "https://www.liberation.fr/politique/en-direct-budget-2027-sebastien-lecornu-face-a-quatre-motions-de-censure-de-la-gauche-ce-lundi-20261214_YA3RTCILKRGZTGOJC3EK6KEEZQ/",
+     "media": "Libération",
+     "date": "2026-12-14T10:56:29.000Z"
+    },
+    {
+     "titre": "En direct - Budget de la Sécu : Sébastien Lecornu dégaine un nouveau 49.3 sur la partie «dépenses»",
+     "url": "https://www.europe1.fr/politique/en-direct-budget-de-la-secu-sebastien-lecornu-degaine-un-nouveau-493-sur-la-partie-depenses-1257602?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-14T10:54:06.000Z"
+    },
+    {
+     "titre": "Budget 2027. Sébastien Lecornu dégaine un nouveau 49.3 après le rejet de deux motions de censure de la gauche",
+     "url": "https://www.dna.fr/politique/2026/12/14/sebastien-lecornu-affronte-ce-lundi-quatre-motions-de-censure-de-la-gauche",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-14T10:51:00.000Z"
+    },
+    {
+     "titre": "Budget 2027. Sébastien Lecornu dégaine un nouveau 49.3 après le rejet de deux motions de censure de la gauche",
+     "url": "https://www.ledauphine.com/politique/2026/12/14/sebastien-lecornu-affronte-ce-lundi-quatre-motions-de-censure-de-la-gauche",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-14T10:51:00.000Z"
+    },
+    {
+     "titre": "Budget 2027. Sébastien Lecornu dégaine un nouveau 49.3 après le rejet de deux motions de censure de la gauche",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/14/sebastien-lecornu-affronte-ce-lundi-quatre-motions-de-censure-de-la-gauche",
+     "media": "L'Est républicain",
+     "date": "2026-12-14T10:51:00.000Z"
+    },
+    {
+     "titre": "EN DIRECT Présidentielle 2027 : Lecornu dénonce un « bal des faux-culs » sur le budget et dégaine un nouveau 49.3...",
+     "url": "https://www.20minutes.fr/politique/4269856-20261214-direct-presidentielle-2027-melenchon-adresse-0-20-lisnard?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-14T05:04:32.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Budget",
+    "origine": "dossier"
+   },
+   "fait": "Budget 2027 : deux vote pour renverser le Gouvernement rejetées",
+   "accroche": "Budget 2027 : deux vote pour renverser le Gouvernement rejetées",
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
   },
   {
    "medias": 7,
@@ -857,6 +836,69 @@
    "medias": 3,
    "mediasDistincts": 3,
    "sources": [
+    "L'Obs",
+    "BFMTV",
+    "Nice-Matin"
+   ],
+   "derniere": "2026-12-14T11:02:40.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Budget : le Premier ministre Sébastien Lecornu affronte quatre motions de censure avant d’utiliser à nouveau le 49.3",
+     "url": "https://www.nicematin.com/societe/politique/budget-le-premier-ministre-sebastien-lecornu-affronte-quatre-motions-de-censure-avant-d-utiliser-a-nouveau-le-49-3-10775672",
+     "media": "Nice-Matin",
+     "date": "2026-12-14T06:21:57.000Z"
+    },
+    {
+     "titre": "Budget : quatre motions de censure pour le prix d’une, deux nouveaux 49.3… Lecornu attendu ce lundi sur les dépenses",
+     "url": "https://www.nouvelobs.com/politique/20261214.OBS226995/budget-quatre-motions-de-censure-pour-le-prix-d-une-deux-nouveaux-49-3-lecornu-attendu-ce-lundi-sur-les-depenses.html",
+     "media": "L'Obs",
+     "date": "2026-12-14T11:02:40.000Z"
+    },
+    {
+     "titre": "Budget: le gouvernement affronte quatre motions de censure, semaine décisive pour Sébastien Lecornu",
+     "url": "https://www.bfmtv.com/politique/parlement/budget-le-gouvernement-affronte-quatre-motions-de-censure-semaine-decisive-pour-sebastien-lecornu_AD-202612140213.html",
+     "media": "BFMTV",
+     "date": "2026-12-14T07:21:44.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Quatre motions de censure",
+    "origine": "recoupement"
+   },
+   "fait": "Le gouvernement affronte quatre vote pour renverser le Gouvernement, semaine décisive pour Sébastien Lecornu",
+   "accroche": "Le gouvernement affronte quatre vote pour renverser le Gouvernement, semaine décisive pour Sébastien Lecornu",
+   "essentiel": "Le gouvernement affronte quatre vote pour renverser le Gouvernement, semaine décisive pour Sébastien Lecornu. Trois médias en parlent : Nice-Matin, L'Obs et BFMTV.",
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    },
+    {
+     "type": "agenda",
+     "texte": "À l'ordre du jour de l'Assemblée le 14 décembre",
+     "source": "Assemblée nationale (agenda officiel)"
+    }
+   ]
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
     "L'Humanité",
     "BFMTV",
     "20 Minutes"
@@ -924,69 +966,6 @@
      "type": "personnes",
      "texte": "Sébastien Lecornu : premier ministre",
      "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 3,
-   "sources": [
-    "L'Obs",
-    "BFMTV",
-    "Nice-Matin"
-   ],
-   "derniere": "2026-12-14T10:43:35.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget : le Premier ministre Sébastien Lecornu affronte quatre motions de censure avant d’utiliser à nouveau le 49.3",
-     "url": "https://www.nicematin.com/societe/politique/budget-le-premier-ministre-sebastien-lecornu-affronte-quatre-motions-de-censure-avant-d-utiliser-a-nouveau-le-49-3-10775672",
-     "media": "Nice-Matin",
-     "date": "2026-12-14T06:21:57.000Z"
-    },
-    {
-     "titre": "Budget : quatre motions de censure pour le prix d’une, deux nouveaux 49.3… Lecornu attendu ce lundi sur les dépenses",
-     "url": "https://www.nouvelobs.com/politique/20261214.OBS226995/budget-quatre-motions-de-censure-pour-le-prix-d-une-deux-nouveaux-49-3-lecornu-attendu-ce-lundi-sur-les-depenses.html",
-     "media": "L'Obs",
-     "date": "2026-12-14T10:43:35.000Z"
-    },
-    {
-     "titre": "Budget: le gouvernement affronte quatre motions de censure, semaine décisive pour Sébastien Lecornu",
-     "url": "https://www.bfmtv.com/politique/parlement/budget-le-gouvernement-affronte-quatre-motions-de-censure-semaine-decisive-pour-sebastien-lecornu_AD-202612140213.html",
-     "media": "BFMTV",
-     "date": "2026-12-14T07:21:44.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Quatre motions de censure",
-    "origine": "recoupement"
-   },
-   "fait": "Le gouvernement affronte quatre vote pour renverser le Gouvernement, semaine décisive pour Sébastien Lecornu",
-   "accroche": "Le gouvernement affronte quatre vote pour renverser le Gouvernement, semaine décisive pour Sébastien Lecornu",
-   "essentiel": "Le gouvernement affronte quatre vote pour renverser le Gouvernement, semaine décisive pour Sébastien Lecornu. Trois médias en parlent : Nice-Matin, L'Obs et BFMTV.",
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    },
-    {
-     "type": "agenda",
-     "texte": "À l'ordre du jour de l'Assemblée le 14 décembre",
-     "source": "Assemblée nationale (agenda officiel)"
     }
    ]
   },
@@ -1073,28 +1052,22 @@
    },
    "articles": [
     {
-     "titre": "Marion Wagon : interpellé par le père de la disparue, Emmanuel Macron demande un « point » aux ministères",
-     "url": "https://www.nicematin.com/faits-divers/marion-wagon-interpelle-par-le-pere-de-la-disparue-emmanuel-macron-demande-un-point-aux-ministeres-10775589",
-     "media": "Nice-Matin",
-     "date": "2026-12-13T19:25:09.000Z"
-    },
-    {
      "titre": "Affaire Marion Wagon : Emmanuel Macron demande un «point sur la situation» aux ministères après l'appel à l'aide du père de la fillette disparue",
      "url": "https://www.europe1.fr/police-justice/affaire-marion-wagon-emmanuel-macron-demande-un-point-sur-la-situation-aux-ministeres-apres-lappel-a-laide-du-pere-de-la-fillette-disparue-1257248?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
      "media": "Europe 1",
      "date": "2026-12-13T21:16:00.000Z"
     },
     {
+     "titre": "Marion Wagon : interpellé par le père de la disparue, Emmanuel Macron demande un « point » aux ministères",
+     "url": "https://www.nicematin.com/faits-divers/marion-wagon-interpelle-par-le-pere-de-la-disparue-emmanuel-macron-demande-un-point-aux-ministeres-10775589",
+     "media": "Nice-Matin",
+     "date": "2026-12-13T19:25:09.000Z"
+    },
+    {
      "titre": "INFO « SUD OUEST ». Affaire Marion Wagon : Emmanuel Macron a pris connaissance du message du père de la fillette et a demandé « aux ministères de lui faire un point »",
      "url": "https://www.sudouest.fr/faits-divers/affaire-marion-wagon/info-sud-ouest-affaire-marion-wagon-emmanuel-macron-a-pris-connaissance-du-message-du-pere-de-la-fillette-et-a-demande-aux-ministeres-de-lui-faire-un-point-31908232.php",
      "media": "Sud Ouest",
      "date": "2026-12-13T18:43:51.000Z"
-    },
-    {
-     "titre": "Marion Wagon : le père de la disparue en appelle à Emmanuel Macron",
-     "url": "https://www.europe1.fr/police-justice/marion-wagon-le-pere-de-la-disparue-en-appelle-a-emmanuel-macron-1257026?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-13T07:59:47.000Z"
     }
    ],
    "titrePropre": {
@@ -1103,6 +1076,79 @@
     "generique": true
    },
    "rubrique": "Politique"
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
+    "20 Minutes",
+    "Nice-Matin",
+    "RFI"
+   ],
+   "derniere": "2026-12-13T10:21:14.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Tondelier",
+      "photo": "photos/personnalites/marine-tondelier.jpg",
+      "photoHd": "photos/personnalites/hd/marine-tondelier.jpg",
+      "parti": "ECO",
+      "credit": "Greenbox, CC BY-SA 4.0, Wikimedia Commons"
+     },
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [
+     "ECO"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : les Écologistes votent à 67 % en faveur d’une alliance avec Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
+     "url": "https://www.nicematin.com/societe/politique/presidentielle-2027-les-ecologistes-votent-a-67-en-faveur-d-une-alliance-avec-jean-luc-melenchon-marine-tondelier-retire-sa-candidature-10775550",
+     "media": "Nice-Matin",
+     "date": "2026-12-13T09:41:07.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027 : « Je quitte la course… » Marine Tondelier retire sa candidature au profit de Jean-Luc Mélenchon",
+     "url": "https://www.20minutes.fr/politique/4269661-20261213-presidentielle-2027-quitte-course-marine-tondelier-retire-candidature-profit-jean-luc-melenchon?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-13T10:21:14.000Z"
+    },
+    {
+     "titre": "Présidentielle en France: les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
+     "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
+     "media": "RFI",
+     "date": "2026-12-13T09:26:59.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Écologistes : vote sur la présidentielle de 2027",
+    "origine": "regles"
+   },
+   "fait": "Présidentielle 2027 : Marine Tondelier retire sa candidature au profit de Jean-Luc Mélenchon",
+   "accroche": "Présidentielle 2027 : Marine Tondelier retire sa candidature au profit de Jean-Luc Mélenchon",
+   "essentiel": "Pour la présidentielle 2027, les Écologistes votent à 67 % en faveur d’une alliance avec Jean-Luc Mélenchon, Marine Tondelier retire sa candidature. Les militants écologistes valident le ralliement à Jean-Luc Mélenchon. Trois médias en parlent : Nice-Matin, 20 Minutes et RFI.",
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Tondelier 1 %, Mélenchon 17–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Marine Tondelier : secrétaire nationale des Écologistes",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
   },
   {
    "medias": 3,
@@ -1155,57 +1201,6 @@
    "accroche": "Au premier meeting de Natacha Polony, à la rencontre des «orphelins» de la politique",
    "essentiel": "Au premier meeting de Natacha Polony, l’inattendue rencontre des déçus de la droite et de la gauche. Au premier meeting de Natacha Polony, une ode au souverainisme qui réunit les «orphelins de parti». Trois médias en parlent : Le JDD, Le Figaro et Libération.",
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 2,
-   "sources": [
-    "France Médias Monde",
-    "Libération"
-   ],
-   "derniere": "2026-12-12T07:00:53.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Attendu aux Antilles, Emmanuel Macron reconnaît que son bilan n’est pas «à la hauteur»",
-     "url": "https://www.liberation.fr/politique/attendu-aux-antilles-emmanuel-macron-reconnait-que-son-bilan-nest-pas-a-la-hauteur-20261211_L2HSVJFP4FDRVA6OMTP7PG7PTQ/",
-     "media": "Libération",
-     "date": "2026-12-11T07:44:03.000Z"
-    },
-    {
-     "titre": "\"Pas à la hauteur\" : aux Antilles, Macron fait son mea culpa et promet de nouveaux moyens",
-     "url": "https://www.france24.com/fr/france/20261212-pas-%C3%A0-la-hauteur-aux-antilles-macron-fait-son-mea-culpa-et-promet-de-nouveaux-moyens",
-     "media": "France 24",
-     "date": "2026-12-12T07:00:53.000Z"
-    },
-    {
-     "titre": "France: attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
-     "url": "https://www.rfi.fr/fr/france/20261211-france-attendu-aux-antilles-macron-reconna%C3%AEt-que-les-r%C3%A9sultats-ne-sont-pas-%C3%A0-la-hauteur",
-     "media": "RFI",
-     "date": "2026-12-11T06:04:12.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel Macron : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
-   "accroche": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
-   "essentiel": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur». Macron fait son mea culpa et promet de nouveaux moyens. Trois médias en parlent : Libération, France 24 et RFI.",
-   "rubrique": "Politique"
   },
   {
    "medias": 2,
@@ -1343,48 +1338,6 @@
      "source": "Assemblée nationale (open data)"
     }
    ]
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "Sud Ouest",
-    "France 24"
-   ],
-   "derniere": "2026-12-13T18:37:43.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Neuf ans après l’ouragan Irma, Macron retourne à Saint-Martin et clôture sa tournée aux Antilles",
-     "url": "https://www.sudouest.fr/politique/emmanuel-macron/neuf-ans-apres-l-ouragan-irma-macron-retourne-a-saint-martin-et-cloture-sa-tournee-aux-antilles-31908047.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-13T18:37:43.000Z"
-    },
-    {
-     "titre": "Antilles : Emmanuel Macron achève sa tournée à Saint-Martin, neuf ans après l'ouragan Irma",
-     "url": "https://www.france24.com/fr/france/20261213-antilles-emmanuel-macron-ach%C3%A8ve-sa-tourn%C3%A9e-%C3%A0-saint-martin-neuf-ans-apr%C3%A8s-l-ouragan-irma",
-     "media": "France 24",
-     "date": "2026-12-13T17:37:39.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
   },
   {
    "medias": 2,
@@ -1597,72 +1550,6 @@
    "mediasDistincts": 2,
    "sources": [
     "Nice-Matin",
-    "RFI"
-   ],
-   "derniere": "2026-12-13T09:41:07.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Tondelier",
-      "photo": "photos/personnalites/marine-tondelier.jpg",
-      "photoHd": "photos/personnalites/hd/marine-tondelier.jpg",
-      "parti": "ECO",
-      "credit": "Greenbox, CC BY-SA 4.0, Wikimedia Commons"
-     },
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "ECO"
-    ],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : les Écologistes votent à 67 % en faveur d’une alliance avec Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
-     "url": "https://www.nicematin.com/societe/politique/presidentielle-2027-les-ecologistes-votent-a-67-en-faveur-d-une-alliance-avec-jean-luc-melenchon-marine-tondelier-retire-sa-candidature-10775550",
-     "media": "Nice-Matin",
-     "date": "2026-12-13T09:41:07.000Z"
-    },
-    {
-     "titre": "Présidentielle en France: les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
-     "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
-     "media": "RFI",
-     "date": "2026-12-13T09:26:59.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Écologistes : vote sur la présidentielle de 2027",
-    "origine": "regles"
-   },
-   "fait": "Les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
-   "accroche": "Les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
-   "essentiel": "Pour la présidentielle en France, les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature. Présidentielle 2027 : les Écologistes votent à 67 % en faveur d’une alliance avec Jean-Luc Mélenchon. Deux médias en parlent : Nice-Matin et RFI.",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Tondelier 1 %, Mélenchon 17–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Marine Tondelier : secrétaire nationale des Écologistes",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "Nice-Matin",
     "Le JDD"
    ],
    "derniere": "2026-12-13T08:50:05.000Z",
@@ -1820,96 +1707,6 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "Libération",
-    "France 24"
-   ],
-   "derniere": "2026-12-12T09:24:53.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Mort de Ginette Kolinka, survivante d’Auschwitz : une cérémonie d’hommage national sera présidée jeudi par Macron",
-     "url": "https://www.liberation.fr/sciences/histoire/mort-de-ginette-kolinka-survivante-dauschwitz-lelysee-annonce-une-ceremonie-dhommage-national-presidee-par-macron-20261211_HFBIT3PX35AK3IAGIG6GK7LGSY/",
-     "media": "Libération",
-     "date": "2026-12-12T09:24:53.000Z"
-    },
-    {
-     "titre": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka, infatigable passeuse de mémoire",
-     "url": "https://www.france24.com/fr/france/20261211-emmanuel-macron-hommage-national-ginette-kolinka-infatigable-passeuse-m%C3%A9moire",
-     "media": "France 24",
-     "date": "2026-12-11T09:12:34.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Hommage national",
-    "origine": "recoupement"
-   },
-   "fait": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka",
-   "accroche": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka",
-   "essentiel": "Emmanuel Macron annonce un hommage national pour Ginette Kolinka, infatigable passeuse de mémoire. Mort de Ginette Kolinka, survivante d’Auschwitz : une cérémonie d’hommage national sera présidée jeudi par Macron. Deux médias en parlent : Libération et France 24.",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "France 24",
-    "Libération"
-   ],
-   "derniere": "2026-12-11T13:58:35.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Delogu",
-      "photo": "photos/deputes/PA793464.jpg",
-      "photoHd": "photos/deputes/hd/PA793464.jpg",
-      "parti": "LFI",
-      "lien": "#depute-PA793464",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "LFI"
-    ],
-    "theme": "justice",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Diffusion de documents volés : le député LFI Sébastien Delogu condamné à 2 ans de prison avec sursis",
-     "url": "https://www.france24.com/fr/france/20261211-diffusion-de-documents-vol%C3%A9s-le-d%C3%A9put%C3%A9-lfi-s%C3%A9bastien-delogu-condamn%C3%A9-%C3%A0-2-ans-de-prison-avec-sursis",
-     "media": "France 24",
-     "date": "2026-12-11T13:58:35.000Z"
-    },
-    {
-     "titre": "Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et une inéligibilité d’un an sans exécution immédiate",
-     "url": "https://www.liberation.fr/societe/police-justice/jugement-attendu-ce-vendredi-pour-le-depute-lfi-sebastien-delogu-qui-risque-cinq-ans-dineligibilite-20261211_VCPYSUOGIJBV5NJKMBRKTOD6II/",
-     "media": "Libération",
-     "date": "2026-12-11T13:39:40.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Justice"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
     "L'Obs",
     "Libération"
    ],
@@ -1954,66 +1751,10 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "RFI",
-    "Nice-Matin"
-   ],
-   "derniere": "2026-12-11T12:38:24.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "France: après avoir survécu à deux motions de censure sur la Sécu, Lecornu dégaine le 49.3 sur le budget de l'État",
-     "url": "https://www.rfi.fr/fr/france/20261211-france-s%C3%A9bastien-lecornu-survit-%C3%A0-deux-motions-de-censure-de-la-gauche-sur-le-budget-de-la-s%C3%A9cu",
-     "media": "RFI",
-     "date": "2026-12-11T12:38:24.000Z"
-    },
-    {
-     "titre": "Budget de la Sécu 2027 : Sébastien Lecornu échappe à deux premières motions de censure",
-     "url": "https://www.nicematin.com/societe/politique/budget-de-la-secu-2027-sebastien-lecornu-echappe-a-deux-premieres-motions-de-censure-10774468",
-     "media": "Nice-Matin",
-     "date": "2026-12-11T11:24:03.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Motions de censure",
-    "origine": "recoupement"
-   },
-   "fait": "Budget de la Sécu 2027 : Sébastien Lecornu échappe à deux premières vote pour renverser le Gouvernement",
-   "accroche": "Budget de la Sécu 2027 : Sébastien Lecornu échappe à deux premières vote pour renverser le Gouvernement",
-   "essentiel": "Sur le budget de la Sécu 2027, Sébastien Lecornu échappe à deux premières vote pour renverser le Gouvernement. Deux médias en parlent : RFI et Nice-Matin.",
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    },
-    {
-     "type": "agenda",
-     "texte": "À l'ordre du jour de l'Assemblée le 14 décembre",
-     "source": "Assemblée nationale (agenda officiel)"
-    }
-   ]
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
     "Libération",
-    "France 24"
+    "RFI"
    ],
-   "derniere": "2026-12-10T18:04:42.000Z",
+   "derniere": "2026-12-11T07:44:03.000Z",
    "illustration": {
     "personnes": [
      {
@@ -2024,29 +1765,32 @@
      }
     ],
     "partis": [],
-    "theme": "gouvernement",
-    "vignette": "education"
+    "theme": "politique",
+    "vignette": null
    },
    "articles": [
     {
-     "titre": "Gouvernement en Israël, Macron à l’Ecole de guerre, vers un rachat de M6 par TF1… L’actu de ce jeudi 10 décembre",
-     "url": "https://www.liberation.fr/international/moyen-orient/gouvernement-en-israel-macron-a-lecole-de-guerre-vers-un-rachat-de-m6-par-tf1-lactu-de-ce-jeudi-10-decembre-20261210_RBIWKPP5IZGATDCLY4RCN36DSE/",
+     "titre": "Attendu aux Antilles, Emmanuel Macron reconnaît que son bilan n’est pas «à la hauteur»",
+     "url": "https://www.liberation.fr/politique/attendu-aux-antilles-emmanuel-macron-reconnait-que-son-bilan-nest-pas-a-la-hauteur-20261211_L2HSVJFP4FDRVA6OMTP7PG7PTQ/",
      "media": "Libération",
-     "date": "2026-12-10T18:04:42.000Z"
+     "date": "2026-12-11T07:44:03.000Z"
     },
     {
-     "titre": "REPLAY : le discours d'Emmanuel Macron à l'occasion des 150 ans des l'École de Guerre",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261210-replay-le-discours-d-emmanuel-macron-%C3%A0-l-occasion-des-150-ans-des-l-%C3%A9cole-de-guerre",
-     "media": "France 24",
-     "date": "2026-12-10T11:20:54.000Z"
+     "titre": "France: attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
+     "url": "https://www.rfi.fr/fr/france/20261211-france-attendu-aux-antilles-macron-reconna%C3%AEt-que-les-r%C3%A9sultats-ne-sont-pas-%C3%A0-la-hauteur",
+     "media": "RFI",
+     "date": "2026-12-11T06:04:12.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Emmanuel Macron : ce qu'il faut savoir sur l'éducation et la jeunesse",
+    "titre": "Emmanuel Macron : ce que disent les médias",
     "origine": "regles",
     "generique": true
    },
-   "rubrique": "Gouvernement"
+   "fait": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
+   "accroche": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur»",
+   "essentiel": "Attendu aux Antilles, Emmanuel Macron reconnaît que les résultats ne sont «pas à la hauteur». Deux médias en parlent : Libération et RFI.",
+   "rubrique": "Politique"
   },
   {
    "medias": 4,
@@ -2365,20 +2109,46 @@
    ]
   },
   {
-   "medias": 2,
+   "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "France Médias Monde"
+    "La Croix"
    ],
-   "derniere": "2026-12-11T05:23:14.000Z",
+   "derniere": "2026-12-14T11:10:40.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Sélection, réorientation… Les défauts de Parcoursup pointés par le Haut-commissariat au Plan",
+     "url": "https://www.la-croix.com/societe/selection-reorientation-les-defauts-de-parcoursup-pointes-par-le-haut-commissariat-au-plan-20261214",
+     "media": "La Croix",
+     "date": "2026-12-14T11:10:40.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Lycées : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "La Dépêche"
+   ],
+   "derniere": "2026-12-14T11:04:48.000Z",
    "illustration": {
     "personnes": [
      {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
      }
     ],
     "partis": [],
@@ -2387,28 +2157,23 @@
    },
    "articles": [
     {
-     "titre": "Présidentielle en France: sur France 2, David Lisnard se présente comme un «antidote aux extrêmes»",
-     "url": "https://www.rfi.fr/fr/france/20261211-pr%C3%A9sidentielle-en-france-sur-france-2-david-lisnard-se-pr%C3%A9sente-comme-un-antidote-aux-extr%C3%AAmes",
-     "media": "RFI",
-     "date": "2026-12-11T05:23:14.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027 : David Lisnard se pose en \"meilleur antidote aux extrêmes\"",
-     "url": "https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes",
-     "media": "France 24",
-     "date": "2026-12-10T21:56:10.000Z"
+     "titre": "DIRECT. Présidentielle 2027 : 49.3 sur le volet \"dépenses\" de la Sécu... Après les recettes, Sébastien Lecornu passe de nouveau en force à l'Assemblée",
+     "url": "https://www.ladepeche.fr/2026/12/14/direct-presidentielle-2027-traite-de-neofasciste-par-lisnard-melenchon-replique-depuis-la-martinique-et-oppose-notre-collectivisme-a-la-propriete-13702264.php",
+     "media": "La Dépêche",
+     "date": "2026-12-14T11:04:48.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "David Lisnard : annonces sur la présidentielle de 2027",
-    "origine": "regles"
+    "titre": "Premier ministre : ce qu'il faut savoir sur la présidentielle de 2027",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Élysée 2027",
    "contexte": [
     {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
-     "source": "Commission des sondages (notice Harris)"
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
     }
    ]
   },
@@ -2791,56 +2556,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "La Dépêche"
-   ],
-   "derniere": "2026-12-14T10:48:57.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     },
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "DIRECT. Présidentielle 2027 : traité de \"néofasciste\" par Lisnard, Mélenchon réplique depuis la Martinique et oppose \"notre collectivisme\" à la propriété privée",
-     "url": "https://www.ladepeche.fr/2026/12/14/direct-presidentielle-2027-traite-de-neofasciste-par-lisnard-melenchon-replique-depuis-la-martinique-et-oppose-notre-collectivisme-a-la-propriete-13702264.php",
-     "media": "La Dépêche",
-     "date": "2026-12-14T10:48:57.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Mélenchon 17–18 %, Lisnard 16–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "RFI"
    ],
    "derniere": "2026-12-14T10:47:05.000Z",
@@ -2901,6 +2616,34 @@
     "generique": true
    },
    "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Nice-Matin"
+   ],
+   "derniere": "2026-12-14T10:45:08.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Création de logements sociaux, sécurité, nouveau centre technique communal… Les points à retenir du dernier conseil municipal de Saint-Maximin",
+     "url": "https://www.nicematin.com/societe/politique/creation-de-logements-sociaux-securite-nouveau-centre-technique-communal-les-points-a-retenir-du-dernier-conseil-municipal-de-saint-maximin-10775043",
+     "media": "Nice-Matin",
+     "date": "2026-12-14T10:45:08.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Conseil municipal : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -3344,6 +3087,42 @@
    "illustration": {
     "personnes": [
      {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Jean-Luc Mélenchon",
+     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+     "media": "BFMTV",
+     "date": "2026-12-14T10:05:54.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-14T10:05:54.000Z",
+   "illustration": {
+    "personnes": [
+     {
       "nom": "Delphine Batho",
       "photo": "photos/deputes/PA335999.jpg",
       "photoHd": "photos/deputes/hd/PA335999.jpg",
@@ -3420,42 +3199,6 @@
    ],
    "titrePropre": {
     "titre": "Yannick Jadot : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-14T10:05:54.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Jean-Luc Mélenchon",
-     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-     "media": "BFMTV",
-     "date": "2026-12-14T10:05:54.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
     "origine": "regles",
     "generique": true
    },
@@ -4335,6 +4078,42 @@
    "illustration": {
     "personnes": [
      {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "David Lisnard",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+     "media": "BFMTV",
+     "date": "2026-12-14T09:01:22.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "David Lisnard : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-14T09:01:22.000Z",
+   "illustration": {
+    "personnes": [
+     {
       "nom": "François Bayrou",
       "photo": "photos/personnalites/francois-bayrou.jpg",
       "photoHd": "photos/personnalites/hd/francois-bayrou.jpg",
@@ -4367,42 +4146,6 @@
      "source": "Wikipédia (infobox du parti)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-14T09:01:22.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "David Lisnard",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-     "media": "BFMTV",
-     "date": "2026-12-14T09:01:22.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -5673,6 +5416,134 @@
    "fait": "Présidentielle 2027 : à La Réunion, le Rassemblement national veut croire à un « cyclone Marine »",
    "accroche": "Présidentielle 2027 : à La Réunion, le Rassemblement national veut croire à un « cyclone Marine »",
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "La Dépêche"
+   ],
+   "derniere": "2026-12-14T07:22:31.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "REPLAY. Présidentielle 2027 : à Lyon, David Lisnard présente un programme prévoyant la suppression des 35 heures, de 450 000 postes de fonctionnaires ou encore des ARS",
+     "url": "https://www.ladepeche.fr/2026/12/13/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-le-ralliement-a-la-candidature-de-jean-luc-melenchon-a-67-13701101.php",
+     "media": "La Dépêche",
+     "date": "2026-12-14T07:22:31.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "David Lisnard : annonces sur la présidentielle de 2027",
+    "origine": "regles"
+   },
+   "fait": "À Lyon, David Lisnard présente un programme prévoyant la suppression des 35 heures",
+   "accroche": "À Lyon, David Lisnard présente un programme prévoyant la suppression des 35 heures",
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "France Inter"
+   ],
+   "derniere": "2026-12-14T07:22:10.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "À Noël, la politique au menu des repas de famille : \"On arrive quand même à se parler\", estime l'historien Marc Lazar",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/l-invite-de-8h20-le-grand-entretien-du-lundi-14-decembre-2026-5630149",
+     "media": "France Inter",
+     "date": "2026-12-14T07:22:10.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Parlez-nous",
+    "origine": "dossier"
+   },
+   "fait": "À Noël, la politique au menu des repas de famille",
+   "accroche": "À Noël, la politique au menu des repas de famille",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Public Sénat"
+   ],
+   "derniere": "2026-12-14T07:19:15.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "senat",
+    "vignette": "senat"
+   },
+   "articles": [
+    {
+     "titre": "Le Grand Jury — Le grand jury RTL – Public Sénat",
+     "url": "https://www.publicsenat.fr/emission/le-grand-jury-rtl-public-senat-ouest-france-m6/le-grand-jury-rtl-public-senat-e18",
+     "media": "Public Sénat",
+     "date": "2026-12-14T07:19:15.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Sénat : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Sénat"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Public Sénat"
+   ],
+   "derniere": "2026-12-14T07:18:49.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Un monde, un regard — Un monde, un regard",
+     "url": "https://www.publicsenat.fr/emission/un-monde-un-regard/un-monde-un-regard-e15",
+     "media": "Public Sénat",
+     "date": "2026-12-14T07:18:49.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
   }
  ]
 }
