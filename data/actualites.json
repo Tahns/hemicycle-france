@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-15T08:20:40.156Z",
+ "lastUpdated": "2026-12-15T08:25:47.689Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Parisien",
@@ -159,6 +159,7 @@
     "communiste"
    ],
    "medias": [
+    "La Dépêche",
     "Sud Ouest",
     "Libération",
     "Valeurs actuelles",
@@ -166,7 +167,6 @@
     "Nice-Matin",
     "Europe 1",
     "L'Obs",
-    "La Dépêche",
     "France 24",
     "Public Sénat",
     "Le Monde",
@@ -183,6 +183,7 @@
    ],
    "mediasDistincts": 16,
    "sources": [
+    "La Dépêche",
     "Sud Ouest",
     "Libération",
     "Valeurs actuelles",
@@ -190,7 +191,6 @@
     "Nice-Matin",
     "Groupe Bolloré",
     "L'Obs",
-    "La Dépêche",
     "France Médias Monde",
     "Public Sénat",
     "Le Monde",
@@ -201,8 +201,14 @@
     "Ouest-France"
    ],
    "nb": 132,
-   "derniere": "2026-12-15T08:14:10.000Z",
+   "derniere": "2026-12-15T08:19:07.000Z",
    "articles": [
+    {
+     "media": "La Dépêche",
+     "titre": "DIRECT. Présidentielles 2027 : Laurent Nuñez relance les consultations sur les dates du scrutin, fixées aux 18 avril et 2 mai",
+     "url": "https://www.ladepeche.fr/2026/12/15/direct-presidentielles-2027-laurent-nunez-relance-les-consultations-sur-les-dates-du-scrutin-fixees-aux-18-avril-et-2-mai-13704152.php",
+     "date": "2026-12-15T08:19:07.000Z"
+    },
     {
      "media": "Sud Ouest",
      "titre": "Présidentielle 2027 : LFI n’a d’« injonction » à recevoir de personne sur l’antisémitisme, répond Guetté à Tondelier",
@@ -245,12 +251,6 @@
      "titre": "Sondage exclusif : les Français veulent entendre davantage parler de pouvoir d’achat et moins d’immigration",
      "url": "https://www.nouvelobs.com/politique/20261215.OBS233845/sondage-exclusif-les-francais-veulent-entendre-davantage-parler-de-pouvoir-d-achat-et-moins-d-immigration.html",
      "date": "2026-12-15T06:58:19.000Z"
-    },
-    {
-     "media": "La Dépêche",
-     "titre": "Affaire Marine Le Pen : pourquoi le rendez-vous du 16 décembre sur les QPC déposées par ses avocats pourrait changer sa campagne présidentielle",
-     "url": "https://www.ladepeche.fr/2026/12/15/affaire-marine-le-pen-pourquoi-le-rendez-vous-du-16-decembre-sur-les-qpc-deposees-par-ses-avocats-pourrait-changer-sa-campagne-presidentielle-13702592.php",
-     "date": "2026-12-15T06:38:16.000Z"
     },
     {
      "media": "France 24",
@@ -811,7 +811,7 @@
     "20 Minutes",
     "Libération"
    ],
-   "derniere": "2026-12-15T06:19:10.000Z",
+   "derniere": "2026-12-15T08:19:07.000Z",
    "illustration": {
     "personnes": [
      {
@@ -836,7 +836,7 @@
      "titre": "DIRECT. Présidentielles 2027 : Laurent Nuñez relance les consultations sur les dates du scrutin, fixées aux 18 avril et 2 mai",
      "url": "https://www.ladepeche.fr/2026/12/15/direct-presidentielles-2027-laurent-nunez-relance-les-consultations-sur-les-dates-du-scrutin-fixees-aux-18-avril-et-2-mai-13704152.php",
      "media": "La Dépêche",
-     "date": "2026-12-15T06:19:10.000Z"
+     "date": "2026-12-15T08:19:07.000Z"
     },
     {
      "titre": "Présidentielle 2027 : Nuñez va consulter les formations politiques sur les dates du scrutin",
@@ -4807,6 +4807,42 @@
    "illustration": {
     "personnes": [
      {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Jean-Luc Mélenchon",
+     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+     "media": "BFMTV",
+     "date": "2026-12-14T21:11:56.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-14T21:11:56.000Z",
+   "illustration": {
+    "personnes": [
+     {
       "nom": "Fabien Roussel",
       "photo": "photos/personnalites/fabien-roussel.jpg",
       "photoHd": "photos/personnalites/hd/fabien-roussel.jpg",
@@ -4839,42 +4875,6 @@
      "source": "Wikipédia (infobox du parti)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-14T21:11:56.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Jean-Luc Mélenchon",
-     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
-     "media": "BFMTV",
-     "date": "2026-12-14T21:11:56.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
