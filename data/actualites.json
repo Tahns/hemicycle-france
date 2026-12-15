@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-12-15T22:45:48.362Z",
+ "lastUpdated": "2026-12-15T22:50:39.858Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
    "nom": "franceinfo",
    "site": "https://www.francetvinfo.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Monde",
@@ -45,12 +45,12 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "RFI",
    "site": "https://www.rfi.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "L'Express",
@@ -154,11 +154,13 @@
    "titre": "Présidentielle",
    "motifs": [
     "présidentielle",
-    "david",
-    "candidat",
-    "meeting"
+    "candidats",
+    "meeting",
+    "sondage"
    ],
    "medias": [
+    "Le Dauphiné libéré",
+    "Le Monde",
     "BFMTV",
     "Sud Ouest",
     "La Dépêche",
@@ -168,36 +170,49 @@
     "Nice-Matin",
     "Libération",
     "L'Obs",
-    "Le Monde",
     "Le Progrès",
-    "Le Dauphiné libéré",
     "L'Est républicain",
     "L'Humanité",
-    "Public Sénat",
-    "Le Figaro",
     "France Inter",
-    "20 Minutes"
+    "RFI",
+    "20 Minutes",
+    "France 24",
+    "Le Figaro",
+    "Public Sénat"
    ],
-   "mediasDistincts": 14,
+   "mediasDistincts": 15,
    "sources": [
+    "EBRA",
+    "Le Monde",
     "BFMTV",
     "Sud Ouest",
     "La Dépêche",
-    "EBRA",
     "Groupe Bolloré",
     "Nice-Matin",
     "Libération",
     "L'Obs",
-    "Le Monde",
     "L'Humanité",
-    "Public Sénat",
-    "Le Figaro",
     "France Inter",
-    "20 Minutes"
+    "France Médias Monde",
+    "20 Minutes",
+    "Le Figaro",
+    "Public Sénat"
    ],
-   "nb": 96,
-   "derniere": "2026-12-15T22:16:25.000Z",
+   "nb": 91,
+   "derniere": "2026-12-15T22:46:00.000Z",
    "articles": [
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Présidentielle 2027. Fabien Roussel en meeting à Saint-Martin-d’Hères : « Quelle chance, on a de vous avoir, vous les jeunes ! »",
+     "url": "https://www.ledauphine.com/elections/2026/12/15/fabien-roussel-en-meeting-a-saint-martin-d-heres-quelle-chance-on-a-de-vous-avoir-vous-les-jeunes",
+     "date": "2026-12-15T22:46:00.000Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Présidentielle 2027 : Emmanuel Macron encore un peu plus sous pression pour avancer la date de l’élection",
+     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-emmanuel-macron-encore-un-peu-plus-sous-pression-pour-avancer-la-date-de-l-election_6821918_6205049.html",
+     "date": "2026-12-15T22:44:19.000Z"
+    },
     {
      "media": "BFMTV",
      "titre": "Propos sur Pétain dans le camp de David Lisnard: \"Pour moi il n'y a pas de sujet\", estime Frank Tapiro, soutien du candidat Nouvelle Énergie à la présidentielle",
@@ -254,21 +269,9 @@
      "date": "2026-12-15T19:28:11.000Z"
     },
     {
-     "media": "Le Monde",
-     "titre": "EN DIRECT, présidentielle 2027 : les dernières informations politiques",
-     "url": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-ou-encore-segolene-royal-les-laureats-du-prix-de-l-humour-politique_6821351_823448.html",
-     "date": "2026-12-15T19:13:48.000Z"
-    },
-    {
      "media": "Le Progrès",
      "titre": "Présidentielle 2027. « Pays réel » contre « pays légal » : pourquoi cette expression employée par David Lisnard fait débat",
      "url": "https://www.leprogres.fr/elections/2026/12/15/pays-reel-contre-pays-legal-pourquoi-cette-expression-employee-par-david-lisnard-fait-debat",
-     "date": "2026-12-15T19:10:00.000Z"
-    },
-    {
-     "media": "Le Dauphiné libéré",
-     "titre": "Présidentielle 2027. « Pays réel » contre « pays légal » : pourquoi cette expression employée par David Lisnard fait débat",
-     "url": "https://www.ledauphine.com/elections/2026/12/15/pays-reel-contre-pays-legal-pourquoi-cette-expression-employee-par-david-lisnard-fait-debat",
      "date": "2026-12-15T19:10:00.000Z"
     },
     {
@@ -284,28 +287,40 @@
      "date": "2026-12-15T18:48:26.000Z"
     },
     {
-     "media": "Public Sénat",
-     "titre": "David Lisnard ressort le « vieux débat » du contrat de travail unique : une mesure « imprécise » et un diagnostic du marché du travail « peu clair », selon l’économiste Bruno Coquet",
-     "url": "https://www.publicsenat.fr/actualites/economie/david-lisnard-ressort-le-vieux-debat-du-contrat-de-travail-unique-une-mesure-imprecise-et-un-diagnostic-du-marche-du-travail-peu-clai",
-     "date": "2026-12-15T17:29:35.000Z"
-    },
-    {
-     "media": "Le Figaro",
-     "titre": "David Lisnard officialise sa mise en réserve de l’AMF à compter du 15 janvier",
-     "url": "https://www.lefigaro.fr/politique/david-lisnard-officialise-sa-mise-en-reserve-de-l-amf-a-compter-du-15-janvier-20261215",
-     "date": "2026-12-15T16:21:41.000Z"
-    },
-    {
      "media": "France Inter",
      "titre": "Audiovisuel public : une trentaine d'organisations culturelles alerte les candidats à l'élection présidentielle",
      "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/audiovisuel-public-une-trentaine-d-organisations-culturelles-alerte-les-candidats-a-la-presidentielle-8447078",
      "date": "2026-12-15T16:08:00.000Z"
     },
     {
+     "media": "RFI",
+     "titre": "Présidentielle en France: «Il n'y a pas de ''droit à l'erreur'' sur l'antisémitisme», martèle Jérémie Iordanoff, député écologiste",
+     "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261215-pr%C3%A9sidentielle-en-france-il-n-y-a-pas-de-droit-%C3%A0-l-erreur-sur-l-antis%C3%A9mitisme-mart%C3%A8le-j%C3%A9r%C3%A9mie-iordanoff-d%C3%A9put%C3%A9-%C3%A9cologiste",
+     "date": "2026-12-15T15:43:55.000Z"
+    },
+    {
      "media": "20 Minutes",
      "titre": "Présidentielle 2027 : LFI prend plutôt mal le rappel de Marine Tondelier sur l’antisémitisme",
      "url": "https://www.20minutes.fr/politique/4270217-20261215-presidentielle-2027-lfi-prend-plutot-mal-rappel-tondelier-antisemitisme?at_medium=display&at_campaign=149",
      "date": "2026-12-15T13:26:30.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Présidentielle 2027 : en mauvaise posture, Gabriel Attal veut \"tracer sa route\"",
+     "url": "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-mauvaise-posture-gabriel-attal-veut-tracer-route",
+     "date": "2026-12-15T13:14:41.000Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Élection présidentielle 2027 : David Lisnard, vainqueur de la «campagne Tinder» ?",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/election-presidentielle-2027-david-lisnard-vainqueur-de-la-campagne-tinder-20261215",
+     "date": "2026-12-15T05:00:00.000Z"
+    },
+    {
+     "media": "Public Sénat",
+     "titre": "Sondage : l’immigration et la réduction de la dette prennent trop de place dans la campagne présidentielle, selon les Français",
+     "url": "https://www.publicsenat.fr/actualites/politique/sondage-limmigration-et-la-reduction-de-la-dette-prennent-trop-de-place-dans-la-campagne-presidentielle-selon-les-francais",
+     "date": "2026-12-15T04:00:00.000Z"
     }
    ]
   },
@@ -314,8 +329,8 @@
    "titre": "Budget",
    "motifs": [
     "budget",
+    "motions",
     "quatre",
-    "motion",
     "censure"
    ],
    "medias": [
@@ -329,13 +344,16 @@
     "Europe 1",
     "Public Sénat",
     "Le JDD",
+    "Mediapart",
     "Nice-Matin",
+    "Le Figaro",
+    "RFI",
     "20 Minutes",
+    "France 24",
     "L'Obs",
-    "Libération",
-    "Le Figaro"
+    "Libération"
    ],
-   "mediasDistincts": 11,
+   "mediasDistincts": 13,
    "sources": [
     "EBRA",
     "Sud Ouest",
@@ -343,13 +361,15 @@
     "L'Humanité",
     "Groupe Bolloré",
     "Public Sénat",
+    "Mediapart",
     "Nice-Matin",
+    "Le Figaro",
+    "France Médias Monde",
     "20 Minutes",
     "L'Obs",
-    "Libération",
-    "Le Figaro"
+    "Libération"
    ],
-   "nb": 34,
+   "nb": 40,
    "derniere": "2026-12-15T22:06:03.000Z",
    "articles": [
     {
@@ -413,16 +433,40 @@
      "date": "2026-12-15T17:26:54.000Z"
     },
     {
+     "media": "Mediapart",
+     "titre": "Le cinéaste Sébastien Laudenbach: «L’animation est une matière que l’on malaxe jusqu’au bout»",
+     "url": "https://www.mediapart.fr/journal/culture-et-idees/151226/le-cineaste-sebastien-laudenbach-l-animation-est-une-matiere-que-l-malaxe-jusqu-au-bout",
+     "date": "2026-12-15T11:27:09.000Z"
+    },
+    {
      "media": "Nice-Matin",
      "titre": "Zéro hausse d’impôt, parking d’Anthéa bientôt payant, coup de pouce aux communes : quatre chiffres à retenir sur le budget 2027 de la communauté d’agglomération Sophia Antipolis",
      "url": "https://www.nicematin.com/economie/zero-hausse-impot-parking-d-anthea-bientot-payant-coup-de-pouce-aux-communes-quatre-chiffres-a-retenir-sur-le-budget-2027-de-la-communaute-d-agglomeration-sophia-antipolis-10775946",
      "date": "2026-12-15T07:45:05.000Z"
     },
     {
+     "media": "Le Figaro",
+     "titre": "Guillaume Tabard : « Sébastien Lecornu, inspecteur Columbo à Matignon »",
+     "url": "https://www.lefigaro.fr/politique/guillaume-tabard-sebastien-lecornu-inspecteur-columbo-a-matignon-20261215",
+     "date": "2026-12-15T07:00:00.000Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: Lecornu esquive les motions de censure et enchaîne les 49.3 pour faire passer le budget de l'État",
+     "url": "https://www.rfi.fr/fr/france/20261214-france-lecornu-esquive-les-motions-de-censure-et-encha%C3%AEne-les-49-3-pour-faire-passer-le-budget-de-l-%C3%A9tat",
+     "date": "2026-12-14T15:47:28.000Z"
+    },
+    {
      "media": "20 Minutes",
      "titre": "Budget 2027 : Le gouvernement Lecornu résiste à quatre motions de censure supplémentaires, les 49.3 s’enchaînent aussi",
      "url": "https://www.20minutes.fr/politique/assemblee_nationale/4270003-20261214-budget-2027-gouvernement-lecornu-resiste-quatre-motions-censure-supplementaires-49-3-enchainent-aussi?at_medium=display&at_campaign=149",
      "date": "2026-12-14T15:10:27.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Budget 2027 en France : le pas de deux avec le Rassemblement National continue",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-budget-2027-en-france-le-pas-de-deux-avec-le-rassemblement-national-continue",
+     "date": "2026-12-14T14:34:49.000Z"
     },
     {
      "media": "L'Obs",
@@ -435,12 +479,6 @@
      "titre": "Budget 2027 : les quatre motions de censure de la gauche échouent à faire tomber le gouvernement",
      "url": "https://www.liberation.fr/politique/budget-2027-les-quatre-motions-de-censure-de-la-gauche-echouent-a-faire-tomber-le-gouvernement-20261214_SXBGC7YFAJC3NDCTK2TUXOIETY/",
      "date": "2026-12-14T13:50:46.000Z"
-    },
-    {
-     "media": "Le Figaro",
-     "titre": "«Obliger les oppositions à une forme de responsabilité» : débattue à l’Assemblée, la motion de censure «constructive» séduit du Modem à Glucksmann",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/obliger-les-oppositions-a-une-forme-de-responsabilite-debattue-a-l-assemblee-la-motion-de-censure-constructive-seduit-du-modem-a-glucksmann-20261210",
-     "date": "2026-12-14T11:36:22.000Z"
     }
    ]
   },
@@ -455,6 +493,7 @@
     "Mediapart",
     "BFMTV",
     "France Inter",
+    "RFI",
     "Le JDD",
     "20 Minutes",
     "L'Obs",
@@ -463,11 +502,12 @@
     "Libération",
     "Nice-Matin"
    ],
-   "mediasDistincts": 10,
+   "mediasDistincts": 11,
    "sources": [
     "Mediapart",
     "BFMTV",
     "France Inter",
+    "RFI",
     "Le JDD",
     "20 Minutes",
     "L'Obs",
@@ -476,7 +516,7 @@
     "Libération",
     "Nice-Matin"
    ],
-   "nb": 16,
+   "nb": 18,
    "derniere": "2026-12-15T18:37:17.000Z",
    "articles": [
     {
@@ -497,6 +537,12 @@
      "titre": "\"Il n'y a pas grand chose dedans\" : les sénateurs mitigés sur le projet de loi contre le racisme et l'antisémitisme",
      "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/il-n-y-a-pas-grand-chose-dedans-nouveau-projet-de-loi-contre-le-racisme-et-l-antisemitisme-2351700",
      "date": "2026-12-15T17:05:00.000Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "Présidentielle en France: «Il n'y a pas de ''droit à l'erreur'' sur l'antisémitisme», martèle Jérémie Iordanoff, député écologiste",
+     "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261215-pr%C3%A9sidentielle-en-france-il-n-y-a-pas-de-droit-%C3%A0-l-erreur-sur-l-antis%C3%A9mitisme-mart%C3%A8le-j%C3%A9r%C3%A9mie-iordanoff-d%C3%A9put%C3%A9-%C3%A9cologiste",
+     "date": "2026-12-15T15:43:55.000Z"
     },
     {
      "media": "Mediapart",
@@ -535,6 +581,12 @@
      "date": "2026-12-14T19:59:43.000Z"
     },
     {
+     "media": "RFI",
+     "titre": "Présidentielle en France: Tondelier estime que Mélenchon «n'a plus le droit à l'erreur» sur l'antisémitisme",
+     "url": "https://www.rfi.fr/fr/france/20261214-pr%C3%A9sidentielle-en-france-tondelier-estime-que-m%C3%A9lenchon-n-a-plus-le-droit-%C3%A0-l-erreur-sur-l-antis%C3%A9mitisme",
+     "date": "2026-12-14T18:47:17.000Z"
+    },
+    {
      "media": "Public Sénat",
      "titre": "David Lisnard et le discours du « bon sens » : « Ça active un imaginaire anti-élites, anti-système et anti-idéologies »",
      "url": "https://www.publicsenat.fr/actualites/politique/david-lisnard-et-le-discours-du-bon-sens-ca-active-un-imaginaire-anti-elites-anti-systeme-et-anti-ideologies",
@@ -545,18 +597,6 @@
      "titre": "«Il n’y a plus le droit à l’erreur» sur l’antisémitisme, lance Marine Tondelier à Jean-Luc Mélenchon",
      "url": "https://www.liberation.fr/politique/il-ny-a-plus-le-droit-a-lerreur-sur-lantisemitisme-lance-marine-tondelier-a-jean-luc-melenchon-20261214_F4UIVHJ6WVAZLD2JC3Z33KLFDA/",
      "date": "2026-12-14T16:30:05.000Z"
-    },
-    {
-     "media": "Public Sénat",
-     "titre": "Projet de loi contre le racisme et l’antisémitisme : ce que contient le texte du gouvernement qui arrive au Sénat",
-     "url": "https://www.publicsenat.fr/actualites/parlementaire/projet-de-loi-contre-le-racisme-et-lantisemitisme-ce-que-contient-le-texte-du-gouvernement-qui-arrive-au-senat",
-     "date": "2026-12-14T14:51:13.000Z"
-    },
-    {
-     "media": "Le JDD",
-     "titre": "Accusations d’antisémitisme contre Philippe de Villiers : l’Arcom rappelle RTL à l’ordre",
-     "url": "https://www.lejdd.fr/Societe/accusations-dantisemitisme-contre-philippe-de-villiers-larcom-rappelle-rtl-a-lordre-191332",
-     "date": "2026-12-14T14:34:35.000Z"
     },
     {
      "media": "Nice-Matin",
@@ -639,66 +679,69 @@
    "rubrique": "Justice"
   },
   {
-   "medias": 3,
-   "mediasDistincts": 3,
+   "medias": 4,
+   "mediasDistincts": 4,
    "sources": [
-    "Nice-Matin",
-    "BFMTV",
-    "Dernières Nouvelles d'Alsace"
+    "RFI",
+    "20 Minutes",
+    "L'Obs",
+    "Nice-Matin"
    ],
-   "derniere": "2026-12-15T19:52:07.000Z",
+   "derniere": "2026-12-14T15:47:28.000Z",
    "illustration": {
     "personnes": [
      {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
      }
     ],
     "partis": [],
-    "theme": "election",
-    "vignette": "election"
+    "theme": "budget",
+    "vignette": "budget"
    },
    "articles": [
     {
-     "titre": "Présidentielle: David Lisnard se mettra en \"réserve\" de la présidence de l'AMF à partir du 15 janvier",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-david-lisnard-se-mettra-en-reserve-de-la-presidence-de-l-amf-a-partir-du-15-janvier_AD-202612150682.html",
-     "media": "BFMTV",
-     "date": "2026-12-15T17:10:26.000Z"
+     "titre": "Budget 2027 : Le gouvernement Lecornu résiste à quatre motions de censure supplémentaires, les 49.3 s’enchaînent aussi",
+     "url": "https://www.20minutes.fr/politique/assemblee_nationale/4270003-20261214-budget-2027-gouvernement-lecornu-resiste-quatre-motions-censure-supplementaires-49-3-enchainent-aussi?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-14T15:10:27.000Z"
     },
     {
-     "titre": "David Lisnard va se mettre en « réserve » de la présidence de l’AMF à partir du 15 janvier pour faire campagne",
-     "url": "https://www.nicematin.com/societe/david-lisnard-va-se-mettre-en-reserve-de-la-presidence-de-l-amf-a-partir-du-15-janvier-pour-faire-campagne-10776425",
+     "titre": "France: Lecornu esquive les motions de censure et enchaîne les 49.3 pour faire passer le budget de l'État",
+     "url": "https://www.rfi.fr/fr/france/20261214-france-lecornu-esquive-les-motions-de-censure-et-encha%C3%AEne-les-49-3-pour-faire-passer-le-budget-de-l-%C3%A9tat",
+     "media": "RFI",
+     "date": "2026-12-14T15:47:28.000Z"
+    },
+    {
+     "titre": "Budget : Lecornu résiste à quatre motions de censure, les « recettes » de l’Etat et de la Sécurité sociale adoptées",
+     "url": "https://www.nouvelobs.com/politique/20261214.OBS226995/budget-quatre-motions-de-censure-pour-le-prix-d-une-deux-nouveaux-49-3-lecornu-attendu-ce-lundi-sur-les-depenses.html",
+     "media": "L'Obs",
+     "date": "2026-12-14T14:12:12.000Z"
+    },
+    {
+     "titre": "Budget : le Premier ministre Sébastien Lecornu affronte quatre motions de censure avant d’utiliser à nouveau le 49.3",
+     "url": "https://www.nicematin.com/societe/politique/budget-le-premier-ministre-sebastien-lecornu-affronte-quatre-motions-de-censure-avant-d-utiliser-a-nouveau-le-49-3-10775672",
      "media": "Nice-Matin",
-     "date": "2026-12-15T19:52:07.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027. David Lisnard se mettra en retrait de la présidence de l'AMF à partir du 15 janvier",
-     "url": "https://www.dna.fr/politique/2026/12/15/david-lisnard-se-met-en-retrait-de-la-presidence-de-l-amf-a-partir-du-15-janvier",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-15T16:28:00.000Z"
+     "date": "2026-12-14T06:21:57.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "David Lisnard : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
+    "titre": "Budget",
+    "origine": "dossier"
    },
-   "rubrique": "Élysée 2027",
+   "fait": "Sur le budget, Lecornu résiste à quatre vote pour renverser le Gouvernement",
+   "accroche": "Sur le budget, Lecornu résiste à quatre vote pour renverser le Gouvernement",
+   "essentiel": "Sur le budget 2027, le gouvernement Lecornu résiste à quatre vote pour renverser le Gouvernement supplémentaires. Lecornu résiste à quatre vote pour renverser le Gouvernement, les « recettes » de l’Etat et de la Sécurité sociale adoptées. Quatre médias en parlent : 20 Minutes, RFI, L'Obs et Nice-Matin.",
+   "rubrique": "Budget",
    "contexte": [
     {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
-     "source": "Commission des sondages (notice Harris)"
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
     }
-   ],
-   "date": {
-    "iso": "2027-01-15",
-    "jour": 15,
-    "mois": "janvier"
-   }
+   ]
   },
   {
    "medias": 3,
@@ -750,68 +793,58 @@
    "medias": 3,
    "mediasDistincts": 3,
    "sources": [
-    "20 Minutes",
-    "L'Obs",
-    "Nice-Matin"
+    "Nice-Matin",
+    "Libération",
+    "RFI"
    ],
-   "derniere": "2026-12-14T15:10:27.000Z",
+   "derniere": "2026-12-13T08:00:31.000Z",
    "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
+    "personnes": [],
     "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
+    "theme": "politique",
+    "vignette": null
    },
    "articles": [
     {
-     "titre": "Budget 2027 : Le gouvernement Lecornu résiste à quatre motions de censure supplémentaires, les 49.3 s’enchaînent aussi",
-     "url": "https://www.20minutes.fr/politique/assemblee_nationale/4270003-20261214-budget-2027-gouvernement-lecornu-resiste-quatre-motions-censure-supplementaires-49-3-enchainent-aussi?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-14T15:10:27.000Z"
-    },
-    {
-     "titre": "Budget : Lecornu résiste à quatre motions de censure, les « recettes » de l’Etat et de la Sécurité sociale adoptées",
-     "url": "https://www.nouvelobs.com/politique/20261214.OBS226995/budget-quatre-motions-de-censure-pour-le-prix-d-une-deux-nouveaux-49-3-lecornu-attendu-ce-lundi-sur-les-depenses.html",
-     "media": "L'Obs",
-     "date": "2026-12-14T14:12:12.000Z"
-    },
-    {
-     "titre": "Budget : le Premier ministre Sébastien Lecornu affronte quatre motions de censure avant d’utiliser à nouveau le 49.3",
-     "url": "https://www.nicematin.com/societe/politique/budget-le-premier-ministre-sebastien-lecornu-affronte-quatre-motions-de-censure-avant-d-utiliser-a-nouveau-le-49-3-10775672",
+     "titre": "Jean-Christophe Mitterrand, fils aîné de l’ancien président, est décédé à l’âge de 79 ans",
+     "url": "https://www.nicematin.com/societe/politique/jean-christophe-mitterrand-fils-aine-de-l-ancien-president-est-decede-a-l-age-de-79-ans-10775543",
      "media": "Nice-Matin",
-     "date": "2026-12-14T06:21:57.000Z"
+     "date": "2026-12-13T08:00:31.000Z"
+    },
+    {
+     "titre": "Mort à 79 ans de Jean-Christophe Mitterrand, le fils aîné de l’ancien président de la République",
+     "url": "https://www.liberation.fr/politique/mort-a-79-ans-de-jean-christophe-mitterrand-le-fils-aine-de-lancien-president-de-la-republique-20261213_CFTKK7DBKJFPZHJWFAN4L6ZGVA/",
+     "media": "Libération",
+     "date": "2026-12-13T07:12:44.000Z"
+    },
+    {
+     "titre": "Fils aîné et ancien conseiller aux affaires africaines de François Mitterrand, Jean-Christophe Mitterrand est mort",
+     "url": "https://www.rfi.fr/fr/france/20261213-fils-a%C3%AEn%C3%A9-et-ancien-conseiller-aux-affaires-africaines-de-fran%C3%A7ois-mitterrand-jean-christophe-mitterrand-est-mort",
+     "media": "RFI",
+     "date": "2026-12-13T03:59:26.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
+    "titre": "Fils aîné",
+    "origine": "recoupement"
    },
-   "fait": "Sur le budget, Lecornu résiste à quatre vote pour renverser le Gouvernement",
-   "accroche": "Sur le budget, Lecornu résiste à quatre vote pour renverser le Gouvernement",
-   "essentiel": "Sur le budget 2027, le gouvernement Lecornu résiste à quatre vote pour renverser le Gouvernement supplémentaires. Lecornu résiste à quatre vote pour renverser le Gouvernement, les « recettes » de l’Etat et de la Sécurité sociale adoptées. Trois médias en parlent : 20 Minutes, L'Obs et Nice-Matin.",
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
+   "fait": "Jean-Christophe Mitterrand est décédé à l’âge de 79 ans",
+   "accroche": "Jean-Christophe Mitterrand est décédé à l’âge de 79 ans",
+   "essentiel": "Jean-Christophe Mitterrand, fils aîné de l’ancien président, est décédé à l’âge de 79 ans. Fils aîné et ancien conseiller aux affaires africaines de François Mitterrand, Jean-Christophe Mitterrand est mort. Trois médias en parlent : Nice-Matin, Libération et RFI.",
+   "rubrique": "Politique",
+   "chiffre": {
+    "valeur": "79",
+    "unite": "ans"
+   }
   },
   {
    "medias": 5,
    "mediasDistincts": 2,
    "sources": [
-    "EBRA",
-    "BFMTV"
+    "BFMTV",
+    "EBRA"
    ],
-   "derniere": "2026-12-15T22:44:00.000Z",
+   "derniere": "2026-12-15T22:48:36.000Z",
    "illustration": {
     "personnes": [
      {
@@ -833,6 +866,19 @@
      "url": "https://www.leprogres.fr/societe/2026/12/15/hommage-national-a-ginette-kolinka-le-rn-confirme-sa-presence-au-mepris-de-la-demande-de-la-famille",
      "media": "Le Progrès",
      "date": "2026-12-15T22:44:00.000Z"
+    },
+    {
+     "titre": "Hommage national pour Ginette Kolinka: Emmanuel Macron juge \"légitime\" que le RN soit invité mais appelle à \"l'esprit de décence et la dignité\"",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
+     "media": "BFMTV",
+     "date": "2026-12-15T22:48:36.000Z"
+    },
+    {
+     "titre": "Ginette Kolinka: Emmanuel Macron juge \"légitime\" que le RN soit invité mais appelle à \"l'esprit de décence\"",
+     "url": "https://www.bfmtv.com/politique/video-ginette-kolinka-emmanuel-macron-juge-legitime-que-le-rn-soit-invite-mais-appelle-a-l-esprit-de-decence_VN-202612150945.html",
+     "media": "BFMTV",
+     "date": "2026-12-15T22:46:55.000Z",
+     "video": true
     },
     {
      "titre": "Politique. Hommage à Ginette Kolinka : le RN maintient sa venue, Macron en appelle à la « décence »",
@@ -864,12 +910,6 @@
      "url": "https://www.bfmtv.com/politique/elysee/mort-de-ginette-kolinka-emmanuel-macron-juge-legitime-que-le-rn-soit-invite-a-l-hommage-national-mais-appelle-a-l-esprit-de-decence-et-la-dignite_AN-202612150928.html",
      "media": "BFMTV",
      "date": "2026-12-15T22:14:55.000Z"
-    },
-    {
-     "titre": "DIRECT. Hommage national pour Ginette Kolinka: Emmanuel Macron juge \"légitime\" que le RN soit invité mais appelle à \"l'esprit de décence et la dignité\"",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-marine-tondelier-estime-que-jean-luc-melenchon-n-a-plus-le-droit-a-l-erreur-sur-l-antisemitisme_LN-202612150141.html",
-     "media": "BFMTV",
-     "date": "2026-12-15T22:01:19.000Z"
     }
    ],
    "titrePropre": {
@@ -878,7 +918,7 @@
    },
    "fait": "Hommage à Ginette Kolinka : le Rassemblement national maintient sa venue, Macron en appelle à la « décence »",
    "accroche": "Hommage à Ginette Kolinka : le Rassemblement national maintient sa venue, Macron en appelle à la « décence »",
-   "essentiel": "Hommage à Ginette Kolinka : le Rassemblement national maintient sa venue, Macron en appelle à la « décence ». Emmanuel Macron déclare : « Il est normal que le Rassemblement national soit invité, maintenant l'esprit de décence et la dignité devraient conduire chacun à réfléchir ». Cinq médias en parlent.",
+   "essentiel": "Ginette Kolinka : Emmanuel Macron juge \"légitime\" que le Rassemblement national soit invité mais appelle à \"l'esprit de décence\". Cinq médias en parlent : Le Progrès, BFMTV, Dernières Nouvelles d'Alsace, Le Dauphiné libéré et L'Est républicain.",
    "rubrique": "Justice"
   },
   {
@@ -945,6 +985,79 @@
      "type": "sondage",
      "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
      "source": "Commission des sondages (notice Harris)"
+    }
+   ]
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 2,
+   "sources": [
+    "Nice-Matin",
+    "France Médias Monde"
+   ],
+   "derniere": "2026-12-13T09:41:07.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     },
+     {
+      "nom": "Marine Tondelier",
+      "photo": "photos/personnalites/marine-tondelier.jpg",
+      "photoHd": "photos/personnalites/hd/marine-tondelier.jpg",
+      "parti": "ECO",
+      "credit": "Greenbox, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [
+     "ECO"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle en France: les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
+     "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
+     "media": "RFI",
+     "date": "2026-12-13T09:26:59.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027 : les Écologistes votent à 67 % en faveur d’une alliance avec Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
+     "url": "https://www.nicematin.com/societe/politique/presidentielle-2027-les-ecologistes-votent-a-67-en-faveur-d-une-alliance-avec-jean-luc-melenchon-marine-tondelier-retire-sa-candidature-10775550",
+     "media": "Nice-Matin",
+     "date": "2026-12-13T09:41:07.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027 : Les Écologistes actent leur ralliement à la candidature de Mélenchon",
+     "url": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier",
+     "media": "France 24",
+     "date": "2026-12-13T09:32:30.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Présidentielle 2027 : Jean-Luc Mélenchon (La France insoumise)",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
+   "accroche": "Les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
+   "essentiel": "Pour la présidentielle en France, les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature. Présidentielle 2027 : les Écologistes votent à 67 % en faveur d’une alliance avec Jean-Luc Mélenchon. Trois médias en parlent : RFI, Nice-Matin et France 24.",
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Mélenchon 17–18 %, Tondelier 1 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Marine Tondelier : secrétaire nationale des Écologistes",
+     "source": "Wikipédia (infobox du parti)"
     }
    ]
   },
@@ -1057,6 +1170,61 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
+    "Nice-Matin",
+    "Dernières Nouvelles d'Alsace"
+   ],
+   "derniere": "2026-12-15T19:52:07.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "David Lisnard va se mettre en « réserve » de la présidence de l’AMF à partir du 15 janvier pour faire campagne",
+     "url": "https://www.nicematin.com/societe/david-lisnard-va-se-mettre-en-reserve-de-la-presidence-de-l-amf-a-partir-du-15-janvier-pour-faire-campagne-10776425",
+     "media": "Nice-Matin",
+     "date": "2026-12-15T19:52:07.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. David Lisnard se mettra en retrait de la présidence de l'AMF à partir du 15 janvier",
+     "url": "https://www.dna.fr/politique/2026/12/15/david-lisnard-se-met-en-retrait-de-la-presidence-de-l-amf-a-partir-du-15-janvier",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-15T16:28:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "David Lisnard : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ],
+   "date": {
+    "iso": "2027-01-15",
+    "jour": 15,
+    "mois": "janvier"
+   }
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
     "Mediapart",
     "Libération"
    ],
@@ -1138,6 +1306,51 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
+    "Libération",
+    "RFI"
+   ],
+   "derniere": "2026-12-15T15:58:41.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "RN"
+    ],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Le RN s’impose malgré tout à la cérémonie en l’honneur de Ginette Kolinka : «La famille pouvait décliner un hommage national»",
+     "url": "https://www.liberation.fr/politique/le-rn-simpose-malgre-tout-a-la-ceremonie-en-lhonneur-de-ginette-kolinka-la-famille-pouvait-decliner-un-hommage-national-20261215_ECRBKIO3SRDNRNW6QLGUQJ225Y/",
+     "media": "Libération",
+     "date": "2026-12-15T11:17:24.000Z"
+    },
+    {
+     "titre": "Le RN impose sa présence à l’hommage national à Ginette Kolinka : quels sont les précédents ?",
+     "url": "https://www.liberation.fr/checknews/le-rn-impose-sa-presence-a-lhommage-national-a-ginette-kolinka-quels-sont-les-precedents-20261215_LMN2M3ADBJBQRI3XSNYH2ABIWI/",
+     "media": "Libération",
+     "date": "2026-12-15T15:58:41.000Z"
+    },
+    {
+     "titre": "Hommage national à Ginette Kolinka: le RN maintient sa participation malgré l'opposition de la famille",
+     "url": "https://www.rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille",
+     "media": "RFI",
+     "date": "2026-12-15T10:42:09.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Hommage national",
+    "origine": "recoupement"
+   },
+   "fait": "Hommage national à Ginette Kolinka : le Rassemblement national maintient sa participation malgré l'opposition de la famille",
+   "accroche": "Hommage national à Ginette Kolinka : le Rassemblement national maintient sa participation malgré l'opposition de la famille",
+   "essentiel": "Hommage national à Ginette Kolinka : le Rassemblement national maintient sa participation malgré l'opposition de la famille. Deux médias en parlent : Libération et RFI.",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
     "Le JDD",
     "20 Minutes"
    ],
@@ -1175,33 +1388,25 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "Nice-Matin",
-    "La Dépêche"
+    "RFI",
+    "Libération"
    ],
-   "derniere": "2026-12-14T21:17:06.000Z",
+   "derniere": "2026-12-14T18:47:17.000Z",
    "illustration": {
     "personnes": [
      {
-      "nom": "Gabriel Attal",
-      "photo": "photos/deputes/PA722190.jpg",
-      "photoHd": "photos/deputes/hd/PA722190.jpg",
-      "parti": "EPR",
-      "lien": "#depute-PA722190",
-      "credit": "Assemblée nationale"
+      "nom": "Marine Tondelier",
+      "photo": "photos/personnalites/marine-tondelier.jpg",
+      "photoHd": "photos/personnalites/hd/marine-tondelier.jpg",
+      "parti": "ECO",
+      "credit": "Greenbox, CC BY-SA 4.0, Wikimedia Commons"
      },
      {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     },
-     {
-      "nom": "Édouard Philippe",
-      "photo": "photos/personnalites/edouard-philippe.jpg",
-      "photoHd": "photos/personnalites/hd/edouard-philippe.jpg",
-      "parti": "HOR",
-      "credit": "Wasasaq8, CC0, Wikimedia Commons"
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
      }
     ],
     "partis": [],
@@ -1210,37 +1415,28 @@
    },
    "articles": [
     {
-     "titre": "Présidentielle 2027 : « Les égos ont tué la primaire », Gabriel Attal maintient sa candidature et tacle David Lisnard",
-     "url": "https://www.nicematin.com/societe/politique/presidentielle-2027-les-egos-ont-tue-la-primaire-gabriel-attal-maintient-sa-candidature-et-tacle-david-lisnard-10775961",
-     "media": "Nice-Matin",
-     "date": "2026-12-14T21:17:06.000Z"
+     "titre": "Présidentielle en France: Tondelier estime que Mélenchon «n'a plus le droit à l'erreur» sur l'antisémitisme",
+     "url": "https://www.rfi.fr/fr/france/20261214-pr%C3%A9sidentielle-en-france-tondelier-estime-que-m%C3%A9lenchon-n-a-plus-le-droit-%C3%A0-l-erreur-sur-l-antis%C3%A9mitisme",
+     "media": "RFI",
+     "date": "2026-12-14T18:47:17.000Z"
     },
     {
-     "titre": "Présidentielle 2027 : pourquoi Gabriel Attal \"torpille\" Édouard Philippe et choisit de maintenir sa candidature \"jusqu'au bout\"",
-     "url": "https://www.ladepeche.fr/2026/12/14/presidentielle-2027-pourquoi-gabriel-attal-torpille-edouard-philippe-et-choisit-de-maintenir-sa-candidature-jusquau-bout-13703365.php",
-     "media": "La Dépêche",
-     "date": "2026-12-14T18:26:01.000Z"
+     "titre": "«Il n’y a plus le droit à l’erreur» sur l’antisémitisme, lance Marine Tondelier à Jean-Luc Mélenchon",
+     "url": "https://www.liberation.fr/politique/il-ny-a-plus-le-droit-a-lerreur-sur-lantisemitisme-lance-marine-tondelier-a-jean-luc-melenchon-20261214_F4UIVHJ6WVAZLD2JC3Z33KLFDA/",
+     "media": "Libération",
+     "date": "2026-12-14T16:30:05.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Gabriel Attal (Ensemble pour la République) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Antisémitisme",
+    "origine": "dossier"
    },
-   "fait": "Présidentielle 2027 : pourquoi Gabriel Attal Édouard Philippe et choisit de maintenir sa candidature \"jusqu'au bout\"",
-   "accroche": "Présidentielle 2027 : pourquoi Gabriel Attal Édouard Philippe et choisit de maintenir sa candidature \"jusqu'au bout\"",
-   "essentiel": "Présidentielle 2027 : pourquoi Gabriel Attal Édouard Philippe et choisit de maintenir sa candidature \"jusqu'au bout\". Deux médias en parlent : Nice-Matin et La Dépêche.",
    "rubrique": "Élysée 2027",
    "contexte": [
     {
      "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Attal 5–6 %, Lisnard 16–18 %, Philippe 6–8 %",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Tondelier 1 %, Mélenchon 17–18 %",
      "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Gabriel Attal : secrétaire général de Renaissance · Édouard Philippe : président d'Horizons",
-     "source": "Wikipédia (infobox du parti)"
     }
    ]
   },
@@ -1322,107 +1518,6 @@
    "accroche": "La loi proposée par le Gouvernement contre le racisme et l’antisémitisme arrive au Sénat",
    "essentiel": "Sur la loi proposée par le Gouvernement contre le racisme et l’antisémitisme, ce que contient le texte du gouvernement qui arrive. Deux médias en parlent : Public Sénat et Nice-Matin.",
    "rubrique": "Sénat"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "L'Obs",
-    "Public Sénat"
-   ],
-   "derniere": "2026-12-13T12:51:35.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "LFI",
-     "ECO"
-    ],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : les militants écologistes approuvent à 67 % le ralliement à Mélenchon",
-     "url": "https://www.nouvelobs.com/politique/20261213.OBS220035/les-militants-ecologistes-approuvent-a-67-le-ralliement-a-melenchon-tondelier-retire-sa-candidature.html",
-     "media": "L'Obs",
-     "date": "2026-12-13T12:51:35.000Z"
-    },
-    {
-     "titre": "Présidentielle : 67% des adhérents écologistes approuvent la coalition avec LFI et Jean-Luc Mélenchon",
-     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
-     "media": "Public Sénat",
-     "date": "2026-12-13T09:07:39.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Écologistes approuvent",
-    "origine": "recoupement"
-   },
-   "fait": "67% des adhérents écologistes approuvent la coalition avec La France insoumise et Jean-Luc Mélenchon",
-   "accroche": "67% des adhérents écologistes approuvent la coalition avec La France insoumise et Jean-Luc Mélenchon",
-   "essentiel": "67% des adhérents écologistes approuvent la coalition avec La France insoumise et Jean-Luc Mélenchon. Pour la présidentielle 2027, les militants écologistes approuvent à 67 % le ralliement à Mélenchon. Deux médias en parlent : L'Obs et Public Sénat.",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Mélenchon 17–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ],
-   "chiffre": {
-    "valeur": "67",
-    "unite": "%"
-   }
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "Nice-Matin",
-    "Libération"
-   ],
-   "derniere": "2026-12-13T08:00:31.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Jean-Christophe Mitterrand, fils aîné de l’ancien président, est décédé à l’âge de 79 ans",
-     "url": "https://www.nicematin.com/societe/politique/jean-christophe-mitterrand-fils-aine-de-l-ancien-president-est-decede-a-l-age-de-79-ans-10775543",
-     "media": "Nice-Matin",
-     "date": "2026-12-13T08:00:31.000Z"
-    },
-    {
-     "titre": "Mort à 79 ans de Jean-Christophe Mitterrand, le fils aîné de l’ancien président de la République",
-     "url": "https://www.liberation.fr/politique/mort-a-79-ans-de-jean-christophe-mitterrand-le-fils-aine-de-lancien-president-de-la-republique-20261213_CFTKK7DBKJFPZHJWFAN4L6ZGVA/",
-     "media": "Libération",
-     "date": "2026-12-13T07:12:44.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Jean-Christophe Mitterrand est décédé à l’âge de 79 ans",
-   "accroche": "Jean-Christophe Mitterrand est décédé à l’âge de 79 ans",
-   "essentiel": "Jean-Christophe Mitterrand, fils aîné de l’ancien président, est décédé à l’âge de 79 ans. Deux médias en parlent : Nice-Matin et Libération.",
-   "rubrique": "Politique",
-   "chiffre": {
-    "valeur": "79",
-    "unite": "ans"
-   }
   },
   {
    "medias": 2,
@@ -1687,6 +1782,158 @@
     "jour": 1,
     "mois": "janvier"
    }
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "France Médias Monde"
+   ],
+   "derniere": "2026-12-14T17:26:48.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "France: l'Arcom inflige à la chaîne CNews deux amendes record d'un montant total de 650 000 euros",
+     "url": "https://www.rfi.fr/fr/france/20261214-france-l-arcom-inflige-%C3%A0-la-cha%C3%AEne-cnews-deux-amendes-record-d-un-montant-total-de-650-000-euros",
+     "media": "RFI",
+     "date": "2026-12-14T17:26:48.000Z"
+    },
+    {
+     "titre": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\"",
+     "url": "https://www.france24.com/fr/france/20261214-l-arcom-inflige-deux-amendes-record-%C3%A0-cnews-pour-incitation-%C3%A0-la-haine-et-manque-d-honn%C3%AAtet%C3%A9",
+     "media": "France 24",
+     "date": "2026-12-14T17:13:43.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Deux amendes record",
+    "origine": "recoupement"
+   },
+   "accroche": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\"",
+   "essentiel": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\". Deux médias en parlent : RFI et France 24.",
+   "fait": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\"",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-15T22:46:16.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "RN",
+     "ECO"
+    ],
+    "theme": "assemblee",
+    "vignette": "assemblee"
+   },
+   "articles": [
+    {
+     "titre": "Hommage à Ginette Kolinka: \"J'ai un désaccord avec le président de la République parce que, non, ce n'est pas normal d'inviter le Rassemblement national\", affirme Benjamin Lucas, député \"Les Écologistes\" des Yvelines",
+     "url": "https://www.bfmtv.com/politique/front-national/video-hommage-a-ginette-kolinka-j-ai-un-desaccord-avec-le-president-de-la-republique-parce-que-non-ce-n-est-pas-normal-d-inviter-le-rassemblement-national-affirme-benjamin-lucas-depute-les-ecologistes-des-yvelines_VN-202612150946.html",
+     "media": "BFMTV",
+     "date": "2026-12-15T22:46:16.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Assemblée nationale : déclaration sur l'environnement",
+    "origine": "regles"
+   },
+   "rubrique": "Assemblée nationale"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-15T22:46:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Fabien Roussel",
+      "photo": "photos/personnalites/fabien-roussel.jpg",
+      "photoHd": "photos/personnalites/hd/fabien-roussel.jpg",
+      "parti": "GDR",
+      "credit": "Zouhair NAKARA, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027. Fabien Roussel en meeting à Saint-Martin-d’Hères : « Quelle chance, on a de vous avoir, vous les jeunes ! »",
+     "url": "https://www.ledauphine.com/elections/2026/12/15/fabien-roussel-en-meeting-a-saint-martin-d-heres-quelle-chance-on-a-de-vous-avoir-vous-les-jeunes",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-15T22:46:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Fabien Roussel : ce qu'il faut savoir sur la présidentielle de 2027",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Roussel 1–2 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Fabien Roussel : secrétaire national du Parti communiste français",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Monde"
+   ],
+   "derniere": "2026-12-15T22:44:19.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : Emmanuel Macron encore un peu plus sous pression pour avancer la date de l’élection",
+     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/15/presidentielle-2027-emmanuel-macron-encore-un-peu-plus-sous-pression-pour-avancer-la-date-de-l-election_6821918_6205049.html",
+     "media": "Le Monde",
+     "date": "2026-12-15T22:44:19.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel Macron : ce qu'il faut savoir sur la présidentielle de 2027",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Emmanuel Macron encore un peu plus sous pression pour avancer la date de l’élection",
+   "accroche": "Emmanuel Macron encore un peu plus sous pression pour avancer la date de l’élection",
+   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -3360,6 +3607,34 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "RFI"
+   ],
+   "derniere": "2026-12-15T19:33:12.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "gouvernement",
+    "vignette": "gouvernement"
+   },
+   "articles": [
+    {
+     "titre": "Manuel Valls, ancien Premier ministre et ancien ministre des Outre-mer",
+     "url": "https://www.rfi.fr/fr/podcasts/mardi-politique/20261215-manuel-valls-ancien-premier-ministre-et-ancien-ministre-des-outre-mer",
+     "media": "RFI",
+     "date": "2026-12-15T19:33:12.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Gouvernement : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Gouvernement"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Sud Ouest"
    ],
    "derniere": "2026-12-15T19:32:44.000Z",
@@ -4820,175 +5095,6 @@
    "fait": "Foyer bel air : les deux ministres annulent leur visite",
    "accroche": "Foyer bel air : les deux ministres annulent leur visite",
    "rubrique": "Gouvernement"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-15T18:28:38.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "La Grand-Croix. Dernier conseil de l’année, ce jeudi : CCAS et subventions au menu entre autres",
-     "url": "https://www.leprogres.fr/politique/2026/12/15/dernier-conseil-de-l-annee-ce-jeudi-ccas-et-subventions-au-menu-entre-autres",
-     "media": "Le Progrès",
-     "date": "2026-12-15T18:28:38.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "La Grand-Croix : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-15T18:25:12.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Violay. Véronique Chaverot nommée maire honoraire par le préfet",
-     "url": "https://www.leprogres.fr/politique/2026/12/15/veronique-chaverot-nommee-maire-honoraire-par-le-prefet",
-     "media": "Le Progrès",
-     "date": "2026-12-15T18:25:12.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Violay : vie municipale",
-    "origine": "regles"
-   },
-   "fait": "Véronique Chaverot nommée maire honoraire par le préfet",
-   "accroche": "Véronique Chaverot nommée maire honoraire par le préfet",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-15T18:25:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Haute-Savoie. Dès 2027, l’UTMB veut rendre un peu de place aux Chamoniards : « La compétition doit se faire avec et pas contre son territoire »",
-     "url": "https://www.ledauphine.com/economie/2026/12/15/des-2027-l-utmb-veut-rendre-un-peu-de-place-aux-chamoniards-la-competition-doit-se-faire-avec-et-pas-contre-son-territoire",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-15T18:25:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Haute-Savoie : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-15T18:23:59.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "education"
-   },
-   "articles": [
-    {
-     "titre": "Saint-Médard-en-Forez. Centre technique municipal, école… La commune tournée vers demain",
-     "url": "https://www.leprogres.fr/politique/2026/12/15/centre-technique-municipal-ecole-la-commune-tournee-vers-demain",
-     "media": "Le Progrès",
-     "date": "2026-12-15T18:23:59.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Saint-Médard-en-Forez : actualité scolaire",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-15T18:23:18.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Saint-Germain-Lespinasse. Plusieurs investissements se dessinent pour 2027",
-     "url": "https://www.leprogres.fr/politique/2026/12/15/plusieurs-investissements-se-dessinent-pour-2027",
-     "media": "Le Progrès",
-     "date": "2026-12-15T18:23:18.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Saint-Germain-Lespinasse : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-15T18:23:18.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Ambierle. Conseil municipal : les élus explorent des solutions pour le budget",
-     "url": "https://www.leprogres.fr/politique/2026/12/15/conseil-municipal-les-elus-explorent-des-solutions-pour-le-budget",
-     "media": "Le Progrès",
-     "date": "2026-12-15T18:23:18.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Ambierle : finances locales",
-    "origine": "regles"
-   },
-   "fait": "Les élus explorent des solutions pour le budget",
-   "accroche": "Les élus explorent des solutions pour le budget",
-   "rubrique": "Budget"
   }
  ]
 }
