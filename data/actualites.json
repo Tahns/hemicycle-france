@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-16T12:31:09.969Z",
+ "lastUpdated": "2026-12-16T12:35:33.569Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -45,7 +45,7 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "RFI",
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Parisien",
@@ -154,25 +154,24 @@
    "titre": "Présidentielle",
    "motifs": [
     "présidentielle",
-    "candidat",
     "sondage",
-    "second"
+    "second",
+    "teddy"
    ],
    "medias": [
+    "Sud Ouest",
     "La Dépêche",
     "20 Minutes",
     "L'Est républicain",
     "BFMTV",
     "Europe 1",
-    "Le Dauphiné libéré",
     "Libération",
     "Le Monde",
-    "France 24",
     "Le JDD",
     "L'Humanité",
     "Le Figaro",
-    "Sud Ouest",
     "Nice-Matin",
+    "Le Dauphiné libéré",
     "Dernières Nouvelles d'Alsace",
     "L'Obs",
     "RFI",
@@ -180,6 +179,7 @@
    ],
    "mediasDistincts": 14,
    "sources": [
+    "Sud Ouest",
     "La Dépêche",
     "20 Minutes",
     "EBRA",
@@ -187,17 +187,22 @@
     "Groupe Bolloré",
     "Libération",
     "Le Monde",
-    "France Médias Monde",
     "L'Humanité",
     "Le Figaro",
-    "Sud Ouest",
     "Nice-Matin",
     "L'Obs",
+    "RFI",
     "Public Sénat"
    ],
-   "nb": 88,
-   "derniere": "2026-12-16T12:06:19.000Z",
+   "nb": 76,
+   "derniere": "2026-12-16T12:21:29.000Z",
    "articles": [
+    {
+     "media": "Sud Ouest",
+     "titre": "Présidentielle : Teddy Riner reprend sa campagne à Toulouse après 15 jours discrets",
+     "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-teddy-riner-reprend-sa-campagne-a-toulouse-apres-15-jours-discrets-31940804.php",
+     "date": "2026-12-16T12:21:29.000Z"
+    },
     {
      "media": "La Dépêche",
      "titre": "Présidentielle 2027 : Teddy Riner s’engage à Toulouse auprès d’un \"fleuron de l’industrie française\", le Cachou Lajaunie va renaître près de Béziers",
@@ -230,12 +235,6 @@
      "date": "2026-12-16T11:25:00.000Z"
     },
     {
-     "media": "Le Dauphiné libéré",
-     "titre": "Hautes-Alpes. Orpierre et Rosans candidates au label national “Petites cités de caractère”",
-     "url": "https://www.ledauphine.com/politique/2026/12/16/orpierre-et-rosans-candidates-au-label-national-petites-cites-de-caractere",
-     "date": "2026-12-16T11:10:00.000Z"
-    },
-    {
      "media": "Libération",
      "titre": "Présidentielle : Xavier Bertrand veut laisser passer «le mois de Lisnard» avant de se confronter à lui",
      "url": "https://www.liberation.fr/politique/xavier-bertrand-veut-laisser-passer-le-mois-de-lisnard-avant-de-se-confronter-a-lui-20261216_M35VUB7MOVDG5OODYHHFEZIPI4/",
@@ -246,12 +245,6 @@
      "titre": "Présidentielle 2027 : Olivier Becht, député du Haut-Rhin, tente l’aventure en solo",
      "url": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-olivier-becht-depute-du-haut-rhin-tente-l-aventure-en-solo_6822178_823448.html",
      "date": "2026-12-16T10:00:10.000Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Des sites de médias imités pour diffuser des intox sur les candidats à la présidentielle",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-des-sites-de-m%C3%A9dias-imit%C3%A9s-pour-diffuser-des-intox-sur-les-candidats-%C3%A0-la-pr%C3%A9sidentielle",
-     "date": "2026-12-16T09:02:28.000Z"
     },
     {
      "media": "Le JDD",
@@ -272,16 +265,16 @@
      "date": "2026-12-16T07:30:00.000Z"
     },
     {
-     "media": "Sud Ouest",
-     "titre": "Présidentielle 2027 : les journalistes Lauren Bastide, Rokhaya Diallo et Victoire Tuaillon lancent « Alma », une émission féministe",
-     "url": "https://www.sudouest.fr/politique/presidentielle-2027-les-journalistes-lauren-bastide-rokhaya-diallo-et-victoire-tuaillon-lancent-alma-une-emission-feministe-31937582.php",
-     "date": "2026-12-16T06:59:56.000Z"
-    },
-    {
      "media": "Nice-Matin",
      "titre": "La palme de l’humour pour David Lisnard : la « phrase la plus drôle de l’année » 2026 décernée au maire de Cannes et candidat à la présidentielle",
      "url": "https://www.nicematin.com/societe/politique/la-palme-de-l-humour-pour-david-lisnard-la-phrase-la-plus-drole-de-l-annee-2026-decernee-au-maire-de-cannes-et-candidat-a-la-presidentielle-10776496",
      "date": "2026-12-16T06:05:08.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Présidentielle 2027. Fabien Roussel en meeting à Échirolles : « Quelle chance on a de vous avoir, vous les jeunes ! »",
+     "url": "https://www.ledauphine.com/elections/2026/12/15/fabien-roussel-en-meeting-a-saint-martin-d-heres-quelle-chance-on-a-de-vous-avoir-vous-les-jeunes",
+     "date": "2026-12-15T22:46:00.000Z"
     },
     {
      "media": "Dernières Nouvelles d'Alsace",
@@ -319,6 +312,7 @@
     "finances"
    ],
    "medias": [
+    "Nice-Matin",
     "BFMTV",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
@@ -326,13 +320,11 @@
     "L'Est républicain",
     "La Dépêche",
     "Europe 1",
-    "France 24",
     "Libération",
     "L'Obs",
     "Public Sénat",
     "Sud Ouest",
     "Le Monde",
-    "Nice-Matin",
     "L'Humanité",
     "20 Minutes",
     "Le JDD",
@@ -340,23 +332,29 @@
    ],
    "mediasDistincts": 13,
    "sources": [
+    "Nice-Matin",
     "BFMTV",
     "EBRA",
     "La Dépêche",
     "Groupe Bolloré",
-    "France Médias Monde",
     "Libération",
     "L'Obs",
     "Public Sénat",
     "Sud Ouest",
     "Le Monde",
-    "Nice-Matin",
     "L'Humanité",
-    "20 Minutes"
+    "20 Minutes",
+    "RFI"
    ],
-   "nb": 48,
-   "derniere": "2026-12-16T12:27:04.000Z",
+   "nb": 44,
+   "derniere": "2026-12-16T12:28:42.000Z",
    "articles": [
+    {
+     "media": "Nice-Matin",
+     "titre": "« Des calculs au centime près » : le budget 2027 du Var adopté à l’unanimité... même le RN salue la gestion du Département",
+     "url": "https://www.nicematin.com/societe/des-calculs-au-centime-pres-le-budget-2027-du-var-adopte-a-l-unanimite-meme-le-rn-salue-la-gestion-du-departement-10776360",
+     "date": "2026-12-16T12:28:42.000Z"
+    },
     {
      "media": "BFMTV",
      "titre": "Le budget de la Sécurité sociale adopté en nouvelle lecture à l'Assemblée après l'échec de nouvelles motions de censure",
@@ -400,12 +398,6 @@
      "date": "2026-12-16T12:02:00.000Z"
     },
     {
-     "media": "France 24",
-     "titre": "Le budget de la Sécurité sociale adopté à l'Assemblée après l'échec des motions de censure",
-     "url": "https://www.france24.com/fr/france/20261216-france-budget-securit%C3%A9-sociale-adopte-nouvelle-lecture-apr%C3%A8s-echec-motions-censure",
-     "date": "2026-12-16T11:54:24.000Z"
-    },
-    {
      "media": "Libération",
      "titre": "EN DIRECT – Budget 2027 : le gouvernement Lecornu échappe à deux nouvelles motions de censure ce mercredi",
      "url": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
@@ -434,12 +426,6 @@
      "titre": "EN DIRECT, présidentielle 2027 : le budget de la « Sécu » définitivement adopté par l’Assemblée après le rejet de deux motions de censure",
      "url": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-deputes-commencent-l-examen-de-deux-motions-de-censure-visant-sebastien-lecornu-deposees-par-les-groupes-de-gauche_6821351_823448.html",
      "date": "2026-12-16T09:18:20.000Z"
-    },
-    {
-     "media": "Nice-Matin",
-     "titre": "« Ne pas renoncer à agir parce que les contraintes augmentent » : à Six-Fours, le premier budget de la municipalité RN entre prudence financière et ambitions à confirmer",
-     "url": "https://www.nicematin.com/societe/vie-locale/ne-pas-renoncer-a-agir-parce-que-les-contraintes-augmentent-a-six-fours-le-premier-budget-de-la-municipalite-rn-entre-prudence-financiere-et-ambitions-a-confirmer-10776337",
-     "date": "2026-12-16T07:56:02.000Z"
     },
     {
      "media": "L'Humanité",
@@ -473,8 +459,8 @@
    "motifs": [
     "national",
     "hommage",
-    "présence",
-    "famille"
+    "famille",
+    "présence"
    ],
    "medias": [
     "France Inter",
@@ -483,7 +469,6 @@
     "BFMTV",
     "Le Monde",
     "Sud Ouest",
-    "France 24",
     "Ouest-France",
     "Libération",
     "Public Sénat",
@@ -499,16 +484,22 @@
     "BFMTV",
     "Le Monde",
     "Sud Ouest",
-    "France Médias Monde",
     "Ouest-France",
     "Libération",
     "Public Sénat",
     "20 Minutes",
+    "RFI",
     "La Croix"
    ],
-   "nb": 30,
-   "derniere": "2026-12-16T12:00:00.000Z",
+   "nb": 27,
+   "derniere": "2026-12-16T12:30:00.000Z",
    "articles": [
+    {
+     "media": "France Inter",
+     "titre": "Jérôme Sainte-Marie, en charge des études d’opinion de la campagne pour le Rassemblement National",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-du-13-14/l-invite-du-13-14-du-mercredi-16-decembre-2026-6569994",
+     "date": "2026-12-16T12:30:00.000Z"
+    },
     {
      "media": "France Inter",
      "titre": "La campagne de Marine Le Pen commentée par Jérôme Sainte-Marie, chargé des études d'opinion au Rassemblement National",
@@ -553,12 +544,6 @@
      "date": "2026-12-16T06:00:00.000Z"
     },
     {
-     "media": "France 24",
-     "titre": "Présence du RN à l'hommage national à Ginette Kolinka : \"Indécence\"",
-     "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261216-pr%C3%A9sence-du-rn-%C3%A0-l-hommage-national-%C3%A0-ginette-kolinka-ind%C3%A9cence",
-     "date": "2026-12-16T05:29:05.000Z"
-    },
-    {
      "media": "Ouest-France",
      "titre": "Le film « Minotaure », porté par la France, présélectionné aux Oscars",
      "url": "https://www.ouest-france.fr/cinema/les-oscars/le-film-minotaure-porte-par-la-france-preselectionne-aux-oscars-24886d22-f8e6-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -599,11 +584,10 @@
  ],
  "sujets": [
   {
-   "medias": 10,
-   "mediasDistincts": 7,
+   "medias": 9,
+   "mediasDistincts": 6,
    "sources": [
     "La Dépêche",
-    "France 24",
     "Le JDD",
     "BFMTV",
     "EBRA",
@@ -640,12 +624,6 @@
      "date": "2026-12-16T11:21:17.000Z"
     },
     {
-     "titre": "Hommage à Ginette Kolinka : malgré l'appel \"à la décence\" de Macron, le RN confirme sa présence",
-     "url": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
-     "media": "France 24",
-     "date": "2026-12-16T11:20:27.000Z"
-    },
-    {
      "titre": "Hommage à Ginette Kolinka : le RN maintient sa venue et dénonce «l’indécence» de Macron",
      "url": "https://www.lejdd.fr/politique/hommage-a-ginette-kolinka-le-rn-maintient-sa-venue-et-denonce-lindecence-de-macron-191518",
      "media": "Le JDD",
@@ -656,12 +634,6 @@
      "url": "https://www.bfmtv.com/politique/front-national/hommage-a-ginette-kolinka-le-rn-reaffirme-sa-presence-aux-invalides-et-denonce-l-indecence-d-emmanuel-macron-apres-son-appel-a-la-dignite_AN-202612160269.html",
      "media": "BFMTV",
      "date": "2026-12-16T08:07:23.000Z"
-    },
-    {
-     "titre": "Présence du RN à l'hommage national à Ginette Kolinka : \"Indécence\"",
-     "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261216-pr%C3%A9sence-du-rn-%C3%A0-l-hommage-national-%C3%A0-ginette-kolinka-ind%C3%A9cence",
-     "media": "France 24",
-     "date": "2026-12-16T05:29:05.000Z"
     },
     {
      "titre": "Politique. Hommage à Ginette Kolinka : le RN maintient sa venue, Macron en appelle à la « décence »",
@@ -701,7 +673,7 @@
    },
    "fait": "Hommage à Ginette Kolinka : le Rassemblement national maintient sa présence aux Invalides, Emmanuel Macron appelle à la \"décence\"",
    "accroche": "Hommage à Ginette Kolinka : le Rassemblement national maintient sa présence aux Invalides, Emmanuel Macron appelle à la \"décence\"",
-   "essentiel": "Hommage à Ginette Kolinka : le Rassemblement national maintient sa présence aux Invalides, Emmanuel Macron appelle à la \"décence\". Dix médias en parlent.",
+   "essentiel": "Hommage à Ginette Kolinka : le Rassemblement national maintient sa présence aux Invalides, Emmanuel Macron appelle à la \"décence\". Neuf médias en parlent.",
    "rubrique": "Politique"
   },
   {
@@ -768,12 +740,11 @@
    "rubrique": "Politique"
   },
   {
-   "medias": 5,
-   "mediasDistincts": 5,
+   "medias": 4,
+   "mediasDistincts": 4,
    "sources": [
     "BFMTV",
     "Europe 1",
-    "France 24",
     "Le Monde",
     "Sud Ouest"
    ],
@@ -804,12 +775,6 @@
      "date": "2026-12-16T12:02:00.000Z"
     },
     {
-     "titre": "Le budget de la Sécurité sociale adopté à l'Assemblée après l'échec des motions de censure",
-     "url": "https://www.france24.com/fr/france/20261216-france-budget-securit%C3%A9-sociale-adopte-nouvelle-lecture-apr%C3%A8s-echec-motions-censure",
-     "media": "France 24",
-     "date": "2026-12-16T11:54:24.000Z"
-    },
-    {
      "titre": "EN DIRECT, présidentielle 2027 : le budget de la « Sécu » définitivement adopté par l’Assemblée après le rejet de deux motions de censure",
      "url": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-deputes-commencent-l-examen-de-deux-motions-de-censure-visant-sebastien-lecornu-deposees-par-les-groupes-de-gauche_6821351_823448.html",
      "media": "Le Monde",
@@ -828,7 +793,7 @@
    },
    "fait": "Budget de la sécu 2027 : le texte adopté par les députés après l'échec de nouvelles vote pour renverser le Gouvernement",
    "accroche": "Budget de la sécu 2027 : le texte adopté par les députés après l'échec de nouvelles vote pour renverser le Gouvernement",
-   "essentiel": "Budget de la Sécu : échec de nouvelles vote pour renverser le Gouvernement à l'Assemblée, le texte adopté lors d'un nouvel examen du texte. Cinq médias en parlent : Europe 1, BFMTV, France 24, Le Monde et Sud Ouest.",
+   "essentiel": "Budget de la Sécu : échec de nouvelles vote pour renverser le Gouvernement à l'Assemblée, le texte adopté lors d'un nouvel examen du texte. Quatre médias en parlent : Europe 1, BFMTV, Le Monde et Sud Ouest.",
    "rubrique": "Budget"
   },
   {
@@ -899,79 +864,6 @@
    "accroche": "Grenoble acte la fin de son jumelage avec la ville israélienne de Rehovot, l’opposition saisit la préfète",
    "essentiel": "Grenoble acte la fin de son jumelage avec la ville israélienne de Rehovot, l’opposition saisit la préfète. Six médias en parlent : Le Progrès, Le Dauphiné libéré, Dernières Nouvelles d'Alsace, L'Est républicain, Europe 1 et Le Monde.",
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 4,
-   "mediasDistincts": 3,
-   "sources": [
-    "L'Obs",
-    "France Médias Monde",
-    "Public Sénat"
-   ],
-   "derniere": "2026-12-13T12:51:35.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "LFI",
-     "ECO"
-    ],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : les militants écologistes approuvent à 67 % le ralliement à Mélenchon",
-     "url": "https://www.nouvelobs.com/politique/20261213.OBS220035/les-militants-ecologistes-approuvent-a-67-le-ralliement-a-melenchon-tondelier-retire-sa-candidature.html",
-     "media": "L'Obs",
-     "date": "2026-12-13T12:51:35.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027 : Les Écologistes actent leur ralliement à la candidature de Mélenchon",
-     "url": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier",
-     "media": "France 24",
-     "date": "2026-12-13T09:32:30.000Z"
-    },
-    {
-     "titre": "Présidentielle en France: les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
-     "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
-     "media": "RFI",
-     "date": "2026-12-13T09:26:59.000Z"
-    },
-    {
-     "titre": "Présidentielle : 67% des adhérents écologistes approuvent la coalition avec LFI et Jean-Luc Mélenchon",
-     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
-     "media": "Public Sénat",
-     "date": "2026-12-13T09:07:39.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Présidentielle 2027 : Jean-Luc Mélenchon (La France insoumise)",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Les militants écologistes valident le ralliement à Jean-Luc Mélenchon",
-   "accroche": "Les militants écologistes valident le ralliement à Jean-Luc Mélenchon",
-   "essentiel": "Pour la présidentielle en France, les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature. 67% des adhérents écologistes approuvent la coalition avec La France insoumise et Jean-Luc Mélenchon. Quatre médias en parlent : L'Obs, France 24, RFI et Public Sénat.",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Mélenchon 17–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ],
-   "chiffre": {
-    "valeur": "67",
-    "unite": "%"
-   }
   },
   {
    "medias": 3,
@@ -1084,6 +976,73 @@
    "rubrique": "Justice"
   },
   {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
+    "L'Obs",
+    "RFI",
+    "Public Sénat"
+   ],
+   "derniere": "2026-12-13T12:51:35.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [
+     "LFI",
+     "ECO"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : les militants écologistes approuvent à 67 % le ralliement à Mélenchon",
+     "url": "https://www.nouvelobs.com/politique/20261213.OBS220035/les-militants-ecologistes-approuvent-a-67-le-ralliement-a-melenchon-tondelier-retire-sa-candidature.html",
+     "media": "L'Obs",
+     "date": "2026-12-13T12:51:35.000Z"
+    },
+    {
+     "titre": "Présidentielle en France: les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
+     "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
+     "media": "RFI",
+     "date": "2026-12-13T09:26:59.000Z"
+    },
+    {
+     "titre": "Présidentielle : 67% des adhérents écologistes approuvent la coalition avec LFI et Jean-Luc Mélenchon",
+     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+     "media": "Public Sénat",
+     "date": "2026-12-13T09:07:39.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Présidentielle 2027 : Jean-Luc Mélenchon (La France insoumise)",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Les militants écologistes valident le ralliement à Jean-Luc Mélenchon",
+   "accroche": "Les militants écologistes valident le ralliement à Jean-Luc Mélenchon",
+   "essentiel": "Pour la présidentielle en France, les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature. 67% des adhérents écologistes approuvent la coalition avec La France insoumise et Jean-Luc Mélenchon. Trois médias en parlent : L'Obs, RFI et Public Sénat.",
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Mélenchon 17–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ],
+   "chiffre": {
+    "valeur": "67",
+    "unite": "%"
+   }
+  },
+  {
    "medias": 5,
    "mediasDistincts": 2,
    "sources": [
@@ -1147,64 +1106,56 @@
    "rubrique": "Justice"
   },
   {
-   "medias": 3,
+   "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "France Médias Monde",
-    "Nice-Matin"
+    "Sud Ouest",
+    "BFMTV"
    ],
-   "derniere": "2026-12-14T15:47:28.000Z",
+   "derniere": "2026-12-16T12:21:29.000Z",
    "illustration": {
     "personnes": [
      {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+      "nom": "Teddy Riner",
+      "photo": "photos/personnalites/teddy-riner.jpg",
+      "photoHd": "photos/personnalites/hd/teddy-riner.jpg",
+      "parti": "SE",
+      "credit": "Georges Biard, CC BY-SA 3.0, Wikimedia Commons"
      }
     ],
     "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
+    "theme": "election",
+    "vignette": "election"
    },
    "articles": [
     {
-     "titre": "Budget : le Premier ministre Sébastien Lecornu affronte quatre motions de censure avant d’utiliser à nouveau le 49.3",
-     "url": "https://www.nicematin.com/societe/politique/budget-le-premier-ministre-sebastien-lecornu-affronte-quatre-motions-de-censure-avant-d-utiliser-a-nouveau-le-49-3-10775672",
-     "media": "Nice-Matin",
-     "date": "2026-12-14T06:21:57.000Z"
+     "titre": "Présidentielle : Teddy Riner reprend sa campagne à Toulouse après 15 jours discrets",
+     "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-teddy-riner-reprend-sa-campagne-a-toulouse-apres-15-jours-discrets-31940804.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-16T12:21:29.000Z"
     },
     {
-     "titre": "France: Lecornu esquive les motions de censure et enchaîne les 49.3 pour faire passer le budget de l'État",
-     "url": "https://www.rfi.fr/fr/france/20261214-france-lecornu-esquive-les-motions-de-censure-et-encha%C3%AEne-les-49-3-pour-faire-passer-le-budget-de-l-%C3%A9tat",
-     "media": "RFI",
-     "date": "2026-12-14T15:47:28.000Z"
-    },
-    {
-     "titre": "France : Sébastien Lecornu face à quatre motions de censures déposées par la gauche",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261214-france-s%C3%A9bastien-lecornu-face-%C3%A0-quatre-motions-de-censures-d%C3%A9pos%C3%A9es-par-la-gauche",
-     "media": "France 24",
-     "date": "2026-12-14T12:15:48.000Z"
+     "titre": "Discret depuis plusieurs semaines, Teddy Riner était à Toulouse ce mercredi pour défendre l'industrie française",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-discret-depuis-plusieurs-semaines-teddy-riner-etait-a-toulouse-ce-mercredi-pour-defendre-l-industrie-francaise_VN-202612160408.html",
+     "media": "BFMTV",
+     "date": "2026-12-16T11:23:20.000Z",
+     "video": true
     }
    ],
    "titrePropre": {
-    "titre": "Motions de censure",
-    "origine": "recoupement"
+    "titre": "Teddy Riner : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
-   "fait": "Sébastien Lecornu face à quatre motions de censures déposées par la gauche",
-   "accroche": "Sébastien Lecornu face à quatre motions de censures déposées par la gauche",
-   "essentiel": "Sébastien Lecornu face à quatre motions de censures déposées par la gauche. Trois médias en parlent : Nice-Matin, RFI et France 24.",
-   "rubrique": "Budget",
+   "fait": "Pour la présidentielle, Teddy Riner reprend sa campagne à Toulouse après 15 jours discrets",
+   "accroche": "Pour la présidentielle, Teddy Riner reprend sa campagne à Toulouse après 15 jours discrets",
+   "essentiel": "Pour la présidentielle, Teddy Riner reprend sa campagne à Toulouse après 15 jours discrets. Discret depuis plusieurs semaines, Teddy Riner était à Toulouse ce mercredi pour défendre l'industrie française. Deux médias en parlent : Sud Ouest et BFMTV.",
+   "rubrique": "Élysée 2027",
    "contexte": [
     {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    },
-    {
-     "type": "agenda",
-     "texte": "À l'ordre du jour de l'Assemblée le 16 décembre",
-     "source": "Assemblée nationale (agenda officiel)"
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Riner 1 %",
+     "source": "Commission des sondages (notice Harris)"
     }
    ]
   },
@@ -1454,49 +1405,68 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "Libération",
-    "France 24"
+    "Le Monde",
+    "Libération"
    ],
-   "derniere": "2026-12-16T06:00:00.000Z",
+   "derniere": "2026-12-16T05:22:13.000Z",
    "illustration": {
     "personnes": [
      {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
+      "nom": "Marine Tondelier",
+      "photo": "photos/personnalites/marine-tondelier.jpg",
+      "photoHd": "photos/personnalites/hd/marine-tondelier.jpg",
+      "parti": "ECO",
+      "credit": "Greenbox, CC BY-SA 4.0, Wikimedia Commons"
+     },
+     {
+      "nom": "Clémence Guetté",
+      "photo": "photos/deputes/PA795310.jpg",
+      "photoHd": "photos/deputes/hd/PA795310.jpg",
+      "parti": "LFI",
+      "lien": "#depute-PA795310",
       "credit": "Assemblée nationale"
      }
     ],
-    "partis": [],
+    "partis": [
+     "RN",
+     "LFI"
+    ],
     "theme": "election",
     "vignette": "election"
    },
    "articles": [
     {
-     "titre": "Recours judiciaires de Marine Le Pen : QPC, nouvelle audience… Les différents scénarios d’ici à la présidentielle",
-     "url": "https://www.liberation.fr/politique/recours-judiciaires-de-marine-le-pen-qpc-nouvelle-audience-les-differents-scenarios-dici-a-la-presidentielle-20261215_MKKXWTNH3RHLLJEKA7FXTEV54M/",
-     "media": "Libération",
-     "date": "2026-12-16T06:00:00.000Z"
+     "titre": "Présidentielle 2027 : à Lille, Marine Tondelier s’affiche pour la première fois avec LFI",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-a-lille-marine-tondelier-s-affiche-pour-la-premiere-fois-avec-la-france-insoumise_6822146_823448.html",
+     "media": "Le Monde",
+     "date": "2026-12-16T05:22:13.000Z"
     },
     {
-     "titre": "Recours judiciaires de Le Pen : les scénarios possibles d'ici la présidentielle",
-     "url": "https://www.france24.com/fr/france/20261215-recours-judiciaires-de-le-pen-les-sc%C3%A9narios-possibles-d-ici-la-pr%C3%A9sidentielle",
-     "media": "France 24",
-     "date": "2026-12-15T09:23:40.000Z"
+     "titre": "LFI-Ecologistes : à Lille, Marine Tondelier et Clémence Guetté mettent en scène leur front commun contre le RN",
+     "url": "https://www.liberation.fr/politique/elections/lfi-ecologistes-a-lille-marine-tondelier-et-clemence-guette-mettent-en-scene-leur-front-commun-contre-le-rn-20261215_77O7EEUPNVEXLNNIAITCJXNATU/",
+     "media": "Libération",
+     "date": "2026-12-15T21:06:54.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Recours judiciaires",
-    "origine": "recoupement"
+    "titre": "Marine Tondelier (Écologistes) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
+   "fait": "À Lille, Marine Tondelier s’affiche pour la première fois avec La France insoumise",
+   "accroche": "À Lille, Marine Tondelier s’affiche pour la première fois avec La France insoumise",
+   "essentiel": "À Lille, Marine Tondelier s’affiche pour la première fois avec La France insoumise. À Lille, Marine Tondelier et Clémence Guetté mettent en scène leur front commun contre le Rassemblement national. Deux médias en parlent : Le Monde et Libération.",
    "rubrique": "Élysée 2027",
    "contexte": [
     {
      "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Pen 31–33 %",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Tondelier 1 %",
      "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Marine Tondelier : secrétaire nationale des Écologistes · Clémence Guetté : députée LFI (Val-de-Marne)",
+     "source": "Wikipédia (infobox du parti)"
     }
    ]
   },
@@ -1504,38 +1474,38 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "Sud Ouest",
-    "Le Monde"
+    "Le Monde",
+    "Public Sénat"
    ],
-   "derniere": "2026-12-16T05:25:27.000Z",
+   "derniere": "2026-12-15T23:46:05.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
-    "theme": "election",
-    "vignette": "election"
+    "theme": "senat",
+    "vignette": "senat"
    },
    "articles": [
-    {
-     "titre": "Projet de loi racisme et antisémitisme : vote unanime au Sénat, malgré des réserves",
-     "url": "https://www.sudouest.fr/politique/projet-de-loi-racisme-et-antisemitisme-vote-unanime-au-senat-malgre-des-reserves-31936941.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-16T05:25:27.000Z"
-    },
     {
      "titre": "Le Sénat adopte à l’unanimité le projet de loi contre le racisme et l’antisémitisme, malgré des réserves sur sa portée",
      "url": "https://www.lemonde.fr/politique/article/2026/12/16/le-senat-adopte-a-l-unanimite-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme-malgre-des-reserves-sur-sa-portee_6821929_823448.html",
      "media": "Le Monde",
      "date": "2026-12-15T23:46:05.000Z"
+    },
+    {
+     "titre": "Projet de loi contre le racisme et l’antisémitisme : ce que contient le texte du gouvernement qui arrive au Sénat",
+     "url": "https://www.publicsenat.fr/actualites/parlementaire/projet-de-loi-contre-le-racisme-et-lantisemitisme-ce-que-contient-le-texte-du-gouvernement-qui-arrive-au-senat",
+     "media": "Public Sénat",
+     "date": "2026-12-14T14:51:13.000Z"
     }
    ],
    "titrePropre": {
     "titre": "Sénat : ce que disent les médias",
     "origine": "regles"
    },
-   "fait": "Loi proposée par le Gouvernement racisme et antisémitisme : vote unanime au Sénat, malgré des réserves",
-   "accroche": "Loi proposée par le Gouvernement racisme et antisémitisme : vote unanime au Sénat, malgré des réserves",
-   "essentiel": "Le Sénat adopte à l’unanimité la loi proposée par le Gouvernement contre le racisme et l’antisémitisme, malgré des réserves sur sa portée. Deux médias en parlent : Sud Ouest et Le Monde.",
-   "rubrique": "Élysée 2027"
+   "fait": "Sur la loi proposée par le Gouvernement contre le racisme et l’antisémitisme",
+   "accroche": "Sur la loi proposée par le Gouvernement contre le racisme et l’antisémitisme",
+   "essentiel": "Sur la loi proposée par le Gouvernement contre le racisme et l’antisémitisme, ce que contient le texte du gouvernement qui arrive. Deux médias en parlent : Le Monde et Public Sénat.",
+   "rubrique": "Sénat"
   },
   {
    "medias": 2,
@@ -1756,38 +1726,49 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "Public Sénat",
+    "RFI",
     "Nice-Matin"
    ],
-   "derniere": "2026-12-14T14:51:13.000Z",
+   "derniere": "2026-12-14T15:47:28.000Z",
    "illustration": {
-    "personnes": [],
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
     "partis": [],
-    "theme": "senat",
-    "vignette": "senat"
+    "theme": "budget",
+    "vignette": "budget"
    },
    "articles": [
     {
-     "titre": "Projet de loi contre le racisme et l’antisémitisme : ce que contient le texte du gouvernement qui arrive au Sénat",
-     "url": "https://www.publicsenat.fr/actualites/parlementaire/projet-de-loi-contre-le-racisme-et-lantisemitisme-ce-que-contient-le-texte-du-gouvernement-qui-arrive-au-senat",
-     "media": "Public Sénat",
-     "date": "2026-12-14T14:51:13.000Z"
+     "titre": "France: Lecornu esquive les motions de censure et enchaîne les 49.3 pour faire passer le budget de l'État",
+     "url": "https://www.rfi.fr/fr/france/20261214-france-lecornu-esquive-les-motions-de-censure-et-encha%C3%AEne-les-49-3-pour-faire-passer-le-budget-de-l-%C3%A9tat",
+     "media": "RFI",
+     "date": "2026-12-14T15:47:28.000Z"
     },
     {
-     "titre": "Le projet de loi contre le racisme et l’antisémitisme arrive au Sénat, voici ce qu’il contient",
-     "url": "https://www.nicematin.com/societe/racisme/le-projet-de-loi-contre-le-racisme-et-l-antisemitisme-arrive-au-senat-voici-ce-qu-il-contient-10775823",
+     "titre": "Budget : le Premier ministre Sébastien Lecornu affronte quatre motions de censure avant d’utiliser à nouveau le 49.3",
+     "url": "https://www.nicematin.com/societe/politique/budget-le-premier-ministre-sebastien-lecornu-affronte-quatre-motions-de-censure-avant-d-utiliser-a-nouveau-le-49-3-10775672",
      "media": "Nice-Matin",
-     "date": "2026-12-14T09:39:54.000Z"
+     "date": "2026-12-14T06:21:57.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Sénat : ce que disent les médias",
-    "origine": "regles"
+    "titre": "Budget",
+    "origine": "dossier"
    },
-   "fait": "La loi proposée par le Gouvernement contre le racisme et l’antisémitisme arrive au Sénat",
-   "accroche": "La loi proposée par le Gouvernement contre le racisme et l’antisémitisme arrive au Sénat",
-   "essentiel": "Sur la loi proposée par le Gouvernement contre le racisme et l’antisémitisme, ce que contient le texte du gouvernement qui arrive. Deux médias en parlent : Public Sénat et Nice-Matin.",
-   "rubrique": "Sénat"
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
   },
   {
    "medias": 2,
@@ -2297,40 +2278,86 @@
    ]
   },
   {
-   "medias": 2,
+   "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "France Médias Monde"
+    "France Inter"
    ],
-   "derniere": "2026-12-14T17:26:48.000Z",
+   "derniere": "2026-12-16T12:30:00.000Z",
    "illustration": {
-    "personnes": [],
-    "partis": [],
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [
+     "RN"
+    ],
     "theme": "politique",
     "vignette": null
    },
    "articles": [
     {
-     "titre": "France: l'Arcom inflige à la chaîne CNews deux amendes record d'un montant total de 650 000 euros",
-     "url": "https://www.rfi.fr/fr/france/20261214-france-l-arcom-inflige-%C3%A0-la-cha%C3%AEne-cnews-deux-amendes-record-d-un-montant-total-de-650-000-euros",
-     "media": "RFI",
-     "date": "2026-12-14T17:26:48.000Z"
+     "titre": "Jérôme Sainte-Marie, en charge des études d’opinion de la campagne pour le Rassemblement National",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-du-13-14/l-invite-du-13-14-du-mercredi-16-decembre-2026-6569994",
+     "media": "France Inter",
+     "date": "2026-12-16T12:30:00.000Z"
     },
     {
-     "titre": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\"",
-     "url": "https://www.france24.com/fr/france/20261214-l-arcom-inflige-deux-amendes-record-%C3%A0-cnews-pour-incitation-%C3%A0-la-haine-et-manque-d-honn%C3%AAtet%C3%A9",
-     "media": "France 24",
-     "date": "2026-12-14T17:13:43.000Z"
+     "titre": "La campagne de Marine Le Pen commentée par Jérôme Sainte-Marie, chargé des études d'opinion au Rassemblement National",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/le-13-14/le-13-14-du-mercredi-16-decembre-2026-6092649",
+     "media": "France Inter",
+     "date": "2026-12-16T12:00:00.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Deux amendes record",
-    "origine": "recoupement"
+    "titre": "National",
+    "origine": "dossier"
    },
-   "accroche": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\"",
-   "essentiel": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\". Deux médias en parlent : RFI et France 24.",
-   "fait": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\"",
-   "rubrique": "Politique"
+   "fait": "La campagne de Marine Le Pen commentée par Jérôme Sainte-Marie",
+   "accroche": "La campagne de Marine Le Pen commentée par Jérôme Sainte-Marie",
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Nice-Matin"
+   ],
+   "derniere": "2026-12-16T12:28:42.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "RN"
+    ],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "« Des calculs au centime près » : le budget 2027 du Var adopté à l’unanimité... même le RN salue la gestion du Département",
+     "url": "https://www.nicematin.com/societe/des-calculs-au-centime-pres-le-budget-2027-du-var-adopte-a-l-unanimite-meme-le-rn-salue-la-gestion-du-departement-10776360",
+     "media": "Nice-Matin",
+     "date": "2026-12-16T12:28:42.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Budget",
+    "origine": "dossier"
+   },
+   "rubrique": "Budget"
   },
   {
    "medias": 1,
@@ -2483,7 +2510,7 @@
    },
    "articles": [
     {
-     "titre": "DIRECT. Budget 2027: nouvel échec des deux motions de censure déposées par les groupes de gauche à l'Assemblée nationale",
+     "titre": "DIRECT. Budget: les députés examinent deux nouvelles motions de censure sur le budget de l'État",
      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
      "media": "BFMTV",
      "date": "2026-12-16T12:00:38.000Z"
@@ -2494,56 +2521,9 @@
     "origine": "regles",
     "generique": true
    },
-   "fait": "Nouvel échec des deux vote pour renverser le Gouvernement, déposées par les groupes de gauche à l'Assemblée nationale",
-   "accroche": "Nouvel échec des deux vote pour renverser le Gouvernement, déposées par les groupes de gauche à l'Assemblée nationale",
+   "fait": "Les députés examinent deux nouvelles vote pour renverser le Gouvernement sur le budget de l'État",
+   "accroche": "Les députés examinent deux nouvelles vote pour renverser le Gouvernement sur le budget de l'État",
    "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "France Inter"
-   ],
-   "derniere": "2026-12-16T12:00:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "La campagne de Marine Le Pen commentée par Jérôme Sainte-Marie, chargé des études d'opinion au Rassemblement National",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/le-13-14/le-13-14-du-mercredi-16-decembre-2026-6092649",
-     "media": "France Inter",
-     "date": "2026-12-16T12:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "National",
-    "origine": "dossier"
-   },
-   "fait": "La campagne de Marine Le Pen commentée par Jérôme Sainte-Marie",
-   "accroche": "La campagne de Marine Le Pen commentée par Jérôme Sainte-Marie",
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
   },
   {
    "medias": 1,
@@ -3044,43 +3024,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-16T11:23:20.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Teddy Riner",
-      "photo": "photos/personnalites/teddy-riner.jpg",
-      "photoHd": "photos/personnalites/hd/teddy-riner.jpg",
-      "parti": "SE",
-      "credit": "Georges Biard, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Discret depuis plusieurs semaines, Teddy Riner était à Toulouse ce mercredi pour défendre l'industrie française",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-discret-depuis-plusieurs-semaines-teddy-riner-etait-a-toulouse-ce-mercredi-pour-defendre-l-industrie-francaise_VN-202612160408.html",
-     "media": "BFMTV",
-     "date": "2026-12-16T11:23:20.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Teddy Riner : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Europe 1"
    ],
    "derniere": "2026-12-16T11:22:24.000Z",
@@ -3229,9 +3172,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Hautes-Alpes : actualité locale",
-    "origine": "regles",
-    "generique": true
+    "titre": "National",
+    "origine": "dossier"
    },
    "rubrique": "Élysée 2027"
   },
@@ -4734,36 +4676,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "France 24"
-   ],
-   "derniere": "2026-12-16T09:29:02.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "L'actrice Lise Graf, l'une des dernières médaillées de la Résistance française, est morte",
-     "url": "https://www.france24.com/fr/france/20261216-lise-graf-deces-derniere-resistante-medaille-seconde-guerre-mondiale",
-     "media": "France 24",
-     "date": "2026-12-16T09:29:02.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "L'actrice Lise Graf, l'une des dernières médaillées de la Résistance française",
-   "accroche": "L'actrice Lise Graf, l'une des dernières médaillées de la Résistance française",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "BFMTV"
    ],
    "derniere": "2026-12-16T09:26:21.000Z",
@@ -4998,35 +4910,6 @@
     "generique": true
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "France 24"
-   ],
-   "derniere": "2026-12-16T09:02:28.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Des sites de médias imités pour diffuser des intox sur les candidats à la présidentielle",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-des-sites-de-m%C3%A9dias-imit%C3%A9s-pour-diffuser-des-intox-sur-les-candidats-%C3%A0-la-pr%C3%A9sidentielle",
-     "media": "France 24",
-     "date": "2026-12-16T09:02:28.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Présidentielle 2027 : ce que disent les médias",
-    "origine": "regles"
-   },
-   "fait": "Des sites de médias imités pour diffuser des intox sur les candidats",
-   "accroche": "Des sites de médias imités pour diffuser des intox sur les candidats",
-   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -5462,6 +5345,89 @@
      "source": "Assemblée nationale (open data)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Libération"
+   ],
+   "derniere": "2026-12-16T08:05:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Célébrer Ginette Kolinka, ne pas oublier Frania Eisenbach Haverland",
+     "url": "https://www.liberation.fr/politique/celebrer-ginette-kolinka-ne-pas-oublier-frania-eisenbach-haverland-20261216_WUQWQ4LEY5DDPKC2MLYQ5XK4N4/",
+     "media": "Libération",
+     "date": "2026-12-16T08:05:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "La Dépêche"
+   ],
+   "derniere": "2026-12-16T08:01:06.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "\"On vous répondra quand on aura mieux préparé nos dossiers\" : quand le maire de Montauban s'agace en plein conseil municipal contre une membre de sa majorité et ses services",
+     "url": "https://www.ladepeche.fr/2026/12/16/on-vous-repondra-quand-on-aura-mieux-prepare-nos-dossiers-quand-le-maire-de-montauban-sagace-en-plein-conseil-municipal-contre-une-membre-de-sa-13705028.php",
+     "media": "La Dépêche",
+     "date": "2026-12-16T08:01:06.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Conseil municipal : réponse sur le conseil municipal",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "La Dépêche"
+   ],
+   "derniere": "2026-12-16T08:01:05.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "gouvernement",
+    "vignette": "gouvernement"
+   },
+   "articles": [
+    {
+     "titre": "Les agriculteurs en colère contre l'État qui veut revoir les contrats de rachat d'énergie solaire : comment le gouvernement tente d'éteindre l'incendie avec son \"bouclier tarifaire\"",
+     "url": "https://www.ladepeche.fr/2026/12/16/les-agriculteurs-en-colere-contre-letat-qui-veut-revoir-les-contrats-de-rachat-denergie-solaire-comment-le-gouvernement-tente-deteindre-lincendie-avec-13704886.php",
+     "media": "La Dépêche",
+     "date": "2026-12-16T08:01:05.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Gouvernement : ce qu'il faut savoir sur l'environnement",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Gouvernement"
   }
  ]
 }
