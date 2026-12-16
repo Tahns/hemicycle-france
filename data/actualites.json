@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-12-16T13:40:41.343Z",
+ "lastUpdated": "2026-12-16T13:45:54.475Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
    "nom": "franceinfo",
    "site": "https://www.francetvinfo.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Monde",
@@ -45,7 +45,7 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "RFI",
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Parisien",
@@ -156,7 +156,7 @@
     "budget",
     "censure",
     "motions",
-    "rejetées"
+    "sécurité"
    ],
    "medias": [
     "Libération",
@@ -165,16 +165,17 @@
     "La Dépêche",
     "Le Monde",
     "Nice-Matin",
+    "BFMTV",
     "L'Humanité",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
     "L'Est républicain",
     "Europe 1",
-    "BFMTV",
+    "France 24",
+    "Le JDD",
     "Sud Ouest",
     "20 Minutes",
-    "Le JDD",
     "RFI"
    ],
    "mediasDistincts": 13,
@@ -185,15 +186,15 @@
     "La Dépêche",
     "Le Monde",
     "Nice-Matin",
+    "BFMTV",
     "L'Humanité",
     "EBRA",
     "Groupe Bolloré",
-    "BFMTV",
+    "France Médias Monde",
     "Sud Ouest",
-    "20 Minutes",
-    "RFI"
+    "20 Minutes"
    ],
-   "nb": 44,
+   "nb": 53,
    "derniere": "2026-12-16T13:34:05.000Z",
    "articles": [
     {
@@ -233,6 +234,12 @@
      "date": "2026-12-16T12:28:42.000Z"
     },
     {
+     "media": "BFMTV",
+     "titre": "Le budget de la Sécurité sociale adopté en nouvelle lecture à l'Assemblée après l'échec de nouvelles motions de censure",
+     "url": "https://www.bfmtv.com/politique/parlement/le-budget-de-la-securite-sociale-adopte-en-nouvelle-lecture-a-l-assemblee-apres-l-echec-de-nouvelles-motions-de-censure_AV-202612160451.html",
+     "date": "2026-12-16T12:27:04.000Z"
+    },
+    {
      "media": "L'Humanité",
      "titre": "Budgets 2027 : Lecornu échappe aux deux premières motions de censure de la journée grâce à l’abstention du RN",
      "url": "https://www.humanite.fr/politique/motion-de-censure/budgets-2027-lecornu-echappe-aux-deux-premieres-motions-de-censure-de-la-journee-grace-a-labstention-du-rn",
@@ -269,10 +276,16 @@
      "date": "2026-12-16T12:02:00.000Z"
     },
     {
-     "media": "BFMTV",
-     "titre": "DIRECT. Budget 2027: nouvel échec des deux motions de censure déposées par les groupes de gauche à l'Assemblée nationale",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
-     "date": "2026-12-16T11:40:45.000Z"
+     "media": "France 24",
+     "titre": "Le budget de la Sécurité sociale adopté à l'Assemblée après l'échec des motions de censure",
+     "url": "https://www.france24.com/fr/france/20261216-france-budget-securit%C3%A9-sociale-adopte-nouvelle-lecture-apr%C3%A8s-echec-motions-censure",
+     "date": "2026-12-16T11:54:24.000Z"
+    },
+    {
+     "media": "Le JDD",
+     "titre": "Sécurité, revenus, fiscalité : qui sont les électeurs potentiels de David Lisnard ?",
+     "url": "https://www.lejdd.fr/politique/securite-revenus-fiscalite-qui-sont-les-electeurs-potentiels-de-david-lisnard-191509",
+     "date": "2026-12-16T10:14:29.000Z"
     },
     {
      "media": "Sud Ouest",
@@ -287,12 +300,6 @@
      "date": "2026-12-16T05:20:16.000Z"
     },
     {
-     "media": "Le JDD",
-     "titre": "Budget 2027 : les députés macronistes saisiront le Conseil constitutionnel",
-     "url": "https://www.lejdd.fr/economie/budget-2027-les-deputes-macronistes-saisiront-le-conseil-constitutionnel-191479",
-     "date": "2026-12-15T17:26:54.000Z"
-    },
-    {
      "media": "RFI",
      "titre": "France: Lecornu esquive les motions de censure et enchaîne les 49.3 pour faire passer le budget de l'État",
      "url": "https://www.rfi.fr/fr/france/20261214-france-lecornu-esquive-les-motions-de-censure-et-encha%C3%AEne-les-49-3-pour-faire-passer-le-budget-de-l-%C3%A9tat",
@@ -305,19 +312,21 @@
    "titre": "Présidentielle",
    "motifs": [
     "présidentielle",
+    "candidat",
     "sondage",
-    "second",
-    "teddy"
+    "second"
    ],
    "medias": [
+    "BFMTV",
     "La Dépêche",
     "Le Monde",
     "Sud Ouest",
     "20 Minutes",
     "L'Est républicain",
-    "BFMTV",
     "Europe 1",
+    "Le Dauphiné libéré",
     "Libération",
+    "France 24",
     "Le JDD",
     "Le Figaro",
     "Nice-Matin",
@@ -328,23 +337,29 @@
    ],
    "mediasDistincts": 13,
    "sources": [
+    "BFMTV",
     "La Dépêche",
     "Le Monde",
     "Sud Ouest",
     "20 Minutes",
     "EBRA",
-    "BFMTV",
     "Groupe Bolloré",
     "Libération",
+    "France Médias Monde",
     "Le Figaro",
     "Nice-Matin",
     "L'Obs",
-    "RFI",
     "Public Sénat"
    ],
-   "nb": 69,
-   "derniere": "2026-12-16T13:11:55.000Z",
+   "nb": 84,
+   "derniere": "2026-12-16T13:38:36.000Z",
    "articles": [
+    {
+     "media": "BFMTV",
+     "titre": "DIRECT. Dates de la présidentielle: Manuel Bompard dénonce le \"flou entretenu par le gouvernement\" à quatre mois du scrutin",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
+     "date": "2026-12-16T13:38:36.000Z"
+    },
     {
      "media": "La Dépêche",
      "titre": "DIRECT. Présidentielle 2027 : l'Assemblée rejette deux motions de censure, valide les dépenses de la Sécu 2027 et se tourne vers un possible \"49.3\" vendredi",
@@ -376,23 +391,28 @@
      "date": "2026-12-16T11:44:00.000Z"
     },
     {
-     "media": "BFMTV",
-     "titre": "Présidentielle 2027 : Raphaël Glucksmann en hausse dans les sondages après son premier grand meeting de campagne à La Villette",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-raphael-glucksmann-en-hausse-dans-les-sondages-apres-son-premier-grand-meeting-de-campagne-a-la-villette_VN-202612160417.html",
-     "date": "2026-12-16T11:30:32.000Z",
-     "video": true
-    },
-    {
      "media": "Europe 1",
      "titre": "Présidentielle 2027 : vers un avancement des dates du scrutin aux 11 et 25 avril ? Le ministre de l'Intérieur tranchera avant Noël",
      "url": "https://www.europe1.fr/politique/presidentielle-2027-vers-un-avancement-des-dates-du-scrutin-aux-11-et-25-avril-le-ministre-de-linterieur-tranchera-avant-noel-1259396?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
      "date": "2026-12-16T11:25:00.000Z"
     },
     {
+     "media": "Le Dauphiné libéré",
+     "titre": "Hautes-Alpes. Orpierre et Rosans candidates au label national “Petites cités de caractère”",
+     "url": "https://www.ledauphine.com/politique/2026/12/16/orpierre-et-rosans-candidates-au-label-national-petites-cites-de-caractere",
+     "date": "2026-12-16T11:10:00.000Z"
+    },
+    {
      "media": "Libération",
      "titre": "Présidentielle : Xavier Bertrand veut laisser passer «le mois de Lisnard» avant de se confronter à lui",
      "url": "https://www.liberation.fr/politique/xavier-bertrand-veut-laisser-passer-le-mois-de-lisnard-avant-de-se-confronter-a-lui-20261216_M35VUB7MOVDG5OODYHHFEZIPI4/",
      "date": "2026-12-16T10:17:10.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Des sites de médias imités pour diffuser des intox sur les candidats à la présidentielle",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-des-sites-de-m%C3%A9dias-imit%C3%A9s-pour-diffuser-des-intox-sur-les-candidats-%C3%A0-la-pr%C3%A9sidentielle",
+     "date": "2026-12-16T09:02:28.000Z"
     },
     {
      "media": "Le JDD",
@@ -455,6 +475,7 @@
     "BFMTV",
     "Le Monde",
     "Sud Ouest",
+    "France 24",
     "Ouest-France",
     "Libération",
     "Public Sénat",
@@ -471,14 +492,14 @@
     "BFMTV",
     "Le Monde",
     "Sud Ouest",
+    "France Médias Monde",
     "Ouest-France",
     "Libération",
     "Public Sénat",
     "20 Minutes",
-    "RFI",
     "La Croix"
    ],
-   "nb": 28,
+   "nb": 32,
    "derniere": "2026-12-16T13:36:42.000Z",
    "articles": [
     {
@@ -492,12 +513,6 @@
      "titre": "Jérôme Sainte-Marie, en charge des études d’opinion de la campagne pour le Rassemblement National",
      "url": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-du-13-14/l-invite-du-13-14-du-mercredi-16-decembre-2026-6569994",
      "date": "2026-12-16T12:30:00.000Z"
-    },
-    {
-     "media": "France Inter",
-     "titre": "La campagne de Marine Le Pen commentée par Jérôme Sainte-Marie, chargé des études d'opinion au Rassemblement National",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/le-13-14/le-13-14-du-mercredi-16-decembre-2026-6092649",
-     "date": "2026-12-16T12:00:00.000Z"
     },
     {
      "media": "Le Dauphiné libéré",
@@ -529,6 +544,12 @@
      "titre": "Gironde : revus à la hausse, les nouveaux tarifs de restauration scolaire font tousser une partie des familles au Bouscat",
      "url": "https://www.sudouest.fr/gironde/le-bouscat/gironde-revus-a-la-hausse-les-nouveaux-tarifs-de-restauration-scolaire-font-tousser-une-partie-des-familles-au-bouscat-31930907.php",
      "date": "2026-12-16T06:00:00.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Présence du RN à l'hommage national à Ginette Kolinka : \"Indécence\"",
+     "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261216-pr%C3%A9sence-du-rn-%C3%A0-l-hommage-national-%C3%A0-ginette-kolinka-ind%C3%A9cence",
+     "date": "2026-12-16T05:29:05.000Z"
     },
     {
      "media": "Ouest-France",
@@ -571,17 +592,18 @@
  ],
  "sujets": [
   {
-   "medias": 8,
-   "mediasDistincts": 6,
+   "medias": 10,
+   "mediasDistincts": 7,
    "sources": [
+    "Groupe Bolloré",
     "La Dépêche",
-    "Le JDD",
+    "France 24",
     "BFMTV",
     "EBRA",
     "Mediapart",
     "Libération"
    ],
-   "derniere": "2026-12-16T11:21:17.000Z",
+   "derniere": "2026-12-16T13:36:42.000Z",
    "illustration": {
     "personnes": [
      {
@@ -605,10 +627,22 @@
      "date": "2026-12-15T22:44:00.000Z"
     },
     {
+     "titre": "Hommage national à Ginette Kolinka : malgré la polémique, le RN défend sa présence",
+     "url": "https://www.europe1.fr/politique/hommage-national-a-ginette-kolinka-malgre-la-polemique-le-rn-defend-sa-presence-1259489?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-16T13:36:42.000Z"
+    },
+    {
      "titre": "Hommage à Ginette Kolinka : le RN maintient sa présence jeudi aux Invalides, Emmanuel Macron appelle à la \"décence\", plusieurs partis politiques dénoncent un manque de respect",
      "url": "https://www.ladepeche.fr/2026/12/16/hommage-a-ginette-kolinka-le-rn-maintient-sa-presence-jeudi-aux-invalides-emmanuel-macron-appelle-a-la-decence-plusieurs-partis-politiques-denoncent-13706195.php",
      "media": "La Dépêche",
      "date": "2026-12-16T11:21:17.000Z"
+    },
+    {
+     "titre": "Hommage à Ginette Kolinka : malgré l'appel \"à la décence\" de Macron, le RN confirme sa présence",
+     "url": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
+     "media": "France 24",
+     "date": "2026-12-16T11:20:27.000Z"
     },
     {
      "titre": "Hommage à Ginette Kolinka : le RN maintient sa venue et dénonce «l’indécence» de Macron",
@@ -621,6 +655,12 @@
      "url": "https://www.bfmtv.com/politique/front-national/hommage-a-ginette-kolinka-le-rn-reaffirme-sa-presence-aux-invalides-et-denonce-l-indecence-d-emmanuel-macron-apres-son-appel-a-la-dignite_AN-202612160269.html",
      "media": "BFMTV",
      "date": "2026-12-16T08:07:23.000Z"
+    },
+    {
+     "titre": "Présence du RN à l'hommage national à Ginette Kolinka : \"Indécence\"",
+     "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261216-pr%C3%A9sence-du-rn-%C3%A0-l-hommage-national-%C3%A0-ginette-kolinka-ind%C3%A9cence",
+     "media": "France 24",
+     "date": "2026-12-16T05:29:05.000Z"
     },
     {
      "titre": "Politique. Hommage à Ginette Kolinka : le RN maintient sa venue, Macron en appelle à la « décence »",
@@ -654,7 +694,7 @@
    },
    "fait": "Hommage à Ginette Kolinka : le Rassemblement national maintient sa présence aux Invalides, Emmanuel Macron appelle à la \"décence\"",
    "accroche": "Hommage à Ginette Kolinka : le Rassemblement national maintient sa présence aux Invalides, Emmanuel Macron appelle à la \"décence\"",
-   "essentiel": "Hommage à Ginette Kolinka : le Rassemblement national maintient sa présence aux Invalides, Emmanuel Macron appelle à la \"décence\". Huit médias en parlent.",
+   "essentiel": "Hommage à Ginette Kolinka : le Rassemblement national maintient sa présence aux Invalides, Emmanuel Macron appelle à la \"décence\". Dix médias en parlent.",
    "rubrique": "Politique"
   },
   {
@@ -719,6 +759,70 @@
     "origine": "regles"
    },
    "rubrique": "Politique"
+  },
+  {
+   "medias": 5,
+   "mediasDistincts": 5,
+   "sources": [
+    "L'Obs",
+    "BFMTV",
+    "Europe 1",
+    "France 24",
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-16T13:19:24.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Le budget de la Sécurité sociale adopté en nouvelle lecture à l'Assemblée après l'échec de nouvelles motions de censure",
+     "url": "https://www.bfmtv.com/politique/parlement/le-budget-de-la-securite-sociale-adopte-en-nouvelle-lecture-a-l-assemblee-apres-l-echec-de-nouvelles-motions-de-censure_AV-202612160451.html",
+     "media": "BFMTV",
+     "date": "2026-12-16T12:27:04.000Z"
+    },
+    {
+     "titre": "Budget 2027 : le budget de la Sécurité sociale adopté après le rejet de deux nouvelles motions de censure",
+     "url": "https://www.nouvelobs.com/politique/20261216.OBS243330/budget-2027-le-budget-de-la-securite-sociale-adopte-apres-le-rejet-de-deux-nouvelles-motions-de-censure.html",
+     "media": "L'Obs",
+     "date": "2026-12-16T13:19:24.000Z"
+    },
+    {
+     "titre": "En direct - Budget de la sécu 2027 : le texte adopté par les députés après l'échec de nouvelles motions de censure",
+     "url": "https://www.europe1.fr/politique/en-direct-budget-de-la-secu-2027-le-texte-adopte-par-les-deputes-apres-lechec-de-nouvelles-motions-de-censure-1259426?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-16T12:02:00.000Z"
+    },
+    {
+     "titre": "Le budget de la Sécurité sociale adopté à l'Assemblée après l'échec des motions de censure",
+     "url": "https://www.france24.com/fr/france/20261216-france-budget-securit%C3%A9-sociale-adopte-nouvelle-lecture-apr%C3%A8s-echec-motions-censure",
+     "media": "France 24",
+     "date": "2026-12-16T11:54:24.000Z"
+    },
+    {
+     "titre": "Budget de la Sécu : échec de nouvelles motions de censure à l'Assemblée, le texte adopté en nouvelle lecture",
+     "url": "https://www.europe1.fr/politique/budget-de-la-secu-echec-de-nouvelles-motions-de-censure-a-lassemblee-le-texte-adopte-en-nouvelle-lecture-1259423?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-16T11:51:00.000Z"
+    },
+    {
+     "titre": "DIRECT. Budget 2027 : échec des nouvelles motions de censure, budget de la Sécu adopté en nouvelle lecture... Suivez la nouvelle journée marathon ce mercredi",
+     "url": "https://www.sudouest.fr/economie/finances/direct-budget-2027-motions-de-censure-nouveaux-49-3-suivez-la-nouvelle-journee-marathon-mercredi-16-decembre-avant-l-adoption-definitive-prevue-vendredi-31938113.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-16T09:10:12.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Budget",
+    "origine": "dossier"
+   },
+   "fait": "Budget de la sécu 2027 : le texte adopté par les députés après l'échec de nouvelles vote pour renverser le Gouvernement",
+   "accroche": "Budget de la sécu 2027 : le texte adopté par les députés après l'échec de nouvelles vote pour renverser le Gouvernement",
+   "essentiel": "Sur le budget 2027, le budget de la Sécurité sociale adopté après le rejet de deux nouvelles vote pour renverser le Gouvernement. Cinq médias en parlent : BFMTV, L'Obs, Europe 1, France 24 et Sud Ouest.",
+   "rubrique": "Budget"
   },
   {
    "medias": 6,
@@ -788,6 +892,79 @@
    "accroche": "Grenoble acte la fin de son jumelage avec la ville israélienne de Rehovot, l’opposition saisit la préfète",
    "essentiel": "Grenoble acte la fin de son jumelage avec la ville israélienne de Rehovot, l’opposition saisit la préfète. Six médias en parlent : Le Progrès, Le Dauphiné libéré, Dernières Nouvelles d'Alsace, L'Est républicain, Europe 1 et Le Monde.",
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 4,
+   "mediasDistincts": 3,
+   "sources": [
+    "L'Obs",
+    "France Médias Monde",
+    "Public Sénat"
+   ],
+   "derniere": "2026-12-13T12:51:35.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [
+     "LFI",
+     "ECO"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : les militants écologistes approuvent à 67 % le ralliement à Mélenchon",
+     "url": "https://www.nouvelobs.com/politique/20261213.OBS220035/les-militants-ecologistes-approuvent-a-67-le-ralliement-a-melenchon-tondelier-retire-sa-candidature.html",
+     "media": "L'Obs",
+     "date": "2026-12-13T12:51:35.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027 : Les Écologistes actent leur ralliement à la candidature de Mélenchon",
+     "url": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier",
+     "media": "France 24",
+     "date": "2026-12-13T09:32:30.000Z"
+    },
+    {
+     "titre": "Présidentielle en France: les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
+     "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
+     "media": "RFI",
+     "date": "2026-12-13T09:26:59.000Z"
+    },
+    {
+     "titre": "Présidentielle : 67% des adhérents écologistes approuvent la coalition avec LFI et Jean-Luc Mélenchon",
+     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+     "media": "Public Sénat",
+     "date": "2026-12-13T09:07:39.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Présidentielle 2027 : Jean-Luc Mélenchon (La France insoumise)",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Les militants écologistes valident le ralliement à Jean-Luc Mélenchon",
+   "accroche": "Les militants écologistes valident le ralliement à Jean-Luc Mélenchon",
+   "essentiel": "Pour la présidentielle en France, les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature. 67% des adhérents écologistes approuvent la coalition avec La France insoumise et Jean-Luc Mélenchon. Quatre médias en parlent : L'Obs, France 24, RFI et Public Sénat.",
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Mélenchon 17–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ],
+   "chiffre": {
+    "valeur": "67",
+    "unite": "%"
+   }
   },
   {
    "medias": 3,
@@ -946,73 +1123,6 @@
    "rubrique": "Justice"
   },
   {
-   "medias": 3,
-   "mediasDistincts": 3,
-   "sources": [
-    "L'Obs",
-    "RFI",
-    "Public Sénat"
-   ],
-   "derniere": "2026-12-13T12:51:35.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "LFI",
-     "ECO"
-    ],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : les militants écologistes approuvent à 67 % le ralliement à Mélenchon",
-     "url": "https://www.nouvelobs.com/politique/20261213.OBS220035/les-militants-ecologistes-approuvent-a-67-le-ralliement-a-melenchon-tondelier-retire-sa-candidature.html",
-     "media": "L'Obs",
-     "date": "2026-12-13T12:51:35.000Z"
-    },
-    {
-     "titre": "Présidentielle en France: les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
-     "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
-     "media": "RFI",
-     "date": "2026-12-13T09:26:59.000Z"
-    },
-    {
-     "titre": "Présidentielle : 67% des adhérents écologistes approuvent la coalition avec LFI et Jean-Luc Mélenchon",
-     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
-     "media": "Public Sénat",
-     "date": "2026-12-13T09:07:39.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Présidentielle 2027 : Jean-Luc Mélenchon (La France insoumise)",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Les militants écologistes valident le ralliement à Jean-Luc Mélenchon",
-   "accroche": "Les militants écologistes valident le ralliement à Jean-Luc Mélenchon",
-   "essentiel": "Pour la présidentielle en France, les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature. 67% des adhérents écologistes approuvent la coalition avec La France insoumise et Jean-Luc Mélenchon. Trois médias en parlent : L'Obs, RFI et Public Sénat.",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Mélenchon 17–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ],
-   "chiffre": {
-    "valeur": "67",
-    "unite": "%"
-   }
-  },
-  {
    "medias": 5,
    "mediasDistincts": 2,
    "sources": [
@@ -1074,51 +1184,6 @@
     "origine": "recoupement"
    },
    "rubrique": "Justice"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "Europe 1",
-    "Libération"
-   ],
-   "derniere": "2026-12-16T13:36:42.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [
-     "RN"
-    ],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Le RN impose sa présence à l’hommage national à Ginette Kolinka : quels sont les précédents ?",
-     "url": "https://www.liberation.fr/checknews/le-rn-impose-sa-presence-a-lhommage-national-a-ginette-kolinka-quels-sont-les-precedents-20261215_LMN2M3ADBJBQRI3XSNYH2ABIWI/",
-     "media": "Libération",
-     "date": "2026-12-15T15:58:41.000Z"
-    },
-    {
-     "titre": "Hommage national à Ginette Kolinka : malgré la polémique, le RN défend sa présence",
-     "url": "https://www.europe1.fr/politique/hommage-national-a-ginette-kolinka-malgre-la-polemique-le-rn-defend-sa-presence-1259489?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-16T13:36:42.000Z"
-    },
-    {
-     "titre": "Le RN s’impose malgré tout à la cérémonie en l’honneur de Ginette Kolinka : «La famille pouvait décliner un hommage national»",
-     "url": "https://www.liberation.fr/politique/le-rn-simpose-malgre-tout-a-la-ceremonie-en-lhonneur-de-ginette-kolinka-la-famille-pouvait-decliner-un-hommage-national-20261215_ECRBKIO3SRDNRNW6QLGUQJ225Y/",
-     "media": "Libération",
-     "date": "2026-12-15T11:17:24.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Hommage national",
-    "origine": "recoupement"
-   },
-   "fait": "Le Rassemblement national impose sa présence à l’hommage national à Ginette Kolinka : quels sont les précédents ?",
-   "accroche": "Le Rassemblement national impose sa présence à l’hommage national à Ginette Kolinka : quels sont les précédents ?",
-   "essentiel": "Le Rassemblement national impose sa présence à l’hommage national à Ginette Kolinka : quels sont les précédents ? Deux médias en parlent : Libération et Europe 1.",
-   "rubrique": "Politique"
   },
   {
    "medias": 2,
@@ -1226,49 +1291,6 @@
      "source": "Commission des sondages (notice Harris)"
     }
    ]
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "Europe 1",
-    "Sud Ouest"
-   ],
-   "derniere": "2026-12-16T12:02:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget de la Sécu : échec de nouvelles motions de censure à l'Assemblée, le texte adopté en nouvelle lecture",
-     "url": "https://www.europe1.fr/politique/budget-de-la-secu-echec-de-nouvelles-motions-de-censure-a-lassemblee-le-texte-adopte-en-nouvelle-lecture-1259423?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-16T11:51:00.000Z"
-    },
-    {
-     "titre": "En direct - Budget de la sécu 2027 : le texte adopté par les députés après l'échec de nouvelles motions de censure",
-     "url": "https://www.europe1.fr/politique/en-direct-budget-de-la-secu-2027-le-texte-adopte-par-les-deputes-apres-lechec-de-nouvelles-motions-de-censure-1259426?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-16T12:02:00.000Z"
-    },
-    {
-     "titre": "DIRECT. Budget 2027 : échec des nouvelles motions de censure, budget de la Sécu adopté en nouvelle lecture... Suivez la nouvelle journée marathon ce mercredi",
-     "url": "https://www.sudouest.fr/economie/finances/direct-budget-2027-motions-de-censure-nouveaux-49-3-suivez-la-nouvelle-journee-marathon-mercredi-16-decembre-avant-l-adoption-definitive-prevue-vendredi-31938113.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-16T09:10:12.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Finances publiques : vote sur les finances publiques",
-    "origine": "regles"
-   },
-   "fait": "Budget de la sécu 2027 : le texte adopté par les députés après l'échec de nouvelles vote pour renverser le Gouvernement",
-   "accroche": "Budget de la sécu 2027 : le texte adopté par les députés après l'échec de nouvelles vote pour renverser le Gouvernement",
-   "essentiel": "Budget de la Sécu : échec de nouvelles vote pour renverser le Gouvernement à l'Assemblée, le texte adopté lors d'un nouvel examen du texte. Deux médias en parlent : Europe 1 et Sud Ouest.",
-   "rubrique": "Budget"
   },
   {
    "medias": 2,
@@ -1477,68 +1499,49 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "Le Monde",
-    "Libération"
+    "Libération",
+    "France 24"
    ],
-   "derniere": "2026-12-16T05:22:13.000Z",
+   "derniere": "2026-12-16T06:00:00.000Z",
    "illustration": {
     "personnes": [
      {
-      "nom": "Marine Tondelier",
-      "photo": "photos/personnalites/marine-tondelier.jpg",
-      "photoHd": "photos/personnalites/hd/marine-tondelier.jpg",
-      "parti": "ECO",
-      "credit": "Greenbox, CC BY-SA 4.0, Wikimedia Commons"
-     },
-     {
-      "nom": "Clémence Guetté",
-      "photo": "photos/deputes/PA795310.jpg",
-      "photoHd": "photos/deputes/hd/PA795310.jpg",
-      "parti": "LFI",
-      "lien": "#depute-PA795310",
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
       "credit": "Assemblée nationale"
      }
     ],
-    "partis": [
-     "RN",
-     "LFI"
-    ],
+    "partis": [],
     "theme": "election",
     "vignette": "election"
    },
    "articles": [
     {
-     "titre": "Présidentielle 2027 : à Lille, Marine Tondelier s’affiche pour la première fois avec LFI",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/16/presidentielle-2027-a-lille-marine-tondelier-s-affiche-pour-la-premiere-fois-avec-la-france-insoumise_6822146_823448.html",
-     "media": "Le Monde",
-     "date": "2026-12-16T05:22:13.000Z"
+     "titre": "Recours judiciaires de Marine Le Pen : QPC, nouvelle audience… Les différents scénarios d’ici à la présidentielle",
+     "url": "https://www.liberation.fr/politique/recours-judiciaires-de-marine-le-pen-qpc-nouvelle-audience-les-differents-scenarios-dici-a-la-presidentielle-20261215_MKKXWTNH3RHLLJEKA7FXTEV54M/",
+     "media": "Libération",
+     "date": "2026-12-16T06:00:00.000Z"
     },
     {
-     "titre": "LFI-Ecologistes : à Lille, Marine Tondelier et Clémence Guetté mettent en scène leur front commun contre le RN",
-     "url": "https://www.liberation.fr/politique/elections/lfi-ecologistes-a-lille-marine-tondelier-et-clemence-guette-mettent-en-scene-leur-front-commun-contre-le-rn-20261215_77O7EEUPNVEXLNNIAITCJXNATU/",
-     "media": "Libération",
-     "date": "2026-12-15T21:06:54.000Z"
+     "titre": "Recours judiciaires de Le Pen : les scénarios possibles d'ici la présidentielle",
+     "url": "https://www.france24.com/fr/france/20261215-recours-judiciaires-de-le-pen-les-sc%C3%A9narios-possibles-d-ici-la-pr%C3%A9sidentielle",
+     "media": "France 24",
+     "date": "2026-12-15T09:23:40.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Marine Tondelier (Écologistes) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Recours judiciaires",
+    "origine": "recoupement"
    },
-   "fait": "À Lille, Marine Tondelier s’affiche pour la première fois avec La France insoumise",
-   "accroche": "À Lille, Marine Tondelier s’affiche pour la première fois avec La France insoumise",
-   "essentiel": "À Lille, Marine Tondelier s’affiche pour la première fois avec La France insoumise. À Lille, Marine Tondelier et Clémence Guetté mettent en scène leur front commun contre le Rassemblement national. Deux médias en parlent : Le Monde et Libération.",
    "rubrique": "Élysée 2027",
    "contexte": [
     {
      "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Tondelier 1 %",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Pen 31–33 %",
      "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Marine Tondelier : secrétaire nationale des Écologistes · Clémence Guetté : députée LFI (Val-de-Marne)",
-     "source": "Wikipédia (infobox du parti)"
     }
    ]
   },
@@ -2301,6 +2304,85 @@
    ]
   },
   {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "France Médias Monde"
+   ],
+   "derniere": "2026-12-14T17:26:48.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "France: l'Arcom inflige à la chaîne CNews deux amendes record d'un montant total de 650 000 euros",
+     "url": "https://www.rfi.fr/fr/france/20261214-france-l-arcom-inflige-%C3%A0-la-cha%C3%AEne-cnews-deux-amendes-record-d-un-montant-total-de-650-000-euros",
+     "media": "RFI",
+     "date": "2026-12-14T17:26:48.000Z"
+    },
+    {
+     "titre": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\"",
+     "url": "https://www.france24.com/fr/france/20261214-l-arcom-inflige-deux-amendes-record-%C3%A0-cnews-pour-incitation-%C3%A0-la-haine-et-manque-d-honn%C3%AAtet%C3%A9",
+     "media": "France 24",
+     "date": "2026-12-14T17:13:43.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Deux amendes record",
+    "origine": "recoupement"
+   },
+   "accroche": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\"",
+   "essentiel": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\". Deux médias en parlent : RFI et France 24.",
+   "fait": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\"",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-16T13:38:36.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Manuel Bompard",
+      "photo": "photos/deputes/PA793444.jpg",
+      "photoHd": "photos/deputes/hd/PA793444.jpg",
+      "parti": "LFI",
+      "lien": "#depute-PA793444",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "DIRECT. Dates de la présidentielle: Manuel Bompard dénonce le \"flou entretenu par le gouvernement\" à quatre mois du scrutin",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
+     "media": "BFMTV",
+     "date": "2026-12-16T13:38:36.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Manuel Bompard : déclaration sur la présidentielle de 2027",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Manuel Bompard : coordinateur national de La France insoumise",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
@@ -2446,35 +2528,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "L'Obs"
-   ],
-   "derniere": "2026-12-16T13:19:24.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget 2027 : le budget de la Sécurité sociale adopté après le rejet de deux nouvelles motions de censure",
-     "url": "https://www.nouvelobs.com/politique/20261216.OBS243330/budget-2027-le-budget-de-la-securite-sociale-adopte-apres-le-rejet-de-deux-nouvelles-motions-de-censure.html",
-     "media": "L'Obs",
-     "date": "2026-12-16T13:19:24.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
-   },
-   "fait": "Le budget de la Sécurité sociale adopté après le rejet de deux nouvelles vote pour renverser le Gouvernement",
-   "accroche": "Le budget de la Sécurité sociale adopté après le rejet de deux nouvelles vote pour renverser le Gouvernement",
-   "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "La Dépêche"
    ],
    "derniere": "2026-12-16T13:11:55.000Z",
@@ -2562,6 +2615,44 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "L'Humanité"
+   ],
+   "derniere": "2026-12-16T12:58:38.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Rodolphe Saadé entre au capital de Doctolib : la santé livrée au privé, David Lisnard approuve",
+     "url": "https://www.humanite.fr/politique/le-billet-de-maurice-ulrich/rodolphe-saade-entre-au-capital-de-doctolib-la-sante-livree-au-prive-david-lisnard-approuve",
+     "media": "L'Humanité",
+     "date": "2026-12-16T12:58:38.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "David Lisnard : ce qu'il faut savoir sur la santé publique",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "La santé livrée au privé, David Lisnard approuve",
+   "accroche": "La santé livrée au privé, David Lisnard approuve",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Le Dauphiné libéré"
    ],
    "derniere": "2026-12-16T12:55:00.000Z",
@@ -2586,6 +2677,44 @@
    "fait": "Les subventions passées à la loupe lors du conseil municipal",
    "accroche": "Les subventions passées à la loupe lors du conseil municipal",
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "France 24"
+   ],
+   "derniere": "2026-12-16T12:45:35.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Raphaël Glucksmann",
+      "photo": "photos/personnalites/raphael-glucksmann.jpg",
+      "photoHd": "photos/personnalites/hd/raphael-glucksmann.jpg",
+      "parti": "PP",
+      "credit": "Librairie Mollat, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [
+     "LFI"
+    ],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Manuel Valls : \"J'aime la clarté de Raphaël Glucksmann vis-à-vis de LFI\"",
+     "url": "https://www.france24.com/fr/%C3%A9missions/mardi-politique/20261216-manuel-valls-j-aime-la-clart%C3%A9-de-rapha%C3%ABl-glucksmann-vis-%C3%A0-vis-de-lfi",
+     "media": "France 24",
+     "date": "2026-12-16T12:45:35.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Manuel Valls : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2796,6 +2925,61 @@
    "fait": "Budget 2027 : Comment le Sénat pourrait se venger en faisant barrage à la règle d'or voulue par Emmanuel Macron",
    "accroche": "Budget 2027 : Comment le Sénat pourrait se venger en faisant barrage à la règle d'or voulue par Emmanuel Macron",
    "rubrique": "Budget"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-16T12:09:57.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Guillaume Garot",
+      "photo": "photos/deputes/PA333285.jpg",
+      "parti": "SOC",
+      "lien": "#depute-PA333285",
+      "credit": "Assemblée nationale"
+     },
+     {
+      "nom": "Raphaël Glucksmann",
+      "photo": "photos/personnalites/raphael-glucksmann.jpg",
+      "photoHd": "photos/personnalites/hd/raphael-glucksmann.jpg",
+      "parti": "PP",
+      "credit": "Librairie Mollat, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [
+     "SOC"
+    ],
+    "theme": "assemblee",
+    "vignette": "assemblee"
+   },
+   "articles": [
+    {
+     "titre": "\"La dynamique [à gauche] est du côté de Raphaël Glucksmann\", martèle Guillaume Garot, député PS de Mayenne",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-dynamique-a-gauche-est-du-cote-de-raphael-glucksmann-martele-guillaume-garot-depute-ps-de-mayenne_VN-202612160445.html",
+     "media": "BFMTV",
+     "date": "2026-12-16T12:09:57.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Guillaume Garot (Parti socialiste) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Martèle Guillaume Garot, député Parti socialiste de Mayenne",
+   "accroche": "Martèle Guillaume Garot, député Parti socialiste de Mayenne",
+   "rubrique": "Assemblée nationale",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Guillaume Garot : député SOC (Mayenne)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -3092,35 +3276,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-16T11:40:45.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "DIRECT. Budget 2027: nouvel échec des deux motions de censure déposées par les groupes de gauche à l'Assemblée nationale",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
-     "media": "BFMTV",
-     "date": "2026-12-16T11:40:45.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
-   },
-   "fait": "Nouvel échec des deux vote pour renverser le Gouvernement, déposées par les groupes de gauche à l'Assemblée nationale",
-   "accroche": "Nouvel échec des deux vote pour renverser le Gouvernement, déposées par les groupes de gauche à l'Assemblée nationale",
-   "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "L'Obs"
    ],
    "derniere": "2026-12-16T11:33:57.000Z",
@@ -3267,8 +3422,8 @@
    },
    "articles": [
     {
-     "titre": "Enquêter sur les gauches: «Mediapart» répond à vos questions",
-     "url": "https://www.mediapart.fr/journal/france/161226/enqueter-sur-les-gauches-mediapart-repond-vos-questions",
+     "titre": "Enquêter sur les gauches: «Mediapart» a répondu à vos questions",
+     "url": "https://www.mediapart.fr/journal/france/161226/enqueter-sur-les-gauches-mediapart-repondu-vos-questions",
      "media": "Mediapart",
      "date": "2026-12-16T11:29:54.000Z"
     }
@@ -3533,8 +3688,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "National",
-    "origine": "dossier"
+    "titre": "Hautes-Alpes : actualité locale",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Élysée 2027"
   },
@@ -3759,50 +3915,6 @@
    "illustration": {
     "personnes": [
      {
-      "nom": "Bruno Retailleau",
-      "photo": "photos/senateurs/04033B.jpg",
-      "photoHd": "photos/senateurs/hd/04033B.jpg",
-      "parti": "LR",
-      "lien": "#senateur-04033B",
-      "credit": "Sénat"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Bruno Retailleau",
-     "url": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
-     "media": "BFMTV",
-     "date": "2026-12-16T10:25:14.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Bruno Retailleau (Les Républicains) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Bruno Retailleau : président des Républicains",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-16T10:25:14.000Z",
-   "illustration": {
-    "personnes": [
-     {
       "nom": "Marine Le Pen",
       "photo": "photos/deputes/PA720614.jpg",
       "photoHd": "photos/deputes/hd/PA720614.jpg",
@@ -3920,6 +4032,50 @@
     {
      "type": "personnes",
      "texte": "Gabriel Attal : secrétaire général de Renaissance",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-16T10:25:14.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Bruno Retailleau",
+      "photo": "photos/senateurs/04033B.jpg",
+      "photoHd": "photos/senateurs/hd/04033B.jpg",
+      "parti": "LR",
+      "lien": "#senateur-04033B",
+      "credit": "Sénat"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Bruno Retailleau",
+     "url": "https://www.bfmtv.com/politique/gouvernement/bruno-retailleau_DN-202410030418.html",
+     "media": "BFMTV",
+     "date": "2026-12-16T10:25:14.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Bruno Retailleau (Les Républicains) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Bruno Retailleau : président des Républicains",
      "source": "Wikipédia (infobox du parti)"
     }
    ]
@@ -4970,6 +5126,36 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "France 24"
+   ],
+   "derniere": "2026-12-16T09:29:02.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "L'actrice Lise Graf, l'une des dernières médaillées de la Résistance française, est morte",
+     "url": "https://www.france24.com/fr/france/20261216-lise-graf-deces-derniere-resistante-medaille-seconde-guerre-mondiale",
+     "media": "France 24",
+     "date": "2026-12-16T09:29:02.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "L'actrice Lise Graf, l'une des dernières médaillées de la Résistance française",
+   "accroche": "L'actrice Lise Graf, l'une des dernières médaillées de la Résistance française",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "BFMTV"
    ],
    "derniere": "2026-12-16T09:26:21.000Z",
@@ -5209,6 +5395,35 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "France 24"
+   ],
+   "derniere": "2026-12-16T09:02:28.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Des sites de médias imités pour diffuser des intox sur les candidats à la présidentielle",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-des-sites-de-m%C3%A9dias-imit%C3%A9s-pour-diffuser-des-intox-sur-les-candidats-%C3%A0-la-pr%C3%A9sidentielle",
+     "media": "France 24",
+     "date": "2026-12-16T09:02:28.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Présidentielle 2027 : ce que disent les médias",
+    "origine": "regles"
+   },
+   "fait": "Des sites de médias imités pour diffuser des intox sur les candidats",
+   "accroche": "Des sites de médias imités pour diffuser des intox sur les candidats",
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "L'Obs"
    ],
    "derniere": "2026-12-16T09:00:09.000Z",
@@ -5224,152 +5439,6 @@
      "url": "https://www.nouvelobs.com/politique/20261216.OBS242086/mais-comment-fait-donc-la-droite-pour-ignorer-que-nicolas-sarkozy-est-un-multidelinquant.html",
      "media": "L'Obs",
      "date": "2026-12-16T09:00:09.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-12-16T09:00:06.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Le « gender gap » ou cette propension des femmes à voter plus à gauche que les hommes, particulièrement marqué chez les jeunes",
-     "url": "https://www.lemonde.fr/idees/article/2026/12/16/le-gender-gap-ou-cette-propension-des-femmes-a-voter-plus-a-gauche-que-les-hommes-particulierement-marque-chez-les-jeunes_6822168_3232.html",
-     "media": "Le Monde",
-     "date": "2026-12-16T09:00:06.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Le « gender gap » ou cette propension des femmes à voter plus à gauche que les hommes",
-   "accroche": "Le « gender gap » ou cette propension des femmes à voter plus à gauche que les hommes",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Nice-Matin"
-   ],
-   "derniere": "2026-12-16T08:26:09.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "« Il y avait une vision très court-termiste et irresponsable » : le maire du Lavandou critique (encore) son prédécesseur… qui lui répond vertement",
-     "url": "https://www.nicematin.com/societe/il-y-avait-une-vision-tres-court-termiste-et-irresponsable-le-maire-du-lavandou-critique-encore-son-predecesseur-qui-lui-repond-vertement-10775934",
-     "media": "Nice-Matin",
-     "date": "2026-12-16T08:26:09.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Vie locale : réponse sur la vie locale",
-    "origine": "regles"
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-16T08:21:28.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     },
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027: l'avocat et essayiste Richard Malka assume qu'il \"voterait blanc\" en cas de second tour entre Jean-Luc Mélenchon et Marine Le Pen",
-     "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-presidentielle-2027-l-avocat-et-essayiste-richard-malka-assume-qu-il-voterait-blanc-en-cas-de-second-tour-entre-jean-luc-melenchon-et-marine-le-pen_VN-202612160287.html",
-     "media": "BFMTV",
-     "date": "2026-12-16T08:21:28.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Présidentielle 2027 : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Pen 31–33 %, Mélenchon 17–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-16T08:20:02.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Accusations d'antisémitisme visant Jean-Luc Mélenchon: \"Qui peut croire qu'il a appuyé sur un bouton par erreur?\", questionne l'avocat et et essayiste Richard Malka",
-     "url": "https://www.bfmtv.com/politique/la-france-insoumise/video-accusations-d-antisemitisme-visant-jean-luc-melenchon-qui-peut-croire-qu-il-a-appuye-sur-un-bouton-par-erreur-questionne-l-avocat-et-et-essayiste-richard-malka_VN-202612160282.html",
-     "media": "BFMTV",
-     "date": "2026-12-16T08:20:02.000Z",
-     "video": true
     }
    ],
    "titrePropre": {
