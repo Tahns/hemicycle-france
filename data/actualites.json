@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-12-16T21:15:49.945Z",
+ "lastUpdated": "2026-12-16T21:20:53.515Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
    "nom": "franceinfo",
    "site": "https://www.francetvinfo.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "Le Monde",
@@ -45,12 +45,12 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "RFI",
    "site": "https://www.rfi.fr/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "L'Express",
@@ -160,10 +160,9 @@
    ],
    "medias": [
     "Libération",
-    "BFMTV",
     "La Dépêche",
+    "BFMTV",
     "Sud Ouest",
-    "RFI",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
@@ -174,20 +173,18 @@
     "Le Monde",
     "L'Express",
     "Le Figaro",
-    "France 24",
     "Europe 1",
     "Nice-Matin",
     "20 Minutes",
     "Le JDD",
     "Public Sénat"
    ],
-   "mediasDistincts": 16,
+   "mediasDistincts": 15,
    "sources": [
     "Libération",
-    "BFMTV",
     "La Dépêche",
+    "BFMTV",
     "Sud Ouest",
-    "France Médias Monde",
     "EBRA",
     "L'Humanité",
     "L'Obs",
@@ -200,14 +197,20 @@
     "20 Minutes",
     "Public Sénat"
    ],
-   "nb": 101,
-   "derniere": "2026-12-16T21:12:11.000Z",
+   "nb": 88,
+   "derniere": "2026-12-16T21:14:06.000Z",
    "articles": [
     {
      "media": "Libération",
      "titre": "EN DIRECT – Présidentielle 2027 : la Cour de cassation rejette la QPC de Marine Le Pen",
      "url": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
-     "date": "2026-12-16T21:12:11.000Z"
+     "date": "2026-12-16T21:14:06.000Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "DIRECT. Présidentielle 2027 : Sébastien Lecornu déclenche ses deux derniers 49.3 pour faire adopter les budgets",
+     "url": "https://www.ladepeche.fr/2026/12/16/direct-presidentielle-2027-lavenir-de-marine-le-pen-se-joue-t-il-ce-mercredi-la-cour-de-cassation-va-rendre-une-decision-cruciale-13705891.php",
+     "date": "2026-12-16T21:13:51.000Z"
     },
     {
      "media": "BFMTV",
@@ -217,22 +220,10 @@
      "video": true
     },
     {
-     "media": "La Dépêche",
-     "titre": "DIRECT. Présidentielle 2027 : Sébastien Lecornu déclenche ses deux derniers 49.3 pour faire adopter les budgets",
-     "url": "https://www.ladepeche.fr/2026/12/16/direct-presidentielle-2027-lavenir-de-marine-le-pen-se-joue-t-il-ce-mercredi-la-cour-de-cassation-va-rendre-une-decision-cruciale-13705891.php",
-     "date": "2026-12-16T20:52:38.000Z"
-    },
-    {
      "media": "Sud Ouest",
      "titre": "Présidentielle 2027 : la Cour de cassation rejette la demande de Marine Le Pen, audience au fond le 4 mars",
      "url": "https://www.sudouest.fr/politique/marine-le-pen/presidentielle-2027-la-cour-de-cassation-rejette-la-demande-de-marine-le-pen-audience-au-fond-le-4-mars-31948369.php",
      "date": "2026-12-16T20:45:24.000Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "France: la QPC de Marine Le Pen rejetée, la candidate verra son pourvoi en cassation examiné le 4 mars 2027",
-     "url": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars",
-     "date": "2026-12-16T20:38:33.000Z"
     },
     {
      "media": "Le Progrès",
@@ -295,12 +286,6 @@
      "date": "2026-12-16T15:57:55.000Z"
     },
     {
-     "media": "France 24",
-     "titre": "Présidentielle 2027 : la France menacée par la multiplication des ingérences russes",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-pr%C3%A9sidentielle-2027-la-france-menac%C3%A9e-par-la-multiplication-des-ing%C3%A9rences-russes",
-     "date": "2026-12-16T15:16:42.000Z"
-    },
-    {
      "media": "Europe 1",
      "titre": "Présidentielle 2027 : Marine Le Pen prête à faire «campagne avec un boulet au pied» s'il «s'agit de sauver» la France",
      "url": "https://www.europe1.fr/politique/presidentielle-2027-marine-le-pen-prete-a-faire-campagne-avec-un-boulet-au-pied-sil-sagit-de-sauver-la-france-1259519?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
@@ -333,13 +318,166 @@
    ]
   },
   {
+   "id": "cassation",
+   "titre": "Cassation",
+   "motifs": [
+    "cassation",
+    "justice",
+    "audience",
+    "assistants"
+   ],
+   "medias": [
+    "Libération",
+    "Mediapart",
+    "BFMTV",
+    "L'Obs",
+    "La Dépêche",
+    "Sud Ouest",
+    "Public Sénat",
+    "Le Progrès",
+    "Dernières Nouvelles d'Alsace",
+    "Le Dauphiné libéré",
+    "L'Est républicain",
+    "Europe 1",
+    "Le Monde",
+    "L'Humanité",
+    "Le Figaro",
+    "Nice-Matin",
+    "20 Minutes"
+   ],
+   "mediasDistincts": 14,
+   "sources": [
+    "Libération",
+    "Mediapart",
+    "BFMTV",
+    "L'Obs",
+    "La Dépêche",
+    "Sud Ouest",
+    "Public Sénat",
+    "EBRA",
+    "Europe 1",
+    "Le Monde",
+    "L'Humanité",
+    "Le Figaro",
+    "Nice-Matin",
+    "20 Minutes"
+   ],
+   "nb": 37,
+   "derniere": "2026-12-16T21:14:06.000Z",
+   "articles": [
+    {
+     "media": "Libération",
+     "titre": "EN DIRECT – Présidentielle 2027 : la Cour de cassation rejette la QPC de Marine Le Pen",
+     "url": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
+     "date": "2026-12-16T21:14:06.000Z"
+    },
+    {
+     "media": "Mediapart",
+     "titre": "Entre Lisnard et la justice, Marine Le Pen fait campagne en terrain miné",
+     "url": "https://www.mediapart.fr/journal/politique/161226/entre-lisnard-et-la-justice-marine-le-pen-fait-campagne-en-terrain-mine",
+     "date": "2026-12-16T21:10:15.000Z"
+    },
+    {
+     "media": "BFMTV",
+     "titre": "La Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite-de-marine-le-pen_VN-202612160856.html",
+     "date": "2026-12-16T21:03:04.000Z",
+     "video": true
+    },
+    {
+     "media": "L'Obs",
+     "titre": "Marine Le Pen et le boulet de son pourvoi en cassation : pourquoi le calendrier demeure à hauts risques pour elle",
+     "url": "https://www.nouvelobs.com/justice/20261216.OBS245565/marine-le-pen-et-le-boulet-de-son-pourvoi-en-cassation-pourquoi-le-calendrier-demeure-a-hauts-risques-pour-elle.html",
+     "date": "2026-12-16T20:53:09.000Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "Procès du RN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation, une audience se tiendra le 4 mars",
+     "url": "https://www.ladepeche.fr/2026/12/16/proces-du-rn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation-une-audience-se-tiendra-le-4-mars-13707117.php",
+     "date": "2026-12-16T20:49:11.000Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Présidentielle 2027 : la Cour de cassation rejette la demande de Marine Le Pen, audience au fond le 4 mars",
+     "url": "https://www.sudouest.fr/politique/marine-le-pen/presidentielle-2027-la-cour-de-cassation-rejette-la-demande-de-marine-le-pen-audience-au-fond-le-4-mars-31948369.php",
+     "date": "2026-12-16T20:45:24.000Z"
+    },
+    {
+     "media": "Public Sénat",
+     "titre": "Affaire des assistants parlementaires du FN : la Cour de cassation rejette la question prioritaire de constitutionnalité",
+     "url": "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite",
+     "date": "2026-12-16T20:41:37.000Z"
+    },
+    {
+     "media": "Le Progrès",
+     "titre": "Justice. La Cour de cassation refuse de transmettre les QPC déposées par Marine Le Pen, audience programmée le 4 mars",
+     "url": "https://www.leprogres.fr/politique/2026/12/16/la-cour-de-cassation-refuse-de-transmettre-les-qpc-deposees-par-marine-le-pen-audience-programmee-le-4-mars",
+     "date": "2026-12-16T20:35:00.000Z"
+    },
+    {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Justice. La Cour de cassation refuse de transmettre les QPC déposées par Marine Le Pen, audience programmée le 4 mars",
+     "url": "https://www.dna.fr/politique/2026/12/16/la-cour-de-cassation-refuse-de-transmettre-les-qpc-deposees-par-marine-le-pen-audience-programmee-le-4-mars",
+     "date": "2026-12-16T20:35:00.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Justice. La Cour de cassation refuse de transmettre les QPC déposées par Marine Le Pen, audience programmée le 4 mars",
+     "url": "https://www.ledauphine.com/politique/2026/12/16/la-cour-de-cassation-refuse-de-transmettre-les-qpc-deposees-par-marine-le-pen-audience-programmee-le-4-mars",
+     "date": "2026-12-16T20:35:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Justice. La Cour de cassation refuse de transmettre les QPC déposées par Marine Le Pen, audience programmée le 4 mars",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/16/la-cour-de-cassation-refuse-de-transmettre-les-qpc-deposees-par-marine-le-pen-audience-programmee-le-4-mars",
+     "date": "2026-12-16T20:35:00.000Z"
+    },
+    {
+     "media": "Europe 1",
+     "titre": "La Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen, son pourvoi examiné le 4 mars 2027",
+     "url": "https://www.europe1.fr/politique/la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite-de-marine-le-pen-son-pourvoi-examine-le-4-mars-2027-1259777?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "date": "2026-12-16T20:34:59.000Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html",
+     "date": "2026-12-16T20:34:46.000Z"
+    },
+    {
+     "media": "L'Humanité",
+     "titre": "Le mensonge de Le Pen sur les communistes et Pétain pour justifier la présence du RN à la cérémonie pour Ginette Kolinka",
+     "url": "https://www.humanite.fr/politique/2e-guerre-mondiale/le-mensonge-de-le-pen-sur-les-communistes-et-petain-pour-justifier-la-presence-du-rn-a-la-ceremonie-pour-ginette-kolinka",
+     "date": "2026-12-16T20:17:06.000Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Malgré l’opposition de la famille, pourquoi le RN peut-il assister à l’hommage national à Ginette Kolinka ?",
+     "url": "https://www.lefigaro.fr/politique/malgre-l-opposition-de-la-famille-pourquoi-le-rn-peut-il-assister-a-l-hommage-national-a-ginette-kolinka-20261216",
+     "date": "2026-12-16T18:11:18.000Z"
+    },
+    {
+     "media": "Nice-Matin",
+     "titre": "Assistants d’eurodéputés RN : pourquoi la décision de la Cour de cassation attendue ce mercredi sera déterminante pour Marine Le Pen",
+     "url": "https://www.nicematin.com/societe/justice/assistants-d-eurodeputes-rn-pourquoi-la-decision-de-la-cour-de-cassation-attendue-ce-mercredi-sera-determinante-pour-marine-le-pen-10776533",
+     "date": "2026-12-16T07:42:05.000Z"
+    },
+    {
+     "media": "20 Minutes",
+     "titre": "Marine Le Pen : Ce qu’implique la question prioritaire de constitutionnalité pour la candidate du RN",
+     "url": "https://www.20minutes.fr/politique/4270356-20261216-marine-pen-candidate-peut-sauver-candidature-grace-question-prioritaire-constitutionnalite?at_medium=display&at_campaign=149",
+     "date": "2026-12-16T06:36:20.000Z"
+    }
+   ]
+  },
+  {
    "id": "budget",
    "titre": "Budget",
    "motifs": [
     "budget",
-    "active",
     "dénonce",
-    "colère"
+    "active",
+    "censure"
    ],
    "medias": [
     "La Dépêche",
@@ -357,11 +495,9 @@
     "Le JDD",
     "Nice-Matin",
     "Europe 1",
-    "France 24",
-    "RFI",
     "L'Express"
    ],
-   "mediasDistincts": 13,
+   "mediasDistincts": 12,
    "sources": [
     "La Dépêche",
     "BFMTV",
@@ -374,17 +510,16 @@
     "20 Minutes",
     "Groupe Bolloré",
     "Nice-Matin",
-    "France Médias Monde",
     "L'Express"
    ],
-   "nb": 46,
-   "derniere": "2026-12-16T20:52:38.000Z",
+   "nb": 42,
+   "derniere": "2026-12-16T21:13:51.000Z",
    "articles": [
     {
      "media": "La Dépêche",
      "titre": "DIRECT. Présidentielle 2027 : Sébastien Lecornu déclenche ses deux derniers 49.3 pour faire adopter les budgets",
      "url": "https://www.ladepeche.fr/2026/12/16/direct-presidentielle-2027-lavenir-de-marine-le-pen-se-joue-t-il-ce-mercredi-la-cour-de-cassation-va-rendre-une-decision-cruciale-13705891.php",
-     "date": "2026-12-16T20:52:38.000Z"
+     "date": "2026-12-16T21:13:51.000Z"
     },
     {
      "media": "BFMTV",
@@ -472,198 +607,25 @@
      "date": "2026-12-16T12:02:00.000Z"
     },
     {
-     "media": "France 24",
-     "titre": "Sébastien Lecornu active les deux derniers 49.3 pour l'adoption définitive du budget 2027",
-     "url": "https://www.france24.com/fr/france/20261216-france-budget-securit%C3%A9-sociale-adopte-nouvelle-lecture-apr%C3%A8s-echec-motions-censure",
-     "date": "2026-12-16T11:54:24.000Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "Le vote Le Pen est-il encore un vote de colère?",
-     "url": "https://www.rfi.fr/fr/podcasts/d%C3%A9bat-du-jour/20261215-le-vote-le-pen-est-il-encore-un-vote-de-col%C3%A8re",
-     "date": "2026-12-15T16:49:20.000Z"
-    },
-    {
      "media": "L'Express",
      "titre": "Budget 2027 : entreprises et retraités, les grands perdants de la copie finale",
      "url": "https://www.lexpress.fr/politique/budget-2027-entreprises-et-retraites-les-grands-perdants-de-la-copie-finale-IQQEVG3POBDO5B6OAZVIZFDNO4/",
      "date": "2026-12-15T08:46:44.000Z"
     }
    ]
-  },
-  {
-   "id": "cassation",
-   "titre": "Cassation",
-   "motifs": [
-    "cassation",
-    "rejette",
-    "justice",
-    "audience"
-   ],
-   "medias": [
-    "Libération",
-    "Mediapart",
-    "BFMTV",
-    "L'Obs",
-    "La Dépêche",
-    "Sud Ouest",
-    "Public Sénat",
-    "RFI",
-    "Le Progrès",
-    "Dernières Nouvelles d'Alsace",
-    "Le Dauphiné libéré",
-    "L'Est républicain",
-    "Europe 1",
-    "Le Monde",
-    "L'Humanité",
-    "France 24",
-    "Nice-Matin",
-    "20 Minutes"
-   ],
-   "mediasDistincts": 14,
-   "sources": [
-    "Libération",
-    "Mediapart",
-    "BFMTV",
-    "L'Obs",
-    "La Dépêche",
-    "Sud Ouest",
-    "Public Sénat",
-    "France Médias Monde",
-    "EBRA",
-    "Europe 1",
-    "Le Monde",
-    "L'Humanité",
-    "Nice-Matin",
-    "20 Minutes"
-   ],
-   "nb": 45,
-   "derniere": "2026-12-16T21:12:11.000Z",
-   "articles": [
-    {
-     "media": "Libération",
-     "titre": "EN DIRECT – Présidentielle 2027 : la Cour de cassation rejette la QPC de Marine Le Pen",
-     "url": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
-     "date": "2026-12-16T21:12:11.000Z"
-    },
-    {
-     "media": "Mediapart",
-     "titre": "Entre Lisnard et la justice, Marine Le Pen fait campagne en terrain miné",
-     "url": "https://www.mediapart.fr/journal/politique/161226/entre-lisnard-et-la-justice-marine-le-pen-fait-campagne-en-terrain-mine",
-     "date": "2026-12-16T21:10:15.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "La Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite-de-marine-le-pen_VN-202612160856.html",
-     "date": "2026-12-16T21:03:04.000Z",
-     "video": true
-    },
-    {
-     "media": "L'Obs",
-     "titre": "Marine Le Pen et le boulet de son pourvoi en cassation : pourquoi le calendrier demeure à hauts risques pour elle",
-     "url": "https://www.nouvelobs.com/justice/20261216.OBS245565/marine-le-pen-et-le-boulet-de-son-pourvoi-en-cassation-pourquoi-le-calendrier-demeure-a-hauts-risques-pour-elle.html",
-     "date": "2026-12-16T20:53:09.000Z"
-    },
-    {
-     "media": "La Dépêche",
-     "titre": "Procès du RN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation, une audience se tiendra le 4 mars",
-     "url": "https://www.ladepeche.fr/2026/12/16/proces-du-rn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation-une-audience-se-tiendra-le-4-mars-13707117.php",
-     "date": "2026-12-16T20:49:11.000Z"
-    },
-    {
-     "media": "Sud Ouest",
-     "titre": "Présidentielle 2027 : la Cour de cassation rejette la demande de Marine Le Pen, audience au fond le 4 mars",
-     "url": "https://www.sudouest.fr/politique/marine-le-pen/presidentielle-2027-la-cour-de-cassation-rejette-la-demande-de-marine-le-pen-audience-au-fond-le-4-mars-31948369.php",
-     "date": "2026-12-16T20:45:24.000Z"
-    },
-    {
-     "media": "Public Sénat",
-     "titre": "Affaire des assistants parlementaires du FN : la Cour de cassation rejette la question prioritaire de constitutionnalité",
-     "url": "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite",
-     "date": "2026-12-16T20:41:37.000Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "France: la QPC de Marine Le Pen rejetée, la candidate verra son pourvoi en cassation examiné le 4 mars 2027",
-     "url": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars",
-     "date": "2026-12-16T20:38:33.000Z"
-    },
-    {
-     "media": "Le Progrès",
-     "titre": "Justice. La Cour de cassation refuse de transmettre les QPC déposées par Marine Le Pen, audience programmée le 4 mars",
-     "url": "https://www.leprogres.fr/politique/2026/12/16/la-cour-de-cassation-refuse-de-transmettre-les-qpc-deposees-par-marine-le-pen-audience-programmee-le-4-mars",
-     "date": "2026-12-16T20:35:00.000Z"
-    },
-    {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Justice. La Cour de cassation refuse de transmettre les QPC déposées par Marine Le Pen, audience programmée le 4 mars",
-     "url": "https://www.dna.fr/politique/2026/12/16/la-cour-de-cassation-refuse-de-transmettre-les-qpc-deposees-par-marine-le-pen-audience-programmee-le-4-mars",
-     "date": "2026-12-16T20:35:00.000Z"
-    },
-    {
-     "media": "Le Dauphiné libéré",
-     "titre": "Justice. La Cour de cassation refuse de transmettre les QPC déposées par Marine Le Pen, audience programmée le 4 mars",
-     "url": "https://www.ledauphine.com/politique/2026/12/16/la-cour-de-cassation-refuse-de-transmettre-les-qpc-deposees-par-marine-le-pen-audience-programmee-le-4-mars",
-     "date": "2026-12-16T20:35:00.000Z"
-    },
-    {
-     "media": "L'Est républicain",
-     "titre": "Justice. La Cour de cassation refuse de transmettre les QPC déposées par Marine Le Pen, audience programmée le 4 mars",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/16/la-cour-de-cassation-refuse-de-transmettre-les-qpc-deposees-par-marine-le-pen-audience-programmee-le-4-mars",
-     "date": "2026-12-16T20:35:00.000Z"
-    },
-    {
-     "media": "Europe 1",
-     "titre": "La Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen, son pourvoi examiné le 4 mars 2027",
-     "url": "https://www.europe1.fr/politique/la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite-de-marine-le-pen-son-pourvoi-examine-le-4-mars-2027-1259777?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "date": "2026-12-16T20:34:59.000Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
-     "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html",
-     "date": "2026-12-16T20:34:46.000Z"
-    },
-    {
-     "media": "L'Humanité",
-     "titre": "Le mensonge de Le Pen sur les communistes et Pétain pour justifier la présence du RN à la cérémonie pour Ginette Kolinka",
-     "url": "https://www.humanite.fr/politique/2e-guerre-mondiale/le-mensonge-de-le-pen-sur-les-communistes-et-petain-pour-justifier-la-presence-du-rn-a-la-ceremonie-pour-ginette-kolinka",
-     "date": "2026-12-16T20:17:06.000Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Marine Le Pen en cassation : retour sur l'affaire des parlementaires européens",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-marine-le-pen-en-cassation-retour-sur-l-affaire-des-parlementaires-europ%C3%A9ens",
-     "date": "2026-12-16T17:02:15.000Z"
-    },
-    {
-     "media": "Nice-Matin",
-     "titre": "Assistants d’eurodéputés RN : pourquoi la décision de la Cour de cassation attendue ce mercredi sera déterminante pour Marine Le Pen",
-     "url": "https://www.nicematin.com/societe/justice/assistants-d-eurodeputes-rn-pourquoi-la-decision-de-la-cour-de-cassation-attendue-ce-mercredi-sera-determinante-pour-marine-le-pen-10776533",
-     "date": "2026-12-16T07:42:05.000Z"
-    },
-    {
-     "media": "20 Minutes",
-     "titre": "Marine Le Pen : Ce qu’implique la question prioritaire de constitutionnalité pour la candidate du RN",
-     "url": "https://www.20minutes.fr/politique/4270356-20261216-marine-pen-candidate-peut-sauver-candidature-grace-question-prioritaire-constitutionnalite?at_medium=display&at_campaign=149",
-     "date": "2026-12-16T06:36:20.000Z"
-    }
-   ]
   }
  ],
  "sujets": [
   {
-   "medias": 5,
-   "mediasDistincts": 5,
+   "medias": 4,
+   "mediasDistincts": 4,
    "sources": [
     "La Dépêche",
     "L'Obs",
     "Le Monde",
-    "Europe 1",
-    "France 24"
+    "Europe 1"
    ],
-   "derniere": "2026-12-16T20:52:38.000Z",
+   "derniere": "2026-12-16T21:13:51.000Z",
    "illustration": {
     "personnes": [
      {
@@ -688,7 +650,7 @@
      "titre": "DIRECT. Présidentielle 2027 : Sébastien Lecornu déclenche ses deux derniers 49.3 pour faire adopter les budgets",
      "url": "https://www.ladepeche.fr/2026/12/16/direct-presidentielle-2027-lavenir-de-marine-le-pen-se-joue-t-il-ce-mercredi-la-cour-de-cassation-va-rendre-une-decision-cruciale-13705891.php",
      "media": "La Dépêche",
-     "date": "2026-12-16T20:52:38.000Z"
+     "date": "2026-12-16T21:13:51.000Z"
     },
     {
      "titre": "EN DIRECT, présidentielle 2027 : Sébastien Lecornu déclenche les deux derniers 49.3",
@@ -701,17 +663,11 @@
      "url": "https://www.europe1.fr/politique/en-direct-sebastien-lecornu-active-les-deux-derniers-493-pour-faire-adopter-les-budgets-de-letat-et-de-la-securite-sociale-pour-2027-1259426?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
      "media": "Europe 1",
      "date": "2026-12-16T12:02:00.000Z"
-    },
-    {
-     "titre": "Sébastien Lecornu active les deux derniers 49.3 pour l'adoption définitive du budget 2027",
-     "url": "https://www.france24.com/fr/france/20261216-france-budget-securit%C3%A9-sociale-adopte-nouvelle-lecture-apr%C3%A8s-echec-motions-censure",
-     "media": "France 24",
-     "date": "2026-12-16T11:54:24.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
+    "titre": "Premier ministre : vote sur les finances publiques",
+    "origine": "regles"
    },
    "rubrique": "Budget",
    "contexte": [
@@ -723,15 +679,15 @@
    ]
   },
   {
-   "medias": 7,
+   "medias": 4,
    "mediasDistincts": 4,
    "sources": [
-    "La Dépêche",
+    "BFMTV",
     "Sud Ouest",
-    "EBRA",
-    "Le Monde"
+    "Public Sénat",
+    "Europe 1"
    ],
-   "derniere": "2026-12-16T20:49:11.000Z",
+   "derniere": "2026-12-16T21:03:04.000Z",
    "illustration": {
     "personnes": [
      {
@@ -743,24 +699,36 @@
       "credit": "Assemblée nationale"
      }
     ],
-    "partis": [
-     "RN"
-    ],
+    "partis": [],
     "theme": "justice",
     "vignette": null
    },
    "articles": [
     {
-     "titre": "Justice. La Cour de cassation refuse de transmettre les QPC déposées par Marine Le Pen, audience programmée le 4 mars",
-     "url": "https://www.leprogres.fr/politique/2026/12/16/la-cour-de-cassation-refuse-de-transmettre-les-qpc-deposees-par-marine-le-pen-audience-programmee-le-4-mars",
-     "media": "Le Progrès",
-     "date": "2026-12-16T20:35:00.000Z"
+     "titre": "La Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen, son pourvoi examiné le 4 mars 2027",
+     "url": "https://www.europe1.fr/politique/la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite-de-marine-le-pen-son-pourvoi-examine-le-4-mars-2027-1259777?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-16T20:34:59.000Z"
     },
     {
-     "titre": "Procès du RN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation, une audience se tiendra le 4 mars",
-     "url": "https://www.ladepeche.fr/2026/12/16/proces-du-rn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation-une-audience-se-tiendra-le-4-mars-13707117.php",
-     "media": "La Dépêche",
-     "date": "2026-12-16T20:49:11.000Z"
+     "titre": "La Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite-de-marine-le-pen_VN-202612160856.html",
+     "media": "BFMTV",
+     "date": "2026-12-16T21:03:04.000Z",
+     "video": true
+    },
+    {
+     "titre": "La Cour de cassation rejette la QPC de Marine Le Pen, son pourvoi sera bien examiné le 4 mars 2027",
+     "url": "https://www.bfmtv.com/politique/front-national/video-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-son-pourvoi-sera-bien-examine-le-4-mars-2027_VN-202612160854.html",
+     "media": "BFMTV",
+     "date": "2026-12-16T20:58:42.000Z",
+     "video": true
+    },
+    {
+     "titre": "DIRECT. La Cour de cassation rejette la QPC de Marine Le Pen, son pourvoi sera bien examiné le 4 mars 2027",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
+     "media": "BFMTV",
+     "date": "2026-12-16T20:52:07.000Z"
     },
     {
      "titre": "Présidentielle 2027 : la Cour de cassation rejette la demande de Marine Le Pen, audience au fond le 4 mars",
@@ -769,28 +737,10 @@
      "date": "2026-12-16T20:45:24.000Z"
     },
     {
-     "titre": "Justice. La Cour de cassation refuse de transmettre les QPC déposées par Marine Le Pen, audience programmée le 4 mars",
-     "url": "https://www.dna.fr/politique/2026/12/16/la-cour-de-cassation-refuse-de-transmettre-les-qpc-deposees-par-marine-le-pen-audience-programmee-le-4-mars",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-16T20:35:00.000Z"
-    },
-    {
-     "titre": "Justice. La Cour de cassation refuse de transmettre les QPC déposées par Marine Le Pen, audience programmée le 4 mars",
-     "url": "https://www.ledauphine.com/politique/2026/12/16/la-cour-de-cassation-refuse-de-transmettre-les-qpc-deposees-par-marine-le-pen-audience-programmee-le-4-mars",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-16T20:35:00.000Z"
-    },
-    {
-     "titre": "Justice. La Cour de cassation refuse de transmettre les QPC déposées par Marine Le Pen, audience programmée le 4 mars",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/16/la-cour-de-cassation-refuse-de-transmettre-les-qpc-deposees-par-marine-le-pen-audience-programmee-le-4-mars",
-     "media": "L'Est républicain",
-     "date": "2026-12-16T20:35:00.000Z"
-    },
-    {
-     "titre": "Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
-     "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html",
-     "media": "Le Monde",
-     "date": "2026-12-16T20:34:46.000Z"
+     "titre": "Affaire des assistants parlementaires du FN : la Cour de cassation rejette la question prioritaire de constitutionnalité",
+     "url": "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite",
+     "media": "Public Sénat",
+     "date": "2026-12-16T20:41:37.000Z"
     }
    ],
    "titrePropre": {
@@ -875,145 +825,14 @@
    ]
   },
   {
-   "medias": 4,
-   "mediasDistincts": 4,
-   "sources": [
-    "Europe 1",
-    "20 Minutes",
-    "Le Figaro",
-    "RFI"
-   ],
-   "derniere": "2026-12-16T14:56:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Hommage à Ginette Kolinka : Macron appelle le RN à la « décence »",
-     "url": "https://www.20minutes.fr/politique/4270359-20261216-hommage-ginette-kolinka-macron-appelle-rn-decence?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-16T07:22:01.000Z"
-    },
-    {
-     "titre": "Hommage à Ginette Kolinka : en appelant le RN à la «décence», Emmanuel Macron instrumentalise-t-il la cérémonie ?",
-     "url": "https://www.europe1.fr/politique/hommage-a-ginette-kolinka-en-appelant-le-rn-a-la-decence-emmanuel-macron-instrumentalise-t-il-la-ceremonie-1259492?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-16T14:56:00.000Z"
-    },
-    {
-     "titre": "Hommage national à Ginette Kolinka : malgré la polémique, le RN défend sa présence",
-     "url": "https://www.europe1.fr/politique/hommage-national-a-ginette-kolinka-malgre-la-polemique-le-rn-defend-sa-presence-1259489?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-16T13:36:42.000Z"
-    },
-    {
-     "titre": "Emmanuel Macron appelle le RN à la «décence» avant l'hommage à Ginette Kolinka : «Il doit rassembler et là, il divise», fustige Pascal Praud",
-     "url": "https://www.europe1.fr/politique/emmanuel-macron-appelle-le-rn-a-la-decence-avant-lhommage-a-ginette-kolinka-il-doit-rassembler-et-la-il-divise-fustige-pascal-praud-1259372?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-16T11:49:00.000Z"
-    },
-    {
-     "titre": "Contre l’avis de la famille, le RN défend sa présence à l’hommage à Ginette Kolinka",
-     "url": "https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215",
-     "media": "Le Figaro",
-     "date": "2026-12-15T20:06:39.000Z"
-    },
-    {
-     "titre": "Hommage national à Ginette Kolinka: le RN défend sa participation, Macron en appelle à la «décence»",
-     "url": "https://www.rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille",
-     "media": "RFI",
-     "date": "2026-12-15T10:42:09.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel Macron : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Emmanuel Macron appelle le Rassemblement national à la «décence» avant l'hommage à Ginette Kolinka",
-   "accroche": "Emmanuel Macron appelle le Rassemblement national à la «décence» avant l'hommage à Ginette Kolinka",
-   "essentiel": "Contre l’avis de la famille, le Rassemblement national défend sa présence à l’hommage à Ginette Kolinka. Quatre médias en parlent : 20 Minutes, Europe 1, Le Figaro et RFI.",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 4,
-   "mediasDistincts": 4,
-   "sources": [
-    "Le JDD",
-    "France 24",
-    "Mediapart",
-    "Libération"
-   ],
-   "derniere": "2026-12-16T11:19:09.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Hommage à Ginette Kolinka : l’indécence du RN",
-     "url": "https://www.liberation.fr/idees-et-debats/editorial/hommage-a-ginette-kolinka-lindecence-du-rn-20261215_VH5NDZNO45CNLMABBR422GBTFM/",
-     "media": "Libération",
-     "date": "2026-12-15T19:13:24.000Z"
-    },
-    {
-     "titre": "Hommage à Ginette Kolinka : le RN maintient sa venue et dénonce «l’indécence» de Macron",
-     "url": "https://www.lejdd.fr/politique/hommage-a-ginette-kolinka-le-rn-maintient-sa-venue-et-denonce-lindecence-de-macron-191518",
-     "media": "Le JDD",
-     "date": "2026-12-16T11:19:09.000Z"
-    },
-    {
-     "titre": "Présence du RN à l'hommage national à Ginette Kolinka : \"Indécence\"",
-     "url": "https://www.france24.com/fr/%C3%A9missions/dans-la-presse/20261216-pr%C3%A9sence-du-rn-%C3%A0-l-hommage-national-%C3%A0-ginette-kolinka-ind%C3%A9cence",
-     "media": "France 24",
-     "date": "2026-12-16T05:29:05.000Z"
-    },
-    {
-     "titre": "Hommage à Ginette Kolinka: l’indécence du RN, l’apathie d’Emmanuel Macron",
-     "url": "https://www.mediapart.fr/journal/politique/151226/hommage-ginette-kolinka-l-indecence-du-rn-l-apathie-d-emmanuel-macron",
-     "media": "Mediapart",
-     "date": "2026-12-15T19:23:39.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Rassemblement national : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 3,
+   "medias": 6,
    "mediasDistincts": 3,
    "sources": [
-    "BFMTV",
-    "Public Sénat",
-    "Europe 1"
+    "La Dépêche",
+    "EBRA",
+    "Le Monde"
    ],
-   "derniere": "2026-12-16T21:03:04.000Z",
+   "derniere": "2026-12-16T20:49:11.000Z",
    "illustration": {
     "personnes": [
      {
@@ -1025,42 +844,48 @@
       "credit": "Assemblée nationale"
      }
     ],
-    "partis": [],
+    "partis": [
+     "RN"
+    ],
     "theme": "justice",
     "vignette": null
    },
    "articles": [
     {
-     "titre": "La Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen, son pourvoi examiné le 4 mars 2027",
-     "url": "https://www.europe1.fr/politique/la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite-de-marine-le-pen-son-pourvoi-examine-le-4-mars-2027-1259777?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-16T20:34:59.000Z"
+     "titre": "Justice. La Cour de cassation refuse de transmettre les QPC déposées par Marine Le Pen, audience programmée le 4 mars",
+     "url": "https://www.leprogres.fr/politique/2026/12/16/la-cour-de-cassation-refuse-de-transmettre-les-qpc-deposees-par-marine-le-pen-audience-programmee-le-4-mars",
+     "media": "Le Progrès",
+     "date": "2026-12-16T20:35:00.000Z"
     },
     {
-     "titre": "La Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite-de-marine-le-pen_VN-202612160856.html",
-     "media": "BFMTV",
-     "date": "2026-12-16T21:03:04.000Z",
-     "video": true
+     "titre": "Procès du RN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation, une audience se tiendra le 4 mars",
+     "url": "https://www.ladepeche.fr/2026/12/16/proces-du-rn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation-une-audience-se-tiendra-le-4-mars-13707117.php",
+     "media": "La Dépêche",
+     "date": "2026-12-16T20:49:11.000Z"
     },
     {
-     "titre": "La Cour de cassation rejette la QPC de Marine Le Pen, son pourvoi sera bien examiné le 4 mars 2027",
-     "url": "https://www.bfmtv.com/politique/front-national/video-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-son-pourvoi-sera-bien-examine-le-4-mars-2027_VN-202612160854.html",
-     "media": "BFMTV",
-     "date": "2026-12-16T20:58:42.000Z",
-     "video": true
+     "titre": "Justice. La Cour de cassation refuse de transmettre les QPC déposées par Marine Le Pen, audience programmée le 4 mars",
+     "url": "https://www.dna.fr/politique/2026/12/16/la-cour-de-cassation-refuse-de-transmettre-les-qpc-deposees-par-marine-le-pen-audience-programmee-le-4-mars",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-16T20:35:00.000Z"
     },
     {
-     "titre": "DIRECT. La Cour de cassation rejette la QPC de Marine Le Pen, son pourvoi sera bien examiné le 4 mars 2027",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-a-quatre-nouvelles-motions-de-censure-a-l-assemblee-nationale_LN-202612160113.html",
-     "media": "BFMTV",
-     "date": "2026-12-16T20:52:07.000Z"
+     "titre": "Justice. La Cour de cassation refuse de transmettre les QPC déposées par Marine Le Pen, audience programmée le 4 mars",
+     "url": "https://www.ledauphine.com/politique/2026/12/16/la-cour-de-cassation-refuse-de-transmettre-les-qpc-deposees-par-marine-le-pen-audience-programmee-le-4-mars",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-16T20:35:00.000Z"
     },
     {
-     "titre": "Affaire des assistants parlementaires du FN : la Cour de cassation rejette la question prioritaire de constitutionnalité",
-     "url": "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite",
-     "media": "Public Sénat",
-     "date": "2026-12-16T20:41:37.000Z"
+     "titre": "Justice. La Cour de cassation refuse de transmettre les QPC déposées par Marine Le Pen, audience programmée le 4 mars",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/16/la-cour-de-cassation-refuse-de-transmettre-les-qpc-deposees-par-marine-le-pen-audience-programmee-le-4-mars",
+     "media": "L'Est républicain",
+     "date": "2026-12-16T20:35:00.000Z"
+    },
+    {
+     "titre": "Affaire des assistants parlementaires du FN : les QPC déposées par Marine Le Pen et le RN écartées par la Cour de cassation",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html",
+     "media": "Le Monde",
+     "date": "2026-12-16T20:34:46.000Z"
     }
    ],
    "titrePropre": {
@@ -1073,115 +898,6 @@
     "jour": 4,
     "mois": "mars"
    }
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 3,
-   "sources": [
-    "BFMTV",
-    "Le Monde",
-    "RFI"
-   ],
-   "derniere": "2026-12-16T20:09:11.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "La Réunion: Marine Le Pen chahutée lors d'un hommage à l'abolition de l'esclavage, elle réagit",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-reunion-marine-le-pen-chahutee-lors-d-un-hommage-a-l-abolition-de-l-esclavage-elle-reagit_VN-202612160829.html",
-     "media": "BFMTV",
-     "date": "2026-12-16T20:09:11.000Z",
-     "video": true
-    },
-    {
-     "titre": "A La Réunion, Marine Le Pen renvoyée à ses ambiguïtés sur l’esclavage",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/16/a-la-reunion-marine-le-pen-renvoyee-a-ses-ambiguites-sur-l-esclavage_6822223_823448.html",
-     "media": "Le Monde",
-     "date": "2026-12-16T15:30:04.000Z"
-    },
-    {
-     "titre": "«On est une terre de mixité»: Marine Le Pen chahutée pour son dernier jour à La Réunion",
-     "url": "https://www.rfi.fr/fr/france/20261216-on-est-une-terre-de-mixit%C3%A9-marine-le-pen-chahut%C3%A9e-pour-son-dernier-jour-%C3%A0-la-r%C3%A9union",
-     "media": "RFI",
-     "date": "2026-12-16T11:04:31.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "La Réunion : Marine Le Pen chahutée lors d'un hommage à l'abolition de l'esclavage",
-   "accroche": "La Réunion : Marine Le Pen chahutée lors d'un hommage à l'abolition de l'esclavage",
-   "essentiel": "La Réunion : Marine Le Pen chahutée lors d'un hommage à l'abolition de l'esclavage, elle réagit. Trois médias en parlent : BFMTV, Le Monde et RFI.",
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 3,
-   "sources": [
-    "Le Monde",
-    "La Dépêche",
-    "France 24"
-   ],
-   "derniere": "2026-12-16T16:30:38.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [
-     "RN"
-    ],
-    "theme": "gouvernement",
-    "vignette": "elysee"
-   },
-   "articles": [
-    {
-     "titre": "Hommage national à Ginette Kolinka : sa famille assistera à la cérémonie malgré la présence du RN",
-     "url": "https://www.lemonde.fr/societe/article/2026/12/16/hommage-national-a-ginette-kolinka-sa-famille-assistera-a-la-ceremonie-malgre-la-presence-du-rn_6822240_3224.html",
-     "media": "Le Monde",
-     "date": "2026-12-16T16:30:38.000Z"
-    },
-    {
-     "titre": "Ginette Kolinka : malgré la présence du RN, la famille de la rescapée du camp d'extermination d'Auschwitz assistera jeudi à l'hommage national aux Invalides, annonce l'Élysée",
-     "url": "https://www.ladepeche.fr/2026/12/16/hommage-a-ginette-kolinka-le-rn-maintient-sa-presence-jeudi-aux-invalides-emmanuel-macron-appelle-a-la-decence-plusieurs-partis-politiques-denoncent-13706195.php",
-     "media": "La Dépêche",
-     "date": "2026-12-16T15:29:14.000Z"
-    },
-    {
-     "titre": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
-     "url": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
-     "media": "France 24",
-     "date": "2026-12-16T11:20:27.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Rassemblement national : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Hommage national à Ginette Kolinka : sa famille assistera à la cérémonie malgré la présence du Rassemblement national",
-   "accroche": "Hommage national à Ginette Kolinka : sa famille assistera à la cérémonie malgré la présence du Rassemblement national",
-   "essentiel": "Ginette Kolinka : malgré la présence du Rassemblement national, la famille de la rescapée du camp d'extermination d'Auschwitz assistera jeudi à l'hommage national. Trois médias en parlent : Le Monde, La Dépêche et France 24.",
-   "rubrique": "Gouvernement"
   },
   {
    "medias": 3,
@@ -1288,13 +1004,13 @@
    "rubrique": "Élysée 2027"
   },
   {
-   "medias": 3,
+   "medias": 2,
    "mediasDistincts": 2,
    "sources": [
     "BFMTV",
-    "France Médias Monde"
+    "Le Monde"
    ],
-   "derniere": "2026-12-16T20:55:00.000Z",
+   "derniere": "2026-12-16T20:09:11.000Z",
    "illustration": {
     "personnes": [
      {
@@ -1307,50 +1023,40 @@
      }
     ],
     "partis": [],
-    "theme": "justice",
+    "theme": "politique",
     "vignette": null
    },
    "articles": [
     {
-     "titre": "France: la QPC de Marine Le Pen rejetée, la candidate verra son pourvoi en cassation examiné le 4 mars 2027",
-     "url": "https://www.rfi.fr/fr/france/20261216-france-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars",
-     "media": "RFI",
-     "date": "2026-12-16T20:38:33.000Z"
-    },
-    {
-     "titre": "Pourvoi en cassation de Marine Le Pen sera bien examiné le 4 mars 2027: \"C'est aux Français de décider\", juge François Hollande",
-     "url": "https://www.bfmtv.com/politique/front-national/video-pourvoi-en-cassation-de-marine-le-pen-sera-bien-examine-le-4-mars-2027-c-est-aux-francais-de-decider-juge-francois-hollande_VN-202612160851.html",
+     "titre": "La Réunion: Marine Le Pen chahutée lors d'un hommage à l'abolition de l'esclavage, elle réagit",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-la-reunion-marine-le-pen-chahutee-lors-d-un-hommage-a-l-abolition-de-l-esclavage-elle-reagit_VN-202612160829.html",
      "media": "BFMTV",
-     "date": "2026-12-16T20:55:00.000Z",
+     "date": "2026-12-16T20:09:11.000Z",
      "video": true
     },
     {
-     "titre": "Marine Le Pen sera fixée sur son pourvoi en cassation le 4 mars, avant la présidentielle",
-     "url": "https://www.france24.com/fr/france/20261215-affaire-des-assistants-parlementaires-du-fn-d%C3%A9cision-de-la-cour-de-cassation-en-fin-d-apr%C3%A8s-midi",
-     "media": "France 24",
-     "date": "2026-12-15T23:49:38.000Z"
+     "titre": "A La Réunion, Marine Le Pen renvoyée à ses ambiguïtés sur l’esclavage",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/16/a-la-reunion-marine-le-pen-renvoyee-a-ses-ambiguites-sur-l-esclavage_6822223_823448.html",
+     "media": "Le Monde",
+     "date": "2026-12-16T15:30:04.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Pourvoi en cassation",
-    "origine": "recoupement"
+    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
-   "fait": "Pourvoi en cassation de Marine Le Pen sera bien examiné le 4 mars 2027",
-   "accroche": "Pourvoi en cassation de Marine Le Pen sera bien examiné le 4 mars 2027",
-   "essentiel": "Pourvoi en cassation de Marine Le Pen sera bien examiné le 4 mars 2027. Trois médias en parlent : RFI, BFMTV et France 24.",
-   "rubrique": "Justice",
+   "fait": "La Réunion : Marine Le Pen chahutée lors d'un hommage à l'abolition de l'esclavage",
+   "accroche": "La Réunion : Marine Le Pen chahutée lors d'un hommage à l'abolition de l'esclavage",
+   "essentiel": "La Réunion : Marine Le Pen chahutée lors d'un hommage à l'abolition de l'esclavage, elle réagit. Deux médias en parlent : BFMTV et Le Monde.",
+   "rubrique": "Politique",
    "contexte": [
     {
      "type": "personnes",
      "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
      "source": "Assemblée nationale (open data)"
     }
-   ],
-   "date": {
-    "iso": "2027-03-04",
-    "jour": 4,
-    "mois": "mars"
-   }
+   ]
   },
   {
    "medias": 2,
@@ -1527,46 +1233,46 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "France 24",
-    "Nice-Matin"
+    "Le Monde",
+    "Libération"
    ],
-   "derniere": "2026-12-16T16:53:02.000Z",
+   "derniere": "2026-12-16T16:30:38.000Z",
    "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
+    "personnes": [],
     "partis": [
      "RN"
     ],
-    "theme": "justice",
+    "theme": "politique",
     "vignette": null
    },
    "articles": [
     {
-     "titre": "Le Pen tente le tout pour le tout : dans l'attente de la décision de la Cour de cassation",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-le-pen-tente-le-tout-pour-le-tout-dans-l-attente-de-la-d%C3%A9cision-de-la-cour-de-cassation",
-     "media": "France 24",
-     "date": "2026-12-16T16:53:02.000Z"
+     "titre": "Hommage national à Ginette Kolinka : sa famille assistera à la cérémonie malgré la présence du RN",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/16/hommage-national-a-ginette-kolinka-sa-famille-assistera-a-la-ceremonie-malgre-la-presence-du-rn_6822240_3224.html",
+     "media": "Le Monde",
+     "date": "2026-12-16T16:30:38.000Z"
     },
     {
-     "titre": "Assistants d’eurodéputés RN : pourquoi la décision de la Cour de cassation attendue ce mercredi sera déterminante pour Marine Le Pen",
-     "url": "https://www.nicematin.com/societe/justice/assistants-d-eurodeputes-rn-pourquoi-la-decision-de-la-cour-de-cassation-attendue-ce-mercredi-sera-determinante-pour-marine-le-pen-10776533",
-     "media": "Nice-Matin",
-     "date": "2026-12-16T07:42:05.000Z"
+     "titre": "Le RN impose sa présence à l’hommage national à Ginette Kolinka : quels sont les précédents ?",
+     "url": "https://www.liberation.fr/checknews/le-rn-impose-sa-presence-a-lhommage-national-a-ginette-kolinka-quels-sont-les-precedents-20261215_LMN2M3ADBJBQRI3XSNYH2ABIWI/",
+     "media": "Libération",
+     "date": "2026-12-15T15:58:41.000Z"
+    },
+    {
+     "titre": "Le RN s’impose malgré tout à la cérémonie en l’honneur de Ginette Kolinka : «La famille pouvait décliner un hommage national»",
+     "url": "https://www.liberation.fr/politique/le-rn-simpose-malgre-tout-a-la-ceremonie-en-lhonneur-de-ginette-kolinka-la-famille-pouvait-decliner-un-hommage-national-20261215_ECRBKIO3SRDNRNW6QLGUQJ225Y/",
+     "media": "Libération",
+     "date": "2026-12-15T11:17:24.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Cassation",
-    "origine": "dossier"
+    "titre": "Hommage national",
+    "origine": "recoupement"
    },
-   "rubrique": "Justice"
+   "fait": "Hommage national à Ginette Kolinka : sa famille assistera à la cérémonie malgré la présence du Rassemblement national",
+   "accroche": "Hommage national à Ginette Kolinka : sa famille assistera à la cérémonie malgré la présence du Rassemblement national",
+   "essentiel": "Hommage national à Ginette Kolinka : sa famille assistera à la cérémonie malgré la présence du Rassemblement national. Deux médias en parlent : Le Monde et Libération.",
+   "rubrique": "Politique"
   },
   {
    "medias": 2,
@@ -1623,6 +1329,59 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
+    "Europe 1",
+    "20 Minutes"
+   ],
+   "derniere": "2026-12-16T14:56:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [
+     "RN"
+    ],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Hommage à Ginette Kolinka : Macron appelle le RN à la « décence »",
+     "url": "https://www.20minutes.fr/politique/4270359-20261216-hommage-ginette-kolinka-macron-appelle-rn-decence?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-16T07:22:01.000Z"
+    },
+    {
+     "titre": "Hommage à Ginette Kolinka : en appelant le RN à la «décence», Emmanuel Macron instrumentalise-t-il la cérémonie ?",
+     "url": "https://www.europe1.fr/politique/hommage-a-ginette-kolinka-en-appelant-le-rn-a-la-decence-emmanuel-macron-instrumentalise-t-il-la-ceremonie-1259492?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-16T14:56:00.000Z"
+    },
+    {
+     "titre": "Emmanuel Macron appelle le RN à la «décence» avant l'hommage à Ginette Kolinka : «Il doit rassembler et là, il divise», fustige Pascal Praud",
+     "url": "https://www.europe1.fr/politique/emmanuel-macron-appelle-le-rn-a-la-decence-avant-lhommage-a-ginette-kolinka-il-doit-rassembler-et-la-il-divise-fustige-pascal-praud-1259372?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-16T11:49:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Emmanuel Macron appelle le Rassemblement national à la «décence» avant l'hommage à Ginette Kolinka",
+   "accroche": "Emmanuel Macron appelle le Rassemblement national à la «décence» avant l'hommage à Ginette Kolinka",
+   "essentiel": "Emmanuel Macron appelle le Rassemblement national à la «décence» avant l'hommage à Ginette Kolinka. Deux médias en parlent : 20 Minutes et Europe 1.",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
     "Le Monde",
     "Public Sénat"
    ],
@@ -1661,6 +1420,45 @@
     "generique": true
    },
    "rubrique": "International"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "Europe 1",
+    "Le Figaro"
+   ],
+   "derniere": "2026-12-16T13:36:42.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "RN"
+    ],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Hommage national à Ginette Kolinka : malgré la polémique, le RN défend sa présence",
+     "url": "https://www.europe1.fr/politique/hommage-national-a-ginette-kolinka-malgre-la-polemique-le-rn-defend-sa-presence-1259489?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-16T13:36:42.000Z"
+    },
+    {
+     "titre": "Contre l’avis de la famille, le RN défend sa présence à l’hommage à Ginette Kolinka",
+     "url": "https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215",
+     "media": "Le Figaro",
+     "date": "2026-12-15T20:06:39.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Défend sa présence",
+    "origine": "recoupement"
+   },
+   "fait": "Contre l’avis de la famille, le Rassemblement national défend sa présence à l’hommage à Ginette Kolinka",
+   "accroche": "Contre l’avis de la famille, le Rassemblement national défend sa présence à l’hommage à Ginette Kolinka",
+   "essentiel": "Contre l’avis de la famille, le Rassemblement national défend sa présence à l’hommage à Ginette Kolinka. Deux médias en parlent : Europe 1 et Le Figaro.",
+   "rubrique": "Politique"
   },
   {
    "medias": 2,
@@ -1715,51 +1513,45 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "Libération",
-    "France 24"
+    "Le JDD",
+    "Libération"
    ],
-   "derniere": "2026-12-16T06:00:00.000Z",
+   "derniere": "2026-12-16T11:19:09.000Z",
    "illustration": {
     "personnes": [
      {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
      }
     ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
+    "partis": [
+     "RN"
+    ],
+    "theme": "politique",
+    "vignette": null
    },
    "articles": [
     {
-     "titre": "Recours judiciaires de Marine Le Pen : QPC, nouvelle audience… Les différents scénarios d’ici à la présidentielle",
-     "url": "https://www.liberation.fr/politique/recours-judiciaires-de-marine-le-pen-qpc-nouvelle-audience-les-differents-scenarios-dici-a-la-presidentielle-20261215_MKKXWTNH3RHLLJEKA7FXTEV54M/",
-     "media": "Libération",
-     "date": "2026-12-16T06:00:00.000Z"
+     "titre": "Hommage à Ginette Kolinka : le RN maintient sa venue et dénonce «l’indécence» de Macron",
+     "url": "https://www.lejdd.fr/politique/hommage-a-ginette-kolinka-le-rn-maintient-sa-venue-et-denonce-lindecence-de-macron-191518",
+     "media": "Le JDD",
+     "date": "2026-12-16T11:19:09.000Z"
     },
     {
-     "titre": "Recours judiciaires de Le Pen : les scénarios possibles d'ici la présidentielle",
-     "url": "https://www.france24.com/fr/france/20261215-recours-judiciaires-de-le-pen-les-sc%C3%A9narios-possibles-d-ici-la-pr%C3%A9sidentielle",
-     "media": "France 24",
-     "date": "2026-12-15T09:23:40.000Z"
+     "titre": "Hommage à Ginette Kolinka : l’indécence du RN",
+     "url": "https://www.liberation.fr/idees-et-debats/editorial/hommage-a-ginette-kolinka-lindecence-du-rn-20261215_VH5NDZNO45CNLMABBR422GBTFM/",
+     "media": "Libération",
+     "date": "2026-12-15T19:13:24.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Recours judiciaires",
-    "origine": "recoupement"
+    "titre": "Rassemblement national : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Pen 31–33 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
+   "rubrique": "Politique"
   },
   {
    "medias": 2,
@@ -1884,62 +1676,6 @@
    "accroche": "Conserver le 2 mai ou changer les dates, c’est quand qu’on vote ?",
    "essentiel": "Conserver le 2 mai ou changer les dates, c’est quand qu’on vote ? Deux médias en parlent : Libération et Public Sénat.",
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "RFI",
-    "Libération"
-   ],
-   "derniere": "2026-12-14T18:47:17.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Tondelier",
-      "photo": "photos/personnalites/marine-tondelier.jpg",
-      "photoHd": "photos/personnalites/hd/marine-tondelier.jpg",
-      "parti": "ECO",
-      "credit": "Greenbox, CC BY-SA 4.0, Wikimedia Commons"
-     },
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle en France: Tondelier estime que Mélenchon «n'a plus le droit à l'erreur» sur l'antisémitisme",
-     "url": "https://www.rfi.fr/fr/france/20261214-pr%C3%A9sidentielle-en-france-tondelier-estime-que-m%C3%A9lenchon-n-a-plus-le-droit-%C3%A0-l-erreur-sur-l-antis%C3%A9mitisme",
-     "media": "RFI",
-     "date": "2026-12-14T18:47:17.000Z"
-    },
-    {
-     "titre": "«Il n’y a plus le droit à l’erreur» sur l’antisémitisme, lance Marine Tondelier à Jean-Luc Mélenchon",
-     "url": "https://www.liberation.fr/politique/il-ny-a-plus-le-droit-a-lerreur-sur-lantisemitisme-lance-marine-tondelier-a-jean-luc-melenchon-20261214_F4UIVHJ6WVAZLD2JC3Z33KLFDA/",
-     "media": "Libération",
-     "date": "2026-12-14T16:30:05.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Droit à l erreur",
-    "origine": "recoupement"
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Tondelier 1 %, Mélenchon 17–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
   },
   {
    "medias": 2,
@@ -2145,39 +1881,87 @@
    "rubrique": "Politique"
   },
   {
-   "medias": 2,
+   "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "France Médias Monde"
+    "Mediapart"
    ],
-   "derniere": "2026-12-14T17:26:48.000Z",
+   "derniere": "2026-12-16T21:16:12.000Z",
    "illustration": {
-    "personnes": [],
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     }
+    ],
     "partis": [],
     "theme": "politique",
     "vignette": null
    },
    "articles": [
     {
-     "titre": "France: l'Arcom inflige à la chaîne CNews deux amendes record d'un montant total de 650 000 euros",
-     "url": "https://www.rfi.fr/fr/france/20261214-france-l-arcom-inflige-%C3%A0-la-cha%C3%AEne-cnews-deux-amendes-record-d-un-montant-total-de-650-000-euros",
-     "media": "RFI",
-     "date": "2026-12-14T17:26:48.000Z"
-    },
-    {
-     "titre": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\"",
-     "url": "https://www.france24.com/fr/france/20261214-l-arcom-inflige-deux-amendes-record-%C3%A0-cnews-pour-incitation-%C3%A0-la-haine-et-manque-d-honn%C3%AAtet%C3%A9",
-     "media": "France 24",
-     "date": "2026-12-14T17:13:43.000Z"
+     "titre": "Marine Le Pen toujours dans le brouillard quant à sa situation judiciaire",
+     "url": "https://www.mediapart.fr/journal/france/161226/marine-le-pen-toujours-dans-le-brouillard-quant-sa-situation-judiciaire",
+     "media": "Mediapart",
+     "date": "2026-12-16T21:16:12.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Deux amendes record",
-    "origine": "recoupement"
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
-   "accroche": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\"",
-   "essentiel": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\". Deux médias en parlent : RFI et France 24.",
-   "fait": "L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\"",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-16T21:15:46.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "François Hollande",
+      "photo": "photos/deputes/PA1654.jpg",
+      "photoHd": "photos/deputes/hd/PA1654.jpg",
+      "parti": "SOC",
+      "lien": "#depute-PA1654",
+      "credit": "Assemblée nationale"
+     },
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Antisémitisme: \"Jean-Luc Mélenchon ne peut pas être président de la République\", estime François Hollande",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-antisemitisme-jean-luc-melenchon-ne-peut-pas-etre-president-de-la-republique-estime-francois-hollande_VN-202612160862.html",
+     "media": "BFMTV",
+     "date": "2026-12-16T21:15:46.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "François Hollande estime : « Jean-Luc Mélenchon ne peut pas être président de la République »",
+   "accroche": "François Hollande estime : « Jean-Luc Mélenchon ne peut pas être président de la République »",
    "rubrique": "Politique"
   },
   {
@@ -2186,7 +1970,7 @@
    "sources": [
     "Libération"
    ],
-   "derniere": "2026-12-16T21:12:11.000Z",
+   "derniere": "2026-12-16T21:14:06.000Z",
    "illustration": {
     "personnes": [
      {
@@ -2207,7 +1991,7 @@
      "titre": "EN DIRECT – Présidentielle 2027 : la Cour de cassation rejette la QPC de Marine Le Pen",
      "url": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
      "media": "Libération",
-     "date": "2026-12-16T21:12:11.000Z"
+     "date": "2026-12-16T21:14:06.000Z"
     }
    ],
    "titrePropre": {
@@ -2216,6 +2000,34 @@
     "generique": true
    },
    "rubrique": "Justice"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-16T21:14:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Voiron. Débats à fleurets mouchetés autour des Fêtes de la Chartreuse",
+     "url": "https://www.ledauphine.com/politique/2026/12/16/isere-voiron-debats-a-fleurets-mouchetes-autour-des-fetes-de-la-chartreuse",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-16T21:14:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Voiron : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2482,35 +2294,56 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "RFI"
+    "BFMTV"
    ],
-   "derniere": "2026-12-16T20:54:21.000Z",
+   "derniere": "2026-12-16T20:55:00.000Z",
    "illustration": {
-    "personnes": [],
+    "personnes": [
+     {
+      "nom": "François Hollande",
+      "photo": "photos/deputes/PA1654.jpg",
+      "photoHd": "photos/deputes/hd/PA1654.jpg",
+      "parti": "SOC",
+      "lien": "#depute-PA1654",
+      "credit": "Assemblée nationale"
+     },
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     }
+    ],
     "partis": [],
-    "theme": "politique",
+    "theme": "justice",
     "vignette": null
    },
    "articles": [
     {
-     "titre": "Journal d'Outre-mer du 1è décembre 2026",
-     "url": "https://www.rfi.fr/fr/podcasts/le-journal-d-outre-mer-la-1%C3%A8re/20261216-journal-d-outre-mer-du-1%C3%A8-d%C3%A9cembre-2026",
-     "media": "RFI",
-     "date": "2026-12-16T20:54:21.000Z"
-    },
-    {
-     "titre": "Journal d'Outre-mer du 16 décembre 2026",
-     "url": "https://www.rfi.fr/fr/podcasts/le-journal-d-outre-mer-la-1%C3%A8re/20261216-journal-d-outre-mer-du-16-d%C3%A9cembre-2026",
-     "media": "RFI",
-     "date": "2026-12-16T15:10:06.000Z"
+     "titre": "Pourvoi en cassation de Marine Le Pen sera bien examiné le 4 mars 2027: \"C'est aux Français de décider\", juge François Hollande",
+     "url": "https://www.bfmtv.com/politique/front-national/video-pourvoi-en-cassation-de-marine-le-pen-sera-bien-examine-le-4-mars-2027-c-est-aux-francais-de-decider-juge-francois-hollande_VN-202612160851.html",
+     "media": "BFMTV",
+     "date": "2026-12-16T20:55:00.000Z",
+     "video": true
     }
    ],
    "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
+    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
     "origine": "regles",
     "generique": true
    },
-   "rubrique": "Politique"
+   "fait": "Pourvoi en cassation de Marine Le Pen sera bien examiné le 4 mars 2027",
+   "accroche": "Pourvoi en cassation de Marine Le Pen sera bien examiné le 4 mars 2027",
+   "rubrique": "Justice",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "François Hollande : député SOC (Corrèze) · Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -3518,33 +3351,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-12-16T19:35:16.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Meuse. Medef, licence IV et réindexation des retraites au menu des coulisses politiques",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/16/medef-licence-iv-et-reindexation-des-retraites-au-menu-des-coulisses-politiques",
-     "media": "L'Est républicain",
-     "date": "2026-12-16T19:35:16.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Meuse : actualité sociale",
-    "origine": "regles"
-   },
-   "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Le Dauphiné libéré"
    ],
    "derniere": "2026-12-16T19:35:09.000Z",
@@ -3967,21 +3773,12 @@
      "media": "BFMTV",
      "date": "2026-12-16T19:17:14.000Z",
      "video": true
-    },
-    {
-     "titre": "\"Bien sûr\": Marine Le Pen \"souhaite\" que Jordan Bardella soit son Premier ministre durant tout le quinquennat si elle est élue présidente",
-     "url": "https://www.bfmtv.com/politique/front-national/bien-sur-marine-le-pen-souhaite-que-jordan-bardella-soit-son-premier-ministre-durant-tout-le-quinquennat-si-elle-est-elue-presidente_AN-202612160791.html",
-     "media": "BFMTV",
-     "date": "2026-12-16T19:15:51.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Marine Le Pen : déclaration sur la présidentielle de 2027",
+    "origine": "regles"
    },
-   "fait": "Marine Le Pen \"souhaite\" que Jordan Bardella soit son Premier ministre durant tout le quinquennat si elle est élue présidente",
-   "accroche": "Marine Le Pen \"souhaite\" que Jordan Bardella soit son Premier ministre durant tout le quinquennat si elle est élue présidente",
    "rubrique": "Élysée 2027",
    "contexte": [
     {
@@ -4036,6 +3833,58 @@
      "type": "personnes",
      "texte": "Jordan Bardella : président du Rassemblement national",
      "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-16T19:15:51.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     },
+     {
+      "nom": "Jordan Bardella",
+      "photo": "photos/personnalites/jordan-bardella.jpg",
+      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
+      "parti": "RN",
+      "credit": "European Union, European Parliament, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "gouvernement",
+    "vignette": "gouvernement"
+   },
+   "articles": [
+    {
+     "titre": "\"Bien sûr\": Marine Le Pen \"souhaite\" que Jordan Bardella soit son Premier ministre durant tout le quinquennat si elle est élue présidente",
+     "url": "https://www.bfmtv.com/politique/front-national/bien-sur-marine-le-pen-souhaite-que-jordan-bardella-soit-son-premier-ministre-durant-tout-le-quinquennat-si-elle-est-elue-presidente_AN-202612160791.html",
+     "media": "BFMTV",
+     "date": "2026-12-16T19:15:51.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Marine Le Pen : déclaration sur l'action du gouvernement",
+    "origine": "regles"
+   },
+   "fait": "Marine Le Pen \"souhaite\" que Jordan Bardella soit son Premier ministre durant tout le quinquennat si elle est élue présidente",
+   "accroche": "Marine Le Pen \"souhaite\" que Jordan Bardella soit son Premier ministre durant tout le quinquennat si elle est élue présidente",
+   "rubrique": "Gouvernement",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais) · Jordan Bardella : président du Rassemblement national",
+     "source": "Assemblée nationale (open data)"
     }
    ]
   },
@@ -5179,33 +5028,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-16T18:49:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Politique. Au conseil municipal de Romans-sur-Isère, les élus ont parlé budget et... cocotier",
-     "url": "https://www.ledauphine.com/politique/2026/12/16/au-conseil-municipal-de-romans-sur-isere-les-elus-ont-parle-budget-et-cocotier",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-16T18:49:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Finances publiques : ce que disent les médias",
-    "origine": "regles"
-   },
-   "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Le Progrès"
    ],
    "derniere": "2026-12-16T18:48:07.000Z",
@@ -5371,6 +5193,61 @@
    },
    "fait": "Le gymnase intercommunal portera le nom de Lucas Gramaccioni",
    "accroche": "Le gymnase intercommunal portera le nom de Lucas Gramaccioni",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-16T18:35:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "La plateforme Batera, qui défend la création d’une collectivité à statut particulier pour le Pays basque, annonce l’organisation d’une chaîne humaine",
+     "url": "https://www.sudouest.fr/politique/la-plateforme-batera-qui-defend-la-creation-d-une-collectivite-a-statut-particulier-pour-le-pays-basque-annonce-l-organisation-d-une-chaine-humaine-31939179.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-16T18:35:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Collectivités locales : annonces sur l'organisation des collectivités",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-16T18:33:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Saint-Jean-de-Luz : entre chorégraphies et joyeux bazar, reportage dans les coulisses du spectacle de Noël de Saint-Thomas-d’Aquin",
+     "url": "https://www.sudouest.fr/societe/noel/saint-jean-de-luz-entre-choregraphies-et-joyeux-bazar-reportage-dans-les-coulisses-du-spectacle-de-noel-de-saint-thomas-d-aquin-31939694.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-16T18:33:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Saint-Jean-de-Luz : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
    "rubrique": "Politique"
   }
  ]
