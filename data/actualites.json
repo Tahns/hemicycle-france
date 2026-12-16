@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-16T20:25:33.296Z",
+ "lastUpdated": "2026-12-16T20:31:06.720Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -55,7 +55,7 @@
   {
    "nom": "L'Express",
    "site": "https://www.lexpress.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Parisien",
@@ -155,7 +155,7 @@
    "motifs": [
     "présidentielle",
     "candidat",
-    "bulletins",
+    "sondage",
     "pouvoir"
    ],
    "medias": [
@@ -171,6 +171,7 @@
     "BFMTV",
     "Valeurs actuelles",
     "Le Monde",
+    "L'Express",
     "Le Figaro",
     "France 24",
     "Europe 1",
@@ -180,7 +181,7 @@
     "RFI",
     "Public Sénat"
    ],
-   "mediasDistincts": 15,
+   "mediasDistincts": 16,
    "sources": [
     "EBRA",
     "Libération",
@@ -191,6 +192,7 @@
     "BFMTV",
     "Valeurs actuelles",
     "Le Monde",
+    "L'Express",
     "Le Figaro",
     "France Médias Monde",
     "Groupe Bolloré",
@@ -198,7 +200,7 @@
     "20 Minutes",
     "Public Sénat"
    ],
-   "nb": 96,
+   "nb": 103,
    "derniere": "2026-12-16T20:10:00.000Z",
    "articles": [
     {
@@ -275,6 +277,12 @@
      "date": "2026-12-16T17:22:41.000Z"
     },
     {
+     "media": "L'Express",
+     "titre": "Raphaël Glucksmann : son parcours, son programme pour la présidentielle 2027 et les sondages",
+     "url": "https://www.lexpress.fr/politique/ps/raphael-glucksmann-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-SQI3VHSITZFW5ET2642SQC76LU/",
+     "date": "2026-12-16T16:25:00.000Z"
+    },
+    {
      "media": "Le Figaro",
      "titre": "Guillaume Tabard : «Second tour de la présidentielle, surveiller la rue ou protéger les urnes ?»",
      "url": "https://www.lefigaro.fr/politique/guillaume-tabard-second-tour-de-la-presidentielle-surveiller-la-rue-ou-proteger-les-urnes-20261216",
@@ -329,11 +337,15 @@
    "titre": "Budget",
    "motifs": [
     "budget",
-    "sébastien",
     "active",
+    "rejet",
     "dénonce"
    ],
    "medias": [
+    "Le Progrès",
+    "Dernières Nouvelles d'Alsace",
+    "Le Dauphiné libéré",
+    "L'Est républicain",
     "Libération",
     "Public Sénat",
     "Sud Ouest",
@@ -341,38 +353,57 @@
     "Valeurs actuelles",
     "La Dépêche",
     "L'Obs",
-    "Le Progrès",
-    "Dernières Nouvelles d'Alsace",
-    "Le Dauphiné libéré",
-    "L'Est républicain",
-    "Le Monde",
     "20 Minutes",
     "Le JDD",
     "Nice-Matin",
     "Europe 1",
     "France 24",
     "RFI",
-    "Le Figaro"
+    "L'Express"
    ],
    "mediasDistincts": 13,
    "sources": [
+    "EBRA",
     "Libération",
     "Public Sénat",
     "Sud Ouest",
     "L'Humanité",
     "Valeurs actuelles",
     "La Dépêche",
-    "L'Obs / Le Progrès / Dernières Nouvelles d'Alsace / Le Dauphiné libéré / L'Est républicain",
-    "Le Monde",
+    "L'Obs",
     "20 Minutes",
     "Groupe Bolloré",
     "Nice-Matin",
     "France Médias Monde",
-    "Le Figaro"
+    "L'Express"
    ],
-   "nb": 48,
-   "derniere": "2026-12-16T20:06:57.000Z",
+   "nb": 50,
+   "derniere": "2026-12-16T20:27:00.000Z",
    "articles": [
+    {
+     "media": "Le Progrès",
+     "titre": "Politique. Budget 2027 : après le rejet de quatre motions de censure, Sébastien Lecornu active deux derniers 49.3",
+     "url": "https://www.leprogres.fr/politique/2026/12/16/budget-2027-sebastien-lecornu-face-a-quatre-nouvelles-motions-de-censure-les-questions-au-gouvernement-annulees",
+     "date": "2026-12-16T20:27:00.000Z"
+    },
+    {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Politique. Budget 2027 : après le rejet de quatre motions de censure, Sébastien Lecornu active deux derniers 49.3",
+     "url": "https://www.dna.fr/politique/2026/12/16/budget-2027-sebastien-lecornu-face-a-quatre-nouvelles-motions-de-censure-les-questions-au-gouvernement-annulees",
+     "date": "2026-12-16T20:27:00.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Politique. Budget 2027 : après le rejet de quatre motions de censure, Sébastien Lecornu active deux derniers 49.3",
+     "url": "https://www.ledauphine.com/politique/2026/12/16/budget-2027-sebastien-lecornu-face-a-quatre-nouvelles-motions-de-censure-les-questions-au-gouvernement-annulees",
+     "date": "2026-12-16T20:27:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Politique. Budget 2027 : après le rejet de quatre motions de censure, Sébastien Lecornu active deux derniers 49.3",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/16/budget-2027-sebastien-lecornu-face-a-quatre-nouvelles-motions-de-censure-les-questions-au-gouvernement-annulees",
+     "date": "2026-12-16T20:27:00.000Z"
+    },
     {
      "media": "Libération",
      "titre": "EN DIRECT – Budget 2027 : Sébastien Lecornu dégaine deux ultimes 49.3",
@@ -416,36 +447,6 @@
      "date": "2026-12-16T19:27:36.000Z"
     },
     {
-     "media": "Le Progrès",
-     "titre": "Politique. Budget 2027 : Sébastien Lecornu active les deux derniers 49.3 pour faire adopter les budgets pour 2027",
-     "url": "https://www.leprogres.fr/politique/2026/12/16/budget-2027-sebastien-lecornu-face-a-quatre-nouvelles-motions-de-censure-les-questions-au-gouvernement-annulees",
-     "date": "2026-12-16T19:23:00.000Z"
-    },
-    {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Politique. Budget 2027 : Sébastien Lecornu active les deux derniers 49.3 pour faire adopter les budgets pour 2027",
-     "url": "https://www.dna.fr/politique/2026/12/16/budget-2027-sebastien-lecornu-face-a-quatre-nouvelles-motions-de-censure-les-questions-au-gouvernement-annulees",
-     "date": "2026-12-16T19:23:00.000Z"
-    },
-    {
-     "media": "Le Dauphiné libéré",
-     "titre": "Politique. Budget 2027 : Sébastien Lecornu active les deux derniers 49.3 pour faire adopter les budgets pour 2027",
-     "url": "https://www.ledauphine.com/politique/2026/12/16/budget-2027-sebastien-lecornu-face-a-quatre-nouvelles-motions-de-censure-les-questions-au-gouvernement-annulees",
-     "date": "2026-12-16T19:23:00.000Z"
-    },
-    {
-     "media": "L'Est républicain",
-     "titre": "Politique. Budget 2027 : Sébastien Lecornu active les deux derniers 49.3 pour faire adopter les budgets pour 2027",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/16/budget-2027-sebastien-lecornu-face-a-quatre-nouvelles-motions-de-censure-les-questions-au-gouvernement-annulees",
-     "date": "2026-12-16T19:23:00.000Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "EN DIRECT, présidentielle 2027 : Sébastien Lecornu déclenche les deux derniers 49.3",
-     "url": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-senateurs-rejettent-le-budget-de-la-secu-le-texte-retourne-a-l-assemblee_6821351_823448.html",
-     "date": "2026-12-16T17:22:41.000Z"
-    },
-    {
      "media": "20 Minutes",
      "titre": "Budget 2027 : Dénonçant une « mascarade » et furieux contre Sébastien Lecornu, les sénateurs quittent l’hémicycle",
      "url": "https://www.20minutes.fr/politique/4270492-20261216-budget-2027-denoncant-mascarade-furieux-contre-sebastien-lecornu-senateurs-quittent-hemicycle?at_medium=display&at_campaign=149",
@@ -482,124 +483,116 @@
      "date": "2026-12-15T16:49:20.000Z"
     },
     {
-     "media": "Le Figaro",
-     "titre": "Guillaume Tabard : « Sébastien Lecornu, inspecteur Columbo à Matignon »",
-     "url": "https://www.lefigaro.fr/politique/guillaume-tabard-sebastien-lecornu-inspecteur-columbo-a-matignon-20261215",
-     "date": "2026-12-15T07:00:00.000Z"
+     "media": "L'Express",
+     "titre": "Budget 2027 : entreprises et retraités, les grands perdants de la copie finale",
+     "url": "https://www.lexpress.fr/politique/budget-2027-entreprises-et-retraites-les-grands-perdants-de-la-copie-finale-IQQEVG3POBDO5B6OAZVIZFDNO4/",
+     "date": "2026-12-15T08:46:44.000Z"
     }
    ]
   },
   {
-   "id": "commune",
-   "titre": "Commune",
+   "id": "parler",
+   "titre": "Parler",
    "motifs": [
-    "commune"
+    "parler"
    ],
    "medias": [
-    "L'Humanité",
+    "Public Sénat",
     "Le Dauphiné libéré",
-    "L'Est républicain",
-    "Le Progrès",
-    "Libération",
-    "Mediapart",
-    "La Dépêche",
+    "France 24",
+    "Le Figaro",
+    "Le JDD",
+    "L'Express",
+    "La Croix",
+    "L'Obs",
     "Nice-Matin"
    ],
-   "mediasDistincts": 6,
+   "mediasDistincts": 9,
    "sources": [
-    "L'Humanité",
-    "EBRA",
-    "Libération",
-    "Mediapart",
-    "La Dépêche",
+    "Public Sénat",
+    "Le Dauphiné libéré",
+    "France 24",
+    "Le Figaro",
+    "Le JDD",
+    "L'Express",
+    "La Croix",
+    "L'Obs",
     "Nice-Matin"
    ],
-   "nb": 15,
-   "derniere": "2026-12-16T20:17:06.000Z",
+   "nb": 12,
+   "derniere": "2026-12-16T19:50:59.000Z",
    "articles": [
     {
-     "media": "L'Humanité",
-     "titre": "Le mensonge de Le Pen sur les communistes et Pétain pour justifier la présence du RN à la cérémonie pour Ginette Kolinka",
-     "url": "https://www.humanite.fr/politique/2e-guerre-mondiale/le-mensonge-de-le-pen-sur-les-communistes-et-petain-pour-justifier-la-presence-du-rn-a-la-ceremonie-pour-ginette-kolinka",
-     "date": "2026-12-16T20:17:06.000Z"
+     "media": "Public Sénat",
+     "titre": "Au Sénat, la majorité de droite et du centre rejette en nouvelle lecture « un budget qui ignore de bout en bout le travail du Parlement »",
+     "url": "https://www.publicsenat.fr/actualites/politique/au-senat-la-majorite-de-droite-et-du-centre-rejette-en-nouvelle-lecture-un-budget-qui-ignore-de-bout-en-bout-le-travail-du-parlement",
+     "date": "2026-12-16T19:50:59.000Z"
     },
     {
      "media": "Le Dauphiné libéré",
-     "titre": "Mondragon. Conseil municipal : création d’une réserve communale de sécurité civile",
-     "url": "https://www.ledauphine.com/politique/2026/12/16/conseil-municipal-creation-d-une-reserve-communale-de-securite-civile",
-     "date": "2026-12-16T19:29:35.000Z"
+     "titre": "Politique. Au conseil municipal de Romans-sur-Isère, les élus ont parlé budget et... cocotier",
+     "url": "https://www.ledauphine.com/politique/2026/12/16/au-conseil-municipal-de-romans-sur-isere-les-elus-ont-parle-budget-et-cocotier",
+     "date": "2026-12-16T18:49:00.000Z"
     },
     {
-     "media": "L'Est républicain",
-     "titre": "Belles-Fontaines. Les contributions communales augmenteront dès 2027",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/16/les-contributions-communales-augmenteront-des-2027",
-     "date": "2026-12-16T19:11:30.000Z"
+     "media": "France 24",
+     "titre": "Marine Le Pen en cassation : retour sur l'affaire des parlementaires européens",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-marine-le-pen-en-cassation-retour-sur-l-affaire-des-parlementaires-europ%C3%A9ens",
+     "date": "2026-12-16T17:02:15.000Z"
     },
     {
-     "media": "Le Progrès",
-     "titre": "Dagneux. Logement social : un coup d’accélérateur salutaire pour les finances communales",
-     "url": "https://www.leprogres.fr/politique/2026/12/16/logement-social-un-coup-d-accelerateur-salutaire-pour-les-finances-communales",
-     "date": "2026-12-16T19:06:44.000Z"
+     "media": "Le Figaro",
+     "titre": "«J’ai abandonné l’idée de parler anglais» : le président français peut-il vraiment se passer de la langue de Shakespeare ?",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/j-ai-abandonne-l-idee-de-parler-anglais-le-president-francais-peut-il-vraiment-se-passer-de-la-langue-de-shakespeare-20261216",
+     "date": "2026-12-16T15:08:11.000Z"
     },
     {
-     "media": "Le Progrès",
-     "titre": "Verrières-en-Forez. Le premier conseil municipal des jeunes en place sur la commune",
-     "url": "https://www.leprogres.fr/politique/2026/12/16/le-premier-conseil-municipal-des-jeunes-en-place-sur-la-commune",
-     "date": "2026-12-16T19:01:10.000Z"
+     "media": "Public Sénat",
+     "titre": "Affaire des assistants parlementaires du FN : quels sont les enjeux de cette première audience devant la Cour de cassation pour Marine Le Pen ?",
+     "url": "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-quels-sont-les-enjeux-de-cette-premiere-audience-devant-la-cour-de-cassation-pour-marine-le-pen",
+     "date": "2026-12-16T10:25:55.000Z"
     },
     {
-     "media": "Le Progrès",
-     "titre": "Lézigneux. Programme de voirie communale : les revêtements réalisés",
-     "url": "https://www.leprogres.fr/politique/2026/12/16/programme-de-voirie-communale-les-revetements-realises",
-     "date": "2026-12-16T19:01:10.000Z"
+     "media": "Le JDD",
+     "titre": "Adhérents, grands donateurs, parlementaires : dans les coulisses de la machine Lisnard",
+     "url": "https://www.lejdd.fr/politique/adherents-grands-donateurs-parlementaires-dans-les-coulisses-de-la-machine-lisnard-191506",
+     "date": "2026-12-16T10:14:43.000Z"
     },
     {
-     "media": "Le Dauphiné libéré",
-     "titre": "Saint-Étienne-de-Fontbellon. Repas de fête pour les plus de 70 ans de la commune",
-     "url": "https://www.ledauphine.com/politique/2026/12/16/repas-de-fete-pour-les-plus-de-70-ans-de-la-commune",
-     "date": "2026-12-16T18:52:27.000Z"
+     "media": "Public Sénat",
+     "titre": "Budget : « On parle de contrats qui représentent 60 % du soutien public au secteur photovoltaïque alors qu’ils produisent moins de 10 % », affirme le ministre de l’Industrie Sébastien Martin",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-on-parle-de-contrats-qui-representent-60-du-soutien-public-au-secteur-photovoltaique-alors-quils-produisent-moins-de-10-affirme-le-ministre-de-lindustrie-se",
+     "date": "2026-12-16T09:13:15.000Z"
     },
     {
-     "media": "Libération",
-     "titre": "Seine-Saint-Denis : les élus de Plaine commune votent la suspension des installations de data centers sur le territoire",
-     "url": "https://www.liberation.fr/economie/economie-numerique/seine-saint-denis-les-elus-de-plaine-commune-votent-la-suspension-des-installations-de-data-centers-sur-le-territoire-20261216_JKA6UWRNFVA6DF26SFVD3UMDZM/",
-     "date": "2026-12-16T15:17:59.000Z"
+     "media": "L'Express",
+     "titre": "\"Qui suis-je pour parler aux autres ?\" : David Lisnard face au vertige de l'Elysée",
+     "url": "https://www.lexpress.fr/politique/qui-suis-je-pour-parler-aux-autres-david-lisnard-face-au-vertige-de-lelysee-PHJWTBIFM5EJDOJMMXUO5QHCSE/",
+     "date": "2026-12-16T07:00:00.000Z"
     },
     {
-     "media": "Mediapart",
-     "titre": "Aux États-Unis, la communauté musulmane confrontée à une spirale de la haine",
-     "url": "https://www.mediapart.fr/journal/international/161226/aux-etats-unis-la-communaute-musulmane-confrontee-une-spirale-de-la-haine",
-     "date": "2026-12-16T13:50:05.000Z"
+     "media": "La Croix",
+     "titre": "Parlement : le projet de loi sur la cybersécurité définitivement adopté",
+     "url": "https://www.la-croix.com/societe/parlement-le-projet-de-loi-sur-la-cybersecurite-definitivement-adopte-20261215",
+     "date": "2026-12-15T17:45:42.000Z"
     },
     {
-     "media": "La Dépêche",
-     "titre": "Présidentielle 2027 : premier meeting commun entre LFI et les écologistes, \"on peut avoir un candidat de gauche au deuxième tour\" se réjouit Marine Tondelier",
-     "url": "https://www.ladepeche.fr/2026/12/16/presidentielle-2027-premier-meeting-commun-entre-lfi-et-les-ecologistes-on-peut-avoir-un-candidat-de-gauche-au-deuxieme-tour-se-rejouit-marine-13705920.php",
-     "date": "2026-12-16T07:42:55.000Z"
+     "media": "L'Obs",
+     "titre": "« On hésite à parler, de peur de ne pas être cru » : Annah Bikouloulou raconte le quotidien des élues victimes de cyberharcèlement raciste",
+     "url": "https://www.nouvelobs.com/societe/20261215.OBS235450/on-hesite-a-parler-de-peur-de-ne-pas-etre-cru-annah-bikouloulou-raconte-le-quotidien-des-elues-victimes-de-cyberharcelement-raciste.html",
+     "date": "2026-12-15T11:00:10.000Z"
     },
     {
-     "media": "Libération",
-     "titre": "LFI-Ecologistes : à Lille, Marine Tondelier et Clémence Guetté mettent en scène leur front commun contre le RN",
-     "url": "https://www.liberation.fr/politique/elections/lfi-ecologistes-a-lille-marine-tondelier-et-clemence-guette-mettent-en-scene-leur-front-commun-contre-le-rn-20261215_77O7EEUPNVEXLNNIAITCJXNATU/",
-     "date": "2026-12-15T21:06:54.000Z"
-    },
-    {
-     "media": "Nice-Matin",
-     "titre": "« À Contes, faut être rouge pour ne pas être emmerdé » : un hôtel-restaurant fermé administrativement par le maire communiste sur fond de polémique en lien avec le RN",
-     "url": "https://www.nicematin.com/societe/politique/a-contes-faut-etre-rouge-pour-ne-pas-etre-emmerde-un-hotel-restaurant-ferme-administrativement-par-le-maire-communiste-sur-fond-de-polemique-en-lien-avec-le-rn-10776309",
-     "date": "2026-12-15T15:41:12.000Z"
+     "media": "L'Obs",
+     "titre": "Sondage exclusif : les Français veulent entendre davantage parler de pouvoir d’achat et moins d’immigration",
+     "url": "https://www.nouvelobs.com/politique/20261215.OBS233845/sondage-exclusif-les-francais-veulent-entendre-davantage-parler-de-pouvoir-d-achat-et-moins-d-immigration.html",
+     "date": "2026-12-15T06:58:19.000Z"
     },
     {
      "media": "Nice-Matin",
-     "titre": "Une halle sportive, une structure d’escalade, des gradins... Le gymnase Jean-Yves Gosse entre en fonction dans cette commune du centre Var",
-     "url": "https://www.nicematin.com/societe/urbanisme/une-halle-sportive-une-structure-d-escalade-des-gradins-le-gymnase-jean-yves-gosse-entre-en-fonction-dans-cette-commune-du-centre-var-10776313",
-     "date": "2026-12-15T14:00:05.000Z"
-    },
-    {
-     "media": "Libération",
-     "titre": "A l’approche de la présidentielle, le journalisme doit reprendre l’avantage sur la communication politique",
-     "url": "https://www.liberation.fr/politique/a-lapproche-de-la-presidentielle-le-journalisme-doit-reprendre-lavantage-sur-la-communication-politique-20261215_CSFHYIFAINBKDBO7JIY47L2DBA/",
-     "date": "2026-12-15T08:06:00.000Z"
+     "titre": "Multiplication des cyberattaques : avec énormément de retard, le Parlement doit adopter définitivement ce mardi un projet de loi très attendu",
+     "url": "https://www.nicematin.com/societe/politique/multiplication-des-cyberattaques-avec-enormement-de-retard-le-parlement-doit-adopter-definitivement-ce-mardi-un-projet-de-loi-tres-attendu-10776132",
+     "date": "2026-12-15T05:46:33.000Z"
     }
    ]
   }
@@ -609,82 +602,9 @@
    "medias": 5,
    "mediasDistincts": 5,
    "sources": [
-    "BFMTV",
-    "Europe 1",
-    "20 Minutes",
-    "Le Figaro",
-    "RFI"
-   ],
-   "derniere": "2026-12-16T16:24:40.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Hommage national à Ginette Kolinka: le RN défend sa participation, Macron en appelle à la «décence»",
-     "url": "https://www.rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille",
-     "media": "RFI",
-     "date": "2026-12-15T10:42:09.000Z"
-    },
-    {
-     "titre": "Présence du RN à l'hommage national à Ginette Kolinka: \"L’esprit de décence\", Emmanuel Macron “devrait se l’appliquer”, lui répond Marine Le Pen",
-     "url": "https://www.bfmtv.com/politique/video-presence-du-rn-a-l-hommage-national-a-ginette-kolinka-l-esprit-de-decence-emmanuel-macron-devrait-se-l-appliquer-lui-repond-marine-le-pen_VN-202612160630.html",
-     "media": "BFMTV",
-     "date": "2026-12-16T16:24:40.000Z",
-     "video": true
-    },
-    {
-     "titre": "Hommage à Ginette Kolinka : en appelant le RN à la «décence», Emmanuel Macron instrumentalise-t-il la cérémonie ?",
-     "url": "https://www.europe1.fr/politique/hommage-a-ginette-kolinka-en-appelant-le-rn-a-la-decence-emmanuel-macron-instrumentalise-t-il-la-ceremonie-1259492?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-16T14:56:00.000Z"
-    },
-    {
-     "titre": "Hommage national à Ginette Kolinka : malgré la polémique, le RN défend sa présence",
-     "url": "https://www.europe1.fr/politique/hommage-national-a-ginette-kolinka-malgre-la-polemique-le-rn-defend-sa-presence-1259489?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-16T13:36:42.000Z"
-    },
-    {
-     "titre": "Hommage à Ginette Kolinka : Macron appelle le RN à la « décence »",
-     "url": "https://www.20minutes.fr/politique/4270359-20261216-hommage-ginette-kolinka-macron-appelle-rn-decence?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-16T07:22:01.000Z"
-    },
-    {
-     "titre": "Contre l’avis de la famille, le RN défend sa présence à l’hommage à Ginette Kolinka",
-     "url": "https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215",
-     "media": "Le Figaro",
-     "date": "2026-12-15T20:06:39.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Hommage national",
-    "origine": "recoupement"
-   },
-   "fait": "Hommage national à Ginette Kolinka : le Rassemblement national défend sa participation",
-   "accroche": "Hommage national à Ginette Kolinka : le Rassemblement national défend sa participation",
-   "essentiel": "Contre l’avis de la famille, le Rassemblement national défend sa présence à l’hommage à Ginette Kolinka. Macron appelle le Rassemblement national à la « décence ». Cinq médias en parlent : RFI, BFMTV, Europe 1, 20 Minutes et Le Figaro.",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 8,
-   "mediasDistincts": 4,
-   "sources": [
     "La Dépêche",
-    "L'Obs / Le Progrès / Dernières Nouvelles d'Alsace / Le Dauphiné libéré / L'Est républicain",
+    "L'Obs",
+    "Le Monde",
     "Europe 1",
     "France 24"
    ],
@@ -716,28 +636,10 @@
      "date": "2026-12-16T19:30:44.000Z"
     },
     {
-     "titre": "Politique. Budget 2027 : Sébastien Lecornu active les deux derniers 49.3 pour faire adopter les budgets pour 2027",
-     "url": "https://www.leprogres.fr/politique/2026/12/16/budget-2027-sebastien-lecornu-face-a-quatre-nouvelles-motions-de-censure-les-questions-au-gouvernement-annulees",
-     "media": "Le Progrès",
-     "date": "2026-12-16T19:23:00.000Z"
-    },
-    {
-     "titre": "Politique. Budget 2027 : Sébastien Lecornu active les deux derniers 49.3 pour faire adopter les budgets pour 2027",
-     "url": "https://www.dna.fr/politique/2026/12/16/budget-2027-sebastien-lecornu-face-a-quatre-nouvelles-motions-de-censure-les-questions-au-gouvernement-annulees",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-16T19:23:00.000Z"
-    },
-    {
-     "titre": "Politique. Budget 2027 : Sébastien Lecornu active les deux derniers 49.3 pour faire adopter les budgets pour 2027",
-     "url": "https://www.ledauphine.com/politique/2026/12/16/budget-2027-sebastien-lecornu-face-a-quatre-nouvelles-motions-de-censure-les-questions-au-gouvernement-annulees",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-16T19:23:00.000Z"
-    },
-    {
-     "titre": "Politique. Budget 2027 : Sébastien Lecornu active les deux derniers 49.3 pour faire adopter les budgets pour 2027",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/16/budget-2027-sebastien-lecornu-face-a-quatre-nouvelles-motions-de-censure-les-questions-au-gouvernement-annulees",
-     "media": "L'Est républicain",
-     "date": "2026-12-16T19:23:00.000Z"
+     "titre": "EN DIRECT, présidentielle 2027 : Sébastien Lecornu déclenche les deux derniers 49.3",
+     "url": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-senateurs-rejettent-le-budget-de-la-secu-le-texte-retourne-a-l-assemblee_6821351_823448.html",
+     "media": "Le Monde",
+     "date": "2026-12-16T17:22:41.000Z"
     },
     {
      "titre": "En direct - Sébastien Lecornu active les deux derniers 49.3 pour faire adopter les budgets de l'État et de la Sécurité sociale pour 2027",
@@ -834,6 +736,73 @@
      "source": "Assemblée nationale (open data)"
     }
    ]
+  },
+  {
+   "medias": 4,
+   "mediasDistincts": 4,
+   "sources": [
+    "Europe 1",
+    "20 Minutes",
+    "Le Figaro",
+    "RFI"
+   ],
+   "derniere": "2026-12-16T13:36:42.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [
+     "RN"
+    ],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Hommage national à Ginette Kolinka: le RN défend sa participation, Macron en appelle à la «décence»",
+     "url": "https://www.rfi.fr/fr/france/20261215-hommage-national-%C3%A0-ginette-kolinka-le-rn-maintient-sa-participation-malgr%C3%A9-l-opposition-de-la-famille",
+     "media": "RFI",
+     "date": "2026-12-15T10:42:09.000Z"
+    },
+    {
+     "titre": "Hommage national à Ginette Kolinka : malgré la polémique, le RN défend sa présence",
+     "url": "https://www.europe1.fr/politique/hommage-national-a-ginette-kolinka-malgre-la-polemique-le-rn-defend-sa-presence-1259489?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-16T13:36:42.000Z"
+    },
+    {
+     "titre": "Emmanuel Macron appelle le RN à la «décence» avant l'hommage à Ginette Kolinka : «Il doit rassembler et là, il divise», fustige Pascal Praud",
+     "url": "https://www.europe1.fr/politique/emmanuel-macron-appelle-le-rn-a-la-decence-avant-lhommage-a-ginette-kolinka-il-doit-rassembler-et-la-il-divise-fustige-pascal-praud-1259372?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-16T11:49:00.000Z"
+    },
+    {
+     "titre": "Hommage à Ginette Kolinka : Macron appelle le RN à la « décence »",
+     "url": "https://www.20minutes.fr/politique/4270359-20261216-hommage-ginette-kolinka-macron-appelle-rn-decence?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-16T07:22:01.000Z"
+    },
+    {
+     "titre": "Contre l’avis de la famille, le RN défend sa présence à l’hommage à Ginette Kolinka",
+     "url": "https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215",
+     "media": "Le Figaro",
+     "date": "2026-12-15T20:06:39.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Emmanuel Macron appelle le Rassemblement national à la «décence» avant l'hommage à Ginette Kolinka",
+   "accroche": "Emmanuel Macron appelle le Rassemblement national à la «décence» avant l'hommage à Ginette Kolinka",
+   "essentiel": "Contre l’avis de la famille, le Rassemblement national défend sa présence à l’hommage à Ginette Kolinka. Quatre médias en parlent : RFI, Europe 1, 20 Minutes et Le Figaro.",
+   "rubrique": "Politique"
   },
   {
    "medias": 4,
@@ -1706,10 +1675,10 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "RFI",
+    "L'Obs",
     "Nice-Matin"
    ],
-   "derniere": "2026-12-14T15:47:28.000Z",
+   "derniere": "2026-12-14T14:12:12.000Z",
    "illustration": {
     "personnes": [
      {
@@ -1725,10 +1694,10 @@
    },
    "articles": [
     {
-     "titre": "France: Lecornu esquive les motions de censure et enchaîne les 49.3 pour faire passer le budget de l'État",
-     "url": "https://www.rfi.fr/fr/france/20261214-france-lecornu-esquive-les-motions-de-censure-et-encha%C3%AEne-les-49-3-pour-faire-passer-le-budget-de-l-%C3%A9tat",
-     "media": "RFI",
-     "date": "2026-12-14T15:47:28.000Z"
+     "titre": "Budget : Lecornu résiste à quatre motions de censure, les « recettes » de l’Etat et de la Sécurité sociale adoptées",
+     "url": "https://www.nouvelobs.com/politique/20261214.OBS226995/budget-quatre-motions-de-censure-pour-le-prix-d-une-deux-nouveaux-49-3-lecornu-attendu-ce-lundi-sur-les-depenses.html",
+     "media": "L'Obs",
+     "date": "2026-12-14T14:12:12.000Z"
     },
     {
      "titre": "Budget : le Premier ministre Sébastien Lecornu affronte quatre motions de censure avant d’utiliser à nouveau le 49.3",
@@ -1738,8 +1707,114 @@
     }
    ],
    "titrePropre": {
+    "titre": "Premier ministre : vote sur les finances publiques",
+    "origine": "regles"
+   },
+   "fait": "Sur le budget, Lecornu résiste à quatre vote pour renverser le Gouvernement",
+   "accroche": "Sur le budget, Lecornu résiste à quatre vote pour renverser le Gouvernement",
+   "essentiel": "Sur le budget, Lecornu résiste à quatre vote pour renverser le Gouvernement, les « recettes » de l’Etat et de la Sécurité sociale adoptées. Deux médias en parlent : L'Obs et Nice-Matin.",
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "Libération",
+    "L'Express"
+   ],
+   "derniere": "2026-12-14T13:50:46.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Budget 2027 : les quatre motions de censure de la gauche échouent à faire tomber le gouvernement",
+     "url": "https://www.liberation.fr/politique/budget-2027-les-quatre-motions-de-censure-de-la-gauche-echouent-a-faire-tomber-le-gouvernement-20261214_SXBGC7YFAJC3NDCTK2TUXOIETY/",
+     "media": "Libération",
+     "date": "2026-12-14T13:50:46.000Z"
+    },
+    {
+     "titre": "Budget 2027 : le gouvernement échappe à quatre nouvelles motions de censure",
+     "url": "https://www.lexpress.fr/politique/budget-2027-le-gouvernement-echappe-a-deux-nouvelles-motions-de-censure-RX6PUEQ27RDQPEWPQSPVPNRGME/",
+     "media": "L'Express",
+     "date": "2026-12-14T13:27:40.000Z"
+    }
+   ],
+   "titrePropre": {
     "titre": "Motions de censure",
     "origine": "recoupement"
+   },
+   "fait": "Budget 2027 : le gouvernement échappe à quatre nouvelles vote pour renverser le Gouvernement",
+   "accroche": "Budget 2027 : le gouvernement échappe à quatre nouvelles vote pour renverser le Gouvernement",
+   "essentiel": "Budget 2027 : les quatre vote pour renverser le Gouvernement de la gauche échouent à faire tomber le gouvernement. Deux médias en parlent : Libération et L'Express.",
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "agenda",
+     "texte": "À l'ordre du jour de l'Assemblée le 16 décembre",
+     "source": "Assemblée nationale (agenda officiel)"
+    }
+   ]
+  },
+  {
+   "medias": 4,
+   "mediasDistincts": 1,
+   "sources": [
+    "EBRA"
+   ],
+   "derniere": "2026-12-16T20:27:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Politique. Budget 2027 : après le rejet de quatre motions de censure, Sébastien Lecornu active deux derniers 49.3",
+     "url": "https://www.leprogres.fr/politique/2026/12/16/budget-2027-sebastien-lecornu-face-a-quatre-nouvelles-motions-de-censure-les-questions-au-gouvernement-annulees",
+     "media": "Le Progrès",
+     "date": "2026-12-16T20:27:00.000Z"
+    },
+    {
+     "titre": "Politique. Budget 2027 : après le rejet de quatre motions de censure, Sébastien Lecornu active deux derniers 49.3",
+     "url": "https://www.dna.fr/politique/2026/12/16/budget-2027-sebastien-lecornu-face-a-quatre-nouvelles-motions-de-censure-les-questions-au-gouvernement-annulees",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-16T20:27:00.000Z"
+    },
+    {
+     "titre": "Politique. Budget 2027 : après le rejet de quatre motions de censure, Sébastien Lecornu active deux derniers 49.3",
+     "url": "https://www.ledauphine.com/politique/2026/12/16/budget-2027-sebastien-lecornu-face-a-quatre-nouvelles-motions-de-censure-les-questions-au-gouvernement-annulees",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-16T20:27:00.000Z"
+    },
+    {
+     "titre": "Politique. Budget 2027 : après le rejet de quatre motions de censure, Sébastien Lecornu active deux derniers 49.3",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/16/budget-2027-sebastien-lecornu-face-a-quatre-nouvelles-motions-de-censure-les-questions-au-gouvernement-annulees",
+     "media": "L'Est républicain",
+     "date": "2026-12-16T20:27:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Budget",
+    "origine": "dossier"
    },
    "rubrique": "Budget",
    "contexte": [
@@ -1747,11 +1822,6 @@
      "type": "personnes",
      "texte": "Sébastien Lecornu : premier ministre",
      "source": "Assemblée nationale (mandats du Gouvernement)"
-    },
-    {
-     "type": "agenda",
-     "texte": "À l'ordre du jour de l'Assemblée le 16 décembre",
-     "source": "Assemblée nationale (agenda officiel)"
     }
    ]
   },
@@ -1844,6 +1914,66 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Europe 1"
+   ],
+   "derniere": "2026-12-16T20:25:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "«C'est l'avantage social préféré des Français» : ce que la nouvelle réforme des titres-restaurant va changer pour les salariés selon le directeur général d'Edenred France",
+     "url": "https://www.europe1.fr/economie/cest-lavantage-social-prefere-des-francais-ce-que-la-nouvelle-reforme-des-titres-restaurant-va-changer-pour-les-salaries-selon-le-directeur-general-dedenred-france-1258706?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-16T20:25:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Social : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Ce que la nouvelle réforme des titres-restaurant va changer pour les salariés selon le directeur général d'Edenred France",
+   "accroche": "Ce que la nouvelle réforme des titres-restaurant va changer pour les salariés selon le directeur général d'Edenred France",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-16T20:24:12.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "RN"
+    ],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Éditorial. Hommage à Ginette Kolinka : la faute du RN",
+     "url": "https://www.sudouest.fr/redaction/editorial/editorial-hommage-a-ginette-kolinka-la-faute-du-rn-31946153.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-16T20:24:12.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Rassemblement national : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Le Monde"
    ],
    "derniere": "2026-12-16T20:18:24.000Z",
@@ -1904,8 +2034,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Commune",
-    "origine": "dossier"
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Politique"
   },
@@ -2830,8 +2961,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Commune",
-    "origine": "dossier"
+    "titre": "Mondragon : conseil municipal",
+    "origine": "regles"
    },
    "rubrique": "Élysée 2027"
   },
@@ -3161,6 +3292,49 @@
    "illustration": {
     "personnes": [
      {
+      "nom": "Jordan Bardella",
+      "photo": "photos/personnalites/jordan-bardella.jpg",
+      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
+      "parti": "RN",
+      "credit": "European Union, European Parliament, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Jordan Bardella",
+     "url": "https://www.bfmtv.com/politique/front-national/jordan-bardella_DN-202403060432.html",
+     "media": "BFMTV",
+     "date": "2026-12-16T19:15:51.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jordan Bardella (Rassemblement national) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Jordan Bardella : président du Rassemblement national",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-16T19:15:51.000Z",
+   "illustration": {
+    "personnes": [
+     {
       "nom": "Marine Le Pen",
       "photo": "photos/deputes/PA720614.jpg",
       "photoHd": "photos/deputes/hd/PA720614.jpg",
@@ -3251,49 +3425,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-16T19:15:51.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jordan Bardella",
-      "photo": "photos/personnalites/jordan-bardella.jpg",
-      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
-      "parti": "RN",
-      "credit": "European Union, European Parliament, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Jordan Bardella",
-     "url": "https://www.bfmtv.com/politique/front-national/jordan-bardella_DN-202403060432.html",
-     "media": "BFMTV",
-     "date": "2026-12-16T19:15:51.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jordan Bardella (Rassemblement national) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Jordan Bardella : président du Rassemblement national",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "L'Est républicain"
    ],
    "derniere": "2026-12-16T19:11:30.000Z",
@@ -3341,8 +3472,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Commune",
-    "origine": "dossier"
+    "titre": "Belles-Fontaines : actualité locale",
+    "origine": "regles",
+    "generique": true
    },
    "fait": "Les contributions communales augmenteront dès 2027",
    "accroche": "Les contributions communales augmenteront dès 2027",
@@ -3618,8 +3750,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Commune",
-    "origine": "dossier"
+    "titre": "Dagneux : finances locales",
+    "origine": "regles"
    },
    "rubrique": "Budget"
   },
@@ -3883,8 +4015,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Commune",
-    "origine": "dossier"
+    "titre": "Verrières-en-Forez : conseil municipal",
+    "origine": "regles"
    },
    "rubrique": "Élysée 2027"
   },
@@ -3910,8 +4042,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Commune",
-    "origine": "dossier"
+    "titre": "Lézigneux : actualité locale",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Politique"
   },
@@ -4336,8 +4469,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Commune",
-    "origine": "dossier"
+    "titre": "Saint-Étienne-de-Fontbellon : vie municipale",
+    "origine": "regles"
    },
    "rubrique": "Politique"
   },
@@ -4446,8 +4579,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Finances publiques : ce que disent les médias",
-    "origine": "regles"
+    "titre": "Parler",
+    "origine": "dossier"
    },
    "rubrique": "Budget"
   },
@@ -5012,120 +5145,6 @@
      "source": "Assemblée nationale (open data)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-16T18:23:05.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "La Fouillouse. Conseil municipal : le parking des Terrasses désormais interdit au public",
-     "url": "https://www.leprogres.fr/politique/2026/12/16/conseil-municipal-le-parking-des-terrasses-desormais-interdit-au-public",
-     "media": "Le Progrès",
-     "date": "2026-12-16T18:23:05.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "La Fouillouse : conseil municipal",
-    "origine": "regles"
-   },
-   "fait": "La Fouillouse. Conseil municipal : le parking des Terrasses interdit au public",
-   "accroche": "La Fouillouse. Conseil municipal : le parking des Terrasses interdit au public",
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-16T18:23:05.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Villars. Dix concessions funéraires reprises par la mairie",
-     "url": "https://www.leprogres.fr/politique/2026/12/16/dix-concessions-funeraires-reprises-par-la-mairie",
-     "media": "Le Progrès",
-     "date": "2026-12-16T18:23:05.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Villars : vie municipale",
-    "origine": "regles"
-   },
-   "fait": "Dix concessions funéraires reprises par la mairie",
-   "accroche": "Dix concessions funéraires reprises par la mairie",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Humanité"
-   ],
-   "derniere": "2026-12-16T18:22:39.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : à gauche, une campagne sous le signe de la priorité verte",
-     "url": "https://www.humanite.fr/environnement/ecologie/presidentielle-2027-a-gauche-une-campagne-sous-le-signe-de-la-priorite-verte",
-     "media": "L'Humanité",
-     "date": "2026-12-16T18:22:39.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Présidentielle 2027 : ce que disent les médias",
-    "origine": "regles"
-   },
-   "fait": "À gauche, une campagne sous le signe de la priorité verte",
-   "accroche": "À gauche, une campagne sous le signe de la priorité verte",
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-16T18:21:28.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Ambierle. Les élus s’attaquent aux incivilités et aux chats errants",
-     "url": "https://www.leprogres.fr/politique/2026/12/16/les-elus-s-attaquent-aux-incivilites-et-aux-chats-errants",
-     "media": "Le Progrès",
-     "date": "2026-12-16T18:21:28.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Ambierle : vie municipale",
-    "origine": "regles"
-   },
-   "rubrique": "Politique"
   }
  ]
 }
