@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-17T03:50:50.900Z",
+ "lastUpdated": "2026-12-17T03:55:37.352Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -338,9 +338,10 @@
     "budget",
     "dénonce",
     "active",
-    "colère"
+    "quatre"
    ],
    "medias": [
+    "RFI",
     "BFMTV",
     "France 24",
     "Le Progrès",
@@ -357,13 +358,12 @@
     "Le JDD",
     "Nice-Matin",
     "Europe 1",
-    "RFI",
     "L'Express"
    ],
    "mediasDistincts": 13,
    "sources": [
-    "BFMTV",
     "France Médias Monde",
+    "BFMTV",
     "EBRA",
     "Public Sénat",
     "Sud Ouest",
@@ -376,9 +376,15 @@
     "Nice-Matin",
     "L'Express"
    ],
-   "nb": 45,
-   "derniere": "2026-12-16T22:43:45.000Z",
+   "nb": 46,
+   "derniere": "2026-12-16T23:46:21.000Z",
    "articles": [
+    {
+     "media": "RFI",
+     "titre": "Procès Bolloré: quatre ans de prison avec sursis requis contre le milliardaire pour corruption au Togo",
+     "url": "https://www.rfi.fr/fr/france/20261216-proc%C3%A8s-bollor%C3%A9-quatre-ans-de-prison-avec-sursis-requis-contre-le-milliardaire-pour-corruption-au-togo",
+     "date": "2026-12-16T23:46:21.000Z"
+    },
     {
      "media": "BFMTV",
      "titre": "Programme de David Lisnard: Natacha Polony, candidate à l'élection présidentielle, dénonce une \"troisième offre extrémiste\"",
@@ -475,12 +481,6 @@
      "titre": "En direct - Sébastien Lecornu active les deux derniers 49.3 pour faire adopter les budgets de l'État et de la Sécurité sociale pour 2027",
      "url": "https://www.europe1.fr/politique/en-direct-sebastien-lecornu-active-les-deux-derniers-493-pour-faire-adopter-les-budgets-de-letat-et-de-la-securite-sociale-pour-2027-1259426?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
      "date": "2026-12-16T12:02:00.000Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "Le vote Le Pen est-il encore un vote de colère?",
-     "url": "https://www.rfi.fr/fr/podcasts/d%C3%A9bat-du-jour/20261215-le-vote-le-pen-est-il-encore-un-vote-de-col%C3%A8re",
-     "date": "2026-12-15T16:49:20.000Z"
     },
     {
      "media": "L'Express",
@@ -2050,6 +2050,63 @@
     {
      "type": "sondage",
      "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Tondelier 1 %, Mélenchon 17–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ]
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "Libération",
+    "RFI"
+   ],
+   "derniere": "2026-12-14T06:59:14.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     },
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "«Ces règlements de comptes ont occupé trop de temps» : Mélenchon, en meeting en Martinique, tout droit sur Lisnard",
+     "url": "https://www.liberation.fr/politique/ces-reglements-de-comptes-ont-occupe-beaucoup-trop-de-temps-jean-luc-melenchon-en-meeting-en-martinique-devant-partisans-et-curieux-20261214_N2PP467FAFDXVN4FPTSSJNZ7SA/",
+     "media": "Libération",
+     "date": "2026-12-14T06:59:14.000Z"
+    },
+    {
+     "titre": "Présidentielle en France: en meeting en Martinique, Jean-Luc Mélenchon charge son rival David Lisnard",
+     "url": "https://www.rfi.fr/fr/france/20261214-pr%C3%A9sidentielle-en-france-en-meeting-en-martinique-jean-luc-m%C3%A9lenchon-charge-son-rival-david-lisnard",
+     "media": "RFI",
+     "date": "2026-12-14T06:38:39.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Mélenchon 17–18 %, Lisnard 16–18 %",
      "source": "Commission des sondages (notice Harris)"
     }
    ]
@@ -5308,33 +5365,6 @@
    ],
    "titrePropre": {
     "titre": "Présidentielle 2027 : ce que disent les médias",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-16T18:59:11.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Craintilleux. Éclairage public, pompe à chaleur… Le conseil municipal investit sur l’énergie",
-     "url": "https://www.leprogres.fr/politique/2026/12/16/eclairage-public-pompe-a-chaleur-le-conseil-municipal-investit-sur-l-energie",
-     "media": "Le Progrès",
-     "date": "2026-12-16T18:59:11.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Craintilleux : conseil municipal",
     "origine": "regles"
    },
    "rubrique": "Élysée 2027"
