@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-18T06:40:41.222Z",
+ "lastUpdated": "2026-12-18T06:45:40.702Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -30,7 +30,7 @@
   {
    "nom": "Hugo Décrypte",
    "site": "https://www.youtube.com/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Public Sénat",
@@ -154,10 +154,11 @@
    "titre": "Présidentielle",
    "motifs": [
     "présidentielle",
-    "sondages",
+    "sondage",
     "soutien"
    ],
    "medias": [
+    "Sud Ouest",
     "La Dépêche",
     "Nice-Matin",
     "Valeurs actuelles",
@@ -169,7 +170,6 @@
     "20 Minutes",
     "Libération",
     "Ouest-France",
-    "Sud Ouest",
     "BFMTV",
     "RFI",
     "Le JDD",
@@ -181,6 +181,7 @@
    ],
    "mediasDistincts": 16,
    "sources": [
+    "Sud Ouest",
     "La Dépêche",
     "Nice-Matin",
     "Valeurs actuelles",
@@ -189,7 +190,6 @@
     "20 Minutes",
     "Libération",
     "Ouest-France",
-    "Sud Ouest",
     "BFMTV",
     "France Médias Monde",
     "Le JDD",
@@ -198,9 +198,15 @@
     "Le Figaro",
     "Public Sénat"
    ],
-   "nb": 61,
-   "derniere": "2026-12-18T06:31:00.000Z",
+   "nb": 62,
+   "derniere": "2026-12-18T06:32:59.000Z",
    "articles": [
+    {
+     "media": "Sud Ouest",
+     "titre": "SONDAGE. Près d’un Français sur deux juge le Rassemblement national dangereux pour la démocratie, un chiffre en hausse",
+     "url": "https://www.sudouest.fr/environnement/pollution/pollution-marine/sondage-pres-d-un-francais-sur-deux-juge-le-rassemblement-national-dangereux-pour-la-democratie-un-chiffre-en-hausse-31964189.php",
+     "date": "2026-12-18T06:32:59.000Z"
+    },
     {
      "media": "La Dépêche",
      "titre": "DIRECT. Présidentielle 2027 : Emmanuel Macron convoque un conseil de défense à 10 h à la veille d'une journée de manifestations \"à haut risque\"",
@@ -266,12 +272,6 @@
      "titre": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d’euros pour venir à bout de la crise de l’eau en Guadeloupe",
      "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-deuros-venir-a-bout-de-la-crise-de-leau-en-guadeloupe-c5371b47-c1a9-47cc-91fe-1a2fa632eac6?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
      "date": "2026-12-18T03:09:19.000Z"
-    },
-    {
-     "media": "Sud Ouest",
-     "titre": "États-Unis : J.D. Vance et Marco Rubio candidats ensemble pour la présidentielle en 2028 ? Pour Trump ce serait « super »",
-     "url": "https://www.sudouest.fr/international/etats-unis-j-d-vance-et-marco-rubio-candidats-ensemble-pour-la-presidentielle-en-2028-pour-trump-ce-serait-super-31962501.php",
-     "date": "2026-12-17T21:33:43.000Z"
     },
     {
      "media": "BFMTV",
@@ -374,7 +374,7 @@
    "articles": [
     {
      "media": "BFMTV",
-     "titre": "DIRECT. Budget 2027: le gouvernement face aux dernières motions de censure avant l'adoption définitives des textes",
+     "titre": "DIRECT. Budget 2027: le gouvernement face aux dernières motions de censure avant l'adoption définitive des textes",
      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
      "date": "2026-12-18T06:36:43.000Z"
     },
@@ -1371,6 +1371,45 @@
     "origine": "recoupement"
    },
    "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "Sud Ouest",
+    "Nice-Matin"
+   ],
+   "derniere": "2026-12-18T06:32:59.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "RN"
+    ],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "SONDAGE. Près d’un Français sur deux juge le Rassemblement national dangereux pour la démocratie, un chiffre en hausse",
+     "url": "https://www.sudouest.fr/environnement/pollution/pollution-marine/sondage-pres-d-un-francais-sur-deux-juge-le-rassemblement-national-dangereux-pour-la-democratie-un-chiffre-en-hausse-31964189.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-18T06:32:59.000Z"
+    },
+    {
+     "titre": "48 % des Français jugent le RN dangereux pour la démocratie, en hausse dans les sondages depuis le début de l’année",
+     "url": "https://www.nicematin.com/societe/politique/48-des-francais-jugent-le-rn-dangereux-pour-la-democratie-en-hausse-dans-les-sondages-depuis-le-debut-de-l-annee-10777584",
+     "media": "Nice-Matin",
+     "date": "2026-12-18T06:20:33.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Dangereux pour la démocratie",
+    "origine": "recoupement"
+   },
+   "fait": "48 % des Français jugent le Rassemblement national dangereux pour la démocratie",
+   "accroche": "48 % des Français jugent le Rassemblement national dangereux pour la démocratie",
+   "essentiel": "48 % des Français jugent le Rassemblement national dangereux pour la démocratie, en hausse dans les sondages depuis le début de l’année. Près d’un Français sur deux juge le Rassemblement national dangereux pour la démocratie, un chiffre en hausse. Deux médias en parlent.",
+   "rubrique": "Justice"
   },
   {
    "medias": 2,
@@ -2530,7 +2569,7 @@
    },
    "articles": [
     {
-     "titre": "DIRECT. Budget 2027: le gouvernement face aux dernières motions de censure avant l'adoption définitives des textes",
+     "titre": "DIRECT. Budget 2027: le gouvernement face aux dernières motions de censure avant l'adoption définitive des textes",
      "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-budget-2027-le-gouvernement-face-aux-dernieres-motions-de-censure-avant-l-adoption-definitives-des-textes_LN-202612180117.html",
      "media": "BFMTV",
      "date": "2026-12-18T06:36:43.000Z"
@@ -2540,8 +2579,8 @@
     "titre": "Budget",
     "origine": "dossier"
    },
-   "fait": "Le gouvernement face aux dernières vote pour renverser le Gouvernement avant l'adoption définitives des textes",
-   "accroche": "Le gouvernement face aux dernières vote pour renverser le Gouvernement avant l'adoption définitives des textes",
+   "fait": "Le gouvernement face aux dernières vote pour renverser le Gouvernement avant l'adoption définitive des textes",
+   "accroche": "Le gouvernement face aux dernières vote pour renverser le Gouvernement avant l'adoption définitive des textes",
    "rubrique": "Budget"
   },
   {
@@ -2643,38 +2682,6 @@
     "generique": true
    },
    "rubrique": "Assemblée nationale"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Nice-Matin"
-   ],
-   "derniere": "2026-12-18T06:20:33.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [
-     "RN"
-    ],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "48 % des Français jugent le RN dangereux pour la démocratie, en hausse dans les sondages depuis le début de l’année",
-     "url": "https://www.nicematin.com/societe/politique/48-des-francais-jugent-le-rn-dangereux-pour-la-democratie-en-hausse-dans-les-sondages-depuis-le-debut-de-l-annee-10777584",
-     "media": "Nice-Matin",
-     "date": "2026-12-18T06:20:33.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Rassemblement national : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "48 % des Français jugent le Rassemblement national dangereux pour la démocratie",
-   "accroche": "48 % des Français jugent le Rassemblement national dangereux pour la démocratie",
-   "rubrique": "Justice"
   },
   {
    "medias": 1,
@@ -3041,6 +3048,78 @@
    "illustration": {
     "personnes": [
      {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "David Lisnard",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
+     "media": "BFMTV",
+     "date": "2026-12-18T05:55:29.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "David Lisnard : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-18T05:55:29.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Raphaël Glucksmann",
+      "photo": "photos/personnalites/raphael-glucksmann.jpg",
+      "photoHd": "photos/personnalites/hd/raphael-glucksmann.jpg",
+      "parti": "PP",
+      "credit": "Librairie Mollat, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Raphaël Glucksmann",
+     "url": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
+     "media": "BFMTV",
+     "date": "2026-12-18T05:55:29.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Raphaël Glucksmann : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-18T05:55:29.000Z",
+   "illustration": {
+    "personnes": [
+     {
       "nom": "Marine Le Pen",
       "photo": "photos/deputes/PA720614.jpg",
       "photoHd": "photos/deputes/hd/PA720614.jpg",
@@ -3386,78 +3465,6 @@
    ],
    "titrePropre": {
     "titre": "Nathalie Arthaud : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-18T05:55:29.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "David Lisnard",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/david-lisnard_DN-202612110417.html",
-     "media": "BFMTV",
-     "date": "2026-12-18T05:55:29.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "David Lisnard : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-18T05:55:29.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Raphaël Glucksmann",
-      "photo": "photos/personnalites/raphael-glucksmann.jpg",
-      "photoHd": "photos/personnalites/hd/raphael-glucksmann.jpg",
-      "parti": "PP",
-      "credit": "Librairie Mollat, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Raphaël Glucksmann",
-     "url": "https://www.bfmtv.com/politique/raphael-glucksmann_DN-202405270322.html",
-     "media": "BFMTV",
-     "date": "2026-12-18T05:55:29.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Raphaël Glucksmann : ce que disent les médias",
     "origine": "regles",
     "generique": true
    },
