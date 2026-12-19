@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-12-19T12:31:02.479Z",
+ "lastUpdated": "2026-12-19T12:35:33.105Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
    "nom": "franceinfo",
    "site": "https://www.francetvinfo.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Monde",
@@ -45,12 +45,12 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "RFI",
    "site": "https://www.rfi.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "L'Express",
@@ -171,13 +171,15 @@
     "BFMTV",
     "Libération",
     "Europe 1",
+    "RFI",
     "Le Figaro",
+    "France 24",
     "Public Sénat",
     "Ouest-France",
     "Nice-Matin",
     "L'Express"
    ],
-   "mediasDistincts": 14,
+   "mediasDistincts": 15,
    "sources": [
     "La Dépêche",
     "L'Obs",
@@ -188,13 +190,14 @@
     "BFMTV",
     "Libération",
     "Europe 1",
+    "France Médias Monde",
     "Le Figaro",
     "Public Sénat",
     "Ouest-France",
     "Nice-Matin",
     "L'Express"
    ],
-   "nb": 77,
+   "nb": 80,
    "derniere": "2026-12-19T12:23:31.000Z",
    "articles": [
     {
@@ -271,10 +274,22 @@
      "date": "2026-12-19T05:05:00.000Z"
     },
     {
+     "media": "RFI",
+     "titre": "Présidentielle 2027: «Les réseaux sociaux sont devenus un espace incontournable de la compétition électorale»",
+     "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261218-pr%C3%A9sidentielle-2027-les-r%C3%A9seaux-sociaux-sont-devenus-un-espace-incontournable-de-la-comp%C3%A9tition-%C3%A9lectorale",
+     "date": "2026-12-18T17:50:58.000Z"
+    },
+    {
      "media": "Le Figaro",
      "titre": "Guillaume Tabard : « Rencontre entre Emmanuel Macron et Hamza “la Douane”, la fonction présidentielle humiliée »",
      "url": "https://www.lefigaro.fr/politique/guillaume-tabard-rencontre-entre-emmanuel-macron-et-hamza-la-douane-la-fonction-presidentielle-humiliee-20261218",
      "date": "2026-12-18T17:45:00.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Présidentielle 2027 : Marine Le Pen fixée avant le scrutin, Cazeneuve rejoint Glucksmann, le récap hebdo",
+     "url": "https://www.france24.com/fr/france/20261218-france-presidentielle-2027-marine-le-pen-fixee-avant-scrutin-cazeneuve-rejoint-glucksmann-recap-hebdo",
+     "date": "2026-12-18T16:45:30.000Z"
     },
     {
      "media": "Public Sénat",
@@ -325,12 +340,13 @@
     "L'Obs",
     "Libération",
     "Ouest-France",
+    "RFI",
+    "France 24",
     "Le Figaro",
-    "Dernières Nouvelles d'Alsace",
     "Public Sénat",
     "20 Minutes"
    ],
-   "mediasDistincts": 14,
+   "mediasDistincts": 15,
    "sources": [
     "Le Monde",
     "France Inter",
@@ -343,11 +359,12 @@
     "L'Obs",
     "Libération",
     "Ouest-France",
+    "France Médias Monde",
     "Le Figaro",
     "Public Sénat",
     "20 Minutes"
    ],
-   "nb": 45,
+   "nb": 49,
    "derniere": "2026-12-19T11:30:10.000Z",
    "articles": [
     {
@@ -430,16 +447,22 @@
      "date": "2026-12-18T20:36:30.000Z"
     },
     {
+     "media": "RFI",
+     "titre": "France: le budget 2027 définitivement adopté au terme d'un long marathon",
+     "url": "https://www.rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon",
+     "date": "2026-12-18T20:32:59.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Manifestation à Paris : le recours contre l'interdiction du parcours République-Nation rejeté",
+     "url": "https://www.france24.com/fr/france/20261218-manifestation-samedi-paris-recours-contre-interdiction-parcours-r%C3%A9publique-nation-rejet%C3%A9-cours-vincennes-19-d%C3%A9cembre",
+     "date": "2026-12-18T20:32:07.000Z"
+    },
+    {
      "media": "Le Figaro",
      "titre": "Guillaume Tabard : « Sébastien Lecornu, inspecteur Columbo à Matignon »",
      "url": "https://www.lefigaro.fr/politique/guillaume-tabard-sebastien-lecornu-inspecteur-columbo-a-matignon-20261215",
      "date": "2026-12-18T20:21:15.000Z"
-    },
-    {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Politique. Budgets 2027 : l'État et la Sécurité sociale définitivement adoptés, fin des débats avant la présidentielle",
-     "url": "https://www.dna.fr/politique/2026/12/18/budget-2027-la-secu-definitivement-adoptee-l-etat-va-suivre-dans-un-hemicycle-quasi-vide",
-     "date": "2026-12-18T20:16:00.000Z"
     },
     {
      "media": "Public Sénat",
@@ -460,7 +483,9 @@
    "titre": "Décembre",
    "motifs": [
     "décembre",
-    "mobilisation"
+    "mobilisation",
+    "rassemblement",
+    "manifestations"
    ],
    "medias": [
     "Le Progrès",
@@ -469,26 +494,31 @@
     "L'Est républicain",
     "Le Monde",
     "L'Obs",
+    "RFI",
+    "Mediapart",
     "Sud Ouest",
+    "France 24",
+    "Libération",
+    "20 Minutes",
     "BFMTV",
     "Public Sénat",
-    "20 Minutes",
-    "La Croix",
-    "Libération"
+    "La Croix"
    ],
-   "mediasDistincts": 9,
+   "mediasDistincts": 11,
    "sources": [
     "EBRA",
     "Le Monde",
     "L'Obs",
+    "France Médias Monde",
+    "Mediapart",
     "Sud Ouest",
+    "Libération",
+    "20 Minutes",
     "BFMTV",
     "Public Sénat",
-    "20 Minutes",
-    "La Croix",
-    "Libération"
+    "La Croix"
    ],
-   "nb": 20,
+   "nb": 36,
    "derniere": "2026-12-19T12:30:00.000Z",
    "articles": [
     {
@@ -511,8 +541,8 @@
     },
     {
      "media": "L'Est républicain",
-     "titre": "Social. 19 décembre : situation calme à la mi-journée, 457 enquêtes visant des policiers ouvertes depuis le début du mouvement lycéen",
-     "url": "https://www.estrepublicain.fr/social/2026/12/19/manifestations-du-19-decembre-redoutant-un-nouveau-17-octobre-l-executif-mobilise-70-000-forces-de-l-ordre",
+     "titre": "Franche-Comté. Manifestations du 19 décembre : vers un samedi « à haut risque » ? Suivez cette journée de mobilisation avec nous",
+     "url": "https://www.estrepublicain.fr/social/2026/12/19/manifestations-du-19-decembre-vers-un-samedi-a-haut-risque-suivez-cette-journee-de-mobilisation-avec-nous",
      "date": "2026-12-19T12:30:00.000Z"
     },
     {
@@ -528,10 +558,16 @@
      "date": "2026-12-19T09:50:42.000Z"
     },
     {
-     "media": "Le Dauphiné libéré",
-     "titre": "Isère. Mobilisation du 19 décembre : trois personnes ont été interpellées ce matin à Grenoble",
-     "url": "https://www.ledauphine.com/social/2026/12/19/isere-mobilisation-du-19-decembre-trois-personnes-ont-ete-interpellees-ce-matin-a-grenoble",
-     "date": "2026-12-19T07:53:00.000Z"
+     "media": "RFI",
+     "titre": "EN DIRECT - Mobilisation du 19 décembre: les rassemblements interdits dans plusieurs centres-villes pour une journée à «haut risque»",
+     "url": "https://www.rfi.fr/fr/france/20261219-ri",
+     "date": "2026-12-19T09:46:04.000Z"
+    },
+    {
+     "media": "Mediapart",
+     "titre": "Manifestation à Paris: la justice confirme le «rassemblement statique», les organisateurs le refusent",
+     "url": "https://www.mediapart.fr/journal/france/191226/manifestation-paris-la-justice-confirme-le-rassemblement-statique-les-organisateurs-le-refusent",
+     "date": "2026-12-19T07:27:59.000Z"
     },
     {
      "media": "Sud Ouest",
@@ -540,10 +576,22 @@
      "date": "2026-12-19T07:05:42.000Z"
     },
     {
-     "media": "Le Monde",
-     "titre": "Manifestations du 19 décembre : la CGT « n’appelle pas » à rejoindre le rassemblement parisien, des manifestations interdites dans de nombreux centres-villes",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/19/manifestations-du-19-decembre-a-quoi-s-attendre-pour-cette-nouvelle-journee-de-mobilisation_6823390_823448.html",
-     "date": "2026-12-19T07:04:53.000Z"
+     "media": "France 24",
+     "titre": "Manifestations en direct : la CGT \"n'appelle pas\" à rejoindre le rassemblement parisien autorisé",
+     "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
+     "date": "2026-12-19T06:57:53.000Z"
+    },
+    {
+     "media": "Libération",
+     "titre": "Le Rassemblement national contre Ginette Kolinka, par Daniel Schneidermann",
+     "url": "https://www.liberation.fr/idees-et-debats/opinions/le-rassemblement-national-contre-ginette-kolinka-par-daniel-schneidermann-20261219_5TCWPZMMPNCORLVT5YJOOBLOPU/",
+     "date": "2026-12-19T06:07:00.000Z"
+    },
+    {
+     "media": "20 Minutes",
+     "titre": "Présidentielle 2027 : Cazeneuve soutient Glucksmann et appelle à un « large rassemblement »",
+     "url": "https://www.20minutes.fr/politique/4271057-20261219-presidentielle-2027-cazeneuve-soutient-glucksmann-appelle-large-rassemblement?at_medium=display&at_campaign=149",
+     "date": "2026-12-18T23:54:13.000Z"
     },
     {
      "media": "BFMTV",
@@ -554,27 +602,15 @@
     },
     {
      "media": "Public Sénat",
-     "titre": "Mobilisation du 19 décembre : comment le gouvernement a-t-il pu faire supprimer des « messages à caractère insurrectionnel » sur les réseaux sociaux ?",
-     "url": "https://www.publicsenat.fr/actualites/politique/mobilisation-du-19-decembre-comment-le-gouvernement-a-t-il-pu-faire-supprimer-des-messages-a-caractere-insurrectionnel-sur-les-reseaux-sociaux",
-     "date": "2026-12-18T14:52:08.000Z"
-    },
-    {
-     "media": "20 Minutes",
-     "titre": "Toute l’info en 2 minutes : Craintes avant le 19 décembre, Hamza « la douane » et camouflet pour Trump",
-     "url": "https://www.20minutes.fr/societe/4270856-20261218-toute-info-2-minutes-craintes-avant-19-decembre-hamza-douane-camouflet-trump?at_medium=display&at_campaign=149",
-     "date": "2026-12-18T07:03:43.000Z"
+     "titre": "Présidentielle 2027 : « Je suis là pour vous aider », Bernard Cazeneuve pousse Raphaël Glucksmann au rassemblement au-delà de la gauche",
+     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-je-suis-la-pour-vous-aider-bernard-cazeneuve-pousse-raphael-glucksmann-au-rassemblement-au-dela-de-la-gauche",
+     "date": "2026-12-18T15:02:32.000Z"
     },
     {
      "media": "La Croix",
      "titre": "Manifestations du 19 décembre : Macron convoque un conseil de défense",
      "url": "https://www.la-croix.com/societe/manifestations-du-19-decembre-macron-convoque-un-conseil-de-defense-a-10-h-00-20261218",
      "date": "2026-12-18T06:16:12.000Z"
-    },
-    {
-     "media": "Libération",
-     "titre": "Imposition d’un rassemblement statique le 19 décembre : le trauma du 17 octobre n’excuse pas tout !",
-     "url": "https://www.liberation.fr/politique/imposition-dun-rassemblement-statique-le-19-decembre-le-trauma-du-17-octobre-nexcuse-pas-tout-20261217_AURAVCDRTVDOHH4VRKOHOID3LI/",
-     "date": "2026-12-17T15:28:53.000Z"
     }
    ]
   }
@@ -682,6 +718,77 @@
    }
   },
   {
+   "medias": 6,
+   "mediasDistincts": 5,
+   "sources": [
+    "L'Obs",
+    "France Médias Monde",
+    "Libération",
+    "Nice-Matin",
+    "20 Minutes"
+   ],
+   "derniere": "2026-12-18T09:33:08.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "François Bayrou",
+      "photo": "photos/personnalites/francois-bayrou.jpg",
+      "photoHd": "photos/personnalites/hd/francois-bayrou.jpg",
+      "parti": "DEM",
+      "credit": "Service photographique de Matignon, Licence Ouverte, Wikimedia Commons"
+     }
+    ],
+    "partis": [
+     "DEM"
+    ],
+    "theme": "assemblee",
+    "vignette": "assemblee"
+   },
+   "articles": [
+    {
+     "titre": "France: François Bayrou à nouveau relaxé en appel dans l'affaire des assistants d'eurodéputés du MoDem",
+     "url": "https://www.rfi.fr/fr/france/20261217-france-fran%C3%A7ois-bayrou-%C3%A0-nouveau-relax%C3%A9-en-appel-dans-l-affaire-des-assistants-d-eurod%C3%A9put%C3%A9s-du-modem",
+     "media": "RFI",
+     "date": "2026-12-17T16:33:31.000Z"
+    },
+    {
+     "titre": "François Bayrou de nouveau relaxé en appel dans l’affaire des assistants parlementaires du MoDem",
+     "url": "https://www.nouvelobs.com/justice/20261217.OBS250315/francois-bayrou-de-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-du-modem.html",
+     "media": "L'Obs",
+     "date": "2026-12-18T09:33:08.000Z"
+    },
+    {
+     "titre": "François Bayrou à nouveau relaxé en appel dans l’affaire des assistants d’eurodéputés Modem",
+     "url": "https://www.liberation.fr/politique/francois-bayrou-a-nouveau-relaxe-en-appel-dans-laffaire-des-assistants-deurodeputes-modem-20261217_JJNJEEPJ2JCCDBXFJRNRQPVAQU/",
+     "media": "Libération",
+     "date": "2026-12-17T16:02:47.000Z"
+    },
+    {
+     "titre": "Affaire des assistants parlementaires du Modem : François Bayrou à nouveau relaxé en appel",
+     "url": "https://www.nicematin.com/societe/justice/affaire-des-assistants-parlementaires-du-modem-francois-bayrou-a-nouveau-relaxe-en-appel-10777129",
+     "media": "Nice-Matin",
+     "date": "2026-12-17T13:05:03.000Z"
+    },
+    {
+     "titre": "Assistants d’eurodéputés MoDem : Bayrou à nouveau relaxé en appel",
+     "url": "https://www.20minutes.fr/politique/4270713-20261217-assistants-eurodeputes-modem-bayrou-nouveau-relaxe-appel?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-17T12:53:29.000Z"
+    },
+    {
+     "titre": "Affaire des assistants d'eurodéputés MoDem : François Bayrou à nouveau relaxé en appel",
+     "url": "https://www.france24.com/fr/france/20261217-affaire-des-assistants-d-eurod%C3%A9put%C3%A9s-modem-fran%C3%A7ois-bayrou-%C3%A0-nouveau-relax%C3%A9-en-appel",
+     "media": "France 24",
+     "date": "2026-12-17T12:49:37.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Nouveau relaxé en appel",
+    "origine": "recoupement"
+   },
+   "rubrique": "Assemblée nationale"
+  },
+  {
    "medias": 5,
    "mediasDistincts": 5,
    "sources": [
@@ -745,62 +852,50 @@
    "rubrique": "Élysée 2027"
   },
   {
-   "medias": 4,
-   "mediasDistincts": 4,
+   "medias": 3,
+   "mediasDistincts": 3,
    "sources": [
     "L'Obs",
-    "Libération",
-    "Nice-Matin",
-    "20 Minutes"
+    "Le Monde",
+    "France 24"
    ],
-   "derniere": "2026-12-18T09:33:08.000Z",
+   "derniere": "2026-12-19T09:50:42.000Z",
    "illustration": {
-    "personnes": [
-     {
-      "nom": "François Bayrou",
-      "photo": "photos/personnalites/francois-bayrou.jpg",
-      "photoHd": "photos/personnalites/hd/francois-bayrou.jpg",
-      "parti": "DEM",
-      "credit": "Service photographique de Matignon, Licence Ouverte, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "DEM"
-    ],
-    "theme": "assemblee",
-    "vignette": "assemblee"
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
    },
    "articles": [
     {
-     "titre": "François Bayrou à nouveau relaxé en appel dans l’affaire des assistants d’eurodéputés Modem",
-     "url": "https://www.liberation.fr/politique/francois-bayrou-a-nouveau-relaxe-en-appel-dans-laffaire-des-assistants-deurodeputes-modem-20261217_JJNJEEPJ2JCCDBXFJRNRQPVAQU/",
-     "media": "Libération",
-     "date": "2026-12-17T16:02:47.000Z"
-    },
-    {
-     "titre": "François Bayrou de nouveau relaxé en appel dans l’affaire des assistants parlementaires du MoDem",
-     "url": "https://www.nouvelobs.com/justice/20261217.OBS250315/francois-bayrou-de-nouveau-relaxe-en-appel-dans-l-affaire-des-assistants-parlementaires-du-modem.html",
+     "titre": "En direct, manifestations du 19 décembre : la CGT « n’appelle pas » à rejoindre le rassemblement parisien... Suivez la journée de mobilisation",
+     "url": "https://www.nouvelobs.com/societe/20261219.OBS263151/en-direct-manifestations-du-19-decembre-gilets-jaunes-craintes-d-un-nouveau-17-octobre-suivez-la-journee-de-mobilisation.html",
      "media": "L'Obs",
-     "date": "2026-12-18T09:33:08.000Z"
+     "date": "2026-12-19T09:50:42.000Z"
     },
     {
-     "titre": "Affaire des assistants parlementaires du Modem : François Bayrou à nouveau relaxé en appel",
-     "url": "https://www.nicematin.com/societe/justice/affaire-des-assistants-parlementaires-du-modem-francois-bayrou-a-nouveau-relaxe-en-appel-10777129",
-     "media": "Nice-Matin",
-     "date": "2026-12-17T13:05:03.000Z"
+     "titre": "Manifestations du 19 décembre : la CGT « n’appelle pas » à rejoindre le rassemblement parisien, des manifestations interdites dans de nombreux centres-villes",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/19/manifestations-du-19-decembre-a-quoi-s-attendre-pour-cette-nouvelle-journee-de-mobilisation_6823390_823448.html",
+     "media": "Le Monde",
+     "date": "2026-12-19T07:04:53.000Z"
     },
     {
-     "titre": "Assistants d’eurodéputés MoDem : Bayrou à nouveau relaxé en appel",
-     "url": "https://www.20minutes.fr/politique/4270713-20261217-assistants-eurodeputes-modem-bayrou-nouveau-relaxe-appel?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-17T12:53:29.000Z"
+     "titre": "Manifestations en direct : la CGT \"n'appelle pas\" à rejoindre le rassemblement parisien autorisé",
+     "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
+     "media": "France 24",
+     "date": "2026-12-19T06:57:53.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Nouveau relaxé en appel",
-    "origine": "recoupement"
+    "titre": "Décembre",
+    "origine": "dossier"
    },
-   "rubrique": "Assemblée nationale"
+   "rubrique": "Politique",
+   "date": {
+    "iso": "2026-12-19",
+    "jour": 19,
+    "mois": "décembre"
+   }
   },
   {
    "medias": 3,
@@ -867,6 +962,146 @@
    ]
   },
   {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
+    "L'Obs",
+    "RFI",
+    "20 Minutes"
+   ],
+   "derniere": "2026-12-18T08:16:05.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Mort de Serge Moati, documentariste de la vie politique française",
+     "url": "https://www.rfi.fr/fr/france/20261217-mort-de-serge-moati-documentariste-de-la-vie-politique-fran%C3%A7aise",
+     "media": "RFI",
+     "date": "2026-12-17T17:38:16.000Z"
+    },
+    {
+     "titre": "Mort de Serge Moati, journaliste et documentariste qui avait filmé Jean-Marie Le Pen pendant près de 25 ans",
+     "url": "https://www.nouvelobs.com/medias/20261217.OBS251469/mort-de-serge-moati-journaliste-et-documentariste-qui-avait-filme-jean-marie-le-pen-pendant-pres-de-25-ans.html",
+     "media": "L'Obs",
+     "date": "2026-12-18T08:16:05.000Z"
+    },
+    {
+     "titre": "Serge Moati, journaliste, documentariste et proche de Mitterrand, est décédé à 80 ans",
+     "url": "https://www.20minutes.fr/arts-stars/medias/4270785-20261217-serge-moati-journaliste-documentariste-proche-mitterrand-decede-80-ans?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-17T16:49:45.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Serge Moati documentariste et proche de Mitterrand, est décédé à 80 ans",
+   "accroche": "Serge Moati documentariste et proche de Mitterrand, est décédé à 80 ans",
+   "essentiel": "Serge Moati documentariste et proche de Mitterrand, est décédé à 80 ans. Mort de Serge Moati, journaliste et documentariste qui avait filmé Jean-Marie Le Pen pendant près de 25 ans. Trois médias en parlent : RFI, L'Obs et 20 Minutes.",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
+    "L'Obs",
+    "France 24",
+    "Public Sénat"
+   ],
+   "derniere": "2026-12-17T14:42:12.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Hommage à Ginette Kolinka : Macron s’en prend à Jean-Marie Le Pen et à ceux qui ont voulu « réduire les chambres à gaz » à « un point de détail »",
+     "url": "https://www.nouvelobs.com/politique/20261217.OBS249818/hommage-a-ginette-kolinka-macron-etrille-ceux-qui-ont-voulu-reduire-les-chambres-a-gaz-a-un-point-de-detail-de-l-histoire.html",
+     "media": "L'Obs",
+     "date": "2026-12-17T14:42:12.000Z"
+    },
+    {
+     "titre": "Emmanuel Macron tacle Jean-Marie Le Pen lors de l'éloge funèbre pour Ginette Kolinka",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261217-emmanuel-macron-tacle-jean-marie-le-pen-lors-%C3%A9loge-fun%C3%A8bre-ginette-kolinka-france-shoah-d%C3%A9tail-histoire",
+     "media": "France 24",
+     "date": "2026-12-17T12:39:22.000Z"
+    },
+    {
+     "titre": "Hommage national à Ginette Kolinka : Emmanuel Macron dénonce « l’offense insupportable » de ceux qui ont voulu réduire « les chambres à gaz des camps d’extermination nazis à un point de détail de l’histoire »",
+     "url": "https://www.publicsenat.fr/actualites/politique/hommage-national-a-ginette-kolinka-emmanuel-macron-denonce-loffense-insupportable-de-ceux-qui-ont-voulu-reduire-les-chambres-a-gaz-des-camps-dextermination-nazis-a-un",
+     "media": "Public Sénat",
+     "date": "2026-12-17T12:27:03.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Ceux qui ont voulu",
+    "origine": "recoupement"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
+    "L'Obs",
+    "Nice-Matin",
+    "France 24"
+   ],
+   "derniere": "2026-12-17T10:16:12.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "RN"
+    ],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "A cause de la présence du RN, l’hommage à Ginette Kolinka se tiendra sans l’un de ses petits-fils",
+     "url": "https://www.nouvelobs.com/societe/20261217.OBS248897/a-cause-de-la-presence-du-rn-l-hommage-a-ginette-kolinka-se-tiendra-sans-la-presence-de-l-un-de-ses-petits-fils.html",
+     "media": "L'Obs",
+     "date": "2026-12-17T10:16:12.000Z"
+    },
+    {
+     "titre": "« Le Rassemblement National lui vole cet adieu à la Nation » : Roman, un des petits-fils de Ginette Kolinka, n’ira pas à l’hommage national à cause du RN",
+     "url": "https://www.nicematin.com/societe/polemique/le-rassemblement-national-lui-vole-cet-adieu-a-la-nation-roman-un-des-petits-fils-de-ginette-kolinka-n-ira-pas-a-l-hommage-national-a-cause-du-rn-10777024",
+     "media": "Nice-Matin",
+     "date": "2026-12-17T07:46:54.000Z"
+    },
+    {
+     "titre": "Hommage à Ginette Kolinka : l'un des petits-fils ne participera pas à la cérémonie",
+     "url": "https://www.france24.com/fr/france/20261217-emmanuel-macron-pr%C3%A9side-la-c%C3%A9r%C3%A9monie-d-hommage-%C3%A0-ginette-kolinka-en-pr%C3%A9sence-du-rn",
+     "media": "France 24",
+     "date": "2026-12-17T07:32:07.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Rassemblement national : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "A cause de la présence du Rassemblement national, l’hommage à Ginette Kolinka se tiendra sans l’un de ses petits-fils",
+   "accroche": "A cause de la présence du Rassemblement national, l’hommage à Ginette Kolinka se tiendra sans l’un de ses petits-fils",
+   "essentiel": "A cause de la présence du Rassemblement national, l’hommage à Ginette Kolinka se tiendra sans l’un de ses petits-fils. Trois médias en parlent : L'Obs, Nice-Matin et France 24.",
+   "rubrique": "Politique"
+  },
+  {
    "medias": 5,
    "mediasDistincts": 2,
    "sources": [
@@ -919,13 +1154,13 @@
    "rubrique": "Élysée 2027"
   },
   {
-   "medias": 2,
+   "medias": 3,
    "mediasDistincts": 2,
    "sources": [
     "L'Obs",
-    "Le Monde"
+    "Libération / France 24"
    ],
-   "derniere": "2026-12-19T09:50:42.000Z",
+   "derniere": "2026-12-17T14:29:41.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
@@ -934,23 +1169,108 @@
    },
    "articles": [
     {
-     "titre": "En direct, manifestations du 19 décembre : la CGT « n’appelle pas » à rejoindre le rassemblement parisien... Suivez la journée de mobilisation",
-     "url": "https://www.nouvelobs.com/societe/20261219.OBS263151/en-direct-manifestations-du-19-decembre-gilets-jaunes-craintes-d-un-nouveau-17-octobre-suivez-la-journee-de-mobilisation.html",
-     "media": "L'Obs",
-     "date": "2026-12-19T09:50:42.000Z"
+     "titre": "Le Parlement adopte l’imprescriptibilité des crimes sexuels commis sur des mineurs",
+     "url": "https://www.liberation.fr/societe/police-justice/le-parlement-adopte-limprescriptibilite-des-crimes-sexuels-commis-sur-des-mineurs-20261217_W6MFBMCCUJDV3E2ZBQ43BMDAYI/",
+     "media": "Libération",
+     "date": "2026-12-17T10:57:03.000Z"
     },
     {
-     "titre": "Manifestations du 19 décembre : la CGT « n’appelle pas » à rejoindre le rassemblement parisien, des manifestations interdites dans de nombreux centres-villes",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/19/manifestations-du-19-decembre-a-quoi-s-attendre-pour-cette-nouvelle-journee-de-mobilisation_6823390_823448.html",
-     "media": "Le Monde",
-     "date": "2026-12-19T07:04:53.000Z"
+     "titre": "Le Parlement entérine l’imprescriptibilité des crimes sexuels sur mineur : ce que la loi va changer",
+     "url": "https://www.nouvelobs.com/politique/20261217.OBS250706/le-parlement-enterine-l-imprescriptibilite-des-crimes-sexuels-sur-mineur-ce-que-la-loi-va-changer.html",
+     "media": "L'Obs",
+     "date": "2026-12-17T14:29:41.000Z"
+    },
+    {
+     "titre": "Le Parlement adopte l'imprescriptibilité des crimes sexuels commis sur des mineurs",
+     "url": "https://www.france24.com/fr/france/20261216-le-parlement-adopte-l-imprescriptibilit%C3%A9-des-crimes-sexuels-sur-des-mineurs",
+     "media": "France 24",
+     "date": "2026-12-16T23:39:47.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Imprescriptibilité des crimes sexuels",
+    "origine": "recoupement"
+   },
+   "fait": "Le Parlement adopte l’imprescriptibilité des crimes sexuels commis sur des mineurs",
+   "accroche": "Le Parlement adopte l’imprescriptibilité des crimes sexuels commis sur des mineurs",
+   "essentiel": "Le Parlement entérine l’imprescriptibilité des crimes sexuels sur mineur : ce que la loi va changer. Trois médias en parlent : Libération, L'Obs et France 24.",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "Dernières Nouvelles d'Alsace",
+    "RFI"
+   ],
+   "derniere": "2026-12-19T12:30:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Alsace. Mobilisation du 19 décembre : une journée à « haut risque », des rassemblements à Strasbourg et Mulhouse ce samedi",
+     "url": "https://www.dna.fr/social/2026/12/19/mobilisation-du-19-decembre-une-journee-a-haut-risque-des-rassemblements-a-strasbourg-et-mulhouse-ce-samedi",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-19T12:30:00.000Z"
+    },
+    {
+     "titre": "EN DIRECT - Mobilisation du 19 décembre: les rassemblements interdits dans plusieurs centres-villes pour une journée à «haut risque»",
+     "url": "https://www.rfi.fr/fr/france/20261219-ri",
+     "media": "RFI",
+     "date": "2026-12-19T09:46:04.000Z"
     }
    ],
    "titrePropre": {
     "titre": "Décembre",
     "origine": "dossier"
    },
+   "fait": "Mobilisation du 19 décembre : les rassemblements interdits dans plusieurs centres-villes pour une journée à «haut risque»",
+   "accroche": "Mobilisation du 19 décembre : les rassemblements interdits dans plusieurs centres-villes pour une journée à «haut risque»",
+   "essentiel": "Pendant la mobilisation du 19 décembre, les rassemblements interdits dans plusieurs centres-villes pour une journée à «haut risque». Deux médias en parlent : Dernières Nouvelles d'Alsace et RFI.",
    "rubrique": "Politique",
+   "date": {
+    "iso": "2026-12-19",
+    "jour": 19,
+    "mois": "décembre"
+   }
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "L'Est républicain",
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-19T12:30:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "securite",
+    "vignette": "securite"
+   },
+   "articles": [
+    {
+     "titre": "Franche-Comté. Manifestations du 19 décembre : vers un samedi « à haut risque » ? Suivez cette journée de mobilisation avec nous",
+     "url": "https://www.estrepublicain.fr/social/2026/12/19/manifestations-du-19-decembre-vers-un-samedi-a-haut-risque-suivez-cette-journee-de-mobilisation-avec-nous",
+     "media": "L'Est républicain",
+     "date": "2026-12-19T12:30:00.000Z"
+    },
+    {
+     "titre": "DIRECT. Mobilisation du 19 décembre : dispositif de sécurité massif, samedi “à haut risque”... suivez les dernières infos",
+     "url": "https://www.sudouest.fr/politique/direct-mobilisation-du-19-decembre-dispositif-de-securite-massif-samedi-a-haut-risque-suivez-les-dernieres-infos-31974203.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-19T07:05:42.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Décembre",
+    "origine": "dossier"
+   },
+   "rubrique": "Sécurité",
    "date": {
     "iso": "2026-12-19",
     "jour": 19,
@@ -1337,126 +1657,10 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "L'Obs",
-    "20 Minutes"
+    "Le Figaro",
+    "France 24"
    ],
-   "derniere": "2026-12-18T08:16:05.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Mort de Serge Moati, journaliste et documentariste qui avait filmé Jean-Marie Le Pen pendant près de 25 ans",
-     "url": "https://www.nouvelobs.com/medias/20261217.OBS251469/mort-de-serge-moati-journaliste-et-documentariste-qui-avait-filme-jean-marie-le-pen-pendant-pres-de-25-ans.html",
-     "media": "L'Obs",
-     "date": "2026-12-18T08:16:05.000Z"
-    },
-    {
-     "titre": "Serge Moati, journaliste, documentariste et proche de Mitterrand, est décédé à 80 ans",
-     "url": "https://www.20minutes.fr/arts-stars/medias/4270785-20261217-serge-moati-journaliste-documentariste-proche-mitterrand-decede-80-ans?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-17T16:49:45.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Serge Moati documentariste et proche de Mitterrand, est décédé à 80 ans",
-   "accroche": "Serge Moati documentariste et proche de Mitterrand, est décédé à 80 ans",
-   "essentiel": "Serge Moati documentariste et proche de Mitterrand, est décédé à 80 ans. Mort de Serge Moati, journaliste et documentariste qui avait filmé Jean-Marie Le Pen pendant près de 25 ans. Deux médias en parlent : L'Obs et 20 Minutes.",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "L'Obs",
-    "Public Sénat"
-   ],
-   "derniere": "2026-12-17T14:42:12.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Hommage à Ginette Kolinka : Macron s’en prend à Jean-Marie Le Pen et à ceux qui ont voulu « réduire les chambres à gaz » à « un point de détail »",
-     "url": "https://www.nouvelobs.com/politique/20261217.OBS249818/hommage-a-ginette-kolinka-macron-etrille-ceux-qui-ont-voulu-reduire-les-chambres-a-gaz-a-un-point-de-detail-de-l-histoire.html",
-     "media": "L'Obs",
-     "date": "2026-12-17T14:42:12.000Z"
-    },
-    {
-     "titre": "Hommage national à Ginette Kolinka : Emmanuel Macron dénonce « l’offense insupportable » de ceux qui ont voulu réduire « les chambres à gaz des camps d’extermination nazis à un point de détail de l’histoire »",
-     "url": "https://www.publicsenat.fr/actualites/politique/hommage-national-a-ginette-kolinka-emmanuel-macron-denonce-loffense-insupportable-de-ceux-qui-ont-voulu-reduire-les-chambres-a-gaz-des-camps-dextermination-nazis-a-un",
-     "media": "Public Sénat",
-     "date": "2026-12-17T12:27:03.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Ceux qui ont voulu",
-    "origine": "recoupement"
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "L'Obs",
-    "Libération"
-   ],
-   "derniere": "2026-12-17T14:29:41.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Le Parlement entérine l’imprescriptibilité des crimes sexuels sur mineur : ce que la loi va changer",
-     "url": "https://www.nouvelobs.com/politique/20261217.OBS250706/le-parlement-enterine-l-imprescriptibilite-des-crimes-sexuels-sur-mineur-ce-que-la-loi-va-changer.html",
-     "media": "L'Obs",
-     "date": "2026-12-17T14:29:41.000Z"
-    },
-    {
-     "titre": "Le Parlement adopte l’imprescriptibilité des crimes sexuels commis sur des mineurs",
-     "url": "https://www.liberation.fr/societe/police-justice/le-parlement-adopte-limprescriptibilite-des-crimes-sexuels-commis-sur-des-mineurs-20261217_W6MFBMCCUJDV3E2ZBQ43BMDAYI/",
-     "media": "Libération",
-     "date": "2026-12-17T10:57:03.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Imprescriptibilité des crimes sexuels",
-    "origine": "recoupement"
-   },
-   "fait": "Ce que la loi va changer",
-   "accroche": "Ce que la loi va changer",
-   "essentiel": "Le Parlement entérine l’imprescriptibilité des crimes sexuels sur mineur : ce que la loi va changer. Deux médias en parlent : L'Obs et Libération.",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "L'Obs",
-    "Nice-Matin"
-   ],
-   "derniere": "2026-12-17T10:16:12.000Z",
+   "derniere": "2026-12-17T17:27:32.000Z",
    "illustration": {
     "personnes": [],
     "partis": [
@@ -1467,27 +1671,59 @@
    },
    "articles": [
     {
-     "titre": "A cause de la présence du RN, l’hommage à Ginette Kolinka se tiendra sans l’un de ses petits-fils",
-     "url": "https://www.nouvelobs.com/societe/20261217.OBS248897/a-cause-de-la-presence-du-rn-l-hommage-a-ginette-kolinka-se-tiendra-sans-la-presence-de-l-un-de-ses-petits-fils.html",
-     "media": "L'Obs",
-     "date": "2026-12-17T10:16:12.000Z"
+     "titre": "« Une voix contre l’oubli » : aux Invalides, la France a rendu hommage à Ginette Kolinka en présence du RN",
+     "url": "https://www.lefigaro.fr/politique/une-voix-contre-l-oubli-aux-invalides-la-france-a-rendu-hommage-a-ginette-kolinka-en-presence-du-rn-20261217",
+     "media": "Le Figaro",
+     "date": "2026-12-17T17:27:32.000Z"
     },
     {
-     "titre": "« Le Rassemblement National lui vole cet adieu à la Nation » : Roman, un des petits-fils de Ginette Kolinka, n’ira pas à l’hommage national à cause du RN",
-     "url": "https://www.nicematin.com/societe/polemique/le-rassemblement-national-lui-vole-cet-adieu-a-la-nation-roman-un-des-petits-fils-de-ginette-kolinka-n-ira-pas-a-l-hommage-national-a-cause-du-rn-10777024",
-     "media": "Nice-Matin",
-     "date": "2026-12-17T07:46:54.000Z"
+     "titre": "La France a rendu hommage à Ginette Kolinka, \"une voix contre l'oubli et le silence\"",
+     "url": "https://www.france24.com/fr/france/20261217-en-direct-suivez-hommage-national-ginette-kolinka-invalides-shoah-survivante-rn-polemique",
+     "media": "France 24",
+     "date": "2026-12-17T09:03:19.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Rassemblement national : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Voix contre l oubli",
+    "origine": "recoupement"
    },
-   "fait": "A cause de la présence du Rassemblement national, l’hommage à Ginette Kolinka se tiendra sans l’un de ses petits-fils",
-   "accroche": "A cause de la présence du Rassemblement national, l’hommage à Ginette Kolinka se tiendra sans l’un de ses petits-fils",
-   "essentiel": "A cause de la présence du Rassemblement national, l’hommage à Ginette Kolinka se tiendra sans l’un de ses petits-fils. Deux médias en parlent : L'Obs et Nice-Matin.",
+   "fait": "La France a rendu hommage à Ginette Kolinka",
+   "accroche": "La France a rendu hommage à Ginette Kolinka",
    "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "RFI",
+    "Libération"
+   ],
+   "derniere": "2026-12-17T17:11:36.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "securite",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "En France, le Parlement met fin au «devoir conjugal»",
+     "url": "https://www.rfi.fr/fr/france/20261217-en-france-le-parlement-met-fin-au-devoir-conjugal",
+     "media": "RFI",
+     "date": "2026-12-17T17:11:36.000Z"
+    },
+    {
+     "titre": "Violences sexuelles : le Parlement met fin au «devoir conjugal»",
+     "url": "https://www.liberation.fr/politique/violences-sexuelles-le-parlement-met-fin-au-devoir-conjugal-20261217_NOZYDHMQ55EUJGYHJOXS5GSHNE/",
+     "media": "Libération",
+     "date": "2026-12-17T15:28:54.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Parlement met fin",
+    "origine": "recoupement"
+   },
+   "rubrique": "Sécurité"
   },
   {
    "medias": 2,
@@ -1820,7 +2056,7 @@
    }
   },
   {
-   "medias": 4,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1843,12 +2079,6 @@
      "titre": "Collectivités. « Je n’attends pas une prime personnelle » : pourquoi certains maires renoncent à 500 € versés par l’État",
      "url": "https://www.dna.fr/economie/2026/12/19/je-n-attends-pas-une-prime-personnelle-pourquoi-certains-maires-renoncent-a-500-verses-par-l-etat",
      "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-19T05:00:00.000Z"
-    },
-    {
-     "titre": "Collectivités. « Je n’attends pas une prime personnelle » : pourquoi certains maires renoncent à 500 € versés par l’État",
-     "url": "https://www.ledauphine.com/economie/2026/12/19/je-n-attends-pas-une-prime-personnelle-pourquoi-certains-maires-renoncent-a-500-verses-par-l-etat",
-     "media": "Le Dauphiné libéré",
      "date": "2026-12-19T05:00:00.000Z"
     },
     {
@@ -1952,37 +2182,96 @@
    "medias": 2,
    "mediasDistincts": 1,
    "sources": [
-    "EBRA"
+    "France Médias Monde"
    ],
-   "derniere": "2026-12-18T20:16:00.000Z",
+   "derniere": "2026-12-17T12:52:51.000Z",
    "illustration": {
-    "personnes": [],
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
     "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
+    "theme": "politique",
+    "vignette": null
    },
    "articles": [
     {
-     "titre": "Politique. Budgets 2027 : l'État et la Sécurité sociale définitivement adoptés, fin des débats avant la présidentielle",
-     "url": "https://www.dna.fr/politique/2026/12/18/budget-2027-la-secu-definitivement-adoptee-l-etat-va-suivre-dans-un-hemicycle-quasi-vide",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-18T20:16:00.000Z"
+     "titre": "Hommage à Ginette Kolinka : Emmanuel Macron dénonce les \"assassins de mémoire\"",
+     "url": "https://www.france24.com/fr/france/20261217-hommage-ginette-kolinka-shoah-macron-d%C3%A9nonce-les-assassins-m%C3%A9moire-rn-le-pen",
+     "media": "France 24",
+     "date": "2026-12-17T12:52:51.000Z"
     },
     {
-     "titre": "Politique. Budgets 2027 : l'État et la Sécurité sociale définitivement adoptés, fin des débats avant la présidentielle",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/18/budget-2027-la-secu-definitivement-adoptee-l-etat-va-suivre-dans-un-hemicycle-quasi-vide",
-     "media": "L'Est républicain",
-     "date": "2026-12-18T20:16:00.000Z"
+     "titre": "Hommage à Ginette Kolinka: Macron salue une «voix contre l'oubli» et dénonce les «assassins de mémoire»",
+     "url": "https://www.rfi.fr/fr/france/20261217-en-direct-france-hommage-national-%C3%A0-ginette-kolinka-survivante-du-camp-nazi-d-auschwitz-birkenau",
+     "media": "RFI",
+     "date": "2026-12-17T08:57:29.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
+    "titre": "Assassins de mémoire",
+    "origine": "recoupement"
    },
-   "fait": "L'État et la Sécurité sociale définitivement adoptés, fin des débats avant la présidentielle",
-   "accroche": "L'État et la Sécurité sociale définitivement adoptés, fin des débats avant la présidentielle",
-   "essentiel": "Budgets 2027 : l'État et la Sécurité sociale définitivement adoptés, fin des débats avant la présidentielle. Deux médias en parlent : Dernières Nouvelles d'Alsace et L'Est républicain.",
-   "rubrique": "Budget"
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-19T12:32:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Saint-Égrève. L’opposition vent debout face à un projet immobilier social",
+     "url": "https://www.ledauphine.com/politique/2026/12/19/isere-saint-egreve-l-opposition-vent-debout-face-a-un-projet-immobilier-social",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-19T12:32:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Saint-Égrève : actualité sociale",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-19T12:30:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Lorraine. Manifestations du 19 décembre : vers un samedi « à haut risque » ? Suivez cette journée de mobilisation avec nous",
+     "url": "https://www.estrepublicain.fr/social/2026/12/19/manifestations-du-19-decembre-vers-un-samedi-a-haut-risque-suivez-cette-journee-de-mobilisation-avec-nous-zrwd",
+     "media": "L'Est républicain",
+     "date": "2026-12-19T12:30:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Lorraine : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2017,7 +2306,7 @@
    "sources": [
     "L'Obs"
    ],
-   "derniere": "2026-12-19T12:23:50.000Z",
+   "derniere": "2026-12-19T12:27:43.000Z",
    "illustration": {
     "personnes": [
      {
@@ -2037,7 +2326,7 @@
      "titre": "Du nucléaire, de la croissance et moins de bureaucratie… Les vieilles recettes de Lisnard sur l’écologie",
      "url": "https://www.nouvelobs.com/politique/20261218.OBS255608/du-nucleaire-de-la-croissance-et-moins-de-bureaucratie-les-vieilles-recettes-de-lisnard-sur-l-ecologie.html",
      "media": "L'Obs",
-     "date": "2026-12-19T12:23:50.000Z"
+     "date": "2026-12-19T12:27:43.000Z"
     }
    ],
    "titrePropre": {
@@ -3716,6 +4005,34 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "RFI"
+   ],
+   "derniere": "2026-12-19T07:58:54.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Mobilisation du 19 décembre: «La doctrine du maintien de l'ordre s'est durcie», selon l'historien Sylvain Boulouque",
+     "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261219-mobilisation-du-19-d%C3%A9cembre-la-doctrine-du-maintien-de-l-ordre-s-est-durcie",
+     "media": "RFI",
+     "date": "2026-12-19T07:58:54.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Mediapart"
    ],
    "derniere": "2026-12-19T07:57:42.000Z",
@@ -3798,8 +4115,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Décembre",
-    "origine": "dossier"
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "fait": "Mobilisation du 19 décembre : trois personnes ont été interpellées ce matin à Grenoble",
    "accroche": "Mobilisation du 19 décembre : trois personnes ont été interpellées ce matin à Grenoble",
@@ -4049,33 +4367,6 @@
      "source": "Assemblée nationale (open data)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Sud Ouest"
-   ],
-   "derniere": "2026-12-19T07:05:42.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "securite",
-    "vignette": "securite"
-   },
-   "articles": [
-    {
-     "titre": "DIRECT. Mobilisation du 19 décembre : dispositif de sécurité massif, samedi “à haut risque”... suivez les dernières infos",
-     "url": "https://www.sudouest.fr/politique/direct-mobilisation-du-19-decembre-dispositif-de-securite-massif-samedi-a-haut-risque-suivez-les-dernieres-infos-31974203.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-19T07:05:42.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Décembre",
-    "origine": "dossier"
-   },
-   "rubrique": "Sécurité"
   },
   {
    "medias": 1,
@@ -4563,6 +4854,61 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "RFI"
+   ],
+   "derniere": "2026-12-19T06:00:38.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "L’histoire des enfants, une autre histoire de la France. Ép.2 L’émancipation",
+     "url": "https://www.rfi.fr/fr/podcasts/la-marche-du-monde/20261219-l-histoire-des-enfants-une-autre-histoire-de-la-france-%C3%A9p-2-l-%C3%A9mancipation",
+     "media": "RFI",
+     "date": "2026-12-19T06:00:38.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Éducation et jeunesse : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "RFI"
+   ],
+   "derniere": "2026-12-19T06:00:37.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Erik Orsenna : «Nous sommes encore un peuple monarchiste»",
+     "url": "https://www.rfi.fr/fr/podcasts/l-atelier-politique/20261219-erik-orsenna-nous-sommes-encore-un-peuple-monarchiste",
+     "media": "RFI",
+     "date": "2026-12-19T06:00:37.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Erik Orsenna : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Nice-Matin"
    ],
    "derniere": "2026-12-19T06:00:01.000Z",
@@ -4807,259 +5153,6 @@
     "origine": "regles",
     "generique": true
    },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-12-19T05:30:07.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "« Sois jeune et tais-toi ! » Pourquoi l’expression démocratique des jeunes est trop souvent disqualifiée dans le débat politique",
-     "url": "https://www.lemonde.fr/idees/article/2026/12/19/sois-jeune-et-tais-toi-pourquoi-l-expression-democratique-des-jeunes-est-trop-souvent-disqualifiee-dans-le-debat-politique_6823382_3232.html",
-     "media": "Le Monde",
-     "date": "2026-12-19T05:30:07.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-12-19T05:30:02.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Les nouveaux défis de Toulouse, désormais troisième ville la plus peuplée de France, devant Lyon",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/19/les-nouveaux-defis-de-toulouse-desormais-troisieme-ville-la-plus-peuplee-de-france-devant-lyon_6823381_3234.html",
-     "media": "Le Monde",
-     "date": "2026-12-19T05:30:02.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Les nouveaux défis de Toulouse, troisième ville la plus peuplée de France, devant Lyon",
-   "accroche": "Les nouveaux défis de Toulouse, troisième ville la plus peuplée de France, devant Lyon",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-12-19T05:30:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Lunévillois. Déchets ménagers : le retour de la taxe toujours dans les débats, un collectif d’usagers se mobilisent avant le conseil communautaire",
-     "url": "https://www.estrepublicain.fr/environnement/2026/12/19/dechets-menagers-le-retour-de-la-taxe-toujours-dans-les-debats-un-collectif-d-usagers-se-mobilisent-avant-le-conseil-communautaire",
-     "media": "L'Est républicain",
-     "date": "2026-12-19T05:30:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Lunévillois : finances locales",
-    "origine": "regles"
-   },
-   "fait": "Le retour de la taxe toujours dans les débats, un collectif d’usagers se mobilisent avant le conseil communautaire",
-   "accroche": "Le retour de la taxe toujours dans les débats, un collectif d’usagers se mobilisent avant le conseil communautaire",
-   "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-12-19T05:30:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "education"
-   },
-   "articles": [
-    {
-     "titre": "Lure. Accessibilité, écoles, police municipale : Stéphane Frechard présente son plan de mandat",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/19/accessibilite-ecoles-police-municipale-stephane-frechard-presente-son-plan-de-mandat",
-     "media": "L'Est républicain",
-     "date": "2026-12-19T05:30:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Lure : sécurité",
-    "origine": "regles"
-   },
-   "fait": "Accessibilité, écoles, police municipale : Stéphane Frechard présente son plan de mandat",
-   "accroche": "Accessibilité, écoles, police municipale : Stéphane Frechard présente son plan de mandat",
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-12-19T05:30:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Belfort. Projets, subventions, impôts : que faut-il retenir du budget 2027 ?",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/19/projets-subventions-impots-que-faut-il-retenir-du-budget-2027",
-     "media": "L'Est républicain",
-     "date": "2026-12-19T05:30:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
-   },
-   "fait": "Projets, subventions, impôts : que faut-il retenir du budget 2027 ?",
-   "accroche": "Projets, subventions, impôts : que faut-il retenir du budget 2027 ?",
-   "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-19T05:22:18.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Budget 2027: Sébastien Lecornu survit à toutes les motions de censure",
-     "url": "https://www.bfmtv.com/politique/video-budget-2027-sebastien-lecornu-survit-a-toutes-les-motions-de-censure_VN-202612190065.html",
-     "media": "BFMTV",
-     "date": "2026-12-19T05:22:18.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
-   },
-   "fait": "Sébastien Lecornu survit à toutes les vote pour renverser le Gouvernement",
-   "accroche": "Sébastien Lecornu survit à toutes les vote pour renverser le Gouvernement",
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-19T05:17:10.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Emmanuel Macron",
-     "url": "https://www.bfmtv.com/politique/emmanuel-macron_DN-201609010121.html",
-     "media": "BFMTV",
-     "date": "2026-12-19T05:17:10.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel Macron : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-19T05:05:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Billet. Le cadeau de Noël qui nous ferait le plus plaisir",
-     "url": "https://www.ledauphine.com/societe/2026/12/19/le-cadeau-de-noel-qui-nous-ferait-le-plus-plaisir",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-19T05:05:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Billet d'humeur : regard sur l'actualité du jour",
-    "origine": "regles"
-   },
-   "fait": "Le cadeau de Noël qui nous ferait le plus plaisir",
-   "accroche": "Le cadeau de Noël qui nous ferait le plus plaisir",
    "rubrique": "Politique"
   }
  ]
