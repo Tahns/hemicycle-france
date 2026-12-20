@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-20T05:55:42.089Z",
+ "lastUpdated": "2026-12-20T06:01:04.847Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -30,7 +30,7 @@
   {
    "nom": "Hugo Décrypte",
    "site": "https://www.youtube.com/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Public Sénat",
@@ -154,15 +154,15 @@
    "titre": "Présidentielle",
    "motifs": [
     "présidentielle",
-    "françois",
     "candidats",
-    "maintenant"
+    "maintenant",
+    "réseaux"
    ],
    "medias": [
+    "BFMTV",
     "La Dépêche",
     "Sud Ouest",
     "20 Minutes",
-    "BFMTV",
     "Le Monde",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
@@ -181,10 +181,10 @@
    ],
    "mediasDistincts": 15,
    "sources": [
+    "BFMTV",
     "La Dépêche",
     "Sud Ouest",
     "20 Minutes",
-    "BFMTV",
     "Le Monde",
     "EBRA",
     "Le JDD",
@@ -197,9 +197,16 @@
     "Le Figaro",
     "Public Sénat"
    ],
-   "nb": 78,
-   "derniere": "2026-12-20T05:38:02.000Z",
+   "nb": 72,
+   "derniere": "2026-12-20T05:58:05.000Z",
    "articles": [
+    {
+     "media": "BFMTV",
+     "titre": "L'ÉDITO POLITIQUE - Présidentielle: vive passe d’armes entre François Bayrou et David Lisnard sur les réseaux sociaux",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-presidentielle-vive-passe-d-armes-entre-francois-bayrou-et-david-lisnard-sur-les-reseaux-sociaux_VN-202612200058.html",
+     "date": "2026-12-20T05:58:05.000Z",
+     "video": true
+    },
     {
      "media": "La Dépêche",
      "titre": "DÉCRYPTAGE. Présidentielle 2027, clash entre générations, société divisée... pourquoi les fêtes en famille risquent d'être électriques cette année ?",
@@ -217,13 +224,6 @@
      "titre": "Présidentielle 2027 : En pleine campagne, les critiques fusent entre Lisnard et Bayrou",
      "url": "https://www.20minutes.fr/politique/4271148-20261220-presidentielle-2027-pleine-campagne-critiques-fusent-entre-lisnard-bayrou?at_medium=display&at_campaign=149",
      "date": "2026-12-20T05:26:06.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Présidentielle 2027: le nombre de satisfaits en hausse en cas de victoire de David Lisnard ou de Raphaël Glucksmann progresse, selon le baromètre de La Tribune Dimanche",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-le-nombre-de-satisfaits-en-hausse-en-cas-de-victoire-de-david-lisnard-ou-de-raphael-glucksmann-progresse-selon-le-barometre-de-la-tribune-dimanche_VN-202612200039.html",
-     "date": "2026-12-20T05:20:59.000Z",
-     "video": true
     },
     {
      "media": "Le Monde",
@@ -2186,6 +2186,105 @@
     "origine": "recoupement"
    },
    "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-20T06:00:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "François Hollande",
+      "photo": "photos/deputes/PA1654.jpg",
+      "photoHd": "photos/deputes/hd/PA1654.jpg",
+      "parti": "SOC",
+      "lien": "#depute-PA1654",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [],
+    "theme": "senat",
+    "vignette": "senat"
+   },
+   "articles": [
+    {
+     "titre": "Politique. Le palmarès de François Hollande, le coup de gueule des sénateurs Longeot et Grosperrin : les coulisses de la semaine politique dans le Doubs",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/19/les-coulisses-de-la-semaine-politique",
+     "media": "L'Est républicain",
+     "date": "2026-12-20T06:00:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "François Hollande (Parti socialiste) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Sénat",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "François Hollande : député SOC (Corrèze)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-20T05:58:05.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "François Bayrou",
+      "photo": "photos/personnalites/francois-bayrou.jpg",
+      "photoHd": "photos/personnalites/hd/francois-bayrou.jpg",
+      "parti": "DEM",
+      "credit": "Service photographique de Matignon, Licence Ouverte, Wikimedia Commons"
+     },
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "L'ÉDITO POLITIQUE - Présidentielle: vive passe d’armes entre François Bayrou et David Lisnard sur les réseaux sociaux",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-presidentielle-vive-passe-d-armes-entre-francois-bayrou-et-david-lisnard-sur-les-reseaux-sociaux_VN-202612200058.html",
+     "media": "BFMTV",
+     "date": "2026-12-20T05:58:05.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "François Bayrou (Mouvement démocrate) : opinion d'un média",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "François Bayrou : président du MoDem",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -5134,64 +5233,6 @@
    "fait": "À l'ombre du marché de Noël, un goûter pour briser l’isolement",
    "accroche": "À l'ombre du marché de Noël, un goûter pour briser l’isolement",
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-19T18:15:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Neuviller-la-Roche. André Wolff a été nommé maire honoraire",
-     "url": "https://www.dna.fr/politique/2026/12/19/andre-wolff-a-ete-nomme-maire-honoraire",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-19T18:15:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Neuviller-la-Roche : vie municipale",
-    "origine": "regles"
-   },
-   "fait": "André Wolff a été nommé maire honoraire",
-   "accroche": "André Wolff a été nommé maire honoraire",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-12-19T18:11:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Vesoul. Budget 2027 : les investissements augmentent de 42 %, les taux d’imposition restent stables",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/19/budget-2027-les-investissements-augmentent-de-42-les-taux-d-imposition-restent-stables",
-     "media": "L'Est républicain",
-     "date": "2026-12-19T18:11:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Budget",
-    "origine": "dossier"
-   },
-   "fait": "Les investissements augmentent de 42 %, les taux d’imposition restent stables",
-   "accroche": "Les investissements augmentent de 42 %, les taux d’imposition restent stables",
-   "rubrique": "Budget"
   }
  ]
 }
