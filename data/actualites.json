@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-20T11:10:44.826Z",
+ "lastUpdated": "2026-12-20T11:15:44.839Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -159,13 +159,13 @@
     "sondage"
    ],
    "medias": [
+    "BFMTV",
     "Le JDD",
     "Libération",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
     "L'Est républicain",
-    "BFMTV",
     "La Dépêche",
     "Nice-Matin",
     "Le Monde",
@@ -181,14 +181,15 @@
     "France 24",
     "Public Sénat"
    ],
-   "mediasDistincts": 15,
+   "mediasDistincts": 16,
    "sources": [
+    "BFMTV",
     "Le JDD",
     "Libération",
     "EBRA",
-    "BFMTV / Le Monde / Sud Ouest",
     "La Dépêche",
     "Nice-Matin",
+    "Le Monde / Sud Ouest",
     "Valeurs actuelles",
     "L'Express",
     "L'Obs",
@@ -200,8 +201,15 @@
     "Public Sénat"
    ],
    "nb": 94,
-   "derniere": "2026-12-20T11:05:04.000Z",
+   "derniere": "2026-12-20T11:13:24.000Z",
    "articles": [
+    {
+     "media": "BFMTV",
+     "titre": "Colère sociale : \"J'ai entendu beaucoup de personnes ayant eu peur d'aller manifester\", déplore Fabien Roussel, candidat PCF à l’élection présidentielle",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-colere-sociale-j-ai-entendu-beaucoup-de-personnes-ayant-eu-peur-d-aller-manifester-deplore-fabien-roussel-candidat-pcf-a-l-election-presidentielle_VN-202612200174.html",
+     "date": "2026-12-20T11:13:24.000Z",
+     "video": true
+    },
     {
      "media": "Le JDD",
      "titre": "Borne et Hollande en quête d’un candidat, la rentrée de Knafo… Les indiscrets du JDD",
@@ -237,12 +245,6 @@
      "titre": "Présidentielle 2027. Matthieu Pigasse renonce à être candidat et appelle à une « coalition » de gauche autour de Mélenchon",
      "url": "https://www.estrepublicain.fr/politique/2026/12/20/matthieu-pigasse-renonce-a-etre-candidat-et-appelle-a-une-coalition-de-gauche-autour-de-melenchon",
      "date": "2026-12-20T11:00:00.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Présidentielle: Matthieu Pigasse renonce à se présenter et prône une \"coalition\" autour de Jean-Luc Mélenchon",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_AD-202612200160.html",
-     "date": "2026-12-20T10:46:16.000Z"
     },
     {
      "media": "La Dépêche",
@@ -364,7 +366,7 @@
     "Ouest-France",
     "France Médias Monde"
    ],
-   "nb": 22,
+   "nb": 21,
    "derniere": "2026-12-20T06:26:49.000Z",
    "articles": [
     {
@@ -2269,6 +2271,56 @@
     "origine": "recoupement"
    },
    "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-20T11:13:24.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Fabien Roussel",
+      "photo": "photos/personnalites/fabien-roussel.jpg",
+      "photoHd": "photos/personnalites/hd/fabien-roussel.jpg",
+      "parti": "GDR",
+      "credit": "Zouhair NAKARA, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [
+     "GDR"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Colère sociale : \"J'ai entendu beaucoup de personnes ayant eu peur d'aller manifester\", déplore Fabien Roussel, candidat PCF à l’élection présidentielle",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-colere-sociale-j-ai-entendu-beaucoup-de-personnes-ayant-eu-peur-d-aller-manifester-deplore-fabien-roussel-candidat-pcf-a-l-election-presidentielle_VN-202612200174.html",
+     "media": "BFMTV",
+     "date": "2026-12-20T11:13:24.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Présidentielle 2027 : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Roussel 1–2 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Fabien Roussel : secrétaire national du Parti communiste français",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -5472,36 +5524,6 @@
    },
    "fait": "La participation au repas des aînés augmente de 12 €",
    "accroche": "La participation au repas des aînés augmente de 12 €",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-12-19T20:50:45.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Giromagny. Occupations du domaine public : un nouveau tarif qui fait débat",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/19/occupations-du-domaine-public-un-nouveau-tarif-qui-fait-debat",
-     "media": "L'Est républicain",
-     "date": "2026-12-19T20:50:45.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Giromagny : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Occupations du domaine public : un nouveau tarif qui fait débat",
-   "accroche": "Occupations du domaine public : un nouveau tarif qui fait débat",
    "rubrique": "Politique"
   }
  ]
