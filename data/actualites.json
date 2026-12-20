@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-20T09:10:42.367Z",
+ "lastUpdated": "2026-12-20T09:15:50.888Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -154,11 +154,12 @@
    "titre": "Présidentielle",
    "motifs": [
     "présidentielle",
-    "sondage",
     "candidat",
+    "sondage",
     "maintenant"
    ],
    "medias": [
+    "Nice-Matin",
     "La Dépêche",
     "Le Monde",
     "Le Progrès",
@@ -173,7 +174,6 @@
     "Valeurs actuelles",
     "20 Minutes",
     "L'Express",
-    "Nice-Matin",
     "RFI",
     "Libération",
     "Le Figaro",
@@ -182,6 +182,7 @@
    ],
    "mediasDistincts": 16,
    "sources": [
+    "Nice-Matin",
     "La Dépêche",
     "Le Monde",
     "EBRA",
@@ -193,15 +194,20 @@
     "Valeurs actuelles",
     "20 Minutes",
     "L'Express",
-    "Nice-Matin",
     "France Médias Monde",
     "Libération",
     "Le Figaro",
     "Public Sénat"
    ],
-   "nb": 83,
-   "derniere": "2026-12-20T08:30:39.000Z",
+   "nb": 84,
+   "derniere": "2026-12-20T09:07:07.000Z",
    "articles": [
+    {
+     "media": "Nice-Matin",
+     "titre": "Brocardé par David Lisnard, François Bayrou accuse le maire de Cannes et candidat à l’élection présidentielle de vouloir donner le « pouvoir » à « l'argent »",
+     "url": "https://www.nicematin.com/societe/brocarde-par-david-lisnard-francois-bayrou-accuse-le-maire-de-cannes-et-candidat-a-l-election-presidentielle-de-vouloir-donner-le-pouvoir-a-l-argent-10778383",
+     "date": "2026-12-20T09:07:07.000Z"
+    },
     {
      "media": "La Dépêche",
      "titre": "DIRECT. Présidentielle 2027 : \"Il faut partir maintenant, vous n’avez plus de mandat\"... David Lisnard répond aux critiques de François Bayrou",
@@ -285,12 +291,6 @@
      "titre": "Présidentielle 2027 : les doutes de Bruno Retailleau sur le phénomène Lisnard",
      "url": "https://www.lexpress.fr/politique/lr/presidentielle-2027-les-doutes-de-bruno-retailleau-sur-le-phenomene-lisnard-QLUXGJ2H3NHLDGBE4U6ZT2VLVU/",
      "date": "2026-12-19T16:00:00.000Z"
-    },
-    {
-     "media": "Nice-Matin",
-     "titre": "« On démontre notre solidité financière » : pour 2027, David Lisnard prévoit de baisser encore la dette et maintenir les investissements à Cannes",
-     "url": "https://www.nicematin.com/societe/politique/on-demontre-notre-solidite-financiere-pour-2027-david-lisnard-prevoit-de-baisser-encore-la-dette-et-maintenir-les-investissements-a-cannes-10777827",
-     "date": "2026-12-19T08:51:02.000Z"
     },
     {
      "media": "RFI",
@@ -1254,6 +1254,62 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
+    "Nice-Matin",
+    "BFMTV"
+   ],
+   "derniere": "2026-12-20T09:07:07.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "François Bayrou",
+      "photo": "photos/personnalites/francois-bayrou.jpg",
+      "photoHd": "photos/personnalites/hd/francois-bayrou.jpg",
+      "parti": "DEM",
+      "credit": "Service photographique de Matignon, Licence Ouverte, Wikimedia Commons"
+     },
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Brocardé par David Lisnard, François Bayrou accuse le maire de Cannes et candidat à l’élection présidentielle de vouloir donner le « pouvoir » à « l'argent »",
+     "url": "https://www.nicematin.com/societe/brocarde-par-david-lisnard-francois-bayrou-accuse-le-maire-de-cannes-et-candidat-a-l-election-presidentielle-de-vouloir-donner-le-pouvoir-a-l-argent-10778383",
+     "media": "Nice-Matin",
+     "date": "2026-12-20T09:07:07.000Z"
+    },
+    {
+     "titre": "Brocardé par David Lisnard, François Bayrou l'accuse de vouloir donner le \"pouvoir\" à \"l'argent\"",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/brocarde-par-david-lisnard-francois-bayrou-l-accuse-de-vouloir-donner-le-pouvoir-a-l-argent_AD-202612190357.html",
+     "media": "BFMTV",
+     "date": "2026-12-19T20:13:15.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Vouloir donner",
+    "origine": "recoupement"
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Lisnard 16–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ]
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
     "Sud Ouest",
     "Nice-Matin"
    ],
@@ -2119,6 +2175,34 @@
    "titrePropre": {
     "titre": "Assassins de mémoire",
     "origine": "recoupement"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-20T09:13:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Montagne. « On a une responsabilité » : comment Chamonix réfléchit à une protection renforcée de ses glaciers",
+     "url": "https://www.ledauphine.com/societe/2026/12/20/on-a-une-responsabilite-comment-chamonix-reflechit-a-une-protection-renforcee-de-ses-glaciers",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-20T09:13:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Montagne : actualité locale",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Politique"
   },
@@ -4522,49 +4606,6 @@
       "photoHd": "photos/personnalites/hd/francois-bayrou.jpg",
       "parti": "DEM",
       "credit": "Service photographique de Matignon, Licence Ouverte, Wikimedia Commons"
-     },
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Brocardé par David Lisnard, François Bayrou l'accuse de vouloir donner le \"pouvoir\" à \"l'argent\"",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/brocarde-par-david-lisnard-francois-bayrou-l-accuse-de-vouloir-donner-le-pouvoir-a-l-argent_AD-202612190357.html",
-     "media": "BFMTV",
-     "date": "2026-12-19T20:13:15.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-19T20:13:15.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "François Bayrou",
-      "photo": "photos/personnalites/francois-bayrou.jpg",
-      "photoHd": "photos/personnalites/hd/francois-bayrou.jpg",
-      "parti": "DEM",
-      "credit": "Service photographique de Matignon, Licence Ouverte, Wikimedia Commons"
      }
     ],
     "partis": [],
@@ -4959,36 +5000,6 @@
    },
    "fait": "Cautions des salles et des véhicules, ce qui va changer",
    "accroche": "Cautions des salles et des véhicules, ce qui va changer",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-19T19:16:09.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Caderousse. Maison médicale : où en est le projet ?",
-     "url": "https://www.ledauphine.com/politique/2026/12/19/maison-medicale-ou-en-est-le-projet",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-19T19:16:09.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Caderousse : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Maison médicale : où en est le projet ?",
-   "accroche": "Maison médicale : où en est le projet ?",
    "rubrique": "Politique"
   },
   {
