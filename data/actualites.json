@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-20T06:05:39.828Z",
+ "lastUpdated": "2026-12-20T06:15:42.125Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -159,6 +159,7 @@
     "réseaux"
    ],
    "medias": [
+    "Le JDD",
     "Valeurs actuelles",
     "BFMTV",
     "La Dépêche",
@@ -169,7 +170,6 @@
     "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
     "L'Est républicain",
-    "Le JDD",
     "L'Obs",
     "L'Express",
     "Nice-Matin",
@@ -181,6 +181,7 @@
    ],
    "mediasDistincts": 15,
    "sources": [
+    "Le JDD",
     "Valeurs actuelles",
     "BFMTV",
     "La Dépêche",
@@ -188,7 +189,6 @@
     "20 Minutes",
     "Le Monde",
     "EBRA",
-    "Le JDD",
     "L'Obs",
     "L'Express",
     "Nice-Matin",
@@ -197,9 +197,15 @@
     "Le Figaro",
     "Public Sénat"
    ],
-   "nb": 72,
-   "derniere": "2026-12-20T06:00:00.000Z",
+   "nb": 73,
+   "derniere": "2026-12-20T06:15:05.000Z",
    "articles": [
+    {
+     "media": "Le JDD",
+     "titre": "Présidentielle 2027 : Philippe et Retailleau font campagne à l’ombre de Lisnard",
+     "url": "https://www.lejdd.fr/politique/presidentielle-2027-philippe-et-retailleau-font-campagne-a-lombre-de-lisnard-191740",
+     "date": "2026-12-20T06:15:05.000Z"
+    },
     {
      "media": "Valeurs actuelles",
      "titre": "Stage de Hamza « la Douane » à l’Élysée : face au tollé, la présidence se justifie",
@@ -260,12 +266,6 @@
      "titre": "Présidentielle 2027. Combien va gagner la nouvelle ou le nouveau président de la République ?",
      "url": "https://www.estrepublicain.fr/elections/2026/12/20/combien-va-gagner-la-nouvelle-ou-le-nouveau-president-de-la-republique",
      "date": "2026-12-20T05:00:00.000Z"
-    },
-    {
-     "media": "Le JDD",
-     "titre": "Présidentielle 2027 : Sarah Knafo, fidèle à Zemmour et courtisée par toute la droite",
-     "url": "https://www.lejdd.fr/politique/presidentielle-2027-sarah-knafo-fidele-a-zemmour-et-courtisee-par-toute-la-droite-191737",
-     "date": "2026-12-19T19:00:03.000Z"
     },
     {
      "media": "L'Obs",
@@ -521,7 +521,7 @@
     "Le Figaro",
     "Public Sénat"
    ],
-   "nb": 34,
+   "nb": 33,
    "derniere": "2026-12-20T05:15:02.000Z",
    "articles": [
     {
@@ -2186,6 +2186,71 @@
     "origine": "recoupement"
    },
    "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le JDD"
+   ],
+   "derniere": "2026-12-20T06:15:05.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Bruno Retailleau",
+      "photo": "photos/senateurs/04033B.jpg",
+      "photoHd": "photos/senateurs/hd/04033B.jpg",
+      "parti": "LR",
+      "lien": "#senateur-04033B",
+      "credit": "Sénat"
+     },
+     {
+      "nom": "Édouard Philippe",
+      "photo": "photos/personnalites/edouard-philippe.jpg",
+      "photoHd": "photos/personnalites/hd/edouard-philippe.jpg",
+      "parti": "HOR",
+      "credit": "Wasasaq8, CC0, Wikimedia Commons"
+     },
+     {
+      "nom": "David Lisnard",
+      "photo": "photos/personnalites/david-lisnard.jpg",
+      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
+      "parti": "DVD",
+      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : Philippe et Retailleau font campagne à l’ombre de Lisnard",
+     "url": "https://www.lejdd.fr/politique/presidentielle-2027-philippe-et-retailleau-font-campagne-a-lombre-de-lisnard-191740",
+     "media": "Le JDD",
+     "date": "2026-12-20T06:15:05.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Édouard Philippe : ce qu'il faut savoir sur la présidentielle de 2027",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Philippe et Retailleau font campagne à l’ombre de Lisnard",
+   "accroche": "Philippe et Retailleau font campagne à l’ombre de Lisnard",
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 2-3 décembre 2026, 2 103 personnes, marge d'erreur ±2,1 pts) : Retailleau 3–5 %, Philippe 6–8 %, Lisnard 16–18 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Bruno Retailleau : président des Républicains · Édouard Philippe : président d'Horizons",
+     "source": "Wikipédia (infobox du parti)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -5202,35 +5267,6 @@
     "generique": true
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-19T18:32:19.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Marchampt. Au conseil municipal, les élus votent la hausse du tarif de location des salles communales",
-     "url": "https://www.leprogres.fr/politique/2026/12/19/au-conseil-municipal-les-elus-votent-la-hausse-du-tarif-de-location-des-salles-communales",
-     "media": "Le Progrès",
-     "date": "2026-12-19T18:32:19.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Marchampt : conseil municipal",
-    "origine": "regles"
-   },
-   "fait": "Au conseil municipal, les élus votent la hausse du tarif de location des salles communales",
-   "accroche": "Au conseil municipal, les élus votent la hausse du tarif de location des salles communales",
-   "rubrique": "Élysée 2027"
   }
  ]
 }
