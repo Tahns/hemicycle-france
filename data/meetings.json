@@ -1,7 +1,7 @@
 {
   "_comment": "Entrées sans « origine » : saisies à la main, jamais modifiées par les scripts. Entrées « origine: auto » : relevées par scripts/fetch-evenements.js (Wikipédia, ordre du jour de l'Assemblée). debut/fin au format AAAA-MM-JJ ; les événements passés sont masqués automatiquement ; « confirme: false » = non affiché.",
   "verifieLe": "2026-09-24",
-  "lastUpdated": "2026-12-20T23:26:57.894Z",
+  "lastUpdated": "2026-12-21T02:40:15.034Z",
   "meetings": [
     {
       "debut": "2026-10-24",
@@ -134,6 +134,30 @@
         "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34852/4_0"
       },
       "verified": true
+    },
+    {
+      "debut": "2027-01-11",
+      "jour": "11",
+      "mois": "JANV.",
+      "heure": "—",
+      "lieu": "Assemblée nationale, Paris",
+      "parti": "",
+      "partyColor": "#6B7280",
+      "titre": "Examen à l'Assemblée nationale : projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+      "desc": "Examen en séance publique d'après l'ordre du jour publié par l'Assemblée nationale ; il peut encore changer.",
+      "source": {
+        "nom": "Assemblée nationale (ordre du jour)",
+        "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N53096"
+      },
+      "verified": true,
+      "confirme": true,
+      "origine": "auto",
+      "type": "examen-loi",
+      "cle": "examen-loi|-|DLR5L17N53096",
+      "sourceId": "agenda-an",
+      "confiance": "haute",
+      "vuLe": "2026-12-21",
+      "absences": 0
     }
   ]
 }
