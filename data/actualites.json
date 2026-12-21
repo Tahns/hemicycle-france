@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-21T11:45:46.128Z",
+ "lastUpdated": "2026-12-21T11:50:49.408Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -85,12 +85,12 @@
   {
    "nom": "Le Dauphiné libéré",
    "site": "https://www.ledauphine.com/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "L'Est républicain",
    "site": "https://www.estrepublicain.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Nice-Matin",
@@ -154,7 +154,7 @@
    "titre": "Présidentielle",
    "motifs": [
     "présidentielle",
-    "candidate",
+    "candidats",
     "sondage",
     "autour"
    ],
@@ -162,6 +162,7 @@
     "Nice-Matin",
     "Sud Ouest",
     "BFMTV",
+    "L'Est républicain",
     "La Dépêche",
     "20 Minutes",
     "Valeurs actuelles",
@@ -172,17 +173,17 @@
     "Public Sénat",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
+    "Le Dauphiné libéré",
     "Le Monde",
-    "L'Humanité",
     "Ouest-France",
-    "Mediapart",
     "L'Express"
    ],
-   "mediasDistincts": 16,
+   "mediasDistincts": 14,
    "sources": [
     "Nice-Matin",
     "Sud Ouest",
     "BFMTV",
+    "EBRA",
     "La Dépêche",
     "20 Minutes",
     "Valeurs actuelles",
@@ -190,14 +191,11 @@
     "L'Obs",
     "Libération",
     "Public Sénat",
-    "EBRA",
     "Le Monde",
-    "L'Humanité",
     "Ouest-France",
-    "Mediapart",
     "L'Express"
    ],
-   "nb": 83,
+   "nb": 80,
    "derniere": "2026-12-21T11:17:00.000Z",
    "articles": [
     {
@@ -217,6 +215,12 @@
      "titre": "\"On ne fait pas de folie\": choix du QG de campagne, meeting dans des salles des fêtes… Quand la campagne pour la présidentielle se joue à l’économie",
      "url": "https://www.bfmtv.com/politique/elections/presidentielle/on-ne-fait-pas-de-folie-choix-du-qg-de-campagne-meeting-dans-des-salles-des-fetes-quand-la-campagne-pour-la-presidentielle-se-joue-a-l-economie_AN-202612210323.html",
      "date": "2026-12-21T11:00:11.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Ligny-en-Barrois. Nouveau conseiller, frelon asiatique, remise à l’ACCA… : les dernières décisions prises par le conseil municipal en 2026",
+     "url": "https://www.estrepublicain.fr/culture-loisirs/2026/12/21/nouveau-conseiller-frelon-asiatique-remise-a-l-acca-les-dernieres-decisions-prises-par-le-conseil-municipal-en-2026",
+     "date": "2026-12-21T10:43:00.000Z"
     },
     {
      "media": "La Dépêche",
@@ -279,28 +283,22 @@
      "date": "2026-12-21T05:00:00.000Z"
     },
     {
+     "media": "Le Dauphiné libéré",
+     "titre": "Présidentielle 2027. Vote blanc, vote nul, abstention... Quelles sont les différences et à quoi ça sert ?",
+     "url": "https://www.ledauphine.com/elections/2026/12/21/vote-blanc-vote-nul-abstention-quelles-sont-les-differences-et-a-quoi-ca-sert",
+     "date": "2026-12-21T05:00:00.000Z"
+    },
+    {
      "media": "Le Monde",
      "titre": "Election présidentielle 2027 : « Le système de parrainages ne saurait être réduit à une menace pour la démocratie tous les cinq ans »",
      "url": "https://www.lemonde.fr/idees/article/2026/12/20/election-presidentielle-2027-le-systeme-de-parrainages-ne-saurait-etre-reduit-a-une-menace-pour-la-democratie-tous-les-cinq-ans_6823772_3232.html",
      "date": "2026-12-20T17:00:12.000Z"
     },
     {
-     "media": "L'Humanité",
-     "titre": "Laurent Nunez et le péril jeune",
-     "url": "https://www.humanite.fr/politique/19-decembre/laurent-nunez-et-le-peril-jeune",
-     "date": "2026-12-20T15:39:30.000Z"
-    },
-    {
      "media": "Ouest-France",
      "titre": "Présidentielle 2027 : la proposition originale du centriste Hervé Marseille pour permettre à tous de voter si les dates sont décalées",
      "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-proposition-originale-du-centriste-herve-marseille-pour-permettre-a-tous-de-voter-si-les-dates-sont-decalees-06fa956a-fc78-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
      "date": "2026-12-20T13:55:25.000Z"
-    },
-    {
-     "media": "Mediapart",
-     "titre": "En Guadeloupe, Mélenchon devient le choix de raison d’une jeunesse soucieuse de son histoire",
-     "url": "https://www.mediapart.fr/journal/politique/201226/en-guadeloupe-melenchon-devient-le-choix-de-raison-d-une-jeunesse-soucieuse-de-son-histoire",
-     "date": "2026-12-20T11:55:31.000Z"
     },
     {
      "media": "L'Express",
@@ -315,20 +313,21 @@
    "titre": "Emmanuel",
    "motifs": [
     "emmanuel",
-    "attendu",
     "lundi",
-    "troupes"
+    "troupes",
+    "auprès"
    ],
    "medias": [
     "La Dépêche",
     "France Inter",
     "Nice-Matin",
     "BFMTV",
-    "Le Progrès",
-    "Dernières Nouvelles d'Alsace",
     "Le Monde",
     "20 Minutes",
     "Sud Ouest",
+    "Le Progrès",
+    "Dernières Nouvelles d'Alsace",
+    "L'Est républicain",
     "L'Humanité",
     "Le JDD",
     "Europe 1"
@@ -339,14 +338,14 @@
     "France Inter",
     "Nice-Matin",
     "BFMTV",
-    "EBRA",
     "Le Monde",
     "20 Minutes",
     "Sud Ouest",
+    "EBRA",
     "L'Humanité",
     "Groupe Bolloré"
    ],
-   "nb": 22,
+   "nb": 19,
    "derniere": "2026-12-21T09:42:15.000Z",
    "articles": [
     {
@@ -380,28 +379,10 @@
      "date": "2026-12-21T05:31:02.000Z"
     },
     {
-     "media": "Le Progrès",
-     "titre": "Marie-Claude, 77 ans. « Aujourd’hui, je suis plutôt à droite » : secrétaire retraitée, elle sera attentive à la question de la santé dans les programmes",
-     "url": "https://www.leprogres.fr/elections/2026/12/21/aujourd-hui-je-suis-plutot-a-droite-secretaire-retraitee-elle-sera-attentive-a-la-question-de-la-sante-dans-les-programmes",
-     "date": "2026-12-21T05:00:00.000Z"
-    },
-    {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Marie-Claude, 77 ans. « Aujourd’hui, je suis plutôt à droite » : secrétaire retraitée, elle sera attentive à la question de la santé dans les programmes",
-     "url": "https://www.dna.fr/elections/2026/12/21/aujourd-hui-je-suis-plutot-a-droite-secretaire-retraitee-elle-sera-attentive-a-la-question-de-la-sante-dans-les-programmes",
-     "date": "2026-12-21T05:00:00.000Z"
-    },
-    {
      "media": "Le Monde",
      "titre": "Emmanuel Macron et le Liban, des ambitions aux désillusions : « Quelque chose s’est brisé »",
      "url": "https://www.lemonde.fr/international/article/2026/12/21/emmanuel-macron-et-le-liban-des-ambitions-aux-desillusions-quelque-chose-s-est-brise_6823943_3210.html",
      "date": "2026-12-21T04:30:52.000Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Sous Emmanuel Macron, une concentration du pouvoir et des institutions malmenées",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/21/sous-emmanuel-macron-une-concentration-du-pouvoir-et-un-mepris-des-institutions_6823942_823448.html",
-     "date": "2026-12-21T04:30:00.000Z"
     },
     {
      "media": "20 Minutes",
@@ -414,6 +395,24 @@
      "titre": "Emmanuel Macron attendu lundi au Liban auprès des troupes françaises de la Finul",
      "url": "https://www.sudouest.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-aupres-des-troupes-francaises-de-la-finul-31995217.php",
      "date": "2026-12-20T19:13:23.000Z"
+    },
+    {
+     "media": "Le Progrès",
+     "titre": "Liban. Emmanuel Macron auprès des troupes françaises de la Finul lundi pour sa dernière visite de Noël",
+     "url": "https://www.leprogres.fr/defense-guerre-conflit/2026/12/20/emmanuel-macron-aupres-des-troupes-francaises-de-la-finul-lundi-pour-sa-derniere-visite-de-noel",
+     "date": "2026-12-20T18:50:00.000Z"
+    },
+    {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Liban. Emmanuel Macron auprès des troupes françaises de la Finul lundi pour sa dernière visite de Noël",
+     "url": "https://www.dna.fr/defense-guerre-conflit/2026/12/20/emmanuel-macron-aupres-des-troupes-francaises-de-la-finul-lundi-pour-sa-derniere-visite-de-noel",
+     "date": "2026-12-20T18:50:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Liban. Emmanuel Macron auprès des troupes françaises de la Finul lundi pour sa dernière visite de Noël",
+     "url": "https://www.estrepublicain.fr/defense-guerre-conflit/2026/12/20/emmanuel-macron-aupres-des-troupes-francaises-de-la-finul-lundi-pour-sa-derniere-visite-de-noel",
+     "date": "2026-12-20T18:50:00.000Z"
     },
     {
      "media": "L'Humanité",
@@ -436,107 +435,101 @@
    ]
   },
   {
-   "id": "directeur",
-   "titre": "Directeur",
+   "id": "herve",
+   "titre": "Hervé",
    "motifs": [
-    "directeur",
-    "département"
+    "hervé",
+    "entreprise"
    ],
    "medias": [
-    "BFMTV",
+    "La Dépêche",
     "Le Progrès",
-    "Europe 1",
+    "Dernières Nouvelles d'Alsace",
+    "Le Dauphiné libéré",
+    "L'Est républicain",
     "Libération",
-    "Le JDD",
+    "Ouest-France",
+    "BFMTV",
     "Nice-Matin"
    ],
-   "mediasDistincts": 5,
+   "mediasDistincts": 6,
    "sources": [
-    "BFMTV",
-    "Le Progrès",
-    "Groupe Bolloré",
+    "La Dépêche",
+    "EBRA",
     "Libération",
+    "Ouest-France",
+    "BFMTV",
     "Nice-Matin"
    ],
-   "nb": 11,
-   "derniere": "2026-12-21T07:59:36.000Z",
+   "nb": 10,
+   "derniere": "2026-12-21T05:45:02.000Z",
    "articles": [
     {
-     "media": "BFMTV",
-     "titre": "\"À la fin du mois d'août, David Lisnard était assez peu testé\" dans les sondages, assure Jérôme Fourquet, directeur du département Opinion de l'Ifop",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-a-la-fin-du-mois-d-aout-david-lisnard-etait-assez-peu-teste-dans-les-sondages-assure-jerome-fourquet-directeur-du-departement-opinion-de-l-ifop_VN-202612210205.html",
-     "date": "2026-12-21T07:59:36.000Z",
-     "video": true
-    },
-    {
-     "media": "BFMTV",
-     "titre": "\"Édouard Philippe, comme Gabriel Attal et comme dans une certaine mesure Bruno Retailleau, souffre dans l'opinion d'être en permanence associé à l'expérience du pouvoir macronien\", affirme Jérôme Fourquet, directeur du département Opinion de l'Ifop",
-     "url": "https://www.bfmtv.com/politique/video-edouard-philippe-comme-gabriel-attal-et-comme-dans-une-certaine-mesure-bruno-retailleau-souffre-dans-l-opinion-d-etre-en-permanence-associe-a-l-experience-du-pouvoir-macronien-affirme-jerome-fourquet-directeur-du-departement-opinion-de-l-ifop_VN-202612210201.html",
-     "date": "2026-12-21T07:53:52.000Z",
-     "video": true
-    },
-    {
-     "media": "BFMTV",
-     "titre": "David Lisnard \"incarne une forme de renouvellement dans cet espace de la droite et du centre\", observe Jérôme Fourquet, directeur du département Opinion de ​l’Ifop",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-david-lisnard-incarne-une-forme-de-renouvellement-dans-cet-espace-de-la-droite-et-du-centre-observe-jerome-fourquet-directeur-du-departement-opinion-de-l-ifop_VN-202612210198.html",
-     "date": "2026-12-21T07:51:49.000Z",
-     "video": true
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Présidentielle: \"On n’observait pas d'écart aussi marqué par le passé\", souligne Jérôme Fourquet, directeur du département Opinion de l’Ifop, à propos des intentions de vote chez les jeunes et les séniors",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-on-n-observait-pas-d-ecart-aussi-marque-par-le-passe-souligne-jerome-fourquet-directeur-du-departement-opinion-de-l-ifop-a-propos-des-intentions-de-vote-chez-les-jeunes-et-les-seniors_VN-202612210193.html",
-     "date": "2026-12-21T07:46:01.000Z",
-     "video": true
+     "media": "La Dépêche",
+     "titre": "ENTRETIEN. \"Qu’on l’aime ou pas, la chasse est nécessaire...\" Pour le président de la fédération de l'Ariège, c'est le seul moyen de lutter contre la prolifération des sangliers",
+     "url": "https://www.ladepeche.fr/2026/12/21/entretien-quon-laime-ou-pas-la-chasse-est-necessaire-pour-le-president-de-la-federation-de-lariege-cest-le-seul-moyen-de-lutter-contre-la-13706347.php",
+     "date": "2026-12-21T05:45:02.000Z"
     },
     {
      "media": "Le Progrès",
-     "titre": "Dombes Saône Vallée. Le Tour de l’Ain cycliste et le premier tour féminin au départ de Trévoux ?",
-     "url": "https://www.leprogres.fr/politique/2026/12/21/le-tour-de-l-ain-cycliste-et-le-premier-tour-feminin-au-depart-de-trevoux",
-     "date": "2026-12-21T06:20:00.000Z"
+     "titre": "Hervé, 59 ans. Chef d’entreprise, il se dit « inquiet pour l’avenir, mais pas désespéré ! »",
+     "url": "https://www.leprogres.fr/elections/2026/12/21/chef-d-entreprise-il-se-dit-inquiet-pour-l-avenir-mais-pas-desespere",
+     "date": "2026-12-21T04:55:00.000Z"
     },
     {
-     "media": "Le Progrès",
-     "titre": "Écully. Olivia Gris est la nouvelle Directrice générale des services",
-     "url": "https://www.leprogres.fr/politique/2026/12/20/olivia-gris-est-la-nouvelle-directrice-generale-des-services",
-     "date": "2026-12-20T19:11:21.000Z"
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Hervé, 59 ans. Chef d’entreprise, il se dit « inquiet pour l’avenir, mais pas désespéré ! »",
+     "url": "https://www.dna.fr/elections/2026/12/21/chef-d-entreprise-il-se-dit-inquiet-pour-l-avenir-mais-pas-desespere",
+     "date": "2026-12-21T04:55:00.000Z"
     },
     {
-     "media": "Europe 1",
-     "titre": "«Il faut partir maintenant» : accusé de connivence avec l'extrême droite, David Lisnard cible directement François Bayrou",
-     "url": "https://www.europe1.fr/politique/il-faut-partir-maintenant-accuse-de-connivence-avec-lextreme-droite-david-lisnard-cible-directement-francois-bayrou-1262132?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "date": "2026-12-20T19:09:00.000Z"
+     "media": "Le Dauphiné libéré",
+     "titre": "Hervé, 59 ans. Chef d’entreprise, il se dit « inquiet pour l’avenir, mais pas désespéré ! »",
+     "url": "https://www.ledauphine.com/elections/2026/12/21/chef-d-entreprise-il-se-dit-inquiet-pour-l-avenir-mais-pas-desespere",
+     "date": "2026-12-21T04:55:00.000Z"
     },
     {
-     "media": "Libération",
-     "titre": "Les sondages, seuls directeurs de casting de la campagne, par Guénaëlle Gault",
-     "url": "https://www.liberation.fr/idees-et-debats/opinions/les-sondages-seuls-directeurs-de-casting-de-la-campagne-par-guenaelle-gault-20261220_FHWI6KT2KFH3TCIDAJCUKYOFOQ/",
-     "date": "2026-12-20T13:57:57.000Z"
-    },
-    {
-     "media": "Le JDD",
-     "titre": "Ukraine : à quelques mois de son départ de l’Élysée, Emmanuel Macron va-t-il faire une Biden ?",
-     "url": "https://www.lejdd.fr/International/ukraine-a-quelques-mois-de-son-depart-de-lelysee-emmanuel-macron-va-t-il-faire-une-biden-191773",
-     "date": "2026-12-20T11:00:05.000Z"
+     "media": "L'Est républicain",
+     "titre": "Hervé, 59 ans. Chef d’entreprise, il se dit « inquiet pour l’avenir, mais pas désespéré ! »",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/21/chef-d-entreprise-il-se-dit-inquiet-pour-l-avenir-mais-pas-desespere",
+     "date": "2026-12-21T04:55:00.000Z"
     },
     {
      "media": "Libération",
-     "titre": "Qui sera au départ ? La grande course à la présidentielle 2027",
-     "url": "https://www.liberation.fr/politique/elections/qui-sera-au-depart-la-grande-course-a-la-presidentielle-2027-20261220_YX4RFW5I4VHE5F77P3CHCCH6MQ/",
-     "date": "2026-12-20T11:00:00.000Z"
+     "titre": "«Il y a une certaine forme de rupture qui plaît» : Hervé Marseille, président du parti centriste UDI, n’exclut pas de soutenir David Lisnard",
+     "url": "https://www.liberation.fr/politique/il-y-a-une-certaine-forme-de-rupture-qui-plait-herve-marseille-president-du-parti-centriste-udi-nexclut-pas-de-soutenir-david-lisnard-20261220_ADI64VCOKNCJLEGPKO3GMLX2DE/",
+     "date": "2026-12-20T14:19:18.000Z"
+    },
+    {
+     "media": "Ouest-France",
+     "titre": "Présidentielle 2027 : la proposition originale du centriste Hervé Marseille pour permettre à tous de voter si les dates sont décalées",
+     "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-la-proposition-originale-du-centriste-herve-marseille-pour-permettre-a-tous-de-voter-si-les-dates-sont-decalees-06fa956a-fc78-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "date": "2026-12-20T13:55:25.000Z"
+    },
+    {
+     "media": "BFMTV",
+     "titre": "“Il y a une certaine forme de rupture qui plaît”: Hervé Marseille, président de l’UDI, n’exclut pas de soutenir David Lisnard pour la présidentielle",
+     "url": "https://www.bfmtv.com/politique/il-y-a-une-certaine-forme-de-rupture-qui-plait-herve-marseille-president-de-l-udi-n-exclut-pas-de-soutenir-david-lisnard-pour-la-presidentielle_AN-202612200241.html",
+     "date": "2026-12-20T13:41:20.000Z"
     },
     {
      "media": "Nice-Matin",
-     "titre": "L’édito de Baptiste Bize, directeur de la rédaction : « On n’a toujours pas de pétrole »",
-     "url": "https://www.nicematin.com/societe/debat/edito/l-edito-de-baptiste-bize-directeur-de-la-redaction-on-n-a-toujours-pas-de-petrole-10778198",
-     "date": "2026-12-20T06:00:08.000Z"
+     "titre": "Hervé Marseille, président de l'UDI, n'exclut pas de soutenir David Lisnard à la présidentielle",
+     "url": "https://www.nicematin.com/societe/herve-marseille-president-de-l-udi-n-exclut-pas-de-soutenir-david-lisnard-a-la-presidentielle-10778436",
+     "date": "2026-12-20T13:16:46.000Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "ENTRETIEN. Au repas de Noël, des tensions familiales inévitables ? \"Il y a toujours eu deux sujets à éviter autour de la table : le sexe et la politique\" rappelle Jean Viard",
+     "url": "https://www.ladepeche.fr/2026/12/20/entretien-au-repas-de-noel-des-tensions-familiales-inevitables-il-y-a-toujours-eu-deux-sujets-a-eviter-autour-de-la-table-le-sexe-et-la-politique-13710493.php",
+     "date": "2026-12-20T10:31:03.000Z"
     }
    ]
   }
  ],
  "sujets": [
   {
-   "medias": 8,
+   "medias": 9,
    "mediasDistincts": 7,
    "sources": [
     "Nice-Matin",
@@ -605,6 +598,12 @@
      "date": "2026-12-20T18:50:00.000Z"
     },
     {
+     "titre": "Liban. Emmanuel Macron auprès des troupes françaises de la Finul lundi pour sa dernière visite de Noël",
+     "url": "https://www.estrepublicain.fr/defense-guerre-conflit/2026/12/20/emmanuel-macron-aupres-des-troupes-francaises-de-la-finul-lundi-pour-sa-derniere-visite-de-noel",
+     "media": "L'Est républicain",
+     "date": "2026-12-20T18:50:00.000Z"
+    },
+    {
      "titre": "Emmanuel Macron devrait se rendre au Liban ce lundi pour rencontrer les troupes françaises de la Finul",
      "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-devrait-se-rendre-au-liban-ce-lundi-pour-rencontrer-les-troupes-francaises-de-la-finul_AD-202612200303.html",
      "media": "BFMTV",
@@ -616,7 +615,7 @@
     "origine": "dossier"
    },
    "accroche": "Emmanuel Macron devrait se rendre au Liban ce lundi pour rencontrer les troupes françaises de la Finul",
-   "essentiel": "Emmanuel Macron devrait se rendre au Liban ce lundi pour rencontrer les troupes françaises de la Finul. Emmanuel Macron passera son dernier Noël de président auprès des troupes au Liban. Huit médias en parlent.",
+   "essentiel": "Emmanuel Macron devrait se rendre au Liban ce lundi pour rencontrer les troupes françaises de la Finul. Emmanuel Macron passera son dernier Noël de président auprès des troupes au Liban. Neuf médias en parlent.",
    "fait": "Emmanuel Macron devrait se rendre au Liban ce lundi pour rencontrer les troupes françaises de la Finul",
    "rubrique": "Politique"
   },
@@ -1111,8 +1110,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Exclut pas de soutenir",
-    "origine": "recoupement"
+    "titre": "Hervé",
+    "origine": "dossier"
    },
    "fait": "Hervé Marseille n'exclut pas de soutenir David Lisnard à la présidentielle",
    "accroche": "Hervé Marseille n'exclut pas de soutenir David Lisnard à la présidentielle",
@@ -1988,7 +1987,7 @@
    "rubrique": "Politique"
   },
   {
-   "medias": 2,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2012,6 +2011,18 @@
      "url": "https://www.dna.fr/social/2026/12/21/handicap-le-cumul-de-l-aah-et-de-l-ass-prolonge-d-un-an-pour-pres-de-8-000-beneficiaires",
      "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-21T09:56:00.000Z"
+    },
+    {
+     "titre": "Social. Handicap : le cumul de l'AAH et de l'ASS prolongé d'un an pour près de 8 000 bénéficiaires",
+     "url": "https://www.ledauphine.com/social/2026/12/21/handicap-le-cumul-de-l-aah-et-de-l-ass-prolonge-d-un-an-pour-pres-de-8-000-beneficiaires",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-21T09:56:00.000Z"
+    },
+    {
+     "titre": "Social. Handicap : le cumul de l'AAH et de l'ASS prolongé d'un an pour près de 8 000 bénéficiaires",
+     "url": "https://www.estrepublicain.fr/social/2026/12/21/handicap-le-cumul-de-l-aah-et-de-l-ass-prolonge-d-un-an-pour-pres-de-8-000-beneficiaires",
+     "media": "L'Est républicain",
+     "date": "2026-12-21T09:56:00.000Z"
     }
    ],
    "titrePropre": {
@@ -2022,7 +2033,7 @@
    "rubrique": "Politique"
   },
   {
-   "medias": 2,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2046,6 +2057,18 @@
      "url": "https://www.dna.fr/elections/2026/12/21/infirmiere-et-aidante-a-la-campagne-elle-se-bat-pour-les-aidants",
      "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-21T05:27:00.000Z"
+    },
+    {
+     "titre": "Carole, 55 ans. Infirmière et aidante à la campagne, elle se bat pour les aidants",
+     "url": "https://www.ledauphine.com/elections/2026/12/21/infirmiere-et-aidante-a-la-campagne-elle-se-bat-pour-les-aidants",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-21T05:27:00.000Z"
+    },
+    {
+     "titre": "Carole, 55 ans. Infirmière et aidante à la campagne, elle se bat pour les aidants",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/21/infirmiere-et-aidante-a-la-campagne-elle-se-bat-pour-les-aidants",
+     "media": "L'Est républicain",
+     "date": "2026-12-21T05:27:00.000Z"
     }
    ],
    "titrePropre": {
@@ -2059,7 +2082,7 @@
    }
   },
   {
-   "medias": 2,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2083,6 +2106,18 @@
      "url": "https://www.dna.fr/elections/2026/12/21/aujourd-hui-je-suis-plutot-a-droite-secretaire-retraitee-elle-sera-attentive-a-la-question-de-la-sante-dans-les-programmes",
      "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-21T05:00:00.000Z"
+    },
+    {
+     "titre": "Marie-Claude, 77 ans. « Aujourd’hui, je suis plutôt à droite » : secrétaire retraitée, elle sera attentive à la question de la santé dans les programmes",
+     "url": "https://www.ledauphine.com/elections/2026/12/21/aujourd-hui-je-suis-plutot-a-droite-secretaire-retraitee-elle-sera-attentive-a-la-question-de-la-sante-dans-les-programmes",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-21T05:00:00.000Z"
+    },
+    {
+     "titre": "Marie-Claude, 77 ans. « Aujourd’hui, je suis plutôt à droite » : secrétaire retraitée, elle sera attentive à la question de la santé dans les programmes",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/21/aujourd-hui-je-suis-plutot-a-droite-secretaire-retraitee-elle-sera-attentive-a-la-question-de-la-sante-dans-les-programmes",
+     "media": "L'Est républicain",
+     "date": "2026-12-21T05:00:00.000Z"
     }
    ],
    "titrePropre": {
@@ -2091,7 +2126,7 @@
    },
    "fait": "Secrétaire retraitée, elle sera attentive à la question de la santé dans les programmes",
    "accroche": "Secrétaire retraitée, elle sera attentive à la question de la santé dans les programmes",
-   "essentiel": "Secrétaire retraitée, elle sera attentive à la question de la santé dans les programmes. Deux médias en parlent : Le Progrès et Dernières Nouvelles d'Alsace.",
+   "essentiel": "Secrétaire retraitée, elle sera attentive à la question de la santé dans les programmes. Quatre médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace, Le Dauphiné libéré et L'Est républicain.",
    "rubrique": "Budget",
    "chiffre": {
     "valeur": "77",
@@ -2099,7 +2134,7 @@
    }
   },
   {
-   "medias": 2,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2123,6 +2158,18 @@
      "url": "https://www.dna.fr/elections/2026/12/21/vote-blanc-vote-nul-abstention-quelles-sont-les-differences-et-a-quoi-ca-sert",
      "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-21T05:00:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. Vote blanc, vote nul, abstention... Quelles sont les différences et à quoi ça sert ?",
+     "url": "https://www.ledauphine.com/elections/2026/12/21/vote-blanc-vote-nul-abstention-quelles-sont-les-differences-et-a-quoi-ca-sert",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-21T05:00:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. Vote blanc, vote nul, abstention... Quelles sont les différences et à quoi ça sert ?",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/21/vote-blanc-vote-nul-abstention-quelles-sont-les-differences-et-a-quoi-ca-sert",
+     "media": "L'Est républicain",
+     "date": "2026-12-21T05:00:00.000Z"
     }
    ],
    "titrePropre": {
@@ -2132,7 +2179,7 @@
    "rubrique": "Élysée 2027"
   },
   {
-   "medias": 2,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -2156,12 +2203,23 @@
      "url": "https://www.dna.fr/elections/2026/12/21/chef-d-entreprise-il-se-dit-inquiet-pour-l-avenir-mais-pas-desespere",
      "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-21T04:55:00.000Z"
+    },
+    {
+     "titre": "Hervé, 59 ans. Chef d’entreprise, il se dit « inquiet pour l’avenir, mais pas désespéré ! »",
+     "url": "https://www.ledauphine.com/elections/2026/12/21/chef-d-entreprise-il-se-dit-inquiet-pour-l-avenir-mais-pas-desespere",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-21T04:55:00.000Z"
+    },
+    {
+     "titre": "Hervé, 59 ans. Chef d’entreprise, il se dit « inquiet pour l’avenir, mais pas désespéré ! »",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/21/chef-d-entreprise-il-se-dit-inquiet-pour-l-avenir-mais-pas-desespere",
+     "media": "L'Est républicain",
+     "date": "2026-12-21T04:55:00.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Hervé",
+    "origine": "dossier"
    },
    "rubrique": "Politique",
    "chiffre": {
@@ -2463,6 +2521,63 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-21T11:00:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Doubs. Le casino de Besançon augmente de 30 000 € son mécénat à destination des 2 Scènes",
+     "url": "https://www.estrepublicain.fr/culture-loisirs/2026/12/21/le-casino-de-besancon-augmente-de-30-000-son-mecenat-a-destination-des-2-scenes",
+     "media": "L'Est républicain",
+     "date": "2026-12-21T11:00:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Doubs : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Le casino de Besançon augmente de 30 000 € son mécénat à destination des 2 Scènes",
+   "accroche": "Le casino de Besançon augmente de 30 000 € son mécénat à destination des 2 Scènes",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-21T11:00:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Pays de Montbéliard. Pays de Montbéliard Agglomération et la dette : un numéro d’équilibriste permanent",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/21/pays-de-montbeliard-agglomeration-et-la-dette-un-numero-d-equilibriste-permanent",
+     "media": "L'Est républicain",
+     "date": "2026-12-21T11:00:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Pays de Montbéliard : finances locales",
+    "origine": "regles"
+   },
+   "rubrique": "Budget"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Libération"
    ],
    "derniere": "2026-12-21T10:57:24.000Z",
@@ -2490,6 +2605,33 @@
    "fait": "Attentat déjoué contre La France insoumise",
    "accroche": "Attentat déjoué contre La France insoumise",
    "rubrique": "Sécurité"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-21T10:43:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Ligny-en-Barrois. Nouveau conseiller, frelon asiatique, remise à l’ACCA… : les dernières décisions prises par le conseil municipal en 2026",
+     "url": "https://www.estrepublicain.fr/culture-loisirs/2026/12/21/nouveau-conseiller-frelon-asiatique-remise-a-l-acca-les-dernieres-decisions-prises-par-le-conseil-municipal-en-2026",
+     "media": "L'Est républicain",
+     "date": "2026-12-21T10:43:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Ligny-en-Barrois : conseil municipal",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -2641,6 +2783,34 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-21T10:02:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Aix-les-Bains. Ces 68 habitants qui parlent à l’oreille de l’Agglomération",
+     "url": "https://www.ledauphine.com/politique/2026/12/21/ces-68-habitants-qui-parlent-a-l-oreille-de-l-agglomeration",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-21T10:02:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Aix-les-Bains : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Valeurs actuelles"
    ],
    "derniere": "2026-12-21T09:59:20.000Z",
@@ -2692,6 +2862,34 @@
      "source": "Assemblée nationale (open data)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-21T09:58:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Isère. « On devient presque une grosse station » : après une grande crue torrentielle, ce domaine skiable revit grâce au bénévolat",
+     "url": "https://www.ledauphine.com/economie/2026/12/21/on-devient-presque-une-grosse-station-le-domaine-de-saint-hilaire-revit-grace-au-benevolat",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-21T09:58:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Isère : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2981,6 +3179,36 @@
     "origine": "regles"
    },
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-21T08:35:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Annemasse agglomération. Gilets jaunes : les cahiers de doléances de 2019 livrent leurs secrets",
+     "url": "https://www.ledauphine.com/politique/2026/12/21/les-cahiers-de-doleances-de-2019-livrent-leurs-secrets",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-21T08:35:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Gilets jaunes : les cahiers de doléances de 2019 livrent leurs secrets",
+   "accroche": "Gilets jaunes : les cahiers de doléances de 2019 livrent leurs secrets",
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -3364,8 +3592,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Directeur",
-    "origine": "dossier"
+    "titre": "Département : ce qu'il faut savoir sur collectivités locales",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Élysée 2027",
    "contexte": [
@@ -3373,6 +3602,11 @@
      "type": "sondage",
      "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 15-17 décembre 2026, 2 059 personnes, marge d'erreur ±2,2 pts) : Lisnard 17–18 %",
      "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "agenda",
+     "texte": "À l'ordre du jour de l'Assemblée le 7 janvier",
+     "source": "Assemblée nationale (agenda officiel)"
     }
    ]
   },
@@ -3423,8 +3657,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Directeur",
-    "origine": "dossier"
+    "titre": "Édouard Philippe : déclaration sur l'organisation des collectivités",
+    "origine": "regles"
    },
    "rubrique": "Sondage",
    "contexte": [
@@ -3570,8 +3804,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Directeur",
-    "origine": "dossier"
+    "titre": "Département : ce qu'il faut savoir sur la présidentielle de 2027",
+    "origine": "regles",
+    "generique": true
    },
    "fait": "Souligne Jérôme Fourquet, directeur du département Opinion de l’Ifop",
    "accroche": "Souligne Jérôme Fourquet, directeur du département Opinion de l’Ifop",
@@ -4561,11 +4796,12 @@
    "illustration": {
     "personnes": [
      {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
      }
     ],
     "partis": [],
@@ -4574,16 +4810,57 @@
    },
    "articles": [
     {
-     "titre": "Jean-Luc Mélenchon",
-     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
+     "titre": "Marine Le Pen",
+     "url": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
      "media": "BFMTV",
      "date": "2026-12-21T06:01:12.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
+    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
     "origine": "regles",
     "generique": true
+   },
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-21T06:01:12.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Emmanuel Macron",
+     "url": "https://www.bfmtv.com/politique/emmanuel-macron_DN-201609010121.html",
+     "media": "BFMTV",
+     "date": "2026-12-21T06:01:12.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emmanuel",
+    "origine": "dossier"
    },
    "rubrique": "Politique"
   },
@@ -4640,10 +4917,11 @@
    "illustration": {
     "personnes": [
      {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
      }
     ],
     "partis": [],
@@ -4652,61 +4930,18 @@
    },
    "articles": [
     {
-     "titre": "Emmanuel Macron",
-     "url": "https://www.bfmtv.com/politique/emmanuel-macron_DN-201609010121.html",
+     "titre": "Jean-Luc Mélenchon",
+     "url": "https://www.bfmtv.com/politique/jean-luc-melenchon_DN-201701010040.html",
      "media": "BFMTV",
      "date": "2026-12-21T06:01:12.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Emmanuel",
-    "origine": "dossier"
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-21T06:01:12.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Marine Le Pen",
-     "url": "https://www.bfmtv.com/politique/marine-le-pen_DN-201201010011.html",
-     "media": "BFMTV",
-     "date": "2026-12-21T06:01:12.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
+    "titre": "Jean-Luc Mélenchon (La France insoumise) : ce que disent les médias",
     "origine": "regles",
     "generique": true
    },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -4782,6 +5017,36 @@
      "source": "Commission des sondages (notice Harris)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-21T06:00:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Meurthe-et-Moselle. Citoyenneté : les petites avancées de la démocratie directe",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/21/citoyennete-les-petites-avancees-de-la-democratie-directe",
+     "media": "L'Est républicain",
+     "date": "2026-12-21T06:00:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Meurthe-et-Moselle : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Les petites avancées de la démocratie directe",
+   "accroche": "Les petites avancées de la démocratie directe",
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -4872,6 +5137,33 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-21T05:30:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Blâmont. Le maire reverse sa prime d’État aux plus démunis",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/21/le-maire-reverse-sa-prime-d-etat-aux-plus-demunis",
+     "media": "L'Est républicain",
+     "date": "2026-12-21T05:30:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Blâmont : vie municipale",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "La Dépêche"
    ],
    "derniere": "2026-12-21T05:13:02.000Z",
@@ -4902,279 +5194,6 @@
     "generique": true
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Nice-Matin"
-   ],
-   "derniere": "2026-12-21T05:00:09.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Edito. La stratégie de la dinde",
-     "url": "https://www.nicematin.com/societe/politique/edito-la-strategie-de-la-dinde-10778499",
-     "media": "Nice-Matin",
-     "date": "2026-12-21T05:00:09.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : opinion d'un média",
-    "origine": "regles"
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-12-21T05:00:02.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Roger Chudeau",
-      "photo": "photos/deputes/PA794198.jpg",
-      "photoHd": "photos/deputes/hd/PA794198.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA794198",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "RN"
-    ],
-    "theme": "assemblee",
-    "vignette": "assemblee"
-   },
-   "articles": [
-    {
-     "titre": "« Mettre à poil » les syndicats et « virer le Planning familial » : lorsque le député RN Roger Chudeau parlait sans filtre de ce qu’il ferait s’il était ministre de l’éducation",
-     "url": "https://www.lemonde.fr/societe/article/2026/12/21/mettre-a-poil-les-syndicats-et-virer-le-planning-familial-lorsque-l-ex-referent-education-du-rn-parlait-sans-filtre-de-ce-qu-il-ferait-s-il-etait-ministre_6823977_3224.html",
-     "media": "Le Monde",
-     "date": "2026-12-21T05:00:02.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Roger Chudeau : ce qu'il faut savoir sur l'éducation et la jeunesse",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Lorsque le député Rassemblement national Roger Chudeau parlait sans filtre de ce qu’il ferait s’il était ministre de l’éducation",
-   "accroche": "Lorsque le député Rassemblement national Roger Chudeau parlait sans filtre de ce qu’il ferait s’il était ministre de l’éducation",
-   "rubrique": "Assemblée nationale",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Roger Chudeau : député RN (Loir-et-Cher)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-12-21T05:00:02.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Delogu",
-      "photo": "photos/deputes/PA793464.jpg",
-      "photoHd": "photos/deputes/hd/PA793464.jpg",
-      "parti": "LFI",
-      "lien": "#depute-PA793464",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [
-     "LFI"
-    ],
-    "theme": "assemblee",
-    "vignette": "assemblee"
-   },
-   "articles": [
-    {
-     "titre": "A Marseille, la longue mise au ban de l’« insoumis » Sébastien Delogu, « député du peuple »",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/21/a-marseille-la-longue-mise-au-ban-de-l-insoumis-sebastien-delogu-depute-du-peuple_6823976_823448.html",
-     "media": "Le Monde",
-     "date": "2026-12-21T05:00:02.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Sébastien Delogu (La France insoumise) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "A Marseille, la longue mise au ban de l’ Sébastien Delogu",
-   "accroche": "A Marseille, la longue mise au ban de l’ Sébastien Delogu",
-   "rubrique": "Assemblée nationale",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Delogu : député LFI (Bouches-du-Rhône)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-21T05:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Marie-Christine, 75 ans. «Avocate et teigneuse», elle souhaite «que les politiques arrêtent de s’invectiver comme des chiffonniers»",
-     "url": "https://www.leprogres.fr/elections/2026/12/21/marie-christine-75-ans-que-les-politiques-arretent-de-s-invectiver-comme-des-chiffonniers",
-     "media": "Le Progrès",
-     "date": "2026-12-21T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-21T05:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "L’éditorial. Les coûts de la casse",
-     "url": "https://www.dna.fr/politique/2026/12/21/les-couts-de-la-casse",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-21T05:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : opinion d'un média",
-    "origine": "regles"
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-12-21T04:30:52.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Emmanuel Macron et le Liban, des ambitions aux désillusions : « Quelque chose s’est brisé »",
-     "url": "https://www.lemonde.fr/international/article/2026/12/21/emmanuel-macron-et-le-liban-des-ambitions-aux-desillusions-quelque-chose-s-est-brise_6823943_3210.html",
-     "media": "Le Monde",
-     "date": "2026-12-21T04:30:52.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel",
-    "origine": "dossier"
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-12-21T04:30:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Sous Emmanuel Macron, une concentration du pouvoir et des institutions malmenées",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/21/sous-emmanuel-macron-une-concentration-du-pouvoir-et-un-mepris-des-institutions_6823942_823448.html",
-     "media": "Le Monde",
-     "date": "2026-12-21T04:30:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel",
-    "origine": "dossier"
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le JDD"
-   ],
-   "derniere": "2026-12-21T04:00:06.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : et si la campagne basculait autour de la bûche de Noël ?",
-     "url": "https://www.lejdd.fr/politique/presidentielle-2027-et-si-la-campagne-basculait-autour-de-la-buche-de-noel-191818",
-     "media": "Le JDD",
-     "date": "2026-12-21T04:00:06.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Présidentielle 2027 : ce que disent les médias",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027"
   }
  ]
 }
