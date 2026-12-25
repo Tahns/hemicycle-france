@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-25T02:40:51.326Z",
+ "lastUpdated": "2026-12-25T02:45:48.061Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -90,7 +90,7 @@
   {
    "nom": "L'Est républicain",
    "site": "https://www.estrepublicain.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Nice-Matin",
@@ -165,6 +165,7 @@
     "France 24",
     "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
+    "L'Est républicain",
     "Europe 1",
     "L'Humanité",
     "Le JDD",
@@ -184,7 +185,7 @@
     "Ouest-France",
     "Sud Ouest"
    ],
-   "nb": 20,
+   "nb": 21,
    "derniere": "2026-12-24T21:50:04.000Z",
    "articles": [
     {
@@ -218,12 +219,6 @@
      "date": "2026-12-24T16:14:39.000Z"
     },
     {
-     "media": "Le Monde",
-     "titre": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France",
-     "url": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html",
-     "date": "2026-12-24T14:45:55.000Z"
-    },
-    {
      "media": "France 24",
      "titre": "Emmanuel Macron presse le président iranien de faire cesser les \"actions hostiles\" contre la France",
      "url": "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france",
@@ -239,6 +234,12 @@
      "media": "Le Dauphiné libéré",
      "titre": "Conflits. Macron annonce avoir demandé à l'Iran de mettre fin à ses actions hostiles contre la France",
      "url": "https://www.ledauphine.com/defense-guerre-conflit/2026/12/24/macron-annonce-avoir-demande-a-l-iran-de-mettre-fin-a-ses-actions-hostiles-contre-la-france",
+     "date": "2026-12-24T14:19:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Conflits. Macron annonce avoir demandé à l'Iran de mettre fin à ses actions hostiles contre la France",
+     "url": "https://www.estrepublicain.fr/defense-guerre-conflit/2026/12/24/macron-annonce-avoir-demande-a-l-iran-de-mettre-fin-a-ses-actions-hostiles-contre-la-france",
      "date": "2026-12-24T14:19:00.000Z"
     },
     {
@@ -277,27 +278,31 @@
    "id": "cyberattaque",
    "titre": "Cyberattaque",
    "motifs": [
-    "cyberattaque"
+    "cyberattaque",
+    "messagerie"
    ],
    "medias": [
     "RFI",
+    "BFMTV",
     "Sud Ouest",
     "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
+    "L'Est républicain",
     "L'Humanité",
     "France Inter",
     "Mediapart"
    ],
-   "mediasDistincts": 6,
+   "mediasDistincts": 7,
    "sources": [
     "RFI",
+    "BFMTV",
     "Sud Ouest",
     "EBRA",
     "L'Humanité",
     "France Inter",
     "Mediapart"
    ],
-   "nb": 7,
+   "nb": 9,
    "derniere": "2026-12-24T22:37:18.000Z",
    "articles": [
     {
@@ -305,6 +310,13 @@
      "titre": "France: un système de messagerie du ministère de l'Intérieur visé par une cyberattaque",
      "url": "https://www.rfi.fr/fr/france/20261224-france-un-syst%C3%A8me-de-messagerie-du-minist%C3%A8re-de-l-int%C3%A9rieur-vis%C3%A9-par-une-cyberattaque",
      "date": "2026-12-24T22:37:18.000Z"
+    },
+    {
+     "media": "BFMTV",
+     "titre": "\"Très joli Noël à tous\": fidèles à la tradition annuelle, les candidats partagent leurs messages vidéo pour les fêtes",
+     "url": "https://www.bfmtv.com/politique/video-tres-joli-noel-a-tous-fideles-a-la-tradition-annuelle-les-candidats-partagent-leurs-messages-video-pour-les-fetes_VN-202612240511.html",
+     "date": "2026-12-24T19:59:00.000Z",
+     "video": true
     },
     {
      "media": "Sud Ouest",
@@ -322,6 +334,12 @@
      "media": "Le Dauphiné libéré",
      "titre": "Sécurité. Cyberattaque contre une messagerie du ministère de l'Intérieur : la piste étrangère étudiée",
      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/24/cyberattaque-contre-une-messagerie-du-ministere-de-l-interieur-la-piste-etrangere-etudiee",
+     "date": "2026-12-24T17:14:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Sécurité. Cyberattaque contre une messagerie du ministère de l'Intérieur : la piste étrangère étudiée",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/24/cyberattaque-contre-une-messagerie-du-ministere-de-l-interieur-la-piste-etrangere-etudiee",
      "date": "2026-12-24T17:14:00.000Z"
     },
     {
@@ -345,67 +363,71 @@
    ]
   },
   {
-   "id": "fetes",
-   "titre": "Fêtes",
+   "id": "securite",
+   "titre": "Sécurité",
    "motifs": [
-    "fêtes"
+    "sécurité"
    ],
    "medias": [
-    "BFMTV",
-    "La Dépêche",
+    "Le Progrès",
+    "Dernières Nouvelles d'Alsace",
+    "Le Dauphiné libéré",
+    "L'Est républicain",
     "Le Monde",
-    "L'Humanité",
     "Sud Ouest",
     "RFI"
    ],
-   "mediasDistincts": 6,
+   "mediasDistincts": 4,
    "sources": [
-    "BFMTV",
-    "La Dépêche",
+    "EBRA",
     "Le Monde",
-    "L'Humanité",
     "Sud Ouest",
     "RFI"
    ],
-   "nb": 7,
-   "derniere": "2026-12-24T19:59:00.000Z",
+   "nb": 8,
+   "derniere": "2026-12-24T18:09:08.000Z",
    "articles": [
     {
-     "media": "BFMTV",
-     "titre": "\"Très joli Noël à tous\": fidèles à la tradition annuelle, les candidats partagent leurs messages vidéo pour les fêtes",
-     "url": "https://www.bfmtv.com/politique/video-tres-joli-noel-a-tous-fideles-a-la-tradition-annuelle-les-candidats-partagent-leurs-messages-video-pour-les-fetes_VN-202612240511.html",
-     "date": "2026-12-24T19:59:00.000Z",
-     "video": true
+     "media": "Le Progrès",
+     "titre": "Saint-Victor-sur-Rhins. Le service voirie de la commune, un acteur essentiel du cadre de vie et de la sécurité des habitants",
+     "url": "https://www.leprogres.fr/politique/2026/12/24/le-service-voirie-de-la-commune-un-acteur-essentiel-du-cadre-de-vie-et-de-la-securite-des-habitants",
+     "date": "2026-12-24T18:09:08.000Z"
     },
     {
-     "media": "La Dépêche",
-     "titre": "\"J’ai pété un câble\" : il menace la présidente du comité des fêtes et se rend chez elle avec un fusil chargé, le maire placé en garde à vue",
-     "url": "https://www.ladepeche.fr/2026/12/24/jai-pete-un-cable-il-menace-la-presidente-du-comite-des-fetes-et-se-rend-chez-elle-avec-un-fusil-charge-le-maire-place-en-garde-a-vue-13718876.php",
-     "date": "2026-12-24T18:33:02.000Z"
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Sécurité. Cyberattaque contre une messagerie du ministère de l'Intérieur : la piste étrangère étudiée",
+     "url": "https://www.dna.fr/faits-divers-justice/2026/12/24/cyberattaque-contre-une-messagerie-du-ministere-de-l-interieur-la-piste-etrangere-etudiee",
+     "date": "2026-12-24T17:14:00.000Z"
     },
     {
-     "media": "La Dépêche",
-     "titre": "DÉCRYPTAGE. Présidentielle 2027, clash entre générations, société divisée... pourquoi les fêtes en famille risquent d'être électriques cette année ?",
-     "url": "https://www.ladepeche.fr/2026/12/20/decryptage-presidentielle-2027-clash-entre-generations-societe-divisee-pourquoi-les-fetes-en-famille-risquent-detre-electriques-cette-annee-13684935.php",
-     "date": "2026-12-24T14:47:11.000Z"
+     "media": "Le Dauphiné libéré",
+     "titre": "Sécurité. Cyberattaque contre une messagerie du ministère de l'Intérieur : la piste étrangère étudiée",
+     "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/24/cyberattaque-contre-une-messagerie-du-ministere-de-l-interieur-la-piste-etrangere-etudiee",
+     "date": "2026-12-24T17:14:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Sécurité. Cyberattaque contre une messagerie du ministère de l'Intérieur : la piste étrangère étudiée",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/24/cyberattaque-contre-une-messagerie-du-ministere-de-l-interieur-la-piste-etrangere-etudiee",
+     "date": "2026-12-24T17:14:00.000Z"
     },
     {
      "media": "Le Monde",
-     "titre": "Quinze sujets de dispute 100 % politique pour animer vos repas de fêtes : LFI et RN, bilan de Macron, vote à 16 ans, clim partout…",
-     "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/24/quinze-sujets-de-dispute-100-politique-pour-animer-vos-repas-de-fetes-lfi-et-rn-bilan-de-macron-vote-a-16-ans-clim-partout_6825088_4355770.html",
-     "date": "2026-12-24T13:00:17.000Z"
-    },
-    {
-     "media": "L'Humanité",
-     "titre": "Les fêtes, une opportunité politique pour convaincre avec Justine Lossa et Camille Emilie",
-     "url": "https://www.humanite.fr/politique/election-presidentielle/les-fetes-une-opportunite-politique-pour-convaincre-avec-justine-lossa-et-camille-emilie",
-     "date": "2026-12-24T09:44:57.000Z"
+     "titre": "Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances »",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/24/securite-sociale-les-grands-perdants-de-la-tronconneuse-lisnard-seraient-les-assures-et-les-grands-gagnants-les-compagnies-d-assurances_6825074_3232.html",
+     "date": "2026-12-24T11:00:10.000Z"
     },
     {
      "media": "Sud Ouest",
-     "titre": "Repas de fêtes : « Cette année, j’ai dit que je ne parlais pas de politique », comment survivre aux débats entre la dinde et la bûche",
-     "url": "https://www.sudouest.fr/societe/un-repas-de-famille-c-est-comme-marcher-sur-un-fil-d-arete-comment-survivre-aux-debats-houleux-entre-la-dinde-et-la-buche-32007339.php",
-     "date": "2026-12-23T17:45:00.000Z"
+     "titre": "Sainte-Livrade-sur-Lot : des parents et des élèves associés pour sécuriser le chemin de l’école",
+     "url": "https://www.sudouest.fr/lot-et-garonne/sainte-livrade-sur-lot/sainte-livrade-sur-lot-des-parents-et-des-eleves-associes-pour-securiser-le-chemin-de-l-ecole-31965855.php",
+     "date": "2026-12-24T07:45:00.000Z"
+    },
+    {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Obersaasheim. Des caméras installées pour sécuriser les abords de la salle polyvalente",
+     "url": "https://www.dna.fr/politique/2026/12/24/des-cameras-installees-pour-securiser-les-abords-de-la-salle-polyvalente",
+     "date": "2026-12-24T05:15:00.000Z"
     },
     {
      "media": "RFI",
@@ -418,13 +440,13 @@
  ],
  "sujets": [
   {
-   "medias": 5,
+   "medias": 6,
    "mediasDistincts": 4,
    "sources": [
     "La Dépêche",
     "Sud Ouest / Europe 1",
     "Nice-Matin",
-    "Dernières Nouvelles d'Alsace"
+    "EBRA"
    ],
    "derniere": "2026-12-24T21:50:04.000Z",
    "illustration": {
@@ -471,6 +493,12 @@
      "url": "https://www.dna.fr/elections/2026/12/24/teddy-riner-mise-sur-sa-guadeloupe-natale-pour-relancer-sa-campagne-avec-un-premier-meeting-samedi",
      "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-24T10:41:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. Teddy Riner mise sur sa Guadeloupe natale pour relancer sa campagne, avec un premier meeting samedi",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/24/teddy-riner-mise-sur-sa-guadeloupe-natale-pour-relancer-sa-campagne-avec-un-premier-meeting-samedi",
+     "media": "L'Est républicain",
+     "date": "2026-12-24T10:41:00.000Z"
     }
    ],
    "titrePropre": {
@@ -480,7 +508,7 @@
    },
    "fait": "Pour la présidentielle 2027, Teddy Riner organise son premier meeting de campagne en Guadeloupe",
    "accroche": "Pour la présidentielle 2027, Teddy Riner organise son premier meeting de campagne en Guadeloupe",
-   "essentiel": "Pour la présidentielle 2027, Teddy Riner organise son premier meeting de campagne en Guadeloupe. Teddy Riner mise sur sa Guadeloupe natale pour relancer sa campagne. Cinq médias en parlent : Sud Ouest, La Dépêche, Nice-Matin, Europe 1 et Dernières Nouvelles d'Alsace.",
+   "essentiel": "Pour la présidentielle 2027, Teddy Riner organise son premier meeting de campagne en Guadeloupe. Teddy Riner mise sur sa Guadeloupe natale pour relancer sa campagne. Six médias en parlent : Sud Ouest, La Dépêche, Nice-Matin, Europe 1, Dernières Nouvelles d'Alsace et L'Est républicain.",
    "rubrique": "Élysée 2027",
    "contexte": [
     {
@@ -763,6 +791,50 @@
    "rubrique": "Élysée 2027"
   },
   {
+   "medias": 3,
+   "mediasDistincts": 2,
+   "sources": [
+    "EBRA",
+    "BFMTV"
+   ],
+   "derniere": "2026-12-24T07:45:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027. Dates de l'élection avancées : tout ce qui change pour les candidats et les électeurs",
+     "url": "https://www.dna.fr/elections/2026/12/24/dates-de-l-election-avancees-tout-ce-qui-change-pour-les-candidats-et-les-electeurs",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-24T07:45:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. Dates de l'élection avancées : tout ce qui change pour les candidats et les électeurs",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/24/dates-de-l-election-avancees-tout-ce-qui-change-pour-les-candidats-et-les-electeurs",
+     "media": "L'Est républicain",
+     "date": "2026-12-24T07:45:00.000Z"
+    },
+    {
+     "titre": "Présidentielle: que change l'avancée des dates de l'élection aux 11 et 25 avril 2027?",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-que-change-l-avancee-des-dates-de-l-election-aux-11-et-25-avril-2027_VN-202612230599.html",
+     "media": "BFMTV",
+     "date": "2026-12-23T18:56:00.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Dates de l élection",
+    "origine": "recoupement"
+   },
+   "fait": "Que change l'avancée des dates de l'élection aux 11 et 25 avril 2027 ?",
+   "accroche": "Que change l'avancée des dates de l'élection aux 11 et 25 avril 2027 ?",
+   "essentiel": "Que change l'avancée des dates de l'élection aux 11 et 25 avril 2027 ? Trois médias en parlent : Dernières Nouvelles d'Alsace, L'Est républicain et BFMTV.",
+   "rubrique": "Élysée 2027"
+  },
+  {
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
@@ -1019,39 +1091,79 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "Dernières Nouvelles d'Alsace",
-    "BFMTV"
+    "L'Est républicain",
+    "La Dépêche"
    ],
-   "derniere": "2026-12-24T07:45:00.000Z",
+   "derniere": "2026-12-24T10:50:00.000Z",
    "illustration": {
     "personnes": [],
-    "partis": [],
+    "partis": [
+     "RN"
+    ],
     "theme": "election",
     "vignette": "election"
    },
    "articles": [
     {
-     "titre": "Présidentielle 2027. Dates de l'élection avancées : tout ce qui change pour les candidats et les électeurs",
-     "url": "https://www.dna.fr/elections/2026/12/24/dates-de-l-election-avancees-tout-ce-qui-change-pour-les-candidats-et-les-electeurs",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-24T07:45:00.000Z"
+     "titre": "Franche-Comté. Législatives : Camille Breer, juriste et chroniqueuse sur Cnews, candidate du RN à Belfort ?",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/24/legislatives-camille-breer-juriste-et-chroniqueuse-sur-cnews-candidate-du-rn-a-belfort",
+     "media": "L'Est républicain",
+     "date": "2026-12-24T10:50:00.000Z"
     },
     {
-     "titre": "Présidentielle: que change l'avancée des dates de l'élection aux 11 et 25 avril 2027?",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-que-change-l-avancee-des-dates-de-l-election-aux-11-et-25-avril-2027_VN-202612230599.html",
-     "media": "BFMTV",
-     "date": "2026-12-23T18:56:00.000Z",
-     "video": true
+     "titre": "Qui est Camille Breer, cette chroniqueuse de CNews aux positions tranchées qui prépare son entrée en politique avec le RN ?",
+     "url": "https://www.ladepeche.fr/2026/12/24/qui-est-camille-breer-cette-chroniqueuse-de-cnews-aux-positions-tranchees-qui-prepare-son-entree-en-politique-avec-le-rn-13717784.php",
+     "media": "La Dépêche",
+     "date": "2026-12-24T08:55:58.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Dates de l élection",
-    "origine": "recoupement"
+    "titre": "Rassemblement national : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
-   "fait": "Que change l'avancée des dates de l'élection aux 11 et 25 avril 2027 ?",
-   "accroche": "Que change l'avancée des dates de l'élection aux 11 et 25 avril 2027 ?",
-   "essentiel": "Que change l'avancée des dates de l'élection aux 11 et 25 avril 2027 ? Deux médias en parlent : Dernières Nouvelles d'Alsace et BFMTV.",
+   "fait": "Camille Breer, juriste et chroniqueuse sur Cnews, candidate du Rassemblement national à Belfort ?",
+   "accroche": "Camille Breer, juriste et chroniqueuse sur Cnews, candidate du Rassemblement national à Belfort ?",
+   "essentiel": "Camille Breer, juriste et chroniqueuse sur Cnews, candidate du Rassemblement national à Belfort ? Deux médias en parlent : L'Est républicain et La Dépêche.",
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "L'Est républicain",
+    "Libération"
+   ],
+   "derniere": "2026-12-24T10:07:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "Toul. Après la relance de l’instruction sur son tweet controversé de 2018, Nadine Morano défend ses propos",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/24/apres-la-relance-de-l-instruction-sur-son-tweet-controverse-de-2018-nadine-morano-defend-ses-propos",
+     "media": "L'Est républicain",
+     "date": "2026-12-24T10:07:00.000Z"
+    },
+    {
+     "titre": "Tweet contre la Marche des fiertés : la justice relance l’enquête visant Nadine Morano",
+     "url": "https://www.liberation.fr/politique/tweet-contre-la-marche-des-fiertes-la-justice-relance-lenquete-visant-nadine-morano-20261223_2YD3ELN5AFH6JFV5WG57YDQ3GI/",
+     "media": "Libération",
+     "date": "2026-12-23T15:26:08.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Après la relance de l’instruction sur son tweet controversé de 2018, Nadine Morano défend ses propos",
+   "accroche": "Après la relance de l’instruction sur son tweet controversé de 2018, Nadine Morano défend ses propos",
+   "essentiel": "Après la relance de l’instruction sur son tweet controversé de 2018, Nadine Morano défend ses propos. Deux médias en parlent : L'Est républicain et Libération.",
+   "rubrique": "Justice"
   },
   {
    "medias": 2,
@@ -1156,7 +1268,7 @@
    ]
   },
   {
-   "medias": 2,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1180,6 +1292,12 @@
      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/24/cyberattaque-contre-une-messagerie-du-ministere-de-l-interieur-la-piste-etrangere-etudiee",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-24T17:14:00.000Z"
+    },
+    {
+     "titre": "Sécurité. Cyberattaque contre une messagerie du ministère de l'Intérieur : la piste étrangère étudiée",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/24/cyberattaque-contre-une-messagerie-du-ministere-de-l-interieur-la-piste-etrangere-etudiee",
+     "media": "L'Est républicain",
+     "date": "2026-12-24T17:14:00.000Z"
     }
    ],
    "titrePropre": {
@@ -1189,7 +1307,7 @@
    "rubrique": "Sécurité"
   },
   {
-   "medias": 2,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1213,6 +1331,12 @@
      "url": "https://www.ledauphine.com/sante/2026/12/24/cancer-du-pancreas-le-rasonque-accessible-en-france-des-janvier-apres-la-pression-de-l-executif",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-24T16:33:00.000Z"
+    },
+    {
+     "titre": "Santé. Cancer du pancréas : le Rasonque accessible en France dès janvier, après la pression de l'exécutif",
+     "url": "https://www.estrepublicain.fr/sante/2026/12/24/cancer-du-pancreas-le-rasonque-accessible-en-france-des-janvier-apres-la-pression-de-l-executif",
+     "media": "L'Est républicain",
+     "date": "2026-12-24T16:33:00.000Z"
     }
    ],
    "titrePropre": {
@@ -1222,7 +1346,7 @@
    "rubrique": "Politique"
   },
   {
-   "medias": 2,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1253,6 +1377,12 @@
      "url": "https://www.ledauphine.com/defense-guerre-conflit/2026/12/24/macron-annonce-avoir-demande-a-l-iran-de-mettre-fin-a-ses-actions-hostiles-contre-la-france",
      "media": "Le Dauphiné libéré",
      "date": "2026-12-24T14:19:00.000Z"
+    },
+    {
+     "titre": "Conflits. Macron annonce avoir demandé à l'Iran de mettre fin à ses actions hostiles contre la France",
+     "url": "https://www.estrepublicain.fr/defense-guerre-conflit/2026/12/24/macron-annonce-avoir-demande-a-l-iran-de-mettre-fin-a-ses-actions-hostiles-contre-la-france",
+     "media": "L'Est républicain",
+     "date": "2026-12-24T14:19:00.000Z"
     }
    ],
    "titrePropre": {
@@ -1262,8 +1392,195 @@
    },
    "fait": "Macron annonce avoir demandé à l'Iran de mettre fin à ses actions hostiles contre la France",
    "accroche": "Macron annonce avoir demandé à l'Iran de mettre fin à ses actions hostiles contre la France",
-   "essentiel": "Macron annonce avoir demandé à l'Iran de mettre fin à ses actions hostiles contre la France. Deux médias en parlent : Dernières Nouvelles d'Alsace et Le Dauphiné libéré.",
+   "essentiel": "Macron annonce avoir demandé à l'Iran de mettre fin à ses actions hostiles contre la France. Trois médias en parlent : Dernières Nouvelles d'Alsace, Le Dauphiné libéré et L'Est républicain.",
    "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "EBRA"
+   ],
+   "derniere": "2026-12-24T09:59:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Delphine Batho",
+      "photo": "photos/deputes/PA335999.jpg",
+      "photoHd": "photos/deputes/hd/PA335999.jpg",
+      "parti": "ECO",
+      "lien": "#depute-PA335999",
+      "credit": "Assemblée nationale"
+     },
+     {
+      "nom": "Marine Tondelier",
+      "photo": "photos/personnalites/marine-tondelier.jpg",
+      "photoHd": "photos/personnalites/hd/marine-tondelier.jpg",
+      "parti": "ECO",
+      "credit": "Greenbox, CC BY-SA 4.0, Wikimedia Commons"
+     },
+     {
+      "nom": "Jean-Luc Mélenchon",
+      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
+      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
+      "parti": "LFI",
+      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027. Après le ralliement de Tondelier à Mélenchon, Delphine Batho veut porter seule l'écologie",
+     "url": "https://www.dna.fr/elections/2026/12/24/apres-le-ralliement-de-tondelier-a-melenchon-delphine-batho-veut-porter-seule-l-ecologie",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-24T09:59:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. Après le ralliement de Tondelier à Mélenchon, Delphine Batho veut porter seule l'écologie",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/24/apres-le-ralliement-de-tondelier-a-melenchon-delphine-batho-veut-porter-seule-l-ecologie",
+     "media": "L'Est républicain",
+     "date": "2026-12-24T09:59:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Marine Tondelier : ce qu'il faut savoir sur l'environnement",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Delphine Batho veut porter seule l'écologie",
+   "accroche": "Delphine Batho veut porter seule l'écologie",
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 15-17 décembre 2026, 2 059 personnes, marge d'erreur ±2,2 pts) : Mélenchon 18–19 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Delphine Batho : députée ECO (Deux-Sèvres) · Marine Tondelier : secrétaire nationale des Écologistes",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "EBRA"
+   ],
+   "derniere": "2026-12-24T05:20:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": "education"
+   },
+   "articles": [
+    {
+     "titre": "Charlotte, 37 ans. Enseignante en Segpa à Guebwiller, elle dénonce « un manque de moyens » dans l’éducation",
+     "url": "https://www.dna.fr/elections/2026/12/24/enseignante-en-segpa-elle-denonce-un-manque-de-moyens-dans-l-education",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-24T05:20:00.000Z"
+    },
+    {
+     "titre": "Charlotte, 37 ans. Enseignante en Segpa, elle dénonce « un manque de moyens » dans l’éducation",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/24/enseignante-en-segpa-elle-denonce-un-manque-de-moyens-dans-l-education",
+     "media": "L'Est républicain",
+     "date": "2026-12-24T05:20:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Éducation et jeunesse : déclaration sur l'éducation et la jeunesse",
+    "origine": "regles"
+   },
+   "fait": "Charlotte, 37 ans. Enseignante en Segpa à Guebwiller",
+   "accroche": "Charlotte, 37 ans. Enseignante en Segpa à Guebwiller",
+   "essentiel": "Charlotte, 37 ans. Enseignante en Segpa à Guebwiller. Deux médias en parlent : Dernières Nouvelles d'Alsace et L'Est républicain.",
+   "rubrique": "Politique",
+   "chiffre": {
+    "valeur": "37",
+    "unite": "ans"
+   }
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "EBRA"
+   ],
+   "derniere": "2026-12-24T05:00:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Anaïs, 32 ans. Aidante de son fils de 9 ans : « Le handicap, la maladie, on voit bien que ce ne sont pas des priorités »",
+     "url": "https://www.dna.fr/elections/2026/12/24/aidante-de-son-fils-de-9-ans-le-handicap-la-maladie-on-voit-bien-que-ce-ne-sont-pas-des-priorites",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-24T05:00:00.000Z"
+    },
+    {
+     "titre": "Anaïs, 32 ans. Aidante de son fils de 9 ans : « Le handicap, la maladie, on voit bien que ce ne sont pas des priorités »",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/24/aidante-de-son-fils-de-9-ans-le-handicap-la-maladie-on-voit-bien-que-ce-ne-sont-pas-des-priorites",
+     "media": "L'Est républicain",
+     "date": "2026-12-24T05:00:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique",
+   "chiffre": {
+    "valeur": "32",
+    "unite": "ans"
+   }
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "EBRA"
+   ],
+   "derniere": "2026-12-24T05:00:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Nathalie, 64 ans. Elle attend le candidat « qui assumera de dire au peuple que l’État-providence n’a plus les moyens »",
+     "url": "https://www.dna.fr/elections/2026/12/24/elle-attend-le-candidat-qui-assumera-de-dire-au-peuple-que-l-etat-providence-n-a-plus-les-moyens",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-24T05:00:00.000Z"
+    },
+    {
+     "titre": "Nathalie, 64 ans. Elle attend le candidat « qui assumera de dire au peuple que l’État-providence n’a plus les moyens »",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/24/elle-attend-le-candidat-qui-assumera-de-dire-au-peuple-que-l-etat-providence-n-a-plus-les-moyens",
+     "media": "L'Est républicain",
+     "date": "2026-12-24T05:00:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Élections : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027",
+   "chiffre": {
+    "valeur": "64",
+    "unite": "ans"
+   }
   },
   {
    "medias": 2,
@@ -1451,8 +1768,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Fêtes",
-    "origine": "dossier"
+    "titre": "Élections : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Élysée 2027"
   },
@@ -1821,12 +2139,13 @@
     }
    ],
    "titrePropre": {
-    "titre": "Fêtes",
-    "origine": "dossier"
+    "titre": "Vie locale : actualité de la justice",
+    "origine": "regles",
+    "generique": true
    },
    "fait": "Il menace la présidente du comité des fêtes et se rend chez elle avec un fusil chargé",
    "accroche": "Il menace la présidente du comité des fêtes et se rend chez elle avec un fusil chargé",
-   "rubrique": "Politique"
+   "rubrique": "Justice"
   },
   {
    "medias": 1,
@@ -1965,8 +2284,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Saint-Victor-sur-Rhins : sécurité",
-    "origine": "regles"
+    "titre": "Sécurité",
+    "origine": "dossier"
    },
    "rubrique": "Sécurité"
   },
@@ -3442,8 +3761,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Fêtes",
-    "origine": "dossier"
+    "titre": "DÉCRYPTAGE : présidentielle",
+    "origine": "regles"
    },
    "rubrique": "Élysée 2027"
   },
@@ -3722,8 +4041,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Fêtes",
-    "origine": "dossier"
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "fait": "La France insoumise et Rassemblement national, bilan de Macron, vote à 16 ans",
    "accroche": "La France insoumise et Rassemblement national, bilan de Macron, vote à 16 ans",
@@ -4078,9 +4398,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Social : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Sécurité",
+    "origine": "dossier"
    },
    "rubrique": "Sécurité"
   },
@@ -4209,242 +4528,6 @@
     "generique": true
    },
    "rubrique": "Gouvernement"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-24T10:28:14.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Delphine Batho",
-      "photo": "photos/deputes/PA335999.jpg",
-      "photoHd": "photos/deputes/hd/PA335999.jpg",
-      "parti": "ECO",
-      "lien": "#depute-PA335999",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027: la candidate Génération Écologie Delphine Batho assure que ses parrainages \"avancent pas mal\"",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-generation-ecologie-delphine-batho-assure-que-ses-parrainages-avancent-pas-mal_AD-202612240257.html",
-     "media": "BFMTV",
-     "date": "2026-12-24T10:28:14.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Delphine Batho : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Delphine Batho : députée ECO (Deux-Sèvres)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-12-24T10:24:59.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Avant la présidentielle 2027, les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
-     "url": "https://www.lemonde.fr/societe/article/2026/12/24/avant-la-presidentielle-2027-les-catholiques-s-appretent-a-traverser-un-noel-tumultueux-entre-frictions-et-desir-de-communion_6825067_3224.html",
-     "media": "Le Monde",
-     "date": "2026-12-24T10:24:59.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Présidentielle 2027 : ce que disent les médias",
-    "origine": "regles"
-   },
-   "fait": "Les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
-   "accroche": "Les catholiques s’apprêtent à traverser un Noël tumultueux, entre frictions et désir de communion",
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-24T10:18:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Artzenheim. Mairie, église et monument aux morts... le patrimoine communal aux petits soins",
-     "url": "https://www.dna.fr/politique/2026/12/24/mairie-eglise-et-monument-aux-morts-le-patrimoine-communal-aux-petits-soins",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-24T10:18:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Artzenheim : vie municipale",
-    "origine": "regles"
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-24T09:59:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Delphine Batho",
-      "photo": "photos/deputes/PA335999.jpg",
-      "photoHd": "photos/deputes/hd/PA335999.jpg",
-      "parti": "ECO",
-      "lien": "#depute-PA335999",
-      "credit": "Assemblée nationale"
-     },
-     {
-      "nom": "Marine Tondelier",
-      "photo": "photos/personnalites/marine-tondelier.jpg",
-      "photoHd": "photos/personnalites/hd/marine-tondelier.jpg",
-      "parti": "ECO",
-      "credit": "Greenbox, CC BY-SA 4.0, Wikimedia Commons"
-     },
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027. Après le ralliement de Tondelier à Mélenchon, Delphine Batho veut porter seule l'écologie",
-     "url": "https://www.dna.fr/elections/2026/12/24/apres-le-ralliement-de-tondelier-a-melenchon-delphine-batho-veut-porter-seule-l-ecologie",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-24T09:59:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Marine Tondelier : ce qu'il faut savoir sur l'environnement",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Delphine Batho veut porter seule l'écologie",
-   "accroche": "Delphine Batho veut porter seule l'écologie",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 15-17 décembre 2026, 2 059 personnes, marge d'erreur ±2,2 pts) : Mélenchon 18–19 %",
-     "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Delphine Batho : députée ECO (Deux-Sèvres) · Marine Tondelier : secrétaire nationale des Écologistes",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "La Dépêche"
-   ],
-   "derniere": "2026-12-24T09:58:15.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Une amende de 700 € en Espagne pour Tadej Pogacar ? \"Le budget de Noël y est passé...\" La compagne du quintuple vainqueur du Tour de France se moque de lui après sa contravention",
-     "url": "https://www.ladepeche.fr/2026/12/24/une-amende-de-700-eur-en-espagne-pour-tadej-pogacar-le-budget-de-noel-y-est-passe-la-compagne-du-quintuple-vainqueur-du-tour-de-france-se-moque-de-lui-13718687.php",
-     "media": "La Dépêche",
-     "date": "2026-12-24T09:58:15.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Finances publiques : ce que disent les médias",
-    "origine": "regles"
-   },
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "agenda",
-     "texte": "À l'ordre du jour de l'Assemblée le 7 janvier",
-     "source": "Assemblée nationale (agenda officiel)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "20 Minutes"
-   ],
-   "derniere": "2026-12-24T09:54:01.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [],
-    "theme": "justice",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : Les nouvelles dates ont-elles une conséquence sur la décision de justice de Marine Le Pen ?",
-     "url": "https://www.20minutes.fr/politique/4271960-20261224-presidentielle-2027-nouvelles-dates-elles-consequence-decision-justice-marine-pen?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-24T09:54:01.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Présidentielle 2027 : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Justice"
   }
  ]
 }
