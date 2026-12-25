@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-12-25T12:15:49.503Z",
+ "lastUpdated": "2026-12-25T12:20:45.173Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
    "nom": "franceinfo",
    "site": "https://www.francetvinfo.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Monde",
@@ -45,12 +45,12 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "RFI",
    "site": "https://www.rfi.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "L'Express",
@@ -150,40 +150,54 @@
  ],
  "dossiers": [
   {
-   "id": "emmanuel",
-   "titre": "Emmanuel",
+   "id": "cancer",
+   "titre": "Cancer",
    "motifs": [
-    "emmanuel",
     "cancer",
-    "actions"
+    "pancréas",
+    "janvier"
    ],
    "medias": [
+    "France 24",
+    "RFI",
     "La Dépêche",
     "Europe 1",
-    "Le Dauphiné libéré",
-    "BFMTV",
     "Le Monde",
     "Nice-Matin",
     "Dernières Nouvelles d'Alsace",
-    "L'Est républicain",
-    "L'Humanité",
-    "Le JDD",
-    "Sud Ouest"
+    "Le Dauphiné libéré",
+    "L'Est républicain"
    ],
-   "mediasDistincts": 8,
+   "mediasDistincts": 6,
    "sources": [
+    "France Médias Monde",
     "La Dépêche",
-    "Groupe Bolloré",
-    "EBRA",
-    "BFMTV",
+    "Europe 1",
     "Le Monde",
     "Nice-Matin",
-    "L'Humanité",
-    "Sud Ouest"
+    "EBRA"
    ],
-   "nb": 22,
-   "derniere": "2026-12-25T07:27:48.000Z",
+   "nb": 13,
+   "derniere": "2026-12-25T10:33:58.000Z",
    "articles": [
+    {
+     "media": "France 24",
+     "titre": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
+     "date": "2026-12-25T10:33:58.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Un traitement révolutionnaire contre le cancer du pancréas disponible \"dès janvier\"",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-un-traitement-r%C3%A9volutionnaire-contre-le-cancer-du-pancr%C3%A9as-disponible-d%C3%A8s-janvier",
+     "date": "2026-12-25T10:32:13.000Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: le traitement Rasonque contre le cancer du pancréas «disponible en janvier»",
+     "url": "https://www.rfi.fr/fr/france/20261225-france-le-traitement-rasonque-contre-le-cancer-du-pancr%C3%A9as-disponible-en-janvier",
+     "date": "2026-12-25T10:15:43.000Z"
+    },
     {
      "media": "La Dépêche",
      "titre": "Cancer : Emmanuel Macron annonce à la veille de Noël la bonne nouvelle pour Valérie Paecht qui attend un traitement innovant",
@@ -197,22 +211,10 @@
      "date": "2026-12-25T06:01:58.000Z"
     },
     {
-     "media": "Le Dauphiné libéré",
-     "titre": "Billet. Emmanuel Macron a un point commun avec les jeunes",
-     "url": "https://www.ledauphine.com/societe/2026/12/25/emmanuel-macron-a-un-point-commun-avec-les-jeunes",
-     "date": "2026-12-25T05:05:00.000Z"
-    },
-    {
-     "media": "La Dépêche",
-     "titre": "REPLAY. Présidentielle 2027 : Emmanuel Macron souhaite un joyeux Noël aux Français, premier meeting de campagne pour Teddy Riner en Guadeloupe",
-     "url": "https://www.ladepeche.fr/2026/12/24/direct-presidentielle-2027-le-changement-de-date-du-scrutin-satisfait-les-candidats-sauf-lfi-et-les-ecologistes-13717438.php",
-     "date": "2026-12-24T21:50:04.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Emmanuel Macron a demandé au président iranien de cesser les \"actions hostiles\" contre la France",
-     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-a-demande-au-president-iranien-de-cesser-les-actions-hostiles-contre-la-france_AD-202612240372.html",
-     "date": "2026-12-24T18:55:08.000Z"
+     "media": "France 24",
+     "titre": "Cancer du pancréas : la France obtient un \"accès accéléré\" au médicament Rasonque",
+     "url": "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque",
+     "date": "2026-12-24T17:19:51.000Z"
     },
     {
      "media": "Le Monde",
@@ -246,27 +248,124 @@
     },
     {
      "media": "Nice-Matin",
-     "titre": "Emmanuel Macron passe son dernier réveillon de Noël en tant que président de la République au fort de Brégançon dans le Var",
-     "url": "https://www.nicematin.com/societe/politique/emmanuel-macron-passe-son-dernier-reveillon-de-noel-en-tant-que-president-de-la-republique-au-fort-de-bregancon-dans-le-var-10780381",
-     "date": "2026-12-24T16:14:39.000Z"
+     "titre": "« Nous ne demandons pas un miracle, nous demandons juste le droit d’avoir le Daraxonrasib » : l’appel à la vie de la Varoise Valérie Paecht, atteinte d’un cancer du pancréas",
+     "url": "https://www.nicematin.com/sante/nous-ne-demandons-pas-un-miracle-nous-demandons-juste-le-droit-d-avoir-le-daraxonrasib-l-appel-a-la-vie-de-valerie-paecht-10780372",
+     "date": "2026-12-24T15:03:24.000Z"
     },
     {
-     "media": "L'Humanité",
-     "titre": "2027 : en pleine improvisation, Emmanuel Macron change les dates de l’élection",
-     "url": "https://www.humanite.fr/politique/1er-mai/2027-en-pleine-improvisation-emmanuel-macron-change-les-dates-de-lelection",
-     "date": "2026-12-24T13:49:12.000Z"
+     "media": "Le Monde",
+     "titre": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
+     "date": "2026-12-23T14:51:27.000Z"
+    }
+   ]
+  },
+  {
+   "id": "securite",
+   "titre": "Sécurité",
+   "motifs": [
+    "sécurité",
+    "messagerie"
+   ],
+   "medias": [
+    "Le Progrès",
+    "Dernières Nouvelles d'Alsace",
+    "L'Est républicain",
+    "RFI",
+    "BFMTV",
+    "Sud Ouest",
+    "Le Dauphiné libéré",
+    "Le Monde"
+   ],
+   "mediasDistincts": 5,
+   "sources": [
+    "EBRA",
+    "RFI",
+    "BFMTV",
+    "Sud Ouest",
+    "Le Monde"
+   ],
+   "nb": 13,
+   "derniere": "2026-12-25T05:00:00.000Z",
+   "articles": [
+    {
+     "media": "Le Progrès",
+     "titre": "Isabelle, 47 ans. Ingénieure devenue maraîchère, elle plaide pour « une sécurité sociale de l'alimentation »",
+     "url": "https://www.leprogres.fr/elections/2026/12/25/ingenieure-devenue-maraichere-elle-plaide-pour-une-securite-sociale-de-l-alimentation",
+     "date": "2026-12-25T05:00:00.000Z"
     },
     {
-     "media": "Le JDD",
-     "titre": "De Charles de Gaulle à Emmanuel Macron, comment les présidents fêtent-ils Noël ?",
-     "url": "https://www.lejdd.fr/politique/de-charles-de-gaulle-a-emmanuel-macron-comment-les-presidents-fetent-ils-noel-191886",
-     "date": "2026-12-24T08:00:07.000Z"
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Isabelle, 47 ans. Ingénieure devenue maraîchère, elle plaide pour « une sécurité sociale de l'alimentation »",
+     "url": "https://www.dna.fr/elections/2026/12/25/ingenieure-devenue-maraichere-elle-plaide-pour-une-securite-sociale-de-l-alimentation",
+     "date": "2026-12-25T05:00:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Isabelle, 47 ans. Ingénieure devenue maraîchère, elle plaide pour « une sécurité sociale de l'alimentation »",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/25/ingenieure-devenue-maraichere-elle-plaide-pour-une-securite-sociale-de-l-alimentation",
+     "date": "2026-12-25T05:00:00.000Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: un système de messagerie du ministère de l'Intérieur visé par une cyberattaque",
+     "url": "https://www.rfi.fr/fr/france/20261224-france-un-syst%C3%A8me-de-messagerie-du-minist%C3%A8re-de-l-int%C3%A9rieur-vis%C3%A9-par-une-cyberattaque",
+     "date": "2026-12-24T22:37:18.000Z"
+    },
+    {
+     "media": "BFMTV",
+     "titre": "\"Très joli Noël à tous\": fidèles à la tradition annuelle, les candidats partagent leurs messages vidéo pour les fêtes",
+     "url": "https://www.bfmtv.com/politique/video-tres-joli-noel-a-tous-fideles-a-la-tradition-annuelle-les-candidats-partagent-leurs-messages-video-pour-les-fetes_VN-202612240511.html",
+     "date": "2026-12-24T19:59:00.000Z",
+     "video": true
+    },
+    {
+     "media": "Le Progrès",
+     "titre": "Saint-Victor-sur-Rhins. Le service voirie de la commune, un acteur essentiel du cadre de vie et de la sécurité des habitants",
+     "url": "https://www.leprogres.fr/politique/2026/12/24/le-service-voirie-de-la-commune-un-acteur-essentiel-du-cadre-de-vie-et-de-la-securite-des-habitants",
+     "date": "2026-12-24T18:09:08.000Z"
     },
     {
      "media": "Sud Ouest",
-     "titre": "À Bordeaux, l’opposition municipale intente une action judiciaire contre le règlement intérieur",
-     "url": "https://www.sudouest.fr/gironde/bordeaux/a-bordeaux-l-opposition-municipale-intente-une-action-judiciaire-contre-le-reglement-interieur-32017965.php",
-     "date": "2026-12-23T18:15:40.000Z"
+     "titre": "Cyberattaque : un système de messagerie du ministère de l’Intérieur visé, au moins une vingtaine de comptes touchés",
+     "url": "https://www.sudouest.fr/economie/cybersecurite/cyberattaque-un-systeme-de-messagerie-du-ministere-de-l-interieur-vise-au-moins-une-vingtaine-de-comptes-touches-32026712.php",
+     "date": "2026-12-24T17:14:50.000Z"
+    },
+    {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Sécurité. Cyberattaque contre une messagerie du ministère de l'Intérieur : la piste étrangère étudiée",
+     "url": "https://www.dna.fr/faits-divers-justice/2026/12/24/cyberattaque-contre-une-messagerie-du-ministere-de-l-interieur-la-piste-etrangere-etudiee",
+     "date": "2026-12-24T17:14:00.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Sécurité. Cyberattaque contre une messagerie du ministère de l'Intérieur : la piste étrangère étudiée",
+     "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/24/cyberattaque-contre-une-messagerie-du-ministere-de-l-interieur-la-piste-etrangere-etudiee",
+     "date": "2026-12-24T17:14:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Sécurité. Cyberattaque contre une messagerie du ministère de l'Intérieur : la piste étrangère étudiée",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/24/cyberattaque-contre-une-messagerie-du-ministere-de-l-interieur-la-piste-etrangere-etudiee",
+     "date": "2026-12-24T17:14:00.000Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Sécurité sociale : « Les grands perdants de la tronçonneuse Lisnard seraient les assurés et les grands gagnants, les compagnies d’assurances »",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/24/securite-sociale-les-grands-perdants-de-la-tronconneuse-lisnard-seraient-les-assures-et-les-grands-gagnants-les-compagnies-d-assurances_6825074_3232.html",
+     "date": "2026-12-24T11:00:10.000Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Sainte-Livrade-sur-Lot : des parents et des élèves associés pour sécuriser le chemin de l’école",
+     "url": "https://www.sudouest.fr/lot-et-garonne/sainte-livrade-sur-lot/sainte-livrade-sur-lot-des-parents-et-des-eleves-associes-pour-securiser-le-chemin-de-l-ecole-31965855.php",
+     "date": "2026-12-24T07:45:00.000Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: Laurent Nuñez demande aux préfets de renforcer la sécurité pendant les fêtes",
+     "url": "https://www.rfi.fr/fr/france/20261223-france-laurent-nu%C3%B1ez-demande-aux-pr%C3%A9fets-de-renforcer-la-s%C3%A9curit%C3%A9-pendant-les-f%C3%AAtes",
+     "date": "2026-12-23T14:44:52.000Z"
     }
    ]
   },
@@ -362,85 +461,74 @@
      "date": "2026-12-24T08:30:00.000Z"
     }
    ]
-  },
-  {
-   "id": "david",
-   "titre": "David",
-   "motifs": [
-    "david"
-   ],
-   "medias": [
-    "BFMTV",
-    "La Dépêche",
-    "Le JDD",
-    "20 Minutes",
-    "L'Express",
-    "Nice-Matin"
-   ],
-   "mediasDistincts": 6,
-   "sources": [
-    "BFMTV",
-    "La Dépêche",
-    "Le JDD",
-    "20 Minutes",
-    "L'Express",
-    "Nice-Matin"
-   ],
-   "nb": 8,
-   "derniere": "2026-12-25T07:30:00.000Z",
-   "articles": [
-    {
-     "media": "BFMTV",
-     "titre": "Présidentielle 2027: David Lisnard décroche de notre baromètre des réseaux et retrouve la troisième place derrière Jean-Luc Mélenchon et Marine Le Pen",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-decroche-de-notre-barometre-des-reseaux-et-retrouve-la-troisieme-place-derriere-jean-luc-melenchon-et-marine-le-pen_AN-202612250016.html",
-     "date": "2026-12-25T07:30:00.000Z"
-    },
-    {
-     "media": "La Dépêche",
-     "titre": "Présidentielle 2027 : David Lisnard en tête d'un classement politique, Jean-Luc Mélenchon parmi les personnalités les plus rejetées",
-     "url": "https://www.ladepeche.fr/2026/12/24/presidentielle-2027-david-lisnard-en-tete-dun-classement-politique-jean-luc-melenchon-parmi-les-personnalites-les-plus-rejetees-13719055.php",
-     "date": "2026-12-24T17:04:08.000Z"
-    },
-    {
-     "media": "Le JDD",
-     "titre": "Sondage : David Lisnard gagne en popularité, Mélenchon rejeté par 70 % des Français",
-     "url": "https://www.lejdd.fr/politique/sondage-david-lisnard-gagne-en-popularite-melenchon-rejete-par-70-des-francais-192135",
-     "date": "2026-12-24T12:11:53.000Z"
-    },
-    {
-     "media": "20 Minutes",
-     "titre": "Présidentielle 2027 : David Lisnard confirme qu’il veut expulser des HLM les familles de « délinquants »",
-     "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants?at_medium=display&at_campaign=149",
-     "date": "2026-12-24T12:03:34.000Z"
-    },
-    {
-     "media": "L'Express",
-     "titre": "Le duel Marine Le Pen - Jean-Luc Mélenchon et la solution David Lisnard : gare au malentendu démocratique",
-     "url": "https://www.lexpress.fr/politique/elections/le-duel-marine-le-pen-jean-luc-melenchon-et-la-solution-david-lisnard-gare-au-malentendu-TTPUY5VKMZAZ5MN3UMKYANERVM/",
-     "date": "2026-12-24T07:30:00.000Z"
-    },
-    {
-     "media": "Nice-Matin",
-     "titre": "Joseph Segura, maire de Saint-Laurent-du-Var, devient l’un des 25 vice-présidents de l’association des maires de France au côté du président David Lisnard",
-     "url": "https://www.nicematin.com/societe/politique/joseph-segura-maire-de-saint-laurent-du-var-devient-l-un-des-25-vice-presidents-de-l-association-des-maires-de-france-au-cote-du-president-david-lisnard-10778672",
-     "date": "2026-12-23T19:29:07.000Z"
-    },
-    {
-     "media": "L'Express",
-     "titre": "David Lisnard : le président Macron comme contre-exemple, le candidat Macron comme inspiration",
-     "url": "https://www.lexpress.fr/politique/david-lisnard-le-president-macron-comme-contre-exemple-le-candidat-macron-comme-inspiration-3SHFXC3XFNCVHHBNMEP744SHX4/",
-     "date": "2026-12-23T15:16:42.000Z"
-    },
-    {
-     "media": "Le JDD",
-     "titre": "Bruno Retailleau invité à dîner chez une élue de gauche : David Pujadas s’explique",
-     "url": "https://www.lejdd.fr/politique/bruno-retailleau-invite-a-diner-chez-une-elue-de-gauche-david-pujadas-sexplique-192108",
-     "date": "2026-12-23T15:05:01.000Z"
-    }
-   ]
   }
  ],
  "sujets": [
+  {
+   "medias": 5,
+   "mediasDistincts": 5,
+   "sources": [
+    "La Dépêche",
+    "Europe 1",
+    "France 24",
+    "Le Monde",
+    "Nice-Matin"
+   ],
+   "derniere": "2026-12-25T07:27:48.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
+     "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
+     "media": "Le Monde",
+     "date": "2026-12-24T16:40:19.000Z"
+    },
+    {
+     "titre": "Cancer : Emmanuel Macron annonce à la veille de Noël la bonne nouvelle pour Valérie Paecht qui attend un traitement innovant",
+     "url": "https://www.ladepeche.fr/2026/12/25/cancer-emmanuel-macron-annonce-a-la-veille-de-noel-la-bonne-nouvelle-pour-valerie-paecht-qui-attend-un-traitement-innovant-13719579.php",
+     "media": "La Dépêche",
+     "date": "2026-12-25T07:27:48.000Z"
+    },
+    {
+     "titre": "Cancer du pancréas : Emmanuel Macron annonce un accord trouvé pour «un accès accéléré» au nouveau traitement Rasonque en France",
+     "url": "https://www.europe1.fr/sante/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-trouve-pour-un-acces-accelere-au-nouveau-traitement-rasonque-en-france-1263625?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-25T06:01:58.000Z"
+    },
+    {
+     "titre": "Cancer du pancréas : la France obtient un \"accès accéléré\" au médicament Rasonque",
+     "url": "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque",
+     "media": "France 24",
+     "date": "2026-12-24T17:19:51.000Z"
+    },
+    {
+     "titre": "« Chère Valérie Paecht… » : depuis le Var, Emmanuel Macron annonce un accord pour « un accès accéléré » au nouveau traitement contre le cancer du pancréas",
+     "url": "https://www.nicematin.com/societe/chere-valerie-paecht-depuis-le-var-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-10780391",
+     "media": "Nice-Matin",
+     "date": "2026-12-24T16:39:24.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Cancer",
+    "origine": "dossier"
+   },
+   "fait": "Emmanuel Macron annonce un accord pour « un accès accéléré » au nouveau traitement contre le cancer du pancréas",
+   "accroche": "Emmanuel Macron annonce un accord pour « un accès accéléré » au nouveau traitement contre le cancer du pancréas",
+   "essentiel": "Cancer du pancréas : Emmanuel Macron annonce un accord trouvé pour «un accès accéléré» au nouveau traitement Rasonque en France. Emmanuel Macron annonce à la veille de Noël la bonne nouvelle pour Valérie Paecht qui attend un traitement innovant. Cinq médias en parlent.",
+   "rubrique": "Politique"
+  },
   {
    "medias": 6,
    "mediasDistincts": 4,
@@ -521,68 +609,10 @@
    ]
   },
   {
-   "medias": 4,
+   "medias": 5,
    "mediasDistincts": 4,
    "sources": [
-    "La Dépêche",
-    "Europe 1",
-    "Le Monde",
-    "Nice-Matin"
-   ],
-   "derniere": "2026-12-25T07:27:48.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Cancer du pancréas : Emmanuel Macron annonce un accord trouvé pour «un accès accéléré» au nouveau traitement Rasonque en France",
-     "url": "https://www.europe1.fr/sante/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-trouve-pour-un-acces-accelere-au-nouveau-traitement-rasonque-en-france-1263625?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-25T06:01:58.000Z"
-    },
-    {
-     "titre": "Cancer : Emmanuel Macron annonce à la veille de Noël la bonne nouvelle pour Valérie Paecht qui attend un traitement innovant",
-     "url": "https://www.ladepeche.fr/2026/12/25/cancer-emmanuel-macron-annonce-a-la-veille-de-noel-la-bonne-nouvelle-pour-valerie-paecht-qui-attend-un-traitement-innovant-13719579.php",
-     "media": "La Dépêche",
-     "date": "2026-12-25T07:27:48.000Z"
-    },
-    {
-     "titre": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
-     "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
-     "media": "Le Monde",
-     "date": "2026-12-24T16:40:19.000Z"
-    },
-    {
-     "titre": "« Chère Valérie Paecht… » : depuis le Var, Emmanuel Macron annonce un accord pour « un accès accéléré » au nouveau traitement contre le cancer du pancréas",
-     "url": "https://www.nicematin.com/societe/chere-valerie-paecht-depuis-le-var-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-nouveau-traitement-contre-le-cancer-du-pancreas-10780391",
-     "media": "Nice-Matin",
-     "date": "2026-12-24T16:39:24.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel",
-    "origine": "dossier"
-   },
-   "fait": "Emmanuel Macron annonce un accord pour « un accès accéléré » au nouveau traitement contre le cancer du pancréas",
-   "accroche": "Emmanuel Macron annonce un accord pour « un accès accéléré » au nouveau traitement contre le cancer du pancréas",
-   "essentiel": "Cancer du pancréas : Emmanuel Macron annonce un accord trouvé pour «un accès accéléré» au nouveau traitement Rasonque en France. Emmanuel Macron annonce à la veille de Noël la bonne nouvelle pour Valérie Paecht qui attend un traitement innovant. Quatre médias en parlent.",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 4,
-   "mediasDistincts": 4,
-   "sources": [
-    "L'Obs",
+    "L'Obs / France 24",
     "L'Express",
     "20 Minutes",
     "Le Monde"
@@ -608,6 +638,12 @@
      "date": "2026-12-23T16:16:06.000Z"
     },
     {
+     "titre": "Présidentielle 2027 : Le premier tour avancé au 11 avril, le second tour au 25 avril",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-pr%C3%A9sidentielle-2027-le-premier-tour-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
+     "media": "France 24",
+     "date": "2026-12-23T16:00:14.000Z"
+    },
+    {
      "titre": "Présidentielle 2027 : Le premier tour avance au 11 avril, le second aura lieu le 25 avril",
      "url": "https://www.20minutes.fr/politique/4271881-20261223-presidentielle-2027-premier-tour-avance-11-avril-second-lieu-25-avril?at_medium=display&at_campaign=149",
      "media": "20 Minutes",
@@ -618,6 +654,12 @@
      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/23/presidentielle-2027-le-premier-tour-de-l-election-avance-au-11-avril-et-le-second-tour-au-25-avril_6824886_6205049.html",
      "media": "Le Monde",
      "date": "2026-12-23T15:11:07.000Z"
+    },
+    {
+     "titre": "Le premier tour de la présidentielle avancé au 11 avril, le second tour au 25 avril",
+     "url": "https://www.france24.com/fr/france/20261223-le-premier-tour-de-la-pr%C3%A9sidentielle-avanc%C3%A9-au-11-avril-le-second-tour-au-25-avril",
+     "media": "France 24",
+     "date": "2026-12-23T15:07:33.000Z"
     }
    ],
    "titrePropre": {
@@ -626,15 +668,16 @@
    },
    "fait": "Le premier tour avance au 11 avril, le second aura lieu le 25 avril",
    "accroche": "Le premier tour avance au 11 avril, le second aura lieu le 25 avril",
-   "essentiel": "Pour la présidentielle 2027, le premier tour avance au 11 avril, le second aura lieu le 25 avril. Les deux tours auront lieu les 11 et 25 avril. Quatre médias en parlent : L'Obs, L'Express, 20 Minutes et Le Monde.",
+   "essentiel": "Pour la présidentielle 2027, le premier tour avance au 11 avril, le second aura lieu le 25 avril. Les deux tours auront lieu les 11 et 25 avril. Cinq médias en parlent : L'Obs, L'Express, France 24, 20 Minutes et Le Monde.",
    "rubrique": "Élysée 2027"
   },
   {
-   "medias": 3,
-   "mediasDistincts": 3,
+   "medias": 4,
+   "mediasDistincts": 4,
    "sources": [
     "BFMTV",
     "Le Monde",
+    "France 24",
     "Europe 1"
    ],
    "derniere": "2026-12-24T18:55:08.000Z",
@@ -665,6 +708,12 @@
      "date": "2026-12-24T14:45:55.000Z"
     },
     {
+     "titre": "Emmanuel Macron presse le président iranien de faire cesser les \"actions hostiles\" contre la France",
+     "url": "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france",
+     "media": "France 24",
+     "date": "2026-12-24T14:19:50.000Z"
+    },
+    {
      "titre": "Emmanuel Macron dit avoir demandé au président iranien de cesser les «actions hostiles» contre la France",
      "url": "https://www.europe1.fr/international/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-cesser-les-actions-hostiles-contre-la-france-1263530?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
      "media": "Europe 1",
@@ -678,7 +727,104 @@
    },
    "fait": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian",
    "accroche": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian",
-   "essentiel": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France. Trois médias en parlent : BFMTV, Le Monde et Europe 1.",
+   "essentiel": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France. Quatre médias en parlent : BFMTV, Le Monde, France 24 et Europe 1.",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
+    "RFI",
+    "20 Minutes",
+    "Nice-Matin"
+   ],
+   "derniere": "2026-12-22T13:40:33.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "LFI",
+     "ECO"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : « Jamais je ne pourrais militer pour LFI » … Pourquoi Amine Kessaci quitte les Écologistes",
+     "url": "https://www.20minutes.fr/politique/4271618-20261222-presidentielle-2027-jamais-pourrais-militer-lfi-pourquoi-amine-kessaci-quitte-ecologistes?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-22T11:24:37.000Z"
+    },
+    {
+     "titre": "France: Amine Kessaci quitte totalement le parti des Écologistes, en désaccord avec l'alliance avec LFI",
+     "url": "https://www.rfi.fr/fr/france/20261222-france-amine-kessaci-quitte-totalement-le-parti-des-%C3%A9cologistes-en-d%C3%A9saccord-avec-l-alliance-avec-lfi",
+     "media": "RFI",
+     "date": "2026-12-22T13:40:33.000Z"
+    },
+    {
+     "titre": "« Jamais je ne pourrai militer pour La France insoumise » : Amine Kessaci quitte totalement Les Écologistes",
+     "url": "https://www.nicematin.com/societe/jamais-je-ne-pourrai-militer-pour-la-france-insoumise-amine-kessaci-quitte-totalement-les-ecologistes-10779189",
+     "media": "Nice-Matin",
+     "date": "2026-12-22T09:38:09.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Jamais je",
+    "origine": "recoupement"
+   },
+   "fait": "Amine Kessaci quitte totalement le parti des Écologistes",
+   "accroche": "Amine Kessaci quitte totalement le parti des Écologistes",
+   "essentiel": "Amine Kessaci quitte totalement le parti des Écologistes, en désaccord avec l'alliance avec La France insoumise. Trois médias en parlent : 20 Minutes, RFI et Nice-Matin.",
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 2,
+   "sources": [
+    "France 24",
+    "EBRA"
+   ],
+   "derniere": "2026-12-25T10:17:27.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Conflits. Macron annonce avoir demandé à l'Iran de mettre fin à ses actions hostiles contre la France",
+     "url": "https://www.dna.fr/defense-guerre-conflit/2026/12/24/macron-annonce-avoir-demande-a-l-iran-de-mettre-fin-a-ses-actions-hostiles-contre-la-france",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-24T14:19:00.000Z"
+    },
+    {
+     "titre": "Cyberattaque : Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france",
+     "media": "France 24",
+     "date": "2026-12-25T10:17:27.000Z"
+    },
+    {
+     "titre": "Conflits. Macron annonce avoir demandé à l'Iran de mettre fin à ses actions hostiles contre la France",
+     "url": "https://www.estrepublicain.fr/defense-guerre-conflit/2026/12/24/macron-annonce-avoir-demande-a-l-iran-de-mettre-fin-a-ses-actions-hostiles-contre-la-france",
+     "media": "L'Est républicain",
+     "date": "2026-12-24T14:19:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Contre la France",
+    "origine": "recoupement"
+   },
+   "fait": "Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
+   "accroche": "Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
+   "essentiel": "Macron annonce avoir demandé à l'Iran de mettre fin à ses actions hostiles contre la France. Trois médias en parlent : Dernières Nouvelles d'Alsace, France 24 et L'Est républicain.",
    "rubrique": "Politique"
   },
   {
@@ -766,6 +912,40 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
+    "RFI",
+    "Sud Ouest"
+   ],
+   "derniere": "2026-12-24T22:37:18.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "France: un système de messagerie du ministère de l'Intérieur visé par une cyberattaque",
+     "url": "https://www.rfi.fr/fr/france/20261224-france-un-syst%C3%A8me-de-messagerie-du-minist%C3%A8re-de-l-int%C3%A9rieur-vis%C3%A9-par-une-cyberattaque",
+     "media": "RFI",
+     "date": "2026-12-24T22:37:18.000Z"
+    },
+    {
+     "titre": "Cyberattaque : un système de messagerie du ministère de l’Intérieur visé, au moins une vingtaine de comptes touchés",
+     "url": "https://www.sudouest.fr/economie/cybersecurite/cyberattaque-un-systeme-de-messagerie-du-ministere-de-l-interieur-vise-au-moins-une-vingtaine-de-comptes-touches-32026712.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-24T17:14:50.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Numérique : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
     "BFMTV",
     "20 Minutes"
    ],
@@ -842,6 +1022,40 @@
    "fait": "Une chanson diffusée à la fête de Noël d’une école à Orléans fait scandale",
    "accroche": "Une chanson diffusée à la fête de Noël d’une école à Orléans fait scandale",
    "essentiel": "Une chanson diffusée à la fête de Noël d’une école à Orléans fait scandale. Deux médias en parlent : Sud Ouest et 20 Minutes.",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "L'Humanité",
+    "Ouest-France"
+   ],
+   "derniere": "2026-12-24T15:00:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Cyberattaques : le ministère de l’Intérieur victime « d’activités malveillantes », le CNRS ferme ses applis",
+     "url": "https://www.humanite.fr/societe/cnrs/cyberattaques-le-ministere-de-linterieur-victime-dactivites-malveillantes-le-cnrs-ferme-ses-applis",
+     "media": "L'Humanité",
+     "date": "2026-12-24T15:00:00.000Z"
+    },
+    {
+     "titre": "Un système d’information du ministère de l’Intérieur ciblé par des « activités malveillantes »",
+     "url": "https://www.ouest-france.fr/societe/cyberattaque/un-systeme-dinformation-du-ministere-de-linterieur-cible-par-des-activites-malveillantes-4ff3b604-ff7d-11f1-941a-fad2d65d6924?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "media": "Ouest-France",
+     "date": "2026-12-24T11:55:15.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Activités malveillantes",
+    "origine": "recoupement"
+   },
    "rubrique": "Politique"
   },
   {
@@ -1075,99 +1289,6 @@
    ]
   },
   {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "20 Minutes",
-    "L'Obs"
-   ],
-   "derniere": "2026-12-22T16:01:39.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Raphaël Glucksmann",
-      "photo": "photos/personnalites/raphael-glucksmann.jpg",
-      "photoHd": "photos/personnalites/hd/raphael-glucksmann.jpg",
-      "parti": "PP",
-      "credit": "Librairie Mollat, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [
-     "ECO"
-    ],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : Après avoir claqué la porte des Écologistes, Amine Kessaci rejoint Raphaël Glucksmann",
-     "url": "https://www.20minutes.fr/politique/4271692-20261222-presidentielle-2027-apres-avoir-claque-porte-ecologistes-amine-kessaci-rejoint-raphael-glucksmann?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-22T16:01:39.000Z"
-    },
-    {
-     "titre": "Amine Kessaci annonce son soutien à Raphaël Glucksmann après avoir quitté Les Ecologistes",
-     "url": "https://www.nouvelobs.com/politique/20261222.OBS285571/amine-kessaci-annonce-son-soutien-a-raphael-glucksmann-apres-avoir-quitte-les-ecologistes.html",
-     "media": "L'Obs",
-     "date": "2026-12-22T14:13:03.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Après avoir",
-    "origine": "recoupement"
-   },
-   "fait": "Pour la présidentielle 2027, Après avoir claqué la porte des Écologistes, Amine Kessaci rejoint Raphaël Glucksmann",
-   "accroche": "Pour la présidentielle 2027, Après avoir claqué la porte des Écologistes, Amine Kessaci rejoint Raphaël Glucksmann",
-   "essentiel": "Pour la présidentielle 2027, Après avoir claqué la porte des Écologistes, Amine Kessaci rejoint Raphaël Glucksmann. Amine Kessaci annonce son soutien à Raphaël Glucksmann après avoir quitté Les Ecologistes. Deux médias en parlent : 20 Minutes et L'Obs.",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 15-17 décembre 2026, 2 059 personnes, marge d'erreur ±2,2 pts) : Glucksmann 10–11 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "20 Minutes",
-    "Nice-Matin"
-   ],
-   "derniere": "2026-12-22T11:24:37.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [
-     "LFI",
-     "ECO"
-    ],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : « Jamais je ne pourrais militer pour LFI » … Pourquoi Amine Kessaci quitte les Écologistes",
-     "url": "https://www.20minutes.fr/politique/4271618-20261222-presidentielle-2027-jamais-pourrais-militer-lfi-pourquoi-amine-kessaci-quitte-ecologistes?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-22T11:24:37.000Z"
-    },
-    {
-     "titre": "« Jamais je ne pourrai militer pour La France insoumise » : Amine Kessaci quitte totalement Les Écologistes",
-     "url": "https://www.nicematin.com/societe/jamais-je-ne-pourrai-militer-pour-la-france-insoumise-amine-kessaci-quitte-totalement-les-ecologistes-10779189",
-     "media": "Nice-Matin",
-     "date": "2026-12-22T09:38:09.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jamais je",
-    "origine": "recoupement"
-   },
-   "fait": "Amine Kessaci quitte totalement Les Écologistes",
-   "accroche": "Amine Kessaci quitte totalement Les Écologistes",
-   "rubrique": "Élysée 2027"
-  },
-  {
    "medias": 4,
    "mediasDistincts": 1,
    "sources": [
@@ -1303,9 +1424,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Social : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Sécurité",
+    "origine": "dossier"
    },
    "rubrique": "Sécurité",
    "chiffre": {
@@ -1347,8 +1467,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Numérique : ce que disent les médias",
-    "origine": "regles"
+    "titre": "Sécurité",
+    "origine": "dossier"
    },
    "rubrique": "Sécurité"
   },
@@ -1386,8 +1506,47 @@
     }
    ],
    "titrePropre": {
-    "titre": "Santé : santé publique",
-    "origine": "regles"
+    "titre": "Cancer",
+    "origine": "dossier"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "France Médias Monde"
+   ],
+   "derniere": "2026-12-25T10:33:58.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "France: le traitement Rasonque contre le cancer du pancréas «disponible en janvier»",
+     "url": "https://www.rfi.fr/fr/france/20261225-france-le-traitement-rasonque-contre-le-cancer-du-pancr%C3%A9as-disponible-en-janvier",
+     "media": "RFI",
+     "date": "2026-12-25T10:15:43.000Z"
+    },
+    {
+     "titre": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
+     "media": "France 24",
+     "date": "2026-12-25T10:33:58.000Z"
+    },
+    {
+     "titre": "Un traitement révolutionnaire contre le cancer du pancréas disponible \"dès janvier\"",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-un-traitement-r%C3%A9volutionnaire-contre-le-cancer-du-pancr%C3%A9as-disponible-d%C3%A8s-janvier",
+     "media": "France 24",
+     "date": "2026-12-25T10:32:13.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Cancer",
+    "origine": "dossier"
    },
    "rubrique": "Politique"
   },
@@ -1425,50 +1584,6 @@
    "fait": "Au lendemain de son entretien à l'Élysée",
    "accroche": "Au lendemain de son entretien à l'Élysée",
    "rubrique": "Gouvernement"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 1,
-   "sources": [
-    "EBRA"
-   ],
-   "derniere": "2026-12-24T14:19:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Conflits. Macron annonce avoir demandé à l'Iran de mettre fin à ses actions hostiles contre la France",
-     "url": "https://www.dna.fr/defense-guerre-conflit/2026/12/24/macron-annonce-avoir-demande-a-l-iran-de-mettre-fin-a-ses-actions-hostiles-contre-la-france",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-24T14:19:00.000Z"
-    },
-    {
-     "titre": "Conflits. Macron annonce avoir demandé à l'Iran de mettre fin à ses actions hostiles contre la France",
-     "url": "https://www.estrepublicain.fr/defense-guerre-conflit/2026/12/24/macron-annonce-avoir-demande-a-l-iran-de-mettre-fin-a-ses-actions-hostiles-contre-la-france",
-     "media": "L'Est républicain",
-     "date": "2026-12-24T14:19:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Conflits : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Macron annonce avoir demandé à l'Iran de mettre fin à ses actions hostiles contre la France",
-   "accroche": "Macron annonce avoir demandé à l'Iran de mettre fin à ses actions hostiles contre la France",
-   "essentiel": "Macron annonce avoir demandé à l'Iran de mettre fin à ses actions hostiles contre la France. Deux médias en parlent : Dernières Nouvelles d'Alsace et L'Est républicain.",
-   "rubrique": "Politique"
   },
   {
    "medias": 2,
@@ -1542,6 +1657,41 @@
    ]
   },
   {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "France Médias Monde"
+   ],
+   "derniere": "2026-12-21T17:47:50.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "LFI"
+    ],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "Projet d'attentat : LFI déplore un manque de communication, le parquet antiterroriste temporise",
+     "url": "https://www.france24.com/fr/france/20261221-projet-d-attentat-le-ministre-de-l-int%C3%A9rieur-nu%C3%B1ez-accus%C3%A9-par-lfi-de-minimiser-les-menaces",
+     "media": "France 24",
+     "date": "2026-12-21T17:47:50.000Z"
+    },
+    {
+     "titre": "France: après le projet d'attentat contre son siège, LFI dénonce le manque de communication des autorités",
+     "url": "https://www.rfi.fr/fr/france/20261221-france-apr%C3%A8s-le-projet-d-attentat-contre-son-si%C3%A8ge-lfi-d%C3%A9nonce-le-manque-de-communication-des-autorit%C3%A9s",
+     "media": "RFI",
+     "date": "2026-12-21T15:39:11.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Projet d attentat",
+    "origine": "recoupement"
+   },
+   "rubrique": "Justice"
+  },
+  {
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
@@ -1595,6 +1745,34 @@
    ],
    "titrePropre": {
     "titre": "La France insoumise : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "RFI"
+   ],
+   "derniere": "2026-12-25T12:00:01.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": "education"
+   },
+   "articles": [
+    {
+     "titre": "Succès mondial du loup « Mal-aimé » d’Intermarché : « Un conte de Noël qui parle à tout le monde », explique Frédéric Aubrun Enseignant-chercheur en marketing",
+     "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261225-succ%C3%A8s-mondial-du-loup-mal-aim%C3%A9-d-intermarch%C3%A9-un-conte-de-no%C3%ABl-qui-parle-%C3%A0-tout-le-monde-explique-fr%C3%A9d%C3%A9ric-aubrun-enseignant-chercheur-en-marketing",
+     "media": "RFI",
+     "date": "2026-12-25T12:00:01.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
     "origine": "regles",
     "generique": true
    },
@@ -2408,8 +2586,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "David",
-    "origine": "dossier"
+    "titre": "David Lisnard : ce qu'il faut savoir sur la présidentielle de 2027",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Élysée 2027",
    "contexte": [
@@ -2531,6 +2710,34 @@
    "titrePropre": {
     "titre": "Football : opinion d'un média",
     "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "RFI"
+   ],
+   "derniere": "2026-12-25T06:09:48.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "«Ma cuisine n'a pas de frontières», explique le chef cuisinier étoilé Mory Sacko",
+     "url": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261225-ma-cuisine-n-a-pas-de-fronti%C3%A8res-explique-le-chef-cuisinier-%C3%A9toil%C3%A9-mory-sacko",
+     "media": "RFI",
+     "date": "2026-12-25T06:09:48.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Politique"
   },
@@ -2756,7 +2963,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Emmanuel",
+    "titre": "Commune",
     "origine": "dossier"
    },
    "fait": "Emmanuel Macron a un point commun avec les jeunes",
@@ -2821,6 +3028,40 @@
    },
    "fait": "Cette ancienne ingénieure a tout quitté pour reprendre une ferme bio",
    "accroche": "Cette ancienne ingénieure a tout quitté pour reprendre une ferme bio",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "RFI"
+   ],
+   "derniere": "2026-12-24T23:05:01.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Journal d'Outre-mer du 25 décembre 2026",
+     "url": "https://www.rfi.fr/fr/podcasts/le-journal-d-outre-mer-la-1%C3%A8re/20261224-journal-d-outre-mer-du-25-d%C3%A9cembre-2026",
+     "media": "RFI",
+     "date": "2026-12-24T23:05:01.000Z"
+    },
+    {
+     "titre": "Journal d'Outre-mer du 24 décembre 2026",
+     "url": "https://www.rfi.fr/fr/podcasts/le-journal-d-outre-mer-la-1%C3%A8re/20261223-journal-d-outre-mer-du-24-d%C3%A9cembre-2026",
+     "media": "RFI",
+     "date": "2026-12-23T23:11:01.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
    "rubrique": "Politique"
   },
   {
@@ -3397,7 +3638,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Commune",
+    "titre": "Sécurité",
     "origine": "dossier"
    },
    "rubrique": "Sécurité"
@@ -3725,33 +3966,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Sud Ouest"
-   ],
-   "derniere": "2026-12-24T17:14:50.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Cyberattaque : un système de messagerie du ministère de l’Intérieur visé, au moins une vingtaine de comptes touchés",
-     "url": "https://www.sudouest.fr/economie/cybersecurite/cyberattaque-un-systeme-de-messagerie-du-ministere-de-l-interieur-vise-au-moins-une-vingtaine-de-comptes-touches-32026712.php",
-     "media": "Sud Ouest",
-     "date": "2026-12-24T17:14:50.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Cyberattaque : numérique",
-    "origine": "regles"
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Mediapart"
    ],
    "derniere": "2026-12-24T17:12:56.000Z",
@@ -3880,8 +4094,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "David",
-    "origine": "dossier"
+    "titre": "David Lisnard : ce qu'il faut savoir sur la présidentielle de 2027",
+    "origine": "regles",
+    "generique": true
    },
    "fait": "David Lisnard en tête d'un classement politique, Jean-Luc Mélenchon parmi les personnalités les plus rejetées",
    "accroche": "David Lisnard en tête d'un classement politique, Jean-Luc Mélenchon parmi les personnalités les plus rejetées",
@@ -4081,8 +4296,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Emmanuel",
-    "origine": "dossier"
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Politique"
   },
@@ -4112,6 +4328,34 @@
     "origine": "regles"
    },
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "RFI"
+   ],
+   "derniere": "2026-12-24T16:07:27.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "France: pour Noël, les épidémies de grippe, Covid et bronchiolite mettent les urgences sous pression",
+     "url": "https://www.rfi.fr/fr/france/20261224-france-pour-no%C3%ABl-les-%C3%A9pid%C3%A9mies-de-grippe-covid-et-bronchiolite-mettent-les-urgences-sous-pression",
+     "media": "RFI",
+     "date": "2026-12-24T16:07:27.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -4169,6 +4413,78 @@
    "fait": "Des discussions animées, des précisions nécessaires et des votes unanimes au conseil municipal",
    "accroche": "Des discussions animées, des précisions nécessaires et des votes unanimes au conseil municipal",
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "France 24"
+   ],
+   "derniere": "2026-12-24T15:44:23.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Non, les candidats à la présidentielle ne touchent pas un million d'euros dès 500 parrainages",
+     "url": "https://www.france24.com/fr/france/20261224-non-candidats-pr%C3%A9sidentielle-ne-touchent-pas-un-million-d-euros-d%C3%A8s-500-parrainages-elections-comptes-campagne-intox",
+     "media": "France 24",
+     "date": "2026-12-24T15:44:23.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Présidentielle 2027 : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "RFI"
+   ],
+   "derniere": "2026-12-24T15:30:56.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Gabrielle Cathala",
+      "photo": "photos/deputes/PA842187.jpg",
+      "photoHd": "photos/deputes/hd/PA842187.jpg",
+      "parti": "LFI",
+      "lien": "#depute-PA842187",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [
+     "LFI"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Dates de la présidentielle: «Le président a cédé à la pression de la droite et de l’extrême droite », dénonce Gabrielle Cathala, députée LFI",
+     "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261224-dates-de-la-pr%C3%A9sidentielle-le-pr%C3%A9sident-a-c%C3%A9d%C3%A9-%C3%A0-la-pression-de-la-droite-et-de-l-extr%C3%AAme-droite-d%C3%A9nonce-gabrielle-cathala-d%C3%A9put%C3%A9e-lfi",
+     "media": "RFI",
+     "date": "2026-12-24T15:30:56.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Gabrielle Cathala : déclaration sur la présidentielle de 2027",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Gabrielle Cathala : députée LFI (Val-d'Oise)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -4283,37 +4599,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Humanité"
-   ],
-   "derniere": "2026-12-24T15:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Cyberattaques : le ministère de l’Intérieur victime « d’activités malveillantes », le CNRS ferme ses applis",
-     "url": "https://www.humanite.fr/societe/cnrs/cyberattaques-le-ministere-de-linterieur-victime-dactivites-malveillantes-le-cnrs-ferme-ses-applis",
-     "media": "L'Humanité",
-     "date": "2026-12-24T15:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Numérique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Cancer",
+    "origine": "dossier"
    },
    "rubrique": "Politique"
   },
@@ -4344,215 +4631,6 @@
     "generique": true
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "La Dépêche"
-   ],
-   "derniere": "2026-12-24T14:50:04.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "ENTRETIEN. Au repas de Noël, des tensions familiales inévitables ? \"Il y a toujours eu deux sujets à éviter autour de la table : le sexe et la politique\" rappelle Jean Viard",
-     "url": "https://www.ladepeche.fr/2026/12/20/entretien-au-repas-de-noel-des-tensions-familiales-inevitables-il-y-a-toujours-eu-deux-sujets-a-eviter-autour-de-la-table-le-sexe-et-la-politique-13710493.php",
-     "media": "La Dépêche",
-     "date": "2026-12-24T14:50:04.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "ENTRETIEN : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "La Dépêche"
-   ],
-   "derniere": "2026-12-24T14:49:07.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "TÉMOIGNAGES. La présidentielle s'invite à Noël : \"Je trouve que ma mère est trop à gauche...\" Sujets tabous, provocations, ces familles appréhendent le réveillon",
-     "url": "https://www.ladepeche.fr/2026/12/20/temoignages-la-presidentielle-sinvite-a-noel-je-trouve-que-ma-mere-est-trop-a-gauche-sujets-tabous-provocations-ces-familles-apprehendent-le-reveillon-13698026.php",
-     "media": "La Dépêche",
-     "date": "2026-12-24T14:49:07.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "TÉMOIGNAGES : présidentielle",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Nice-Matin"
-   ],
-   "derniere": "2026-12-24T14:48:07.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "« La gravité de ces faits est de nature à rompre la confiance » : le président de la Vallée du Gapeau retire les délégations au maire de Solliès-Pont",
-     "url": "https://www.nicematin.com/societe/politique/la-gravite-de-ces-faits-est-de-nature-a-rompre-la-confiance-le-president-de-la-vallee-du-gapeau-retire-les-delegations-au-maire-de-sollies-pont-10780359",
-     "media": "Nice-Matin",
-     "date": "2026-12-24T14:48:07.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Vie locale : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Le président de la Vallée du Gapeau retire les délégations au maire de Solliès-Pont",
-   "accroche": "Le président de la Vallée du Gapeau retire les délégations au maire de Solliès-Pont",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "La Dépêche"
-   ],
-   "derniere": "2026-12-24T14:47:11.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "DÉCRYPTAGE. Présidentielle 2027, clash entre générations, société divisée... pourquoi les fêtes en famille risquent d'être électriques cette année ?",
-     "url": "https://www.ladepeche.fr/2026/12/20/decryptage-presidentielle-2027-clash-entre-generations-societe-divisee-pourquoi-les-fetes-en-famille-risquent-detre-electriques-cette-annee-13684935.php",
-     "media": "La Dépêche",
-     "date": "2026-12-24T14:47:11.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "DÉCRYPTAGE : présidentielle",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-12-24T13:51:27.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Agression raciste à Lisieux : un homme en détention provisoire, soupçonné d’avoir voulu percuter trois enfants noirs avec sa voiture",
-     "url": "https://www.lemonde.fr/societe/article/2026/12/24/agression-raciste-a-lisieux-un-homme-en-detention-provisoire-soupconne-d-avoir-voulu-percuter-trois-enfants-noirs-avec-sa-voiture_6825093_3224.html",
-     "media": "Le Monde",
-     "date": "2026-12-24T13:51:27.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Éducation et jeunesse : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-24T13:49:28.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Emmanuel Macron",
-     "url": "https://www.bfmtv.com/politique/emmanuel-macron_DN-201609010121.html",
-     "media": "BFMTV",
-     "date": "2026-12-24T13:49:28.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel Macron : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Humanité"
-   ],
-   "derniere": "2026-12-24T13:49:12.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "2027 : en pleine improvisation, Emmanuel Macron change les dates de l’élection",
-     "url": "https://www.humanite.fr/politique/1er-mai/2027-en-pleine-improvisation-emmanuel-macron-change-les-dates-de-lelection",
-     "media": "L'Humanité",
-     "date": "2026-12-24T13:49:12.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel",
-    "origine": "dossier"
-   },
-   "rubrique": "Élysée 2027"
   }
  ]
 }
