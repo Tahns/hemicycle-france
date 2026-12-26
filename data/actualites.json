@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-26T18:10:47.584Z",
+ "lastUpdated": "2026-12-26T18:15:54.033Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -80,12 +80,12 @@
   {
    "nom": "Dernières Nouvelles d'Alsace",
    "site": "https://www.dna.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Dauphiné libéré",
    "site": "https://www.ledauphine.com/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "L'Est républicain",
@@ -154,19 +154,19 @@
    "titre": "Présidentielle",
    "motifs": [
     "présidentielle",
-    "publie",
     "candidats",
-    "futur"
+    "futur",
+    "teddy"
    ],
    "medias": [
-    "Le Dauphiné libéré",
     "BFMTV",
+    "Dernières Nouvelles d'Alsace",
     "La Dépêche",
     "L'Express",
+    "Europe 1",
     "Le JDD",
     "L'Humanité",
     "Le Progrès",
-    "Europe 1",
     "L'Obs",
     "Sud Ouest",
     "Nice-Matin",
@@ -178,8 +178,8 @@
    ],
    "mediasDistincts": 13,
    "sources": [
-    "EBRA",
     "BFMTV",
+    "EBRA",
     "La Dépêche",
     "L'Express",
     "Groupe Bolloré",
@@ -192,21 +192,21 @@
     "20 Minutes",
     "Libération"
    ],
-   "nb": 56,
-   "derniere": "2026-12-26T17:49:50.000Z",
+   "nb": 61,
+   "derniere": "2026-12-26T17:42:24.000Z",
    "articles": [
-    {
-     "media": "Le Dauphiné libéré",
-     "titre": "Lamastre. Tarifs, subventions, éclairage public au menu du dernier conseil municipal",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/tarifs-subventions-eclairage-public-au-menu-du-dernier-conseil-municipal",
-     "date": "2026-12-26T17:49:50.000Z"
-    },
     {
      "media": "BFMTV",
      "titre": "Élection présidentielle: en baisse dans les sondages, Teddy Riner à la recherche d'un second souffle",
      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-en-baisse-dans-les-sondages-teddy-riner-a-la-recherche-d-un-second-souffle_VN-202612260205.html",
      "date": "2026-12-26T17:42:24.000Z",
      "video": true
+    },
+    {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Rétrospective 2026. Ried Brun : les temps forts de l’année en sept dates",
+     "url": "https://www.dna.fr/societe/2026/12/26/ried-brun-les-temps-forts-de-l-annee-en-sept-dates",
+     "date": "2026-12-26T17:36:00.000Z"
     },
     {
      "media": "La Dépêche",
@@ -219,6 +219,12 @@
      "titre": "Edouard Philippe, le candidat qui ne veut pas séduire : \"Il ne sait pas porter de masque\"",
      "url": "https://www.lexpress.fr/politique/edouard-philippe-le-candidat-qui-ne-veut-pas-seduire-il-ne-sait-pas-porter-de-masque-THWCSQ2HPFC7PC7M3UHSGDKGSQ/",
      "date": "2026-12-26T15:00:00.000Z"
+    },
+    {
+     "media": "Europe 1",
+     "titre": "Liban : les tensions entre le Hezbollah et le gouvernement s'intensifient, les accès à l'aéroport de Beyrouth bloqués",
+     "url": "https://www.europe1.fr/international/liban-les-tensions-entre-le-hezbollah-et-le-gouvernement-sintensifient-les-acces-a-laeroport-de-beyrouth-bloques-1264066?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "date": "2026-12-26T13:53:21.000Z"
     },
     {
      "media": "Le JDD",
@@ -237,12 +243,6 @@
      "titre": "Athlétisme. La date des championnats de France de 10 km à Saint-Etienne modifiée à cause de la présidentielle ?",
      "url": "https://www.leprogres.fr/sport/2026/12/26/la-date-des-championnats-de-france-de-10-km-a-saint-etienne-modifiee-a-cause-de-l-election-presidentielle",
      "date": "2026-12-26T12:59:00.000Z"
-    },
-    {
-     "media": "Europe 1",
-     "titre": "Présidentielle 2027 : «l'IA devient un véritable élément de cette campagne» souligne Bruno Cautrès",
-     "url": "https://www.europe1.fr/societe/presidentielle-2027-lia-devient-un-veritable-element-de-cette-campagne-souligne-bruno-cautres-1264057?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "date": "2026-12-26T12:18:14.000Z"
     },
     {
      "media": "L'Obs",
@@ -296,37 +296,51 @@
    ]
   },
   {
-   "id": "sociale",
-   "titre": "Sociale",
+   "id": "sociaux",
+   "titre": "Sociaux",
    "motifs": [
-    "sociale"
+    "sociaux"
    ],
    "medias": [
+    "Sud Ouest",
+    "Dernières Nouvelles d'Alsace",
     "Mediapart",
     "L'Humanité",
     "Europe 1",
     "Libération",
     "Le Progrès",
-    "Le Dauphiné libéré",
     "L'Est républicain",
     "RFI",
     "BFMTV",
     "La Dépêche"
    ],
-   "mediasDistincts": 8,
+   "mediasDistincts": 9,
    "sources": [
+    "Sud Ouest",
+    "EBRA",
     "Mediapart",
     "L'Humanité",
     "Europe 1",
     "Libération",
-    "EBRA",
     "RFI",
     "BFMTV",
     "La Dépêche"
    ],
-   "nb": 13,
-   "derniere": "2026-12-26T13:01:31.000Z",
+   "nb": 15,
+   "derniere": "2026-12-26T18:14:00.000Z",
    "articles": [
+    {
+     "media": "Sud Ouest",
+     "titre": "Lutter contre les déterminismes territoriaux et sociaux : pourquoi quatre anciennes de ce lycée rural ont rencontré les actuels élèves ?",
+     "url": "https://www.sudouest.fr/lot-et-garonne/fumel/lutter-contre-les-determinismes-territoriaux-et-sociaux-pourquoi-quatre-anciennes-de-ce-lycee-rural-ont-rencontre-les-actuels-eleves-31967212.php",
+     "date": "2026-12-26T18:14:00.000Z"
+    },
+    {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Stosswihr. Un plan d’action pour répondre aux enjeux sociaux",
+     "url": "https://www.dna.fr/politique/2026/12/26/un-plan-d-action-pour-repondre-aux-enjeux-sociaux",
+     "date": "2026-12-26T16:35:00.000Z"
+    },
     {
      "media": "Mediapart",
      "titre": "Les luttes sociales et écologiques des ouvriers de la donnée",
@@ -370,9 +384,9 @@
      "date": "2026-12-26T05:00:00.000Z"
     },
     {
-     "media": "Le Dauphiné libéré",
+     "media": "Dernières Nouvelles d'Alsace",
      "titre": "Stéphanie, 53 ans. Aubergiste sinistrée de la catastrophe de la Bérarde, cette « socialo-écolo » considère que « la fracture sociale se creuse »",
-     "url": "https://www.ledauphine.com/elections/2026/12/26/nous-sommes-des-migrants-climatiques",
+     "url": "https://www.dna.fr/elections/2026/12/26/aubergiste-sinistree-de-la-catastrophe-de-la-berarde-cette-socialo-ecolo-considere-que-la-fracture-sociale-se-creuse",
      "date": "2026-12-26T05:00:00.000Z"
     },
     {
@@ -399,12 +413,6 @@
      "titre": "Présidentielle 2027 : après avoir affolé les compteurs sur les réseaux sociaux, David Lisnard voit sa dynamique retomber",
      "url": "https://www.ladepeche.fr/2026/12/25/presidentielle-2027-apres-avoir-affole-les-compteurs-sur-les-reseaux-sociaux-david-lisnard-voit-sa-dynamique-retomber-13719865.php",
      "date": "2026-12-25T16:41:48.000Z"
-    },
-    {
-     "media": "La Dépêche",
-     "titre": "Présidentielle 2027 : Teddy Riner s'interpose dans une bagarre en pleine rue, une vidéo de son intervention fait le tour des réseaux sociaux",
-     "url": "https://www.ladepeche.fr/2026/12/25/presidentielle-2027-teddy-riner-sinterpose-dans-une-bagarre-en-pleine-rue-une-video-de-son-intervention-fait-le-tour-des-reseaux-sociaux-13719874.php",
-     "date": "2026-12-25T16:05:30.000Z"
     }
    ]
   },
@@ -415,9 +423,9 @@
     "municipal"
    ],
    "medias": [
-    "Le Dauphiné libéré",
     "Le Progrès",
     "L'Est républicain",
+    "Dernières Nouvelles d'Alsace",
     "Sud Ouest",
     "Nice-Matin",
     "Libération"
@@ -429,38 +437,14 @@
     "Nice-Matin",
     "Libération"
    ],
-   "nb": 20,
-   "derniere": "2026-12-26T17:49:50.000Z",
+   "nb": 16,
+   "derniere": "2026-12-26T17:33:57.000Z",
    "articles": [
-    {
-     "media": "Le Dauphiné libéré",
-     "titre": "Lamastre. Tarifs, subventions, éclairage public au menu du dernier conseil municipal",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/tarifs-subventions-eclairage-public-au-menu-du-dernier-conseil-municipal",
-     "date": "2026-12-26T17:49:50.000Z"
-    },
     {
      "media": "Le Progrès",
      "titre": "Saint-André-sur-Vieux-Jonc. Le bulletin municipal arrive dans vos boîtes aux lettres",
      "url": "https://www.leprogres.fr/politique/2026/12/26/le-bulletin-municipal-arrive-dans-vos-boites-aux-lettres",
      "date": "2026-12-26T17:33:57.000Z"
-    },
-    {
-     "media": "Le Dauphiné libéré",
-     "titre": "Challes-les-Eaux. Les minorités s’expriment à la suite du conseil municipal",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/les-minorites-s-expriment-a-la-suite-du-conseil-municipal",
-     "date": "2026-12-26T17:22:15.000Z"
-    },
-    {
-     "media": "L'Est républicain",
-     "titre": "Doubs. Un arrêté municipal pour le père Noël, Karl Marx en bonnet rouge et des élus sans trêve : voici les coulisses de la semaine politique",
-     "url": "https://www.estrepublicain.fr/elections/2026/12/26/un-arrete-municipal-pour-le-pere-noel-karl-marx-en-bonnet-rouge-et-des-elus-sans-treve-voici-les-coulisses-de-la-semaine-politique",
-     "date": "2026-12-26T17:21:00.000Z"
-    },
-    {
-     "media": "Le Dauphiné libéré",
-     "titre": "Beaurepaire. La cérémonie des vœux de la municipalité aura lieu le 8 janvier",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/la-ceremonie-des-voeux-de-la-municipalite-aura-lieu-le-8-janvier",
-     "date": "2026-12-26T17:18:29.000Z"
     },
     {
      "media": "L'Est républicain",
@@ -481,6 +465,12 @@
      "date": "2026-12-26T14:45:57.000Z"
     },
     {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Buhl. Une motion pour la fonction publique au conseil municipal",
+     "url": "https://www.dna.fr/politique/2026/12/26/une-motion-pour-la-fonction-publique-au-conseil-municipal",
+     "date": "2026-12-26T14:08:00.000Z"
+    },
+    {
      "media": "Le Progrès",
      "titre": "Porte des Pierres Dorées/Liergues. Budget primitif, taxe sur les logements : ce qu’il faut savoir du dernier conseil municipal",
      "url": "https://www.leprogres.fr/politique/2026/12/25/la-taxe-sur-les-logements-vacants-sera-portee-a-30",
@@ -493,16 +483,34 @@
      "date": "2026-12-25T19:21:57.000Z"
     },
     {
-     "media": "Le Dauphiné libéré",
-     "titre": "Chamaret. Vœux de la municipalité aux habitants",
-     "url": "https://www.ledauphine.com/politique/2026/12/25/voeux-de-la-municipalite-aux-habitants",
-     "date": "2026-12-25T18:57:29.000Z"
-    },
-    {
      "media": "Sud Ouest",
      "titre": "Retour sur 2026 : les municipales sur le bassin d’Arcachon, de nouveaux visages et des intercommunalités qui changent de mains",
      "url": "https://www.sudouest.fr/gironde/arcachon/retour-sur-2026-les-municipales-sur-le-bassin-d-arcachon-de-nouveaux-visages-et-des-intercommunalites-qui-changent-de-mains-32020605.php",
      "date": "2026-12-25T18:51:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Échenoz-la-Méline. Conseil municipal : une pompe à chaleur dans les locaux de l’accueil de loisirs",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/25/conseil-municipal-une-pompe-a-chaleur-dans-les-locaux-de-l-accueil-de-loisirs",
+     "date": "2026-12-25T18:45:16.000Z"
+    },
+    {
+     "media": "Le Progrès",
+     "titre": "Grazac. Le projet de terrain de football synthétique ne fait pas l’unanimité, les tarifs municipaux votés",
+     "url": "https://www.leprogres.fr/politique/2026/12/25/le-projet-de-terrain-de-football-synthetique-ne-fait-pas-l-unanimite-les-tarifs-municipaux-votes",
+     "date": "2026-12-25T18:44:51.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Andelnans. Le conseil municipal autorise 77 000 € d'investissements avant le vote du budget 2027",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/25/le-conseil-municipal-autorise-77-000-d-investissements-avant-le-vote-du-budget-2027",
+     "date": "2026-12-25T18:03:42.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Giromagny. 2 opérations municipales subventionnées",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/25/2-operations-municipales-subventionnees",
+     "date": "2026-12-25T17:56:55.000Z"
     },
     {
      "media": "Nice-Matin",
@@ -834,6 +842,64 @@
    "rubrique": "Politique"
   },
   {
+   "medias": 3,
+   "mediasDistincts": 2,
+   "sources": [
+    "EBRA",
+    "La Dépêche"
+   ],
+   "derniere": "2026-12-25T17:36:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Teddy Riner",
+      "photo": "photos/personnalites/teddy-riner.jpg",
+      "photoHd": "photos/personnalites/hd/teddy-riner.jpg",
+      "parti": "SE",
+      "credit": "Georges Biard, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027. Teddy Riner s'interpose pour stopper une bagarre en pleine rue à Saint-Ouen",
+     "url": "https://www.dna.fr/faits-divers-justice/2026/12/25/teddy-riner-s-interpose-pour-stopper-une-bagarre-en-pleine-rue-a-saint-ouen",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-25T17:36:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. Teddy Riner s'interpose pour stopper une bagarre en pleine rue à Saint-Ouen",
+     "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/25/teddy-riner-s-interpose-pour-stopper-une-bagarre-en-pleine-rue-a-saint-ouen",
+     "media": "L'Est républicain",
+     "date": "2026-12-25T17:36:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027 : Teddy Riner s'interpose dans une bagarre en pleine rue, une vidéo de son intervention fait le tour des réseaux sociaux",
+     "url": "https://www.ladepeche.fr/2026/12/25/presidentielle-2027-teddy-riner-sinterpose-dans-une-bagarre-en-pleine-rue-une-video-de-son-intervention-fait-le-tour-des-reseaux-sociaux-13719874.php",
+     "media": "La Dépêche",
+     "date": "2026-12-25T16:05:30.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Bagarre en pleine rue",
+    "origine": "recoupement"
+   },
+   "fait": "Teddy Riner s'interpose pour stopper une bagarre en pleine rue à Saint-Ouen",
+   "accroche": "Teddy Riner s'interpose pour stopper une bagarre en pleine rue à Saint-Ouen",
+   "essentiel": "Pour la présidentielle 2027, Teddy Riner s'interpose dans une bagarre en pleine rue, une vidéo de son intervention fait le tour des réseaux sociaux. Trois médias en parlent : Dernières Nouvelles d'Alsace, L'Est républicain et La Dépêche.",
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 15-17 décembre 2026, 2 059 personnes, marge d'erreur ±2,2 pts) : Riner 1 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ]
+  },
+  {
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
@@ -1084,8 +1150,8 @@
    "articles": [
     {
      "titre": "Didier, 52 ans. « Je n’ai jamais pu me résoudre à voter extrême »",
-     "url": "https://www.ledauphine.com/elections/2026/12/26/didier-52-ans-je-n-ai-jamais-pu-me-resoudre-a-voter-extreme",
-     "media": "Le Dauphiné libéré",
+     "url": "https://www.dna.fr/elections/2026/12/26/didier-52-ans-je-n-ai-jamais-pu-me-resoudre-a-voter-extreme",
+     "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-26T06:00:00.000Z"
     },
     {
@@ -1133,8 +1199,8 @@
     },
     {
      "titre": "Stéphanie, 53 ans. Aubergiste sinistrée de la catastrophe de la Bérarde, cette « socialo-écolo » considère que « la fracture sociale se creuse »",
-     "url": "https://www.ledauphine.com/elections/2026/12/26/nous-sommes-des-migrants-climatiques",
-     "media": "Le Dauphiné libéré",
+     "url": "https://www.dna.fr/elections/2026/12/26/aubergiste-sinistree-de-la-catastrophe-de-la-berarde-cette-socialo-ecolo-considere-que-la-fracture-sociale-se-creuse",
+     "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-26T05:00:00.000Z"
     },
     {
@@ -1145,7 +1211,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Sociale",
+    "titre": "Sociaux",
     "origine": "dossier"
    },
    "rubrique": "Politique",
@@ -1195,6 +1261,40 @@
    "medias": 2,
    "mediasDistincts": 1,
    "sources": [
+    "EBRA"
+   ],
+   "derniere": "2026-12-25T18:30:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Politique. Premier meeting à domicile, vœux atypiques, journalistes à distance… Pour Riner, enfin l’heure du décollage ?",
+     "url": "https://www.dna.fr/elections/2026/12/25/premier-meeting-a-domicile-voeux-atypiques-journalistes-a-distance-pour-riner-enfin-l-heure-du-decollage",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-25T18:30:00.000Z"
+    },
+    {
+     "titre": "Politique. Premier meeting à domicile, vœux atypiques, journalistes à distance… Pour Riner, enfin l’heure du décollage ?",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/25/premier-meeting-a-domicile-voeux-atypiques-journalistes-a-distance-pour-riner-enfin-l-heure-du-decollage",
+     "media": "L'Est républicain",
+     "date": "2026-12-25T18:30:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
     "France Médias Monde"
    ],
    "derniere": "2026-12-25T10:33:58.000Z",
@@ -1237,6 +1337,61 @@
    "sources": [
     "Sud Ouest"
    ],
+   "derniere": "2026-12-26T18:14:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": "education"
+   },
+   "articles": [
+    {
+     "titre": "Lutter contre les déterminismes territoriaux et sociaux : pourquoi quatre anciennes de ce lycée rural ont rencontré les actuels élèves ?",
+     "url": "https://www.sudouest.fr/lot-et-garonne/fumel/lutter-contre-les-determinismes-territoriaux-et-sociaux-pourquoi-quatre-anciennes-de-ce-lycee-rural-ont-rencontre-les-actuels-eleves-31967212.php",
+     "media": "Sud Ouest",
+     "date": "2026-12-26T18:14:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Sociaux",
+    "origine": "dossier"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Monde"
+   ],
+   "derniere": "2026-12-26T18:09:52.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "securite",
+    "vignette": "securite"
+   },
+   "articles": [
+    {
+     "titre": "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
+     "media": "Le Monde",
+     "date": "2026-12-26T18:09:52.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Sécurité : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Sécurité"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Sud Ouest"
+   ],
    "derniere": "2026-12-26T18:06:00.000Z",
    "illustration": {
     "personnes": [],
@@ -1266,33 +1421,6 @@
      "source": "Assemblée nationale (agenda officiel)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-26T18:04:03.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "La Voulte-sur-Rhône. Les élus font la tournée de ceux qui ont veillé sur la population ce 24 décembre",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/les-elus-font-la-tournee-de-ceux-qui-ont-veille-sur-la-population-ce-24-decembre",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-26T18:04:03.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "La Voulte-sur-Rhône : vie municipale",
-    "origine": "regles"
-   },
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -1415,63 +1543,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-26T17:49:50.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Châteauneuf-de-Vernoux. 170 000 € pour la réhabilitation de la tour",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/170-000-pour-la-rehabilitation-de-la-tour",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-26T17:49:50.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Châteauneuf-de-Vernoux : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-26T17:49:50.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Lamastre. Tarifs, subventions, éclairage public au menu du dernier conseil municipal",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/tarifs-subventions-eclairage-public-au-menu-du-dernier-conseil-municipal",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-26T17:49:50.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Lamastre : conseil municipal",
-    "origine": "regles"
-   },
-   "fait": "Tarifs, subventions, éclairage public au menu du dernier conseil municipal",
-   "accroche": "Tarifs, subventions, éclairage public au menu du dernier conseil municipal",
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Le Progrès"
    ],
    "derniere": "2026-12-26T17:43:00.000Z",
@@ -1546,6 +1617,34 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Dernières Nouvelles d'Alsace"
+   ],
+   "derniere": "2026-12-26T17:36:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Rétrospective 2026. Ried Brun : les temps forts de l’année en sept dates",
+     "url": "https://www.dna.fr/societe/2026/12/26/ried-brun-les-temps-forts-de-l-annee-en-sept-dates",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-26T17:36:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Le Progrès"
    ],
    "derniere": "2026-12-26T17:33:57.000Z",
@@ -1604,88 +1703,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-26T17:29:08.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Le Thor. 12 projets lauréats du budget participatif",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/12-projets-laureats-du-budget-participatif",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-26T17:29:08.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Le Thor : finances locales",
-    "origine": "regles"
-   },
-   "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-26T17:27:52.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Vœux du maire aixois : rendez-vous le lundi 18 janvier",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/voeux-du-maire-aixois-rendez-vous-le-lundi-18-janvier",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-26T17:27:52.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Vie locale : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-26T17:22:15.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Challes-les-Eaux. Les minorités s’expriment à la suite du conseil municipal",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/les-minorites-s-expriment-a-la-suite-du-conseil-municipal",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-26T17:22:15.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Municipal",
-    "origine": "dossier"
-   },
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "L'Est républicain"
    ],
    "derniere": "2026-12-26T17:21:47.000Z",
@@ -1707,62 +1724,6 @@
     "titre": "Politique : ce que disent les médias",
     "origine": "regles",
     "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-12-26T17:21:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Doubs. Un arrêté municipal pour le père Noël, Karl Marx en bonnet rouge et des élus sans trêve : voici les coulisses de la semaine politique",
-     "url": "https://www.estrepublicain.fr/elections/2026/12/26/un-arrete-municipal-pour-le-pere-noel-karl-marx-en-bonnet-rouge-et-des-elus-sans-treve-voici-les-coulisses-de-la-semaine-politique",
-     "media": "L'Est républicain",
-     "date": "2026-12-26T17:21:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Municipal",
-    "origine": "dossier"
-   },
-   "fait": "Un arrêté municipal pour le père Noël, Karl Marx en bonnet rouge et des élus sans trêve",
-   "accroche": "Un arrêté municipal pour le père Noël, Karl Marx en bonnet rouge et des élus sans trêve",
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-26T17:20:45.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Cluses. Une nouvelle phase de travaux au camping",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/une-nouvelle-phase-de-travaux-au-camping",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-26T17:20:45.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Cluses : projet d'aménagement",
-    "origine": "regles"
    },
    "rubrique": "Politique"
   },
@@ -1795,35 +1756,6 @@
    "fait": "La Ville engage la construction d’une seconde chaufferie bois",
    "accroche": "La Ville engage la construction d’une seconde chaufferie bois",
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-26T17:18:29.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Beaurepaire. La cérémonie des vœux de la municipalité aura lieu le 8 janvier",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/la-ceremonie-des-voeux-de-la-municipalite-aura-lieu-le-8-janvier",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-26T17:18:29.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Municipal",
-    "origine": "dossier"
-   },
-   "fait": "La cérémonie des vœux de la municipalité aura lieu le 8 janvier",
-   "accroche": "La cérémonie des vœux de la municipalité aura lieu le 8 janvier",
-   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -1920,6 +1852,65 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Dernières Nouvelles d'Alsace"
+   ],
+   "derniere": "2026-12-26T17:02:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Barr. Une réunion publique en janvier sur les projets de 2027",
+     "url": "https://www.dna.fr/politique/2026/12/26/une-reunion-publique-en-janvier-sur-les-projets-de-2027",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-26T17:02:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Barr : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Une réunion publique en janvier sur les projets de 2027",
+   "accroche": "Une réunion publique en janvier sur les projets de 2027",
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Dernières Nouvelles d'Alsace"
+   ],
+   "derniere": "2026-12-26T17:00:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Sundgau. « Vu et entendu » : un sapin en moins, une réunion entre humour et colère et l’éclosion d’un nouveau journal",
+     "url": "https://www.dna.fr/culture-loisirs/2026/12/26/vu-et-entendu-un-sapin-en-moins-une-reunion-entre-humour-et-colere-et-l-eclosion-d-un-nouveau-journal",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-26T17:00:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Dessin de presse : regard sur l'actualité du jour",
+    "origine": "regles"
+   },
+   "fait": "Un sapin en moins, une réunion entre humour et colère et l’éclosion d’un nouveau journal",
+   "accroche": "Un sapin en moins, une réunion entre humour et colère et l’éclosion d’un nouveau journal",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Sud Ouest"
    ],
    "derniere": "2026-12-26T16:50:03.000Z",
@@ -1979,34 +1970,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-26T16:45:43.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Annemasse. Spectacle des mentalistes et illusionnistes French Twins pour la cérémonie des voeux",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/spectacle-des-mentalistes-et-illusionnistes-french-twins-pour-la-ceremonie-des-voeux",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-26T16:45:43.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Annemasse : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Sud Ouest"
    ],
    "derniere": "2026-12-26T16:45:37.000Z",
@@ -2056,6 +2019,33 @@
     "origine": "dossier"
    },
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Dernières Nouvelles d'Alsace"
+   ],
+   "derniere": "2026-12-26T16:35:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Stosswihr. Un plan d’action pour répondre aux enjeux sociaux",
+     "url": "https://www.dna.fr/politique/2026/12/26/un-plan-d-action-pour-repondre-aux-enjeux-sociaux",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-26T16:35:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Sociaux",
+    "origine": "dossier"
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2197,9 +2187,9 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
+    "Dernières Nouvelles d'Alsace"
    ],
-   "derniere": "2026-12-26T15:15:00.000Z",
+   "derniere": "2026-12-26T15:16:00.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
@@ -2208,43 +2198,16 @@
    },
    "articles": [
     {
-     "titre": "La Roche-sur-Foron. Dispositif anti-tag, verbalisations pour les déjections canines : vers une ville plus propre",
-     "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/26/dispositif-anti-tag-verbalisations-pour-les-dejections-canines-vers-une-ville-plus-propre",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-26T15:15:00.000Z"
+     "titre": "Mulhouse et son agglo. Une convention pour la prévention en milieux piscicoles et naturels",
+     "url": "https://www.dna.fr/environnement/2026/12/26/une-convention-pour-la-prevention-en-milieux-piscicoles-et-naturels",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-26T15:16:00.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "La Roche-sur-Foron : actualité locale",
+    "titre": "Politique : ce que disent les médias",
     "origine": "regles",
     "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-26T15:02:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Les Houches. La commune verrouille à son tour son PLU",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/la-commune-verrouille-a-son-tour-son-plu",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-26T15:02:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Les Houches : vie municipale",
-    "origine": "regles"
    },
    "rubrique": "Politique"
   },
@@ -2373,89 +2336,30 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
+    "Dernières Nouvelles d'Alsace"
    ],
-   "derniere": "2026-12-26T14:35:00.000Z",
+   "derniere": "2026-12-26T14:08:00.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
-    "theme": "politique",
-    "vignette": null
+    "theme": "election",
+    "vignette": "election"
    },
    "articles": [
     {
-     "titre": "Savoie. « Un m3 d’eau à Aix-les-Bains, c’est le même prix que 18 bouteilles de Cristalline » : les élus de Grand Lac veulent mieux expliquer la hausse du prix de l’eau",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/un-m3-d-eau-a-aix-les-bains-c-est-le-meme-prix-que-18-bouteilles-de-cristalline-les-elus-de-grand-lac-veulent-mieux-expliquer-la-hausse-du-prix-de-l-eau",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-26T14:35:00.000Z"
+     "titre": "Buhl. Une motion pour la fonction publique au conseil municipal",
+     "url": "https://www.dna.fr/politique/2026/12/26/une-motion-pour-la-fonction-publique-au-conseil-municipal",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-26T14:08:00.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Savoie : environnement",
-    "origine": "regles"
+    "titre": "Municipal",
+    "origine": "dossier"
    },
-   "fait": "Les élus de Grand Lac veulent mieux expliquer la hausse du prix de l’eau",
-   "accroche": "Les élus de Grand Lac veulent mieux expliquer la hausse du prix de l’eau",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-26T13:43:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Usinens. Trois générations de secrétaires de mairie et une même passion du service public",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/trois-generations-de-secretaires-de-mairie-au-service-des-habitants",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-26T13:43:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Usinens : vie municipale",
-    "origine": "regles"
-   },
-   "fait": "Trois générations de secrétaires de mairie et une même passion du service public",
-   "accroche": "Trois générations de secrétaires de mairie et une même passion du service public",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-26T13:36:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Drôme. Les arrêtés “anti-mendicité” et contre l’ivresse sur la voie publique questionnent l'opposition à Valence",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/les-arretes-anti-mendicite-et-contre-l-ivresse-sur-la-voie-publique-questionnent-l-opposition-a-valence",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-26T13:36:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Drôme : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Les arrêtés “anti-mendicité” et contre l’ivresse sur la voie publique questionnent l'opposition à Valence",
-   "accroche": "Les arrêtés “anti-mendicité” et contre l’ivresse sur la voie publique questionnent l'opposition à Valence",
-   "rubrique": "Politique"
+   "fait": "Une motion pour la fonction publique au conseil municipal",
+   "accroche": "Une motion pour la fonction publique au conseil municipal",
+   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -2526,6 +2430,35 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Dernières Nouvelles d'Alsace"
+   ],
+   "derniere": "2026-12-26T13:14:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Pays de Barr. Attributions de compensation aux communes : les montants validés",
+     "url": "https://www.dna.fr/politique/2026/12/26/attributions-de-compensation-aux-communes-les-montants-valides",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-26T13:14:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Pays de Barr : vie municipale",
+    "origine": "regles"
+   },
+   "fait": "Attributions de compensation aux communes : les montants validés",
+   "accroche": "Attributions de compensation aux communes : les montants validés",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Mediapart"
    ],
    "derniere": "2026-12-26T13:01:31.000Z",
@@ -2544,7 +2477,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Sociale",
+    "titre": "Sociaux",
     "origine": "dossier"
    },
    "rubrique": "Politique"
@@ -2738,7 +2671,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Sociale",
+    "titre": "Sociaux",
     "origine": "dossier"
    },
    "fait": "Présidentielle 2027 : «Renouveler le contrat social» sera l'enjeu du scrutin",
@@ -2773,6 +2706,35 @@
    },
    "fait": "L’abattoir parmi les projets qui vont bénéficier d’aides importantes de la Région",
    "accroche": "L’abattoir parmi les projets qui vont bénéficier d’aides importantes de la Région",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Dernières Nouvelles d'Alsace"
+   ],
+   "derniere": "2026-12-26T11:30:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Battenheim. Le maire en exercice, Maurice Guth, est décédé à 74 ans",
+     "url": "https://www.dna.fr/societe/2026/12/26/le-maire-maurice-guth-est-decede",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-26T11:30:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Battenheim : vie municipale",
+    "origine": "regles"
+   },
+   "fait": "Le maire en exercice, Maurice Guth, est décédé à 74 ans",
+   "accroche": "Le maire en exercice, Maurice Guth, est décédé à 74 ans",
    "rubrique": "Politique"
   },
   {
@@ -3127,7 +3089,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Sociale",
+    "titre": "Sociaux",
     "origine": "dossier"
    },
    "rubrique": "Politique"
@@ -3312,7 +3274,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Sociale",
+    "titre": "Sociaux",
     "origine": "dossier"
    },
    "rubrique": "Politique"
@@ -3492,29 +3454,30 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
+    "Dernières Nouvelles d'Alsace"
    ],
-   "derniere": "2026-12-26T07:17:00.000Z",
+   "derniere": "2026-12-26T07:08:00.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
-    "theme": "politique",
-    "vignette": null
+    "theme": "election",
+    "vignette": "election"
    },
    "articles": [
     {
-     "titre": "Le point de vue . « Laissez-nous travailler ! » : l'appel des artisans du bâtiment",
-     "url": "https://www.ledauphine.com/societe/2026/12/26/laissez-nous-travailler-l-appel-des-artisans-du-batiment",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-26T07:17:00.000Z"
+     "titre": "Schiltigheim. Avenir du site Heineken : ce qui est attendu de la nouvelle commission extra-municipale",
+     "url": "https://www.dna.fr/culture-loisirs/2026/12/26/elus-et-associations-reunis-dans-une-commission-pour-suivre-le-dossier-heineken",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-26T07:08:00.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Schiltigheim : vie municipale",
+    "origine": "regles"
    },
-   "rubrique": "Politique"
+   "fait": "Ce qui est attendu de la nouvelle commission extra-municipale",
+   "accroche": "Ce qui est attendu de la nouvelle commission extra-municipale",
+   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -3539,6 +3502,34 @@
    ],
    "titrePropre": {
     "titre": "Le Boléro de Ravel : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Dernières Nouvelles d'Alsace"
+   ],
+   "derniere": "2026-12-26T06:30:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Vallée de Kaysersberg. Rétrospective 2026 : Stoll de retour, un film indonésien... l’année dans le rétro",
+     "url": "https://www.dna.fr/economie/2026/12/26/retrospective-2026-stoll-de-retour-un-film-indonesien-l-annee-dans-le-retro",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-26T06:30:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Vallée de Kaysersberg : actualité locale",
     "origine": "regles",
     "generique": true
    },
@@ -3598,7 +3589,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Sociale",
+    "titre": "Sociaux",
     "origine": "dossier"
    },
    "rubrique": "Politique"
@@ -3796,58 +3787,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-26T05:05:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "François Hollande",
-      "photo": "photos/deputes/PA1654.jpg",
-      "photoHd": "photos/deputes/hd/PA1654.jpg",
-      "parti": "SOC",
-      "lien": "#depute-PA1654",
-      "credit": "Assemblée nationale"
-     },
-     {
-      "nom": "Teddy Riner",
-      "photo": "photos/personnalites/teddy-riner.jpg",
-      "photoHd": "photos/personnalites/hd/teddy-riner.jpg",
-      "parti": "SE",
-      "credit": "Georges Biard, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Billet. Riner, Hollande, Villepin et les autres, c'est le moment de faire le point",
-     "url": "https://www.ledauphine.com/politique/2026/12/26/le-moment-de-faire-le-point",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-26T05:05:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Billet d'humeur : regard sur l'actualité du jour",
-    "origine": "regles"
-   },
-   "fait": "Riner, Hollande, Villepin et les autres, c'est le moment de faire le point",
-   "accroche": "Riner, Hollande, Villepin et les autres, c'est le moment de faire le point",
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "François Hollande : député SOC (Corrèze)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Le Monde"
    ],
    "derniere": "2026-12-26T05:00:08.000Z",
@@ -4006,7 +3945,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Sociale",
+    "titre": "Sociaux",
     "origine": "dossier"
    },
    "rubrique": "Politique"
@@ -4067,33 +4006,6 @@
     "origine": "dossier"
    },
    "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-25T21:28:40.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Ucel. Salles communales, aménagement et acquisition au menu du conseil",
-     "url": "https://www.ledauphine.com/politique/2026/12/25/salles-communales-amenagement-et-acquisition-au-menu-du-conseil",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-25T21:28:40.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Ucel : projet d'aménagement",
-    "origine": "regles"
-   },
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -4267,33 +4179,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-25T18:57:29.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Chamaret. Vœux de la municipalité aux habitants",
-     "url": "https://www.ledauphine.com/politique/2026/12/25/voeux-de-la-municipalite-aux-habitants",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-25T18:57:29.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Municipal",
-    "origine": "dossier"
-   },
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Europe 1"
    ],
    "derniere": "2026-12-25T18:56:00.000Z",
@@ -4368,9 +4253,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Conseil municipal : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Municipal",
+    "origine": "dossier"
    },
    "rubrique": "Élysée 2027"
   },
@@ -4425,8 +4309,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Grazac : projet d'aménagement",
-    "origine": "regles"
+    "titre": "Municipal",
+    "origine": "dossier"
    },
    "fait": "Le projet de terrain de football synthétique ne fait pas l’unanimité",
    "accroche": "Le projet de terrain de football synthétique ne fait pas l’unanimité",
@@ -4459,6 +4343,164 @@
    },
    "fait": "Le sous-préfet a visité la commune et s’est rendu dans les commerces",
    "accroche": "Le sous-préfet a visité la commune et s’est rendu dans les commerces",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-25T18:40:14.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "GDR"
+    ],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Élection présidentielle, colère sociale: \"La vie démocratique passe aussi par les mobilisations\", explique Guillaume Roubaud-Quashie, porte-parole du PCF",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-colere-sociale-la-vie-democratique-passe-aussi-par-les-mobilisations-explique-guillaume-roubaud-quashie-porte-parole-du-pcf_VN-202612250265.html",
+     "media": "BFMTV",
+     "date": "2026-12-25T18:40:14.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Sociaux",
+    "origine": "dossier"
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-25T18:27:15.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marc Ferracci",
+      "photo": "photos/deputes/PA795884.jpg",
+      "photoHd": "photos/deputes/hd/PA795884.jpg",
+      "parti": "EPR",
+      "lien": "#depute-PA795884",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Élection présidentielle, candidats: \"Il faut qu'un tri se fasse\", estime Marc Ferracci, député EPR",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-election-presidentielle-candidats-il-faut-qu-un-tri-se-fasse-estime-marc-ferracci-depute-epr_VN-202612250264.html",
+     "media": "BFMTV",
+     "date": "2026-12-25T18:27:15.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Marc Ferracci : déclaration sur la présidentielle de 2027",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Marc Ferracci : député EPR (Français établis hors de France)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Monde"
+   ],
+   "derniere": "2026-12-25T18:11:54.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
+     "media": "Le Monde",
+     "date": "2026-12-25T18:11:54.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Présidentielle 2027 : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Budget"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2026-12-25T18:03:42.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Andelnans. Le conseil municipal autorise 77 000 € d'investissements avant le vote du budget 2027",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/25/le-conseil-municipal-autorise-77-000-d-investissements-avant-le-vote-du-budget-2027",
+     "media": "L'Est républicain",
+     "date": "2026-12-25T18:03:42.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Municipal",
+    "origine": "dossier"
+   },
+   "fait": "Le conseil municipal autorise 77 000 € d'investissements avant le vote du budget 2027",
+   "accroche": "Le conseil municipal autorise 77 000 € d'investissements avant le vote du budget 2027",
+   "rubrique": "Budget"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Monde"
+   ],
+   "derniere": "2026-12-25T18:00:06.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Ladislas Vergne, maire de Chartres : « Seule une action publique forte peut faire contrepoids à la loi du marché »",
+     "url": "https://www.lemonde.fr/idees/article/2026/12/25/ladislas-vergne-maire-de-chartres-seule-une-action-publique-forte-peut-faire-contrepoids-a-la-loi-du-marche_6825297_3232.html",
+     "media": "Le Monde",
+     "date": "2026-12-25T18:00:06.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Vie locale : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
    "rubrique": "Politique"
   }
  ]
