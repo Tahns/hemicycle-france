@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-26T05:01:11.178Z",
+ "lastUpdated": "2026-12-26T05:05:40.441Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -1318,12 +1318,20 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "RFI",
-    "Nice-Matin"
+    "L'Obs",
+    "RFI"
    ],
-   "derniere": "2026-12-22T13:40:33.000Z",
+   "derniere": "2026-12-22T14:13:03.000Z",
    "illustration": {
-    "personnes": [],
+    "personnes": [
+     {
+      "nom": "Raphaël Glucksmann",
+      "photo": "photos/personnalites/raphael-glucksmann.jpg",
+      "photoHd": "photos/personnalites/hd/raphael-glucksmann.jpg",
+      "parti": "PP",
+      "credit": "Librairie Mollat, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
     "partis": [
      "LFI",
      "ECO"
@@ -1333,25 +1341,25 @@
    },
    "articles": [
     {
+     "titre": "Amine Kessaci annonce son soutien à Raphaël Glucksmann après avoir quitté Les Ecologistes",
+     "url": "https://www.nouvelobs.com/politique/20261222.OBS285571/amine-kessaci-annonce-son-soutien-a-raphael-glucksmann-apres-avoir-quitte-les-ecologistes.html",
+     "media": "L'Obs",
+     "date": "2026-12-22T14:13:03.000Z"
+    },
+    {
      "titre": "France: Amine Kessaci quitte totalement le parti des Écologistes, en désaccord avec l'alliance avec LFI",
      "url": "https://www.rfi.fr/fr/france/20261222-france-amine-kessaci-quitte-totalement-le-parti-des-%C3%A9cologistes-en-d%C3%A9saccord-avec-l-alliance-avec-lfi",
      "media": "RFI",
      "date": "2026-12-22T13:40:33.000Z"
-    },
-    {
-     "titre": "« Jamais je ne pourrai militer pour La France insoumise » : Amine Kessaci quitte totalement Les Écologistes",
-     "url": "https://www.nicematin.com/societe/jamais-je-ne-pourrai-militer-pour-la-france-insoumise-amine-kessaci-quitte-totalement-les-ecologistes-10779189",
-     "media": "Nice-Matin",
-     "date": "2026-12-22T09:38:09.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Quitte totalement",
-    "origine": "recoupement"
+    "titre": "Écologistes : annonces sur l'environnement",
+    "origine": "regles"
    },
-   "fait": "Amine Kessaci quitte totalement le parti des Écologistes, en désaccord avec l'alliance avec La France insoumise",
-   "accroche": "Amine Kessaci quitte totalement le parti des Écologistes, en désaccord avec l'alliance avec La France insoumise",
-   "essentiel": "Amine Kessaci quitte totalement le parti des Écologistes, en désaccord avec l'alliance avec La France insoumise. Deux médias en parlent : RFI et Nice-Matin.",
+   "fait": "Amine Kessaci quitte totalement le parti des Écologistes",
+   "accroche": "Amine Kessaci quitte totalement le parti des Écologistes",
+   "essentiel": "Amine Kessaci quitte totalement le parti des Écologistes, en désaccord avec l'alliance avec La France insoumise. Amine Kessaci annonce son soutien à Raphaël Glucksmann après avoir quitté Les Ecologistes. Deux médias en parlent : L'Obs et RFI.",
    "rubrique": "Politique"
   },
   {
@@ -1559,6 +1567,55 @@
    "fait": "Au lendemain de son entretien à l'Élysée",
    "accroche": "Au lendemain de son entretien à l'Élysée",
    "rubrique": "Gouvernement"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Monde"
+   ],
+   "derniere": "2026-12-26T05:00:15.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027 : l’avenir incertain d’Ambroise de Rancourt, artisan de la « normalisation » de Marine Le Pen",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/26/presidentielle-2027-l-avenir-incertain-d-ambroise-de-rancourt-artisan-de-la-normalisation-de-marine-le-pen_6825464_823448.html",
+     "media": "Le Monde",
+     "date": "2026-12-26T05:00:15.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Marine Le Pen : ce qu'il faut savoir sur la présidentielle de 2027",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 15-17 décembre 2026, 2 059 personnes, marge d'erreur ±2,2 pts) : Pen 31–32 %",
+     "source": "Commission des sondages (notice Harris)"
+    },
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -4439,33 +4496,6 @@
      "source": "Assemblée nationale (agenda officiel)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Obs"
-   ],
-   "derniere": "2026-12-25T11:39:13.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "gouvernement",
-    "vignette": "elysee"
-   },
-   "articles": [
-    {
-     "titre": "Test. Quel(le) président(e) sommeille en vous ? Vingt questions pour cerner votre profil élyséen",
-     "url": "https://www.nouvelobs.com/les-jeux-de-l-obs/20261225.OBS303925/test-quel-le-president-e-sommeille-en-vous-vingt-questions-pour-cerner-votre-profil-elyseen.html",
-     "media": "L'Obs",
-     "date": "2026-12-25T11:39:13.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Test : action du gouvernement",
-    "origine": "regles"
-   },
-   "rubrique": "Gouvernement"
   }
  ]
 }
