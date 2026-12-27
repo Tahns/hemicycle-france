@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-12-27T22:01:14.621Z",
+ "lastUpdated": "2026-12-27T22:05:41.618Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
    "nom": "franceinfo",
    "site": "https://www.francetvinfo.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Monde",
@@ -45,12 +45,12 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "RFI",
    "site": "https://www.rfi.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "L'Express",
@@ -169,14 +169,16 @@
     "20 Minutes",
     "Sud Ouest",
     "L'Obs",
+    "RFI",
     "L'Humanité",
+    "France 24",
     "Nice-Matin",
     "Le JDD",
     "Libération",
     "L'Express",
     "Le Monde"
    ],
-   "mediasDistincts": 12,
+   "mediasDistincts": 13,
    "sources": [
     "La Dépêche",
     "EBRA",
@@ -185,13 +187,14 @@
     "20 Minutes",
     "Sud Ouest",
     "L'Obs",
+    "France Médias Monde",
     "L'Humanité",
     "Nice-Matin",
     "Libération",
     "L'Express",
     "Le Monde"
    ],
-   "nb": 58,
+   "nb": 60,
    "derniere": "2026-12-27T21:31:57.000Z",
    "articles": [
     {
@@ -255,10 +258,22 @@
      "date": "2026-12-27T17:00:08.000Z"
     },
     {
+     "media": "RFI",
+     "titre": "Présidentielle 2027: Teddy Riner tente de relancer sa candidature avec un premier meeting en Guadeloupe",
+     "url": "https://www.rfi.fr/fr/france/20261227-pr%C3%A9sidentielle-2027-teddy-riner-tente-de-relancer-sa-candidature-avec-un-premier-meeting-en-guadeloupe",
+     "date": "2026-12-27T13:52:27.000Z"
+    },
+    {
      "media": "L'Humanité",
      "titre": "« Quand on veut, on peut » : en Guadeloupe, Teddy Riner tente de sauver une candidature à la dérive",
      "url": "https://www.humanite.fr/politique/election-presidentielle/quand-on-veut-on-peut-en-guadeloupe-teddy-riner-tente-de-sauver-une-candidature-a-la-derive",
      "date": "2026-12-27T11:49:38.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "En Guadeloupe, Teddy Riner tente de relancer sa campagne lors d'un premier meeting",
+     "url": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
+     "date": "2026-12-27T10:30:57.000Z"
     },
     {
      "media": "Nice-Matin",
@@ -686,6 +701,79 @@
    ]
   },
   {
+   "medias": 5,
+   "mediasDistincts": 4,
+   "sources": [
+    "20 Minutes",
+    "France Médias Monde",
+    "L'Humanité",
+    "Le Monde"
+   ],
+   "derniere": "2026-12-27T19:18:54.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Teddy Riner",
+      "photo": "photos/personnalites/teddy-riner.jpg",
+      "photoHd": "photos/personnalites/hd/teddy-riner.jpg",
+      "parti": "SE",
+      "credit": "Georges Biard, CC BY-SA 3.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027: Teddy Riner tente de relancer sa candidature avec un premier meeting en Guadeloupe",
+     "url": "https://www.rfi.fr/fr/france/20261227-pr%C3%A9sidentielle-2027-teddy-riner-tente-de-relancer-sa-candidature-avec-un-premier-meeting-en-guadeloupe",
+     "media": "RFI",
+     "date": "2026-12-27T13:52:27.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027 : Mélenchon contre Trump, Riner tente de relancer sa campagne",
+     "url": "https://www.20minutes.fr/politique/4272217-20261227-presidentielle-2027-melenchon-contre-trump-riner-tente-relancer-campagne?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-27T19:18:54.000Z"
+    },
+    {
+     "titre": "« Quand on veut, on peut » : en Guadeloupe, Teddy Riner tente de sauver une candidature à la dérive",
+     "url": "https://www.humanite.fr/politique/election-presidentielle/quand-on-veut-on-peut-en-guadeloupe-teddy-riner-tente-de-sauver-une-candidature-a-la-derive",
+     "media": "L'Humanité",
+     "date": "2026-12-27T11:49:38.000Z"
+    },
+    {
+     "titre": "En Guadeloupe, Teddy Riner tente de relancer sa campagne lors d'un premier meeting",
+     "url": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
+     "media": "France 24",
+     "date": "2026-12-27T10:30:57.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027 : Teddy Riner en Guadeloupe pour relancer sa campagne",
+     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/27/presidentielle-2027-teddy-riner-en-guadeloupe-pour-relancer-sa-campagne_6825757_6205049.html",
+     "media": "Le Monde",
+     "date": "2026-12-27T05:55:29.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Teddy Riner : ce qu'il faut savoir sur la présidentielle de 2027",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Pour la présidentielle 2027, Teddy Riner tente de relancer sa candidature avec un premier meeting en Guadeloupe",
+   "accroche": "Pour la présidentielle 2027, Teddy Riner tente de relancer sa candidature avec un premier meeting en Guadeloupe",
+   "essentiel": "Pour la présidentielle 2027, Teddy Riner tente de relancer sa candidature avec un premier meeting en Guadeloupe. Mélenchon contre Trump, Riner tente de relancer sa campagne. Cinq médias en parlent : RFI, 20 Minutes, L'Humanité, France 24 et Le Monde.",
+   "rubrique": "Élysée 2027",
+   "contexte": [
+    {
+     "type": "sondage",
+     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 15-17 décembre 2026, 2 059 personnes, marge d'erreur ±2,2 pts) : Riner 1 %",
+     "source": "Commission des sondages (notice Harris)"
+    }
+   ]
+  },
+  {
    "medias": 4,
    "mediasDistincts": 4,
    "sources": [
@@ -763,12 +851,12 @@
    "medias": 4,
    "mediasDistincts": 4,
    "sources": [
-    "Le JDD",
+    "RFI",
     "Le Monde",
     "20 Minutes",
     "BFMTV"
    ],
-   "derniere": "2026-12-26T10:47:30.000Z",
+   "derniere": "2026-12-25T21:06:13.000Z",
    "illustration": {
     "personnes": [
      {
@@ -781,21 +869,21 @@
      }
     ],
     "partis": [],
-    "theme": "politique",
-    "vignette": null
+    "theme": "election",
+    "vignette": "election"
    },
    "articles": [
     {
-     "titre": "« Retour pour un meilleur futur »… Et si la vidéo de vœux de François Hollande était un clip de campagne ?",
-     "url": "https://www.20minutes.fr/politique/4272098-20261225-retour-meilleur-futur-si-video-voeux-francois-hollande-clip-campagne?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-25T13:03:56.000Z"
+     "titre": "\"Retour pour un meilleur futur\": l'énigmatique vidéo de voeux de François Hollande",
+     "url": "https://www.bfmtv.com/politique/parti-socialiste/retour-pour-un-meilleur-futur-l-enigmatique-video-de-voeux-de-francois-hollande_AV-202612250129.html",
+     "media": "BFMTV",
+     "date": "2026-12-25T08:37:05.000Z"
     },
     {
-     "titre": "«Retour pour un meilleur futur» : François Hollande se pose en sauveur de la France dans une parodie de la célèbre saga",
-     "url": "https://www.lejdd.fr/politique/retour-pour-un-meilleur-futur-francois-hollande-se-pose-en-sauveur-de-la-france-dans-une-parodie-de-la-celebre-saga-192201",
-     "media": "Le JDD",
-     "date": "2026-12-26T10:47:30.000Z"
+     "titre": "«Retour pour un meilleur futur»: à quatre mois de la présidentielle, François Hollande relaye une vidéo énigmatique",
+     "url": "https://www.rfi.fr/fr/france/20261225-retour-pour-un-meilleur-futur-%C3%A0-quatre-mois-de-la-pr%C3%A9sidentielle-fran%C3%A7ois-hollande-relaye-une-vid%C3%A9o-%C3%A9nigmatique",
+     "media": "RFI",
+     "date": "2026-12-25T21:06:13.000Z"
     },
     {
      "titre": "« Retour pour un meilleur futur » : l’étrange clip relayé par François Hollande où il apparaît comme le sauveur de la France",
@@ -804,10 +892,10 @@
      "date": "2026-12-25T13:33:45.000Z"
     },
     {
-     "titre": "\"Retour pour un meilleur futur\": l'énigmatique vidéo de voeux de François Hollande",
-     "url": "https://www.bfmtv.com/politique/parti-socialiste/retour-pour-un-meilleur-futur-l-enigmatique-video-de-voeux-de-francois-hollande_AV-202612250129.html",
-     "media": "BFMTV",
-     "date": "2026-12-25T08:37:05.000Z"
+     "titre": "« Retour pour un meilleur futur »… Et si la vidéo de vœux de François Hollande était un clip de campagne ?",
+     "url": "https://www.20minutes.fr/politique/4272098-20261225-retour-meilleur-futur-si-video-voeux-francois-hollande-clip-campagne?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-25T13:03:56.000Z"
     }
    ],
    "titrePropre": {
@@ -815,10 +903,10 @@
     "origine": "regles",
     "generique": true
    },
-   "fait": "L’étrange clip relayé par François Hollande où il apparaît comme le sauveur de la France",
-   "accroche": "L’étrange clip relayé par François Hollande où il apparaît comme le sauveur de la France",
-   "essentiel": "L’étrange clip relayé par François Hollande où il apparaît comme le sauveur de la France. Quatre médias en parlent : 20 Minutes, Le JDD, Le Monde et BFMTV.",
-   "rubrique": "Politique",
+   "fait": "À quatre mois de la présidentielle, François Hollande relaye une vidéo énigmatique",
+   "accroche": "À quatre mois de la présidentielle, François Hollande relaye une vidéo énigmatique",
+   "essentiel": "À quatre mois de la présidentielle, François Hollande relaye une vidéo énigmatique. Quatre médias en parlent : BFMTV, RFI, Le Monde et 20 Minutes.",
+   "rubrique": "Élysée 2027",
    "contexte": [
     {
      "type": "personnes",
@@ -886,6 +974,84 @@
      "source": "Assemblée nationale (open data)"
     }
    ]
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 2,
+   "sources": [
+    "Le Monde",
+    "France Médias Monde"
+   ],
+   "derniere": "2026-12-27T18:09:48.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html",
+     "media": "Le Monde",
+     "date": "2026-12-27T18:09:48.000Z"
+    },
+    {
+     "titre": "\"C'est une page qui se tourne\" : le BHV, emblématique grand magasin parisien, ferme pour de bon",
+     "url": "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon",
+     "media": "France 24",
+     "date": "2026-12-27T11:17:54.000Z"
+    },
+    {
+     "titre": "France: le BHV, emblématique grand magasin de Paris, ferme définitivement ses portes",
+     "url": "https://www.rfi.fr/fr/france/20261227-france-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-d%C3%A9finitivement-ses-portes",
+     "media": "RFI",
+     "date": "2026-12-27T08:54:58.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Emblématique grand magasin",
+    "origine": "recoupement"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "France Inter",
+    "Le JDD"
+   ],
+   "derniere": "2026-12-27T18:22:40.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "les sondages font-ils l'élection ?",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/le-telephone-sonne/le-18-20-le-telephone-sonne-du-dimanche-27-decembre-2026-7837405",
+     "media": "France Inter",
+     "date": "2026-12-27T18:22:40.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027 : comment les sondages font et défont les candidatures",
+     "url": "https://www.lejdd.fr/politique/presidentielle-2027-comment-les-sondages-font-et-defont-les-candidatures-192318",
+     "media": "Le JDD",
+     "date": "2026-12-27T07:54:04.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Élections : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "accroche": "Présidentielle 2027 : comment les sondages font et défont les candidatures",
+   "essentiel": "Présidentielle 2027 : comment les sondages font et défont les candidatures. Deux médias en parlent : France Inter et Le JDD.",
+   "fait": "Présidentielle 2027 : comment les sondages font et défont les candidatures",
+   "rubrique": "Élysée 2027"
   },
   {
    "medias": 2,
@@ -1020,6 +1186,158 @@
    "rubrique": "Élysée 2027"
   },
   {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "Libération",
+    "RFI"
+   ],
+   "derniere": "2026-12-25T17:40:56.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Epidémies de grippe et de Covid : oui au vaccin et aux arrêts de travail",
+     "url": "https://www.liberation.fr/societe/sante/epidemies-de-grippe-et-de-covid-oui-au-vaccin-et-aux-arrets-de-travail-20261225_AREYSKIIYZHXPPOPKBCSOIHZQA/",
+     "media": "Libération",
+     "date": "2026-12-25T17:40:56.000Z"
+    },
+    {
+     "titre": "France: pour Noël, les épidémies de grippe, Covid et bronchiolite mettent les urgences sous pression",
+     "url": "https://www.rfi.fr/fr/france/20261224-france-pour-no%C3%ABl-les-%C3%A9pid%C3%A9mies-de-grippe-covid-et-bronchiolite-mettent-les-urgences-sous-pression",
+     "media": "RFI",
+     "date": "2026-12-24T16:07:27.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Épidémies de grippe",
+    "origine": "recoupement"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "France 24",
+    "BFMTV"
+   ],
+   "derniere": "2026-12-25T10:17:27.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Emmanuel Macron presse le président iranien de faire cesser les \"actions hostiles\" contre la France",
+     "url": "https://www.france24.com/fr/france/20261224-emmanuel-macron-presse-le-pr%C3%A9sident-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france",
+     "media": "France 24",
+     "date": "2026-12-24T14:19:50.000Z"
+    },
+    {
+     "titre": "Cyberattaques : Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-cyberattaque-macron-presse-l-iran-de-cesser-les-actions-hostiles-contre-la-france",
+     "media": "France 24",
+     "date": "2026-12-25T10:17:27.000Z"
+    },
+    {
+     "titre": "Emmanuel Macron a demandé au président iranien de cesser les \"actions hostiles\" contre la France",
+     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-a-demande-au-president-iranien-de-cesser-les-actions-hostiles-contre-la-france_AD-202612240372.html",
+     "media": "BFMTV",
+     "date": "2026-12-24T18:55:08.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Contre la France",
+    "origine": "recoupement"
+   },
+   "fait": "Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
+   "accroche": "Macron presse l'Iran de cesser les \"actions hostiles\" contre la France",
+   "essentiel": "Emmanuel Macron presse le président iranien de faire cesser les \"actions hostiles\" contre la France. Deux médias en parlent : France 24 et BFMTV.",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "France Médias Monde"
+   ],
+   "derniere": "2026-12-25T10:33:58.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "France: le traitement Rasonque contre le cancer du pancréas «disponible en janvier»",
+     "url": "https://www.rfi.fr/fr/france/20261225-france-le-traitement-rasonque-contre-le-cancer-du-pancr%C3%A9as-disponible-en-janvier",
+     "media": "RFI",
+     "date": "2026-12-25T10:15:43.000Z"
+    },
+    {
+     "titre": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
+     "media": "France 24",
+     "date": "2026-12-25T10:33:58.000Z"
+    },
+    {
+     "titre": "Un traitement révolutionnaire contre le cancer du pancréas disponible \"dès janvier\"",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-un-traitement-r%C3%A9volutionnaire-contre-le-cancer-du-pancr%C3%A9as-disponible-d%C3%A8s-janvier",
+     "media": "France 24",
+     "date": "2026-12-25T10:32:13.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "RFI"
+   ],
+   "derniere": "2026-12-27T20:37:23.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Journal d'Outre-mer du 28 décembre 2026",
+     "url": "https://www.rfi.fr/fr/podcasts/le-journal-d-outre-mer-la-1%C3%A8re/20261227-journal-d-outre-mer-du-28-d%C3%A9cembre-2026",
+     "media": "RFI",
+     "date": "2026-12-27T20:37:23.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
@@ -1119,6 +1437,34 @@
    },
    "fait": "Teddy Riner peut-il relancer sa campagne ?",
    "accroche": "Teddy Riner peut-il relancer sa campagne ?",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "RFI"
+   ],
+   "derniere": "2026-12-27T19:48:37.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Racisme en France: de Marseille à Trappes, la marche contre les discriminations prend fin",
+     "url": "https://www.rfi.fr/fr/france/20261227-racisme-en-france-de-marseille-%C3%A0-trappes-la-marche-contre-les-discriminations-prend-fin",
+     "media": "RFI",
+     "date": "2026-12-27T19:48:37.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Racisme en France : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
    "rubrique": "Politique"
   },
   {
@@ -1315,58 +1661,6 @@
    "fait": "La ville va réaliser un atlas de la biodiversité communale",
    "accroche": "La ville va réaliser un atlas de la biodiversité communale",
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "20 Minutes"
-   ],
-   "derniere": "2026-12-27T19:18:54.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Teddy Riner",
-      "photo": "photos/personnalites/teddy-riner.jpg",
-      "photoHd": "photos/personnalites/hd/teddy-riner.jpg",
-      "parti": "SE",
-      "credit": "Georges Biard, CC BY-SA 3.0, Wikimedia Commons"
-     },
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : Mélenchon contre Trump, Riner tente de relancer sa campagne",
-     "url": "https://www.20minutes.fr/politique/4272217-20261227-presidentielle-2027-melenchon-contre-trump-riner-tente-relancer-campagne?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-27T19:18:54.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Présidentielle 2027 : Jean-Luc Mélenchon (La France insoumise)",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Pour la présidentielle 2027, Mélenchon contre Trump, Riner tente de relancer sa campagne",
-   "accroche": "Pour la présidentielle 2027, Mélenchon contre Trump, Riner tente de relancer sa campagne",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 15-17 décembre 2026, 2 059 personnes, marge d'erreur ±2,2 pts) : Riner 1 %, Mélenchon 18–19 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
   },
   {
    "medias": 1,
@@ -1619,34 +1913,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "France Inter"
-   ],
-   "derniere": "2026-12-27T18:22:40.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "les sondages font-ils l'élection ?",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/le-telephone-sonne/le-18-20-le-telephone-sonne-du-dimanche-27-decembre-2026-7837405",
-     "media": "France Inter",
-     "date": "2026-12-27T18:22:40.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Vie locale : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Le Dauphiné libéré"
    ],
    "derniere": "2026-12-27T18:22:00.000Z",
@@ -1696,34 +1962,6 @@
     "origine": "regles"
    },
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Monde"
-   ],
-   "derniere": "2026-12-27T18:09:48.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html",
-     "media": "Le Monde",
-     "date": "2026-12-27T18:09:48.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2800,6 +3038,34 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "France 24"
+   ],
+   "derniere": "2026-12-27T15:29:20.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "France : une marche Marseille-Trappes de 800km en hommage à Pengo Bossio Wangi",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20261227-france-une-marche-marseille-trappes-de-800km-en-hommage-%C3%A0-pengo-bossio-wangi",
+     "media": "France 24",
+     "date": "2026-12-27T15:29:20.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Le Progrès"
    ],
    "derniere": "2026-12-27T15:23:00.000Z",
@@ -3529,51 +3795,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "L'Humanité"
-   ],
-   "derniere": "2026-12-27T11:49:38.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Teddy Riner",
-      "photo": "photos/personnalites/teddy-riner.jpg",
-      "photoHd": "photos/personnalites/hd/teddy-riner.jpg",
-      "parti": "SE",
-      "credit": "Georges Biard, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "« Quand on veut, on peut » : en Guadeloupe, Teddy Riner tente de sauver une candidature à la dérive",
-     "url": "https://www.humanite.fr/politique/election-presidentielle/quand-on-veut-on-peut-en-guadeloupe-teddy-riner-tente-de-sauver-une-candidature-a-la-derive",
-     "media": "L'Humanité",
-     "date": "2026-12-27T11:49:38.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Teddy Riner : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Teddy Riner tente de sauver une candidature à la dérive",
-   "accroche": "Teddy Riner tente de sauver une candidature à la dérive",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 15-17 décembre 2026, 2 059 personnes, marge d'erreur ±2,2 pts) : Riner 1 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Sud Ouest"
    ],
    "derniere": "2026-12-27T11:41:24.000Z",
@@ -3722,6 +3943,34 @@
    ],
    "titrePropre": {
     "titre": "Teddy Riner : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "France 24"
+   ],
+   "derniere": "2026-12-27T11:03:50.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "La maison de De Gaulle à Colombey classée monument historique avec l'accord des héritiers",
+     "url": "https://www.france24.com/fr/france/20261227-la-maison-de-de-gaulle-%C3%A0-colombey-class%C3%A9e-monument-historique-avec-l-accord-des-h%C3%A9ritiers",
+     "media": "France 24",
+     "date": "2026-12-27T11:03:50.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
     "origine": "regles",
     "generique": true
    },
@@ -4175,6 +4424,34 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "France 24"
+   ],
+   "derniere": "2026-12-27T08:37:50.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Dix bonnes nouvelles qui nous ont apporté de la joie en 2026",
+     "url": "https://www.france24.com/fr/france/20261227-dix-bonnes-nouvelles-nous-ont-apport%C3%A9-joie-en-2026-retro",
+     "media": "France 24",
+     "date": "2026-12-27T08:37:50.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Dernières Nouvelles d'Alsace"
    ],
    "derniere": "2026-12-27T08:11:00.000Z",
@@ -4220,33 +4497,6 @@
      "url": "https://www.nouvelobs.com/politique/20261227.OBS316250/jean-pierre-chevenement-l-homme-qui-etait-bien-parti-a-quelques-mois-de-la-presidentielle-de-2002.html",
      "media": "L'Obs",
      "date": "2026-12-27T08:00:20.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Présidentielle 2027 : ce que disent les médias",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le JDD"
-   ],
-   "derniere": "2026-12-27T07:54:04.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : comment les sondages font et défont les candidatures",
-     "url": "https://www.lejdd.fr/politique/presidentielle-2027-comment-les-sondages-font-et-defont-les-candidatures-192318",
-     "media": "Le JDD",
-     "date": "2026-12-27T07:54:04.000Z"
     }
    ],
    "titrePropre": {
@@ -4325,255 +4575,6 @@
    "fait": "Pour la présidentielle 2027, Quel candidat pourrait jeter l’éponge en premier ?",
    "accroche": "Pour la présidentielle 2027, Quel candidat pourrait jeter l’éponge en premier ?",
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Nice-Matin"
-   ],
-   "derniere": "2026-12-27T07:30:02.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Philippe Tabarot",
-      "photo": "photos/personnalites/philippe-tabarot.jpg",
-      "photoHd": "photos/personnalites/hd/philippe-tabarot.jpg",
-      "credit": "Nicolas Kovarik / European Union, 2025 / EC - Audiovisual Service, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "« Ne pas monter les transports les uns contre les autres » : l’Azuréen Philippe Tabarot tire un premier bilan de ses deux ans au ministère des Transports",
-     "url": "https://www.nicematin.com/societe/politique/ne-pas-monter-les-transports-les-uns-contre-les-autres-l-azureen-philippe-tabarot-tire-un-premier-bilan-de-ses-deux-ans-au-ministere-des-transports-10781908",
-     "media": "Nice-Matin",
-     "date": "2026-12-27T07:30:02.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Transports",
-    "origine": "dossier"
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Philippe Tabarot : ministre des transports",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-27T07:30:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "securite",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Rhône. Quand Martin Luther King venait semer les graines de la non-violence à Lyon",
-     "url": "https://www.leprogres.fr/magazine-lifestyle/2026/12/27/quand-martin-luther-king-venait-semer-les-graines-de-la-non-violence-a-lyon",
-     "media": "Le Progrès",
-     "date": "2026-12-27T07:30:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Rhône : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Sécurité"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-27T07:15:44.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Teddy Riner",
-      "photo": "photos/personnalites/teddy-riner.jpg",
-      "photoHd": "photos/personnalites/hd/teddy-riner.jpg",
-      "parti": "SE",
-      "credit": "Georges Biard, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027: Teddy Riner a donné son premier meeting de campagne en Guadeloupe",
-     "url": "https://www.bfmtv.com/politique/video-presidentielle-2027-teddy-riner-a-donne-son-premier-meeting-de-campagne-en-guadeloupe_VN-202612270058.html",
-     "media": "BFMTV",
-     "date": "2026-12-27T07:15:44.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Teddy Riner : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Pour la présidentielle 2027, Teddy Riner a donné son premier meeting de campagne en Guadeloupe",
-   "accroche": "Pour la présidentielle 2027, Teddy Riner a donné son premier meeting de campagne en Guadeloupe",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 15-17 décembre 2026, 2 059 personnes, marge d'erreur ±2,2 pts) : Riner 1 %",
-     "source": "Commission des sondages (notice Harris)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-27T07:02:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Strasbourg. Le dessin de la semaine par Yannick Lefrançois : petit marché de Noël parti trop tôt",
-     "url": "https://www.dna.fr/politique/2026/12/27/le-dessin-de-la-semaine-par-yannick-lefrancois-petit-marche-de-noel-parti-trop-tot",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-27T07:02:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Dessin de presse : regard sur l'actualité du jour",
-    "origine": "regles"
-   },
-   "fait": "Le dessin de la semaine par Yannick Lefrançois : petit marché de Noël parti trop tôt",
-   "accroche": "Le dessin de la semaine par Yannick Lefrançois : petit marché de Noël parti trop tôt",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Europe 1"
-   ],
-   "derniere": "2026-12-27T06:46:32.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Favorite des sondages, plus expérimentée... Comment Marine Le Pen aborde la seconde partie de la campagne présidentielle ?",
-     "url": "https://www.europe1.fr/politique/favorite-des-sondages-plus-experimentee-comment-marine-le-pen-aborde-la-seconde-partie-de-la-campagne-presidentielle-1264129?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-27T06:46:32.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Marine Le Pen : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 15-17 décembre 2026, 2 059 personnes, marge d'erreur ±2,2 pts) : Pen 31–32 %",
-     "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Express"
-   ],
-   "derniere": "2026-12-27T06:45:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Jordan Bardella",
-      "photo": "photos/personnalites/jordan-bardella.jpg",
-      "photoHd": "photos/personnalites/hd/jordan-bardella.jpg",
-      "parti": "RN",
-      "credit": "European Union, European Parliament, Wikimedia Commons"
-     },
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : Jordan Bardella, dans l'ombre de la campagne Le Pen",
-     "url": "https://www.lexpress.fr/politique/presidentielle-2027-jordan-bardella-dans-lombre-de-la-campagne-le-pen-Z2UNAARHHFATRGZOUDD7S6S6E4/",
-     "media": "L'Express",
-     "date": "2026-12-27T06:45:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jordan Bardella : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 15-17 décembre 2026, 2 059 personnes, marge d'erreur ±2,2 pts) : Pen 31–32 %",
-     "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Jordan Bardella : président du Rassemblement national · Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Wikipédia (infobox du parti)"
-    }
-   ]
   }
  ]
 }
