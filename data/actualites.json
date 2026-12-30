@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-30T10:45:51.943Z",
+ "lastUpdated": "2026-12-30T10:50:48.716Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -45,7 +45,7 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "RFI",
@@ -85,7 +85,7 @@
   {
    "nom": "Le Dauphiné libéré",
    "site": "https://www.ledauphine.com/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "L'Est républicain",
@@ -154,7 +154,9 @@
    "titre": "Présidentielle",
    "motifs": [
     "présidentielle",
-    "candidats"
+    "candidats",
+    "impossible",
+    "aujourd’hui"
    ],
    "medias": [
     "La Dépêche",
@@ -164,16 +166,19 @@
     "BFMTV",
     "Nice-Matin",
     "Europe 1",
+    "France Inter",
     "Libération",
     "Ouest-France",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
+    "Le Dauphiné libéré",
     "L'Est républicain",
     "Le Monde",
     "RFI",
-    "L'Obs"
+    "L'Obs",
+    "Le Figaro"
    ],
-   "mediasDistincts": 12,
+   "mediasDistincts": 14,
    "sources": [
     "La Dépêche",
     "20 Minutes",
@@ -181,14 +186,16 @@
     "Groupe Bolloré",
     "BFMTV",
     "Nice-Matin",
+    "France Inter",
     "Libération",
     "Ouest-France",
     "EBRA",
     "Le Monde",
     "RFI",
-    "L'Obs"
+    "L'Obs",
+    "Le Figaro"
    ],
-   "nb": 43,
+   "nb": 48,
    "derniere": "2026-12-30T10:36:24.000Z",
    "articles": [
     {
@@ -235,6 +242,12 @@
      "date": "2026-12-30T07:46:00.000Z"
     },
     {
+     "media": "France Inter",
+     "titre": "La page de la macronie se tourne et les langues se délient à la soirée de l'Association de la presse présidentielle",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/la-page-de-la-macronie-se-tourne-et-les-langues-se-delient-a-la-soiree-de-l-association-de-la-presse-presidentielle-4831959",
+     "date": "2026-12-30T07:12:00.000Z"
+    },
+    {
      "media": "Libération",
      "titre": "Campagne présidentielle : face à l’extrême droite, les influenceurs à la rescousse des associations",
      "url": "https://www.liberation.fr/politique/elections/campagne-presidentielle-face-a-lextreme-droite-les-influenceurs-a-la-rescousse-des-associations-20261230_PQTA5R2AL5BEXAE7HSW4NE2THY/",
@@ -256,6 +269,12 @@
      "media": "Dernières Nouvelles d'Alsace",
      "titre": "Présidentielle 2027. « C’est impossible aujourd’hui de faire sans » : l'IA, nouvelle arme de communication politique",
      "url": "https://www.dna.fr/elections/2026/12/30/c-est-impossible-aujourd-hui-de-faire-sans-l-ia-nouvelle-arme-de-communication-politique",
+     "date": "2026-12-30T05:30:00.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Présidentielle 2027. « C’est impossible aujourd’hui de faire sans » : l'IA, nouvelle arme de communication politique",
+     "url": "https://www.ledauphine.com/elections/2026/12/30/c-est-impossible-aujourd-hui-de-faire-sans-l-ia-nouvelle-arme-de-communication-politique",
      "date": "2026-12-30T05:30:00.000Z"
     },
     {
@@ -281,81 +300,60 @@
      "titre": "Ségolène Royal et la présidentielle de 2007 : une campagne, un second tour et une rupture conjugale",
      "url": "https://www.nouvelobs.com/politique/20261229.OBS329184/segolene-royal-et-la-presidentielle-de-2007-une-campagne-un-second-tour-et-une-rupture-conjugale.html",
      "date": "2026-12-29T08:00:12.000Z"
+    },
+    {
+     "media": "Le Figaro",
+     "titre": "Frank Tapiro, le «fou du roi» qui a dopé les campagnes de Mitterrand, Sarkozy, Macron… et aujourd’hui Lisnard",
+     "url": "https://www.lefigaro.fr/politique/frank-tapiro-le-fou-du-roi-qui-a-dope-les-campagnes-de-mitterrand-sarkozy-macron-et-aujourd-hui-lisnard-20261228",
+     "date": "2026-12-28T16:13:58.000Z"
     }
    ]
   },
   {
-   "id": "cyberattaque",
-   "titre": "Cyberattaque",
+   "id": "interdits",
+   "titre": "Interdits",
    "motifs": [
-    "cyberattaque",
-    "législatives"
+    "interdits",
+    "vente"
    ],
    "medias": [
-    "Libération",
-    "RFI",
-    "La Croix",
+    "La Dépêche",
+    "Dernières Nouvelles d'Alsace",
+    "Ouest-France",
+    "Sud Ouest",
+    "Le Progrès",
+    "Le Dauphiné libéré",
+    "L'Est républicain",
     "Le JDD",
-    "Le Monde",
-    "France 24",
-    "Ouest-France",
-    "Sud Ouest",
-    "La Dépêche",
-    "Europe 1",
     "Nice-Matin",
-    "20 Minutes"
+    "Le Monde",
+    "BFMTV"
    ],
-   "mediasDistincts": 10,
+   "mediasDistincts": 8,
    "sources": [
-    "Libération",
-    "France Médias Monde",
-    "La Croix",
-    "Groupe Bolloré",
-    "Le Monde",
+    "La Dépêche",
+    "EBRA",
     "Ouest-France",
     "Sud Ouest",
-    "La Dépêche",
+    "Le JDD",
     "Nice-Matin",
-    "20 Minutes"
+    "Le Monde",
+    "BFMTV"
    ],
-   "nb": 14,
-   "derniere": "2026-12-30T09:25:39.000Z",
+   "nb": 18,
+   "derniere": "2026-12-30T09:01:03.000Z",
    "articles": [
     {
-     "media": "Libération",
-     "titre": "Cyberattaque : le site de l’Assemblée nationale visé, des données personnelles de députés potentiellement dans la nature",
-     "url": "https://www.liberation.fr/politique/le-site-de-lassemblee-nationale-vise-par-une-cyberattaque-quelques-jours-apres-celui-du-fisc-20261230_TQNMMS76YNBXLEQ7VF7ZRQTOKU/",
-     "date": "2026-12-30T09:25:39.000Z"
+     "media": "La Dépêche",
+     "titre": "ENTRETIEN. Protoxyde d'azote : \"Il y a un réel trafic qui s'est créé aux dépens de la santé des jeunes\", alerte Marie-Pierre Vedrenne, ministre déléguée à l'Intérieur",
+     "url": "https://www.ladepeche.fr/2026/12/30/entretien-protoxyde-dazote-il-y-a-un-reel-trafic-qui-sest-cree-aux-depens-de-la-sante-des-jeunes-alerte-marie-pierre-vedrenne-ministre-deleguee-a-13715816.php",
+     "date": "2026-12-30T09:01:03.000Z"
     },
     {
-     "media": "RFI",
-     "titre": "France: le site de l'Assemblée nationale inaccessible après une cyberattaque",
-     "url": "https://www.rfi.fr/fr/france/20261230-france-le-site-de-l-assembl%C3%A9e-nationale-inaccessible-apr%C3%A8s-une-cyberattaque",
-     "date": "2026-12-30T08:28:00.000Z"
-    },
-    {
-     "media": "La Croix",
-     "titre": "Le site de l’Assemblée nationale victime d’une cyberattaque",
-     "url": "https://www.la-croix.com/societe/le-site-de-l-assemblee-nationale-inaccessible-apres-une-cyberattaque-20261230",
-     "date": "2026-12-30T07:56:26.000Z"
-    },
-    {
-     "media": "Le JDD",
-     "titre": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives piratés",
-     "url": "https://www.lejdd.fr/Societe/cyberattaque-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-pirates-192507",
-     "date": "2026-12-30T07:51:43.000Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin",
-     "url": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html",
-     "date": "2026-12-30T07:30:02.000Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Des pirates informatiques frappent les sites de l'Assemblée nationale et des législatives",
-     "url": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s",
-     "date": "2026-12-30T07:28:39.000Z"
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Strasbourg Campagne (1/6). Retour sur 2026 : municipales, vente de Huawei et fin du Mille Club, un début d'année mouvementé",
+     "url": "https://www.dna.fr/faits-divers-justice/2026/12/30/municipales-vente-de-huawei-et-fin-du-mille-club-un-debut-d-annee-mouvemente",
+     "date": "2026-12-30T07:35:00.000Z"
     },
     {
      "media": "Ouest-France",
@@ -364,46 +362,70 @@
      "date": "2026-12-30T07:20:43.000Z"
     },
     {
-     "media": "Sud Ouest",
-     "titre": "Cybersécurité : le site de l’Assemblée nationale débranché après un piratage",
-     "url": "https://www.sudouest.fr/economie/cybersecurite/cybersecurite-le-site-de-l-assemblee-nationale-inaccessible-apres-un-piratage-32061789.php",
-     "date": "2026-12-30T06:57:20.000Z"
-    },
-    {
      "media": "La Dépêche",
      "titre": "Le site Internet de l'Assemblée nationale victime d'une cyberattaque dans la nuit, les documents parlementaires inaccessibles ce mercredi matin",
      "url": "https://www.ladepeche.fr/2026/12/30/le-site-internet-de-lassemblee-nationale-victime-dune-cyberattaque-dans-la-nuit-les-documents-parlementaires-inaccessibles-ce-mercredi-matin-13724866.php",
      "date": "2026-12-30T06:52:21.000Z"
     },
     {
-     "media": "Europe 1",
-     "titre": "Le site de l'Assemblée nationale inaccessible après une cyberattaque",
-     "url": "https://www.europe1.fr/societe/le-site-de-lassemblee-nationale-inaccessible-apres-une-cyberattaque-1265713?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "date": "2026-12-30T06:49:00.000Z"
+     "media": "Sud Ouest",
+     "titre": "Viande interdite d’exportation vers l’UE : le Brésil envisage des mesures de réciprocité",
+     "url": "https://www.sudouest.fr/international/bresil/viande-interdite-d-exportation-vers-l-ue-le-bresil-envisage-des-mesures-de-reciprocite-32061733.php",
+     "date": "2026-12-30T06:26:03.000Z"
+    },
+    {
+     "media": "Le Progrès",
+     "titre": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdits à la vente en Europe",
+     "url": "https://www.leprogres.fr/environnement/2026/12/30/cacao-cafe-soja-les-produits-issus-de-terres-deforestees-desormais-interdit-a-la-vente-en-europe",
+     "date": "2026-12-30T06:12:00.000Z"
+    },
+    {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdits à la vente en Europe",
+     "url": "https://www.dna.fr/environnement/2026/12/30/cacao-cafe-soja-les-produits-issus-de-terres-deforestees-desormais-interdit-a-la-vente-en-europe",
+     "date": "2026-12-30T06:12:00.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdits à la vente en Europe",
+     "url": "https://www.ledauphine.com/environnement/2026/12/30/cacao-cafe-soja-les-produits-issus-de-terres-deforestees-desormais-interdit-a-la-vente-en-europe",
+     "date": "2026-12-30T06:12:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdits à la vente en Europe",
+     "url": "https://www.estrepublicain.fr/environnement/2026/12/30/cacao-cafe-soja-les-produits-issus-de-terres-deforestees-desormais-interdit-a-la-vente-en-europe",
+     "date": "2026-12-30T06:12:00.000Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "« Notre solidarité aux Cubains leur est acquise, face à l’ingérence étrangère comme à la répression intérieure », font savoir les Écologistes lot-et-garonnais",
+     "url": "https://www.sudouest.fr/international/etats-unis/donald-trump/notre-solidarite-aux-cubains-leur-est-acquise-face-a-l-ingerence-etrangere-comme-a-la-repression-interieure-font-savoir-les-ecologistes-lot-et-garonnais-32058483.php",
+     "date": "2026-12-29T19:31:00.000Z"
+    },
+    {
+     "media": "Le JDD",
+     "titre": "Frappes sur Cuba : Knafo dénonce la focalisation de la classe politique française sur le droit international",
+     "url": "https://www.lejdd.fr/politique/frappes-sur-cuba-knafo-denonce-la-focalisation-de-la-classe-politique-francaise-sur-le-droit-international-192483",
+     "date": "2026-12-29T14:53:12.000Z"
     },
     {
      "media": "Nice-Matin",
-     "titre": "Le site de l’Assemblée Nationale victime d’une cyberattaque au cours de la nuit est inaccessible, ce mercredi matin",
-     "url": "https://www.nicematin.com/societe/technologie/le-site-de-l-assemblee-nationale-victime-d-une-cyberattaque-au-cours-de-la-nuit-est-inaccessible-ce-mercredi-matin-10783789",
-     "date": "2026-12-30T06:28:48.000Z"
+     "titre": "« Il faut libérer l’esprit d’initiative ! » : les Entrepreneurs Var interpellent les candidats à la Présidentielle",
+     "url": "https://www.nicematin.com/economie/il-faut-liberer-l-esprit-d-initiative-les-entrepreneurs-var-interpellent-les-candidats-a-la-presidentielle-10776274",
+     "date": "2026-12-29T14:49:00.000Z"
     },
     {
-     "media": "Ouest-France",
-     "titre": "Présidentielle et législatives : jusqu’à quand peut-on s’inscrire sur les listes électorales pour pouvoir voter en 2027 ? On vous répond",
-     "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-et-legislatives-jusqua-quand-peut-on-sinscrire-sur-les-listes-electorales-pour-pouvoir-voter-en-2027-on-vous-repond-a48e6dc8-0368-11f2-a857-f1736a6d7287?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-     "date": "2026-12-30T06:00:30.000Z"
+     "media": "Le Monde",
+     "titre": "Vigipirate : le niveau d’alerte, actuellement intermédiaire « vigilance renforcée », restera inchangé jusqu’à l’élection présidentielle de 2027, annonce Sébastien Lecornu",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html",
+     "date": "2026-12-29T11:07:34.000Z"
     },
     {
-     "media": "20 Minutes",
-     "titre": "Présidentielle 2027 : David Lisnard envisage de démissionner s’il est élu à l’Élysée mais perd les législatives",
-     "url": "https://www.20minutes.fr/politique/4272532-20261229-presidentielle-2027-lisnard-envisage-demissionner-elu-elysee-perd-legislatives?at_medium=display&at_campaign=149",
-     "date": "2026-12-29T09:25:27.000Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "Cyberattaques: en 2026, l'intelligence artificielle a mis le piratage à la portée de tous",
-     "url": "https://www.rfi.fr/fr/france/20261229-cyberattaques-en-2026-l-intelligence-artificielle-a-mis-le-piratage-%C3%A0-la-port%C3%A9e-de-tous",
-     "date": "2026-12-29T03:56:37.000Z"
+     "media": "BFMTV",
+     "titre": "Frappes américaines sur Cuba: Emmanuel Macron dénonce une \"violation du droit international\" et appelle les États-Unis à faire \"preuve de retenue\"",
+     "url": "https://www.bfmtv.com/politique/elysee/frappes-americaines-sur-cuba-emmanuel-macron-denonce-une-violation-du-droit-international-et-appelle-les-etats-unis-a-faire-preuve-de-retenue_AN-202612280287.html",
+     "date": "2026-12-28T12:13:02.000Z"
     }
    ]
   },
@@ -412,44 +434,44 @@
    "titre": "Frappes",
    "motifs": [
     "frappes",
-    "américaines"
+    "américaines",
+    "conflit"
    ],
    "medias": [
+    "L'Est républicain",
     "Le JDD",
-    "France 24",
     "Europe 1",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
-    "L'Est républicain",
+    "Le Dauphiné libéré",
     "La Dépêche",
     "BFMTV",
     "Nice-Matin",
     "Libération"
    ],
-   "mediasDistincts": 7,
+   "mediasDistincts": 6,
    "sources": [
-    "Groupe Bolloré",
-    "France 24",
     "EBRA",
+    "Groupe Bolloré",
     "La Dépêche",
     "BFMTV",
     "Nice-Matin",
     "Libération"
    ],
    "nb": 23,
-   "derniere": "2026-12-30T09:42:17.000Z",
+   "derniere": "2026-12-30T10:30:00.000Z",
    "articles": [
+    {
+     "media": "L'Est républicain",
+     "titre": "Photos. Un conflit social, Samuel Hazard réélu maire, visite d'Emmanuel Macron et d'un ancien président de la République : ces événements qui ont marqué Verdun en 2026",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/30/un-conflit-social-samuel-hazard-reelu-maire-visite-d-emmanuel-macron-et-d-un-ancien-president-de-la-republique-ces-evenements-qui-ont-marque-verdun-en-2026",
+     "date": "2026-12-30T10:30:00.000Z"
+    },
     {
      "media": "Le JDD",
      "titre": "«Une ligne rouge a été franchie» : Teddy Riner s'insurge contre les frappes américaines sur Cuba",
      "url": "https://www.lejdd.fr/politique/une-ligne-rouge-a-ete-franchie-teddy-riner-sinsurge-contre-les-frappes-americaines-sur-cuba-192513",
      "date": "2026-12-30T09:42:17.000Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Des pirates informatiques frappent les sites de l'Assemblée nationale et des législatives",
-     "url": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s",
-     "date": "2026-12-30T07:28:39.000Z"
     },
     {
      "media": "Europe 1",
@@ -470,10 +492,22 @@
      "date": "2026-12-30T05:31:00.000Z"
     },
     {
+     "media": "Le Dauphiné libéré",
+     "titre": "Conflit. Les Etats-Unis ont entamé des négociations avec Cuba après les frappes, affirme Donald Trump",
+     "url": "https://www.ledauphine.com/defense-guerre-conflit/2026/12/30/les-etats-unis-ont-entame-des-negociations-avec-cuba-apres-les-frappes-affirme-donald-trump",
+     "date": "2026-12-30T05:31:00.000Z"
+    },
+    {
      "media": "L'Est républicain",
      "titre": "Conflit. Les Etats-Unis ont entamé des négociations avec Cuba après les frappes, affirme Donald Trump",
      "url": "https://www.estrepublicain.fr/defense-guerre-conflit/2026/12/30/les-etats-unis-ont-entame-des-negociations-avec-cuba-apres-les-frappes-affirme-donald-trump",
      "date": "2026-12-30T05:31:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Rétrospective. Politique, environnement, conflits... : revivez l'année 2026 en douze dessins",
+     "url": "https://www.estrepublicain.fr/actualite/2026/12/30/politique-environnement-conflits-revivez-l-annee-2026-en-douze-dessins",
+     "date": "2026-12-30T05:15:00.000Z"
     },
     {
      "media": "La Dépêche",
@@ -505,19 +539,6 @@
      "titre": "« Maintenant que les bombes sont tombées, déplorer ne suffit plus » : des députés de gauche demandent au gouvernement de s’expliquer devant le Parlement après les frappes américaines sur Cuba",
      "url": "https://www.nicematin.com/societe/conflits/maintenant-que-les-bombes-sont-tombees-deplorer-ne-suffit-plus-des-deputes-de-gauche-demandent-au-gouvernement-de-s-expliquer-devant-le-parlement-apres-les-frappes-americaines-sur-cuba-10783554",
      "date": "2026-12-29T11:27:17.000Z"
-    },
-    {
-     "media": "Europe 1",
-     "titre": "Frappes américaines à Cuba : « Plus personne n'écoute Emmanuel Macron », déplore Eric Naulleau",
-     "url": "https://www.europe1.fr/politique/frappes-americaines-a-cuba-plus-personne-necoute-emmanuel-macron-deplore-eric-naulleau-1265176?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "date": "2026-12-29T10:58:00.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Frappes américaines à Cuba: \"Nous attendons une condamnation claire et ferme\" d'Emmanuel Macron, explique Charlotte Balavoine (PCF)",
-     "url": "https://www.bfmtv.com/politique/video-frappes-americaines-a-cuba-nous-attendons-une-condamnation-claire-et-ferme-d-emmanuel-macron-explique-charlotte-balavoine-pcf_VN-202612290219.html",
-     "date": "2026-12-29T10:14:28.000Z",
-     "video": true
     },
     {
      "media": "Libération",
@@ -586,8 +607,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Cyberattaque",
-    "origine": "dossier"
+    "titre": "Numérique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "fait": "Le site de l’Assemblée Nationale victime d’une cyberattaque au cours de la nuit est inaccessible",
    "accroche": "Le site de l’Assemblée Nationale victime d’une cyberattaque au cours de la nuit est inaccessible",
@@ -595,11 +617,11 @@
    "rubrique": "Élysée 2027"
   },
   {
-   "medias": 4,
+   "medias": 3,
    "mediasDistincts": 3,
    "sources": [
     "20 Minutes",
-    "France Médias Monde",
+    "RFI",
     "L'Obs"
    ],
    "derniere": "2026-12-27T19:18:54.000Z",
@@ -619,22 +641,16 @@
    },
    "articles": [
     {
-     "titre": "En Guadeloupe, Teddy Riner tente de relancer sa campagne lors d'un premier meeting",
-     "url": "https://www.france24.com/fr/france/20261227-en-guadeloupe-teddy-riner-tente-de-relancer-sa-campagne-lors-d-un-premier-meeting",
-     "media": "France 24",
-     "date": "2026-12-27T10:30:57.000Z"
+     "titre": "Présidentielle 2027: Teddy Riner tente de relancer sa candidature avec un premier meeting en Guadeloupe",
+     "url": "https://www.rfi.fr/fr/france/20261227-pr%C3%A9sidentielle-2027-teddy-riner-tente-de-relancer-sa-candidature-avec-un-premier-meeting-en-guadeloupe",
+     "media": "RFI",
+     "date": "2026-12-27T13:52:27.000Z"
     },
     {
      "titre": "Présidentielle 2027 : Mélenchon contre Trump, Riner tente de relancer sa campagne",
      "url": "https://www.20minutes.fr/politique/4272217-20261227-presidentielle-2027-melenchon-contre-trump-riner-tente-relancer-campagne?at_medium=display&at_campaign=149",
      "media": "20 Minutes",
      "date": "2026-12-27T19:18:54.000Z"
-    },
-    {
-     "titre": "Présidentielle 2027: Teddy Riner tente de relancer sa candidature avec un premier meeting en Guadeloupe",
-     "url": "https://www.rfi.fr/fr/france/20261227-pr%C3%A9sidentielle-2027-teddy-riner-tente-de-relancer-sa-candidature-avec-un-premier-meeting-en-guadeloupe",
-     "media": "RFI",
-     "date": "2026-12-27T13:52:27.000Z"
     },
     {
      "titre": "« Le monde il est méchant » : Teddy Riner, en meeting en Guadeloupe, se défend des critiques",
@@ -649,7 +665,7 @@
    },
    "fait": "Pour la présidentielle 2027, Teddy Riner tente de relancer sa candidature avec un premier meeting en Guadeloupe",
    "accroche": "Pour la présidentielle 2027, Teddy Riner tente de relancer sa candidature avec un premier meeting en Guadeloupe",
-   "essentiel": "Pour la présidentielle 2027, Teddy Riner tente de relancer sa candidature avec un premier meeting en Guadeloupe. Mélenchon contre Trump, Riner tente de relancer sa campagne. Quatre médias en parlent : France 24, 20 Minutes, RFI et L'Obs.",
+   "essentiel": "Pour la présidentielle 2027, Teddy Riner tente de relancer sa candidature avec un premier meeting en Guadeloupe. Mélenchon contre Trump, Riner tente de relancer sa campagne. Trois médias en parlent : RFI, 20 Minutes et L'Obs.",
    "rubrique": "Élysée 2027",
    "contexte": [
     {
@@ -658,91 +674,6 @@
      "source": "Commission des sondages (notice Harris)"
     }
    ]
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 3,
-   "sources": [
-    "Le JDD",
-    "France 24",
-    "Ouest-France"
-   ],
-   "derniere": "2026-12-30T07:51:43.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives piratés",
-     "url": "https://www.lejdd.fr/Societe/cyberattaque-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-pirates-192507",
-     "media": "Le JDD",
-     "date": "2026-12-30T07:51:43.000Z"
-    },
-    {
-     "titre": "Des pirates informatiques frappent les sites de l'Assemblée nationale et des législatives",
-     "url": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s",
-     "media": "France 24",
-     "date": "2026-12-30T07:28:39.000Z"
-    },
-    {
-     "titre": "Cyberattaque : les sites internet de l’Assemblée nationale et des élections législatives piratés par des hackeurs",
-     "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-le-site-de-lassemblee-nationale-et-des-elections-legislatives-pirates-par-des-hackeurs-9fd71974-041c-11f2-a857-f1736a6d7287?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-     "media": "Ouest-France",
-     "date": "2026-12-30T07:20:43.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Cyberattaque",
-    "origine": "dossier"
-   },
-   "fait": "Les sites internet de l’Assemblée nationale et des élections législatives piratés par des hackeurs",
-   "accroche": "Les sites internet de l’Assemblée nationale et des élections législatives piratés par des hackeurs",
-   "essentiel": "Les sites internet de l’Assemblée nationale et des élections législatives piratés par des hackeurs. Trois médias en parlent : Le JDD, France 24 et Ouest-France.",
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 3,
-   "sources": [
-    "France 24",
-    "Europe 1",
-    "L'Humanité"
-   ],
-   "derniere": "2026-12-29T17:13:35.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Le président du BHV jugé pour \"travail dissimulé\" en septembre 2027",
-     "url": "https://www.france24.com/fr/france/20261229-pr%C3%A9sident-bhv-grand-magasin-jug%C3%A9-travail-dissimul%C3%A9-septembre-2027-proc%C3%A8s-justice",
-     "media": "France 24",
-     "date": "2026-12-29T17:13:35.000Z"
-    },
-    {
-     "titre": "Le président du BHV, qui vient de fermer, sera jugé en 2027 pour «travail dissimulé»",
-     "url": "https://www.europe1.fr/police-justice/le-president-du-bhv-qui-vient-de-fermer-sera-juge-en-2027-pour-travail-dissimule-1265452?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2026-12-29T17:13:00.000Z"
-    },
-    {
-     "titre": "Le président du BHV jugé le 20 septembre, cette fois pour « travail dissimulé »",
-     "url": "https://www.humanite.fr/societe/contrat-de-travail/le-president-du-bhv-juge-le-20-septembre-cette-fois-pour-travail-dissimule",
-     "media": "L'Humanité",
-     "date": "2026-12-29T17:11:25.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Travail dissimulé",
-    "origine": "recoupement"
-   },
-   "rubrique": "Justice"
   },
   {
    "medias": 2,
@@ -842,6 +773,43 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
+    "Le JDD",
+    "Ouest-France"
+   ],
+   "derniere": "2026-12-30T07:51:43.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives piratés",
+     "url": "https://www.lejdd.fr/Societe/cyberattaque-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-pirates-192507",
+     "media": "Le JDD",
+     "date": "2026-12-30T07:51:43.000Z"
+    },
+    {
+     "titre": "Cyberattaque : les sites internet de l’Assemblée nationale et des élections législatives piratés par des hackeurs",
+     "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-le-site-de-lassemblee-nationale-et-des-elections-legislatives-pirates-par-des-hackeurs-9fd71974-041c-11f2-a857-f1736a6d7287?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "media": "Ouest-France",
+     "date": "2026-12-30T07:20:43.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Interdits",
+    "origine": "dossier"
+   },
+   "fait": "Les sites internet de l’Assemblée nationale et des élections législatives piratés par des hackeurs",
+   "accroche": "Les sites internet de l’Assemblée nationale et des élections législatives piratés par des hackeurs",
+   "essentiel": "Les sites internet de l’Assemblée nationale et des élections législatives piratés par des hackeurs. Deux médias en parlent : Le JDD et Ouest-France.",
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
     "Sud Ouest",
     "Europe 1"
    ],
@@ -878,6 +846,40 @@
      "source": "Assemblée nationale (agenda officiel)"
     }
    ]
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "Europe 1",
+    "L'Humanité"
+   ],
+   "derniere": "2026-12-29T17:13:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "justice",
+    "vignette": "justice"
+   },
+   "articles": [
+    {
+     "titre": "Le président du BHV, qui vient de fermer, sera jugé en 2027 pour «travail dissimulé»",
+     "url": "https://www.europe1.fr/police-justice/le-president-du-bhv-qui-vient-de-fermer-sera-juge-en-2027-pour-travail-dissimule-1265452?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-29T17:13:00.000Z"
+    },
+    {
+     "titre": "Le président du BHV jugé le 20 septembre, cette fois pour « travail dissimulé »",
+     "url": "https://www.humanite.fr/societe/contrat-de-travail/le-president-du-bhv-juge-le-20-septembre-cette-fois-pour-travail-dissimule",
+     "media": "L'Humanité",
+     "date": "2026-12-29T17:11:25.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Travail dissimulé",
+    "origine": "recoupement"
+   },
+   "rubrique": "Justice"
   },
   {
    "medias": 2,
@@ -1061,8 +1063,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Emmanuel Macron : appel sur une affaire internationale",
-    "origine": "regles"
+    "titre": "Interdits",
+    "origine": "dossier"
    },
    "rubrique": "International"
   },
@@ -1117,7 +1119,7 @@
    ]
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1144,19 +1146,25 @@
     },
     {
      "titre": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdits à la vente en Europe",
+     "url": "https://www.ledauphine.com/environnement/2026/12/30/cacao-cafe-soja-les-produits-issus-de-terres-deforestees-desormais-interdit-a-la-vente-en-europe",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-30T06:12:00.000Z"
+    },
+    {
+     "titre": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdits à la vente en Europe",
      "url": "https://www.estrepublicain.fr/environnement/2026/12/30/cacao-cafe-soja-les-produits-issus-de-terres-deforestees-desormais-interdit-a-la-vente-en-europe",
      "media": "L'Est républicain",
      "date": "2026-12-30T06:12:00.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Environnement : environnement",
-    "origine": "regles"
+    "titre": "Interdits",
+    "origine": "dossier"
    },
    "rubrique": "International"
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1183,6 +1191,12 @@
     },
     {
      "titre": "Présidentielle 2027. « C’est impossible aujourd’hui de faire sans » : l'IA, nouvelle arme de communication politique",
+     "url": "https://www.ledauphine.com/elections/2026/12/30/c-est-impossible-aujourd-hui-de-faire-sans-l-ia-nouvelle-arme-de-communication-politique",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-30T05:30:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. « C’est impossible aujourd’hui de faire sans » : l'IA, nouvelle arme de communication politique",
      "url": "https://www.estrepublicain.fr/elections/2026/12/30/c-est-impossible-aujourd-hui-de-faire-sans-l-ia-nouvelle-arme-de-communication-politique",
      "media": "L'Est républicain",
      "date": "2026-12-30T05:30:00.000Z"
@@ -1195,7 +1209,7 @@
    "rubrique": "Élysée 2027"
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1229,6 +1243,12 @@
     },
     {
      "titre": "Baptiste, 30 ans. Buraliste, il considère que « les politiques divisent, ne rassemblent plus »",
+     "url": "https://www.ledauphine.com/elections/2026/12/30/buraliste-il-considere-que-les-politiques-divisent-ne-rassemblent-plus",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-30T05:27:00.000Z"
+    },
+    {
+     "titre": "Baptiste, 30 ans. Buraliste, il considère que « les politiques divisent, ne rassemblent plus »",
      "url": "https://www.estrepublicain.fr/elections/2026/12/30/buraliste-il-considere-que-les-politiques-divisent-ne-rassemblent-plus",
      "media": "L'Est républicain",
      "date": "2026-12-30T05:27:00.000Z"
@@ -1252,7 +1272,7 @@
    }
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1279,6 +1299,12 @@
     },
     {
      "titre": "Peggy, 53 ans. « Une fois au pouvoir, on oublie le peuple » : cette aide à domicile n'a plus confiance en la politique",
+     "url": "https://www.ledauphine.com/elections/2026/12/29/peggy-53-ans-je-ne-veux-pas-les-voir-se-donner-en-spectacle",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-30T05:20:00.000Z"
+    },
+    {
+     "titre": "Peggy, 53 ans. « Une fois au pouvoir, on oublie le peuple » : cette aide à domicile n'a plus confiance en la politique",
      "url": "https://www.estrepublicain.fr/elections/2026/12/30/une-fois-au-pouvoir-on-oublie-le-peuple-cette-aide-a-domicile-n-a-plus-confiance-en-la-politique",
      "media": "L'Est républicain",
      "date": "2026-12-30T05:20:00.000Z"
@@ -1296,7 +1322,7 @@
    }
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1319,6 +1345,12 @@
      "titre": "Pierre-Jean, 65 ans. Pour ce chirurgien : « Il faut une refondation complète de notre système de santé »",
      "url": "https://www.dna.fr/elections/2026/12/30/pour-ce-chirurgien-il-faut-une-refondation-complete-de-notre-systeme-de-sante",
      "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-30T05:00:00.000Z"
+    },
+    {
+     "titre": "Pierre-Jean, 65 ans. Pour ce chirurgien : « Il faut une refondation complète de notre système de santé »",
+     "url": "https://www.ledauphine.com/elections/2026/12/30/pour-ce-chirurgien-il-faut-une-refondation-complete-de-notre-systeme-de-sante",
+     "media": "Le Dauphiné libéré",
      "date": "2026-12-30T05:00:00.000Z"
     },
     {
@@ -1381,75 +1413,6 @@
    "rubrique": "Politique"
   },
   {
-   "medias": 2,
-   "mediasDistincts": 1,
-   "sources": [
-    "Mediapart / France 24"
-   ],
-   "derniere": "2026-12-30T06:49:41.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
-     "url": "https://www.mediapart.fr/journal/france/301226/joseph-menconi-figure-du-grand-banditisme-corse-assassine-cannes",
-     "media": "Mediapart",
-     "date": "2026-12-30T06:49:41.000Z"
-    },
-    {
-     "titre": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
-     "url": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
-     "media": "France 24",
-     "date": "2026-12-29T19:38:15.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Joseph Menconi, figure du grand banditisme corse",
-   "accroche": "Joseph Menconi, figure du grand banditisme corse",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 1,
-   "sources": [
-    "France Médias Monde"
-   ],
-   "derniere": "2026-12-27T11:17:54.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "\"C'est une page qui se tourne\" : le BHV, emblématique grand magasin parisien, ferme pour de bon",
-     "url": "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon",
-     "media": "France 24",
-     "date": "2026-12-27T11:17:54.000Z"
-    },
-    {
-     "titre": "France: le BHV, emblématique grand magasin de Paris, ferme définitivement ses portes",
-     "url": "https://www.rfi.fr/fr/france/20261227-france-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-d%C3%A9finitivement-ses-portes",
-     "media": "RFI",
-     "date": "2026-12-27T08:54:58.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emblématique grand magasin",
-    "origine": "recoupement"
-   },
-   "rubrique": "Politique"
-  },
-  {
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
@@ -1501,7 +1464,7 @@
    },
    "articles": [
     {
-     "titre": "Héricourt. Écoles adaptées face à la canicule : le plan de végétalisation des cours de récré se précise",
+     "titre": "Héricourt. Écoles adaptées à la canicule : le plan de végétalisation des cours de récré se précise",
      "url": "https://www.estrepublicain.fr/economie/2026/12/30/ecoles-adaptees-face-a-la-canicule-le-plan-de-vegetalisation-des-cours-de-recre-se-precise",
      "media": "L'Est républicain",
      "date": "2026-12-30T10:33:00.000Z"
@@ -1819,6 +1782,35 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-30T09:49:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Savoie. « Les pouvoirs de l'équipe municipale sont contrôlés » : quel bilan pour la maire de Valloire, Corine Falcoz ?",
+     "url": "https://www.ledauphine.com/politique/2026/12/30/corine-falcoz-les-pouvoirs-du-maire-sont-tres-controles",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-30T09:49:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Savoie : vie municipale",
+    "origine": "regles"
+   },
+   "fait": "Quel bilan pour la maire de Valloire, Corine Falcoz ?",
+   "accroche": "Quel bilan pour la maire de Valloire, Corine Falcoz ?",
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "L'Obs"
    ],
    "derniere": "2026-12-30T09:48:02.000Z",
@@ -1987,8 +1979,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Cyberattaque",
-    "origine": "dossier"
+    "titre": "Numérique : ce qu'il faut savoir sur le numérique et les données",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Assemblée nationale"
   },
@@ -2056,9 +2049,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Gouvernement : ce qu'il faut savoir sur la santé publique",
-    "origine": "regles",
-    "generique": true
+    "titre": "Interdits",
+    "origine": "dossier"
    },
    "fait": "Alerte Marie-Pierre Vedrenne, ministre déléguée à l'Intérieur",
    "accroche": "Alerte Marie-Pierre Vedrenne, ministre déléguée à l'Intérieur",
@@ -2237,6 +2229,33 @@
      "source": "Assemblée nationale (open data)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-30T08:21:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Football. « Le fascisme gagne du terrain. On dirait que l’histoire se répète » : le coup de gueule d'Éric Cantona",
+     "url": "https://www.ledauphine.com/sport/2026/12/30/le-fascisme-gagne-du-terrain-on-dirait-que-l-histoire-se-repete-le-coup-de-gueule-d-eric-cantona",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-30T08:21:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Football : projet d'aménagement",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2458,6 +2477,33 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "France Inter"
+   ],
+   "derniere": "2026-12-30T07:12:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "La page de la macronie se tourne et les langues se délient à la soirée de l'Association de la presse présidentielle",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/la-page-de-la-macronie-se-tourne-et-les-langues-se-delient-a-la-soiree-de-l-association-de-la-presse-presidentielle-4831959",
+     "media": "France Inter",
+     "date": "2026-12-30T07:12:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Présidentielle 2027 : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Libération"
    ],
    "derniere": "2026-12-30T07:00:00.000Z",
@@ -2559,10 +2605,41 @@
     }
    ],
    "titrePropre": {
-    "titre": "Cyberattaque",
-    "origine": "dossier"
+    "titre": "Numérique : ce qu'il faut savoir sur le numérique et les données",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Assemblée nationale"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Mediapart"
+   ],
+   "derniere": "2026-12-30T06:49:41.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
+     "url": "https://www.mediapart.fr/journal/france/301226/joseph-menconi-figure-du-grand-banditisme-corse-assassine-cannes",
+     "media": "Mediapart",
+     "date": "2026-12-30T06:49:41.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Joseph Menconi, figure du grand banditisme corse",
+   "accroche": "Joseph Menconi, figure du grand banditisme corse",
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -3104,6 +3181,60 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-30T05:05:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Le billet. Ne cherchez plus, c'est bien elle la femme de l'année",
+     "url": "https://www.ledauphine.com/politique/2026/12/30/ne-cherchez-plus-c-est-bien-elle-la-femme-de-l-annee",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-30T05:05:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Billet d'humeur : regard sur l'actualité du jour",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-30T05:02:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Drôme. Aménagements liés à l’A7 : les travaux estimés à 32 millions d’euros vont bientôt commencer",
+     "url": "https://www.ledauphine.com/politique/2026/12/30/amenagements-lies-a-l-a7-les-travaux-vont-bientot-commencer",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-30T05:02:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Drôme : projet d'aménagement",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Sud Ouest"
    ],
    "derniere": "2026-12-30T05:00:00.000Z",
@@ -3598,6 +3729,177 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-29T20:15:57.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Les enfants du contrat local d’accompagnement à la scolarité",
+     "url": "https://www.ledauphine.com/politique/2026/12/29/les-enfants-du-contrat-local-d-accompagnement-a-la-scolarite",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-29T20:15:57.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Éducation et jeunesse : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-29T20:15:57.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "France Parkinson Ardèche",
+     "url": "https://www.ledauphine.com/politique/2026/12/29/france-parkinson-ardeche",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-29T20:15:57.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-29T20:15:57.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Aides aux travaux de ravalement de façades",
+     "url": "https://www.ledauphine.com/politique/2026/12/29/aides-aux-travaux-de-ravalement-de-facades",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-29T20:15:57.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Aménagement : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-29T20:05:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Drôme. Thierry, tué par balles en pleine rue en allant voir sa mère : « Valence en deuil » annonce le maire Nicolas Daragon",
+     "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/29/drame-de-fontbarlettes-valence-en-deuil-annonce-le-maire",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-29T20:05:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Drôme : vie municipale",
+    "origine": "regles"
+   },
+   "fait": "Thierry, tué par balles en pleine rue en allant voir sa mère : « Valence en deuil » annonce le maire Nicolas Daragon",
+   "accroche": "Thierry, tué par balles en pleine rue en allant voir sa mère : « Valence en deuil » annonce le maire Nicolas Daragon",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-29T19:50:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [
+     "ECO"
+    ],
+    "theme": "politique",
+    "vignette": "region"
+   },
+   "articles": [
+    {
+     "titre": "Drôme. L'écologiste Aude Boisadan devient conseillère régionale",
+     "url": "https://www.ledauphine.com/politique/2026/12/29/l-ecologiste-aude-boisadan-devient-conseillere-regionale",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-29T19:50:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Drôme : environnement",
+    "origine": "regles"
+   },
+   "fait": "L'écologiste Aude Boisadan devient conseillère régionale",
+   "accroche": "L'écologiste Aude Boisadan devient conseillère régionale",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-29T19:46:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Bourg-lès-Valence. Les inscriptions scolaires débutent le 18 janvier",
+     "url": "https://www.ledauphine.com/politique/2026/12/29/les-inscriptions-scolaires-debutent-le-18-janvier",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-29T19:46:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Bourg-lès-Valence : actualité scolaire",
+    "origine": "regles"
+   },
+   "fait": "Les inscriptions scolaires débutent le 18 janvier",
+   "accroche": "Les inscriptions scolaires débutent le 18 janvier",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Sud Ouest"
    ],
    "derniere": "2026-12-29T19:44:00.000Z",
@@ -3732,8 +4034,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Écologistes : réponse sur l'environnement",
-    "origine": "regles"
+    "titre": "Interdits",
+    "origine": "dossier"
    },
    "rubrique": "Politique"
   },
@@ -3906,6 +4208,35 @@
     "origine": "regles"
    },
    "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-29T19:06:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Ardèche. Prix de l’eau : le Seba prend sa part de l’inflation pour limiter les conséquences sur la facture",
+     "url": "https://www.ledauphine.com/economie/2026/12/29/prix-de-l-eau-le-seba-prend-sa-part-de-l-inflation-pour-limiter-les-consequences-sur-la-facture",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-29T19:06:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Ardèche : environnement",
+    "origine": "regles"
+   },
+   "fait": "Prix de l’eau : le Seba prend sa part de l’inflation pour limiter les conséquences sur la facture",
+   "accroche": "Prix de l’eau : le Seba prend sa part de l’inflation pour limiter les conséquences sur la facture",
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -4158,6 +4489,34 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2026-12-29T18:31:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Cérémonies des vœux. L’habituelle cérémonie de présentation des vœux du maire d’Aix-les-Bains, Renaud Beretti, à la ...",
+     "url": "https://www.ledauphine.com/politique/2026/12/29/l-habituelle-ceremonie-de-presentation-des-voeux-du-maire-d-aix-les-bains-renaud-beretti-a-la",
+     "media": "Le Dauphiné libéré",
+     "date": "2026-12-29T18:31:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Vie locale : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Le Progrès"
    ],
    "derniere": "2026-12-29T18:29:53.000Z",
@@ -4355,399 +4714,6 @@
    "fait": "Les projets envisagés par la municipalité pour 2027",
    "accroche": "Les projets envisagés par la municipalité pour 2027",
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-29T18:11:43.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Raphaël Glucksmann",
-      "photo": "photos/personnalites/raphael-glucksmann.jpg",
-      "photoHd": "photos/personnalites/hd/raphael-glucksmann.jpg",
-      "parti": "PP",
-      "credit": "Librairie Mollat, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "LIGNE ROUGE - \"Raphaël Glucksmann, une course de fond à travers la France\"",
-     "url": "https://www.bfmtv.com/politique/parti-socialiste/video-ligne-rouge-raphael-glucksmann-une-course-de-fond-a-travers-la-france_VN-202612290441.html",
-     "media": "BFMTV",
-     "date": "2026-12-29T18:11:43.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Raphaël Glucksmann : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-29T18:07:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Rétrospective 2026. L'année politique à Colmar : un maire réélu, un challenger bien placé et des lendemains qui déchantent",
-     "url": "https://www.dna.fr/politique/2026/12/30/l-annee-politique-a-colmar-un-maire-reelu-un-challenger-bien-place-et-des-lendemains-qui-dechantent",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-29T18:07:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Vie locale : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-29T18:03:28.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Villars. Conseil municipal : le marché de livraison de repas des restaurants scolaires et des crèches va être renouvelé",
-     "url": "https://www.leprogres.fr/politique/2026/12/29/conseil-municipal-le-marche-de-livraison-de-repas-des-restaurants-scolaires-et-des-creches-va-etre-renouvele",
-     "media": "Le Progrès",
-     "date": "2026-12-29T18:03:28.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Villars : conseil municipal",
-    "origine": "regles"
-   },
-   "fait": "Le marché de livraison de repas des restaurants scolaires et des crèches va être renouvelé",
-   "accroche": "Le marché de livraison de repas des restaurants scolaires et des crèches va être renouvelé",
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Mediapart"
-   ],
-   "derniere": "2026-12-29T18:02:02.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "securite",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Violences en cuisine: «Le “Guide Michelin”, c’est la cata»",
-     "url": "https://www.mediapart.fr/journal/france/291226/violences-en-cuisine-le-guide-michelin-c-est-la-cata",
-     "media": "Mediapart",
-     "date": "2026-12-29T18:02:02.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Sécurité : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Sécurité"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-29T18:00:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Jura. « Apporter une aide à la hauteur de ce que vivent les Cubains » : ces soutiens jurassiens s’indignent",
-     "url": "https://www.leprogres.fr/politique/2026/12/29/apporter-une-aide-a-la-hauteur-de-ce-que-vivent-les-cubains-ces-soutiens-jurassiens-s-indignent",
-     "media": "Le Progrès",
-     "date": "2026-12-29T18:00:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Jura : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "France 24"
-   ],
-   "derniere": "2026-12-29T17:53:41.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "international",
-    "vignette": "international"
-   },
-   "articles": [
-    {
-     "titre": "En images : comment la jeunesse française a réveillé la Gen Z européenne",
-     "url": "https://www.france24.com/fr/france/20261229-images-comment-jeunesse-fran%C3%A7aise-r%C3%A9veill%C3%A9-gen-z-europ%C3%A9enne-r%C3%A9tro-2026",
-     "media": "France 24",
-     "date": "2026-12-29T17:53:41.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Éducation et jeunesse : ce que disent les médias",
-    "origine": "regles"
-   },
-   "rubrique": "International"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Nice-Matin"
-   ],
-   "derniere": "2026-12-29T17:50:02.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     },
-     {
-      "nom": "Jean-Luc Mélenchon",
-      "photo": "photos/personnalites/jean-luc-melenchon.jpg",
-      "photoHd": "photos/personnalites/hd/jean-luc-melenchon.jpg",
-      "parti": "LFI",
-      "credit": "jlm2017.fr, CC BY 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "« Ça serait un choc de voir Marine Le Pen ou Jean-Luc Mélenchon ici » : au pied du fort de Brégançon, les regards déjà tournés vers la présidentielle",
-     "url": "https://www.nicematin.com/societe/ca-serait-un-choc-de-voir-marine-le-pen-ou-jean-luc-melenchon-ici-au-pied-du-fort-de-bregancon-les-regards-deja-tournes-vers-la-presidentielle-10783570",
-     "media": "Nice-Matin",
-     "date": "2026-12-29T17:50:02.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Présidentielle 2027 : ce que disent les médias",
-    "origine": "regles"
-   },
-   "fait": "Au pied du fort de Brégançon, les regards déjà tournés vers la présidentielle",
-   "accroche": "Au pied du fort de Brégançon, les regards déjà tournés vers la présidentielle",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 15-17 décembre 2026, 2 059 personnes, marge d'erreur ±2,2 pts) : Pen 31–32 %, Mélenchon 18–19 %",
-     "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-29T17:49:20.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Rozier-Côtes-d'Aurec - Hameaux. Les panneaux d’identification des hameaux de retour",
-     "url": "https://www.leprogres.fr/politique/2026/12/29/les-panneaux-d-identification-des-hameaux-de-retour",
-     "media": "Le Progrès",
-     "date": "2026-12-29T17:49:20.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2026-12-29T17:48:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Rhône. Le policier municipal d'Anse Frédéric Toustou est décédé à 56 ans",
-     "url": "https://www.leprogres.fr/politique/2026/12/29/le-policier-municipal-frederic-toustou-est-decede-a-56-ans",
-     "media": "Le Progrès",
-     "date": "2026-12-29T17:48:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Rhône : vie municipale",
-    "origine": "regles"
-   },
-   "fait": "Le policier municipal d'Anse Frédéric Toustou est décédé à 56 ans",
-   "accroche": "Le policier municipal d'Anse Frédéric Toustou est décédé à 56 ans",
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2026-12-29T17:35:58.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "LIGNE ROUGE - \"Marine Le Pen: opération séducton auprès du monde rural\"",
-     "url": "https://www.bfmtv.com/politique/video-ligne-rouge-marine-le-pen-operation-seducton-aupres-du-monde-rural_VN-202612290419.html",
-     "media": "BFMTV",
-     "date": "2026-12-29T17:35:58.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2026-12-29T17:30:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Canton d’Erstein. Maires défaits, visites ministérielles, nouveaux élus : retour sur une année politique locale intense",
-     "url": "https://www.dna.fr/elections/2026/12/29/maires-defaits-visites-ministerielles-nouveaux-elus-retour-sur-une-annee-politique-locale-intense",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2026-12-29T17:30:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Canton d’Erstein : vie municipale",
-    "origine": "regles"
-   },
-   "fait": "Maires défaits, visites ministérielles, nouveaux élus",
-   "accroche": "Maires défaits, visites ministérielles, nouveaux élus",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Est républicain"
-   ],
-   "derniere": "2026-12-29T17:30:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Franche-Comté. Une plainte déposée contre Camille Breer après une altercation au marché de Noël de Strasbourg",
-     "url": "https://www.estrepublicain.fr/culture-loisirs/2026/12/29/une-plainte-deposee-contre-camille-breer-apres-une-altercation-au-marche-de-noel-de-strasbourg",
-     "media": "L'Est républicain",
-     "date": "2026-12-29T17:30:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Justice"
   }
  ]
 }
