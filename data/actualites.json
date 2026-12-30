@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2026-12-30T16:05:39.458Z",
+ "lastUpdated": "2026-12-30T16:10:56.521Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -75,7 +75,7 @@
   {
    "nom": "Le Progrès",
    "site": "https://www.leprogres.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Dernières Nouvelles d'Alsace",
@@ -85,7 +85,7 @@
   {
    "nom": "Le Dauphiné libéré",
    "site": "https://www.ledauphine.com/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "L'Est républicain",
@@ -158,7 +158,6 @@
    ],
    "medias": [
     "La Dépêche",
-    "Le Dauphiné libéré",
     "Sud Ouest",
     "Le Monde",
     "20 Minutes",
@@ -168,6 +167,7 @@
     "Europe 1",
     "Libération",
     "Ouest-France",
+    "Le Progrès",
     "Dernières Nouvelles d'Alsace",
     "L'Est républicain",
     "RFI",
@@ -176,7 +176,6 @@
    "mediasDistincts": 12,
    "sources": [
     "La Dépêche",
-    "EBRA",
     "Sud Ouest",
     "Le Monde",
     "20 Minutes",
@@ -185,6 +184,7 @@
     "Nice-Matin",
     "Libération",
     "Ouest-France",
+    "EBRA",
     "RFI",
     "L'Obs"
    ],
@@ -196,12 +196,6 @@
      "titre": "DIRECT. Présidentielle 2027 : \"Le moment Lisnard est déjà passé\", affirme le député RN des Bouches-du-Rhône, Franck Allisio",
      "url": "https://www.ladepeche.fr/2026/12/30/direct-presidentielle-2027-emmanuel-macron-va-faire-le-bilan-de-ses-deux-mandats-ce-jeudi-13724893.php",
      "date": "2026-12-30T14:58:19.000Z"
-    },
-    {
-     "media": "Le Dauphiné libéré",
-     "titre": "Drôme. « Ça peut ouvrir de belles opportunités » : Laurène Veyret est candidate à Miss Petite Universe Rhône-Alpes",
-     "url": "https://www.ledauphine.com/elections/2026/12/30/laurene-veyret-candidate-a-miss-petite-universe-rhone-alpes-ca-peut-ouvrir-de-belles-opportunites",
-     "date": "2026-12-30T14:18:00.000Z"
     },
     {
      "media": "Sud Ouest",
@@ -257,6 +251,12 @@
      "titre": "Présidentielle et législatives : jusqu’à quand peut-on s’inscrire sur les listes électorales pour pouvoir voter en 2027 ? On vous répond",
      "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-et-legislatives-jusqua-quand-peut-on-sinscrire-sur-les-listes-electorales-pour-pouvoir-voter-en-2027-on-vous-repond-a48e6dc8-0368-11f2-a857-f1736a6d7287?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
      "date": "2026-12-30T06:00:30.000Z"
+    },
+    {
+     "media": "Le Progrès",
+     "titre": "Présidentielle 2027. « C’est impossible aujourd’hui de faire sans » : l'IA, nouvelle arme de communication politique",
+     "url": "https://www.leprogres.fr/elections/2026/12/30/c-est-impossible-aujourd-hui-de-faire-sans-l-ia-nouvelle-arme-de-communication-politique",
+     "date": "2026-12-30T05:30:00.000Z"
     },
     {
      "media": "Dernières Nouvelles d'Alsace",
@@ -434,8 +434,8 @@
     "Ouest-France",
     "La Dépêche",
     "Sud Ouest",
+    "Le Progrès",
     "Dernières Nouvelles d'Alsace",
-    "Le Dauphiné libéré",
     "L'Est républicain",
     "Le JDD",
     "Nice-Matin",
@@ -500,15 +500,15 @@
      "date": "2026-12-30T06:26:03.000Z"
     },
     {
-     "media": "Dernières Nouvelles d'Alsace",
+     "media": "Le Progrès",
      "titre": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdits à la vente en Europe",
-     "url": "https://www.dna.fr/environnement/2026/12/30/cacao-cafe-soja-les-produits-issus-de-terres-deforestees-desormais-interdit-a-la-vente-en-europe",
+     "url": "https://www.leprogres.fr/environnement/2026/12/30/cacao-cafe-soja-les-produits-issus-de-terres-deforestees-desormais-interdit-a-la-vente-en-europe",
      "date": "2026-12-30T06:12:00.000Z"
     },
     {
-     "media": "Le Dauphiné libéré",
+     "media": "Dernières Nouvelles d'Alsace",
      "titre": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdits à la vente en Europe",
-     "url": "https://www.ledauphine.com/environnement/2026/12/30/cacao-cafe-soja-les-produits-issus-de-terres-deforestees-desormais-interdit-a-la-vente-en-europe",
+     "url": "https://www.dna.fr/environnement/2026/12/30/cacao-cafe-soja-les-produits-issus-de-terres-deforestees-desormais-interdit-a-la-vente-en-europe",
      "date": "2026-12-30T06:12:00.000Z"
     },
     {
@@ -1303,14 +1303,14 @@
    "articles": [
     {
      "titre": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdits à la vente en Europe",
-     "url": "https://www.dna.fr/environnement/2026/12/30/cacao-cafe-soja-les-produits-issus-de-terres-deforestees-desormais-interdit-a-la-vente-en-europe",
-     "media": "Dernières Nouvelles d'Alsace",
+     "url": "https://www.leprogres.fr/environnement/2026/12/30/cacao-cafe-soja-les-produits-issus-de-terres-deforestees-desormais-interdit-a-la-vente-en-europe",
+     "media": "Le Progrès",
      "date": "2026-12-30T06:12:00.000Z"
     },
     {
      "titre": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdits à la vente en Europe",
-     "url": "https://www.ledauphine.com/environnement/2026/12/30/cacao-cafe-soja-les-produits-issus-de-terres-deforestees-desormais-interdit-a-la-vente-en-europe",
-     "media": "Le Dauphiné libéré",
+     "url": "https://www.dna.fr/environnement/2026/12/30/cacao-cafe-soja-les-produits-issus-de-terres-deforestees-desormais-interdit-a-la-vente-en-europe",
+     "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-30T06:12:00.000Z"
     },
     {
@@ -1342,14 +1342,14 @@
    "articles": [
     {
      "titre": "Présidentielle 2027. « C’est impossible aujourd’hui de faire sans » : l'IA, nouvelle arme de communication politique",
-     "url": "https://www.dna.fr/elections/2026/12/30/c-est-impossible-aujourd-hui-de-faire-sans-l-ia-nouvelle-arme-de-communication-politique",
-     "media": "Dernières Nouvelles d'Alsace",
+     "url": "https://www.leprogres.fr/elections/2026/12/30/c-est-impossible-aujourd-hui-de-faire-sans-l-ia-nouvelle-arme-de-communication-politique",
+     "media": "Le Progrès",
      "date": "2026-12-30T05:30:00.000Z"
     },
     {
      "titre": "Présidentielle 2027. « C’est impossible aujourd’hui de faire sans » : l'IA, nouvelle arme de communication politique",
-     "url": "https://www.ledauphine.com/elections/2026/12/30/c-est-impossible-aujourd-hui-de-faire-sans-l-ia-nouvelle-arme-de-communication-politique",
-     "media": "Le Dauphiné libéré",
+     "url": "https://www.dna.fr/elections/2026/12/30/c-est-impossible-aujourd-hui-de-faire-sans-l-ia-nouvelle-arme-de-communication-politique",
+     "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-30T05:30:00.000Z"
     },
     {
@@ -1388,8 +1388,8 @@
    "articles": [
     {
      "titre": "Baptiste, 30 ans. Buraliste, il considère que « les politiques divisent, ne rassemblent plus »",
-     "url": "https://www.ledauphine.com/elections/2026/12/30/buraliste-il-considere-que-les-politiques-divisent-ne-rassemblent-plus",
-     "media": "Le Dauphiné libéré",
+     "url": "https://www.leprogres.fr/elections/2026/12/30/buraliste-il-considere-que-les-politiques-divisent-ne-rassemblent-plus",
+     "media": "Le Progrès",
      "date": "2026-12-30T05:27:00.000Z"
     },
     {
@@ -1438,14 +1438,14 @@
    "articles": [
     {
      "titre": "Peggy, 53 ans. « Une fois au pouvoir, on oublie le peuple » : cette aide à domicile n'a plus confiance en la politique",
-     "url": "https://www.dna.fr/elections/2026/12/30/une-fois-au-pouvoir-on-oublie-le-peuple-cette-aide-a-domicile-n-a-plus-confiance-en-la-politique",
-     "media": "Dernières Nouvelles d'Alsace",
+     "url": "https://www.leprogres.fr/elections/2026/12/30/une-fois-au-pouvoir-on-oublie-le-peuple-cette-aide-a-domicile-n-a-plus-confiance-en-la-politique",
+     "media": "Le Progrès",
      "date": "2026-12-30T05:20:00.000Z"
     },
     {
      "titre": "Peggy, 53 ans. « Une fois au pouvoir, on oublie le peuple » : cette aide à domicile n'a plus confiance en la politique",
-     "url": "https://www.ledauphine.com/elections/2026/12/29/peggy-53-ans-je-ne-veux-pas-les-voir-se-donner-en-spectacle",
-     "media": "Le Dauphiné libéré",
+     "url": "https://www.dna.fr/elections/2026/12/30/une-fois-au-pouvoir-on-oublie-le-peuple-cette-aide-a-domicile-n-a-plus-confiance-en-la-politique",
+     "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-30T05:20:00.000Z"
     },
     {
@@ -1482,14 +1482,14 @@
    "articles": [
     {
      "titre": "Pierre-Jean, 65 ans. Pour ce chirurgien : « Il faut une refondation complète de notre système de santé »",
-     "url": "https://www.dna.fr/elections/2026/12/30/pour-ce-chirurgien-il-faut-une-refondation-complete-de-notre-systeme-de-sante",
-     "media": "Dernières Nouvelles d'Alsace",
+     "url": "https://www.leprogres.fr/elections/2026/12/30/pour-ce-chirurgien-il-faut-une-refondation-complete-de-notre-systeme-de-sante",
+     "media": "Le Progrès",
      "date": "2026-12-30T05:00:00.000Z"
     },
     {
      "titre": "Pierre-Jean, 65 ans. Pour ce chirurgien : « Il faut une refondation complète de notre système de santé »",
-     "url": "https://www.ledauphine.com/elections/2026/12/30/pour-ce-chirurgien-il-faut-une-refondation-complete-de-notre-systeme-de-sante",
-     "media": "Le Dauphiné libéré",
+     "url": "https://www.dna.fr/elections/2026/12/30/pour-ce-chirurgien-il-faut-une-refondation-complete-de-notre-systeme-de-sante",
+     "media": "Dernières Nouvelles d'Alsace",
      "date": "2026-12-30T05:00:00.000Z"
     },
     {
@@ -1610,35 +1610,6 @@
     "titre": "Emblématique grand magasin",
     "origine": "recoupement"
    },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-30T16:05:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Savoie. Le maire du Pontet, Vincent Brand, a démissionné « pour raisons personelles »",
-     "url": "https://www.ledauphine.com/politique/2026/12/30/le-maire-du-pontet-vincent-brand-a-demissionne-pour-raisons-personelles",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-30T16:05:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Savoie : vie municipale",
-    "origine": "regles"
-   },
-   "fait": "Le maire du Pontet, Vincent Brand, a démissionné",
-   "accroche": "Le maire du Pontet, Vincent Brand, a démissionné",
    "rubrique": "Politique"
   },
   {
@@ -1865,35 +1836,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-30T15:03:33.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Cervens. Le recensement débutera le 21 janvier dans quatre communes",
-     "url": "https://www.ledauphine.com/politique/2026/12/30/le-recensement-debutera-le-21-janvier-dans-quatre-communes",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-30T15:03:33.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Cervens : vie municipale",
-    "origine": "regles"
-   },
-   "fait": "Le recensement débutera le 21 janvier dans quatre communes",
-   "accroche": "Le recensement débutera le 21 janvier dans quatre communes",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Dernières Nouvelles d'Alsace"
    ],
    "derniere": "2026-12-30T15:00:00.000Z",
@@ -2036,9 +1978,9 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
+    "Le Progrès"
    ],
-   "derniere": "2026-12-30T14:49:00.000Z",
+   "derniere": "2026-12-30T14:46:25.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
@@ -2047,17 +1989,19 @@
    },
    "articles": [
     {
-     "titre": "Vaucluse. Fin des travaux à Bonpas, un Z5 à Cavaillon, concerts en plein air... 27 bonnes raisons de se réjouir en 2027",
-     "url": "https://www.ledauphine.com/culture-loisirs/2026/12/30/fin-des-travaux-a-bonpas-un-z5-a-cavaillon-concerts-en-plein-air-27-bonnes-raisons-de-se-rejouir-en-2027",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-30T14:49:00.000Z"
+     "titre": "Charix. Cantine scolaire : le coût du repas augmente de 10 centimes",
+     "url": "https://www.leprogres.fr/politique/2026/12/30/cantine-scolaire-le-cout-du-repas-augmente-de-10-centimes",
+     "media": "Le Progrès",
+     "date": "2026-12-30T14:46:25.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Vaucluse : projet d'aménagement",
+    "titre": "Charix : santé publique",
     "origine": "regles"
    },
-   "rubrique": "Élysée 2027"
+   "fait": "Le coût du repas augmente de 10 centimes",
+   "accroche": "Le coût du repas augmente de 10 centimes",
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2115,36 +2059,6 @@
     "origine": "dossier"
    },
    "rubrique": "Assemblée nationale"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-30T14:18:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Drôme. « Ça peut ouvrir de belles opportunités » : Laurène Veyret est candidate à Miss Petite Universe Rhône-Alpes",
-     "url": "https://www.ledauphine.com/elections/2026/12/30/laurene-veyret-candidate-a-miss-petite-universe-rhone-alpes-ca-peut-ouvrir-de-belles-opportunites",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-30T14:18:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Drôme : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Laurène Veyret est candidate à Miss Petite Universe Rhône-Alpes",
-   "accroche": "Laurène Veyret est candidate à Miss Petite Universe Rhône-Alpes",
-   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -2445,6 +2359,33 @@
      "source": "Assemblée nationale (agenda officiel)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Progrès"
+   ],
+   "derniere": "2026-12-30T12:37:04.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Saint-Sulpice. Sécheresse : la commune reconnue en état de catastrophe naturelle",
+     "url": "https://www.leprogres.fr/politique/2026/12/30/secheresse-la-commune-reconnue-en-etat-de-catastrophe-naturelle",
+     "media": "Le Progrès",
+     "date": "2026-12-30T12:37:04.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Saint-Sulpice : vie municipale",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -2873,6 +2814,35 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Le Progrès"
+   ],
+   "derniere": "2026-12-30T11:00:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Firminy. Ce qui vous attend en 2027 : les habitants rappelés aux urnes pour décider d'une hausse d'impôts",
+     "url": "https://www.leprogres.fr/politique/2027/01/10/ce-qui-vous-attend-en-2027-les-habitants-rappeles-aux-urnes-pour-decider-d-une-hausse-d-impots",
+     "media": "Le Progrès",
+     "date": "2026-12-30T11:00:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Firminy : finances locales",
+    "origine": "regles"
+   },
+   "fait": "Les habitants rappelés aux urnes pour décider d'une hausse d'impôts",
+   "accroche": "Les habitants rappelés aux urnes pour décider d'une hausse d'impôts",
+   "rubrique": "Budget"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "L'Est républicain"
    ],
    "derniere": "2026-12-30T11:00:00.000Z",
@@ -3154,35 +3124,6 @@
     "generique": true
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-30T09:49:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Savoie. « Les pouvoirs de l'équipe municipale sont contrôlés » : quel bilan pour la maire de Valloire, Corine Falcoz ?",
-     "url": "https://www.ledauphine.com/politique/2026/12/30/corine-falcoz-les-pouvoirs-du-maire-sont-tres-controles",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-30T09:49:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Savoie : vie municipale",
-    "origine": "regles"
-   },
-   "fait": "Quel bilan pour la maire de Valloire, Corine Falcoz ?",
-   "accroche": "Quel bilan pour la maire de Valloire, Corine Falcoz ?",
-   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -3606,33 +3547,6 @@
      "source": "Assemblée nationale (open data)"
     }
    ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-30T08:21:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Football. « Le fascisme gagne du terrain. On dirait que l’histoire se répète » : le coup de gueule d'Éric Cantona",
-     "url": "https://www.ledauphine.com/sport/2026/12/30/le-fascisme-gagne-du-terrain-on-dirait-que-l-histoire-se-repete-le-coup-de-gueule-d-eric-cantona",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-30T08:21:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Football : projet d'aménagement",
-    "origine": "regles"
-   },
-   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -4364,60 +4278,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-30T05:05:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Le billet. Ne cherchez plus, c'est bien elle la femme de l'année",
-     "url": "https://www.ledauphine.com/politique/2026/12/30/ne-cherchez-plus-c-est-bien-elle-la-femme-de-l-annee",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-30T05:05:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Billet d'humeur : regard sur l'actualité du jour",
-    "origine": "regles"
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2026-12-30T05:02:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Drôme. Aménagements liés à l’A7 : les travaux estimés à 32 millions d’euros vont bientôt commencer",
-     "url": "https://www.ledauphine.com/politique/2026/12/30/amenagements-lies-a-l-a7-les-travaux-vont-bientot-commencer",
-     "media": "Le Dauphiné libéré",
-     "date": "2026-12-30T05:02:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Drôme : projet d'aménagement",
-    "origine": "regles"
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Sud Ouest"
    ],
    "derniere": "2026-12-30T05:00:00.000Z",
@@ -4749,6 +4609,173 @@
      "source": "Assemblée nationale (mandats du Gouvernement)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Europe 1"
+   ],
+   "derniere": "2026-12-29T20:41:19.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Dette publique : pourquoi le gouvernement fait appel à quatre économistes indépendants",
+     "url": "https://www.europe1.fr/economie/dette-publique-pourquoi-le-gouvernement-fait-appel-a-quatre-economistes-independants-1265548?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-29T20:41:19.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Gouvernement : appel sur les finances publiques",
+    "origine": "regles"
+   },
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "agenda",
+     "texte": "À l'ordre du jour de l'Assemblée le 7 janvier",
+     "source": "Assemblée nationale (agenda officiel)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "BFMTV"
+   ],
+   "derniere": "2026-12-29T20:39:51.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Marine Le Pen",
+      "photo": "photos/deputes/PA720614.jpg",
+      "photoHd": "photos/deputes/hd/PA720614.jpg",
+      "parti": "RN",
+      "lien": "#depute-PA720614",
+      "credit": "Assemblée nationale"
+     }
+    ],
+    "partis": [],
+    "theme": "gouvernement",
+    "vignette": "elysee"
+   },
+   "articles": [
+    {
+     "titre": "LIGNE ROUGE - Ambition Élysée: Marine Le Pen, favorite envers et contre tout",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-ambition-elysee-marine-le-pen-favorite-envers-et-contre-tout_VN-202612290503.html",
+     "media": "BFMTV",
+     "date": "2026-12-29T20:39:51.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Marine Le Pen (Rassemblement national) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Gouvernement",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
+     "source": "Assemblée nationale (open data)"
+    }
+   ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Progrès"
+   ],
+   "derniere": "2026-12-29T19:35:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Bourg-en-Bresse. Une centaine de personnes devant la préfecture pour défendre le peuple cubain",
+     "url": "https://www.leprogres.fr/politique/2026/12/29/une-centaine-de-personnes-devant-la-prefecture-pour-defendre-le-peuple-cubain",
+     "media": "Le Progrès",
+     "date": "2026-12-29T19:35:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Bourg-en-Bresse : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Une centaine de personnes devant la préfecture pour défendre le peuple cubain",
+   "accroche": "Une centaine de personnes devant la préfecture pour défendre le peuple cubain",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Europe 1"
+   ],
+   "derniere": "2026-12-29T19:30:24.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "gouvernement",
+    "vignette": "gouvernement"
+   },
+   "articles": [
+    {
+     "titre": "Carte d'invalidité : le gouvernement reporte à 2032 la fin de validité des anciennes cartes papier",
+     "url": "https://www.europe1.fr/societe/carte-dinvalidite-le-gouvernement-reporte-a-2032-la-fin-de-validite-des-anciennes-cartes-papier-1265503?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2026-12-29T19:30:24.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Gouvernement : ce que disent les médias",
+    "origine": "regles"
+   },
+   "fait": "Le gouvernement reporte à 2032 la fin de validité des anciennes cartes papier",
+   "accroche": "Le gouvernement reporte à 2032 la fin de validité des anciennes cartes papier",
+   "rubrique": "Gouvernement"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Dernières Nouvelles d'Alsace"
+   ],
+   "derniere": "2026-12-29T19:25:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "assemblee",
+    "vignette": "assemblee"
+   },
+   "articles": [
+    {
+     "titre": "Altkirch. Le maire et député honoraire Jean-Luc Reitzer a reçu la Légion d’honneur",
+     "url": "https://www.dna.fr/politique/2026/12/29/le-maire-et-depute-honoraire-jean-luc-reitzer-a-recu-la-legion-d-honneur",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2026-12-29T19:25:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Assemblée nationale : ce que disent les médias",
+    "origine": "regles"
+   },
+   "fait": "Le maire et député honoraire Jean-Luc Reitzer a reçu la Légion d’honneur",
+   "accroche": "Le maire et député honoraire Jean-Luc Reitzer a reçu la Légion d’honneur",
+   "rubrique": "Assemblée nationale"
   }
  ]
 }
