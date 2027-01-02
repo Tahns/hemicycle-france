@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2027-01-02T05:45:50.758Z",
+ "lastUpdated": "2027-01-02T05:50:45.452Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -90,7 +90,7 @@
   {
    "nom": "L'Est républicain",
    "site": "https://www.estrepublicain.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Nice-Matin",
@@ -154,14 +154,17 @@
    "titre": "Présidentielle",
    "motifs": [
     "présidentielle",
-    "candidat"
+    "candidats",
+    "ambitions"
    ],
    "medias": [
     "Europe 1",
     "Le Monde",
     "La Dépêche",
-    "Sud Ouest",
     "BFMTV",
+    "L'Est républicain",
+    "Le Dauphiné libéré",
+    "Sud Ouest",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
     "Libération",
@@ -179,9 +182,9 @@
     "Groupe Bolloré",
     "Le Monde",
     "La Dépêche",
-    "Sud Ouest",
     "BFMTV",
     "EBRA",
+    "Sud Ouest",
     "Libération",
     "L'Obs",
     "Valeurs actuelles",
@@ -190,7 +193,7 @@
     "France Médias Monde",
     "20 Minutes"
    ],
-   "nb": 44,
+   "nb": 49,
    "derniere": "2027-01-02T05:32:00.000Z",
    "articles": [
     {
@@ -212,17 +215,29 @@
      "date": "2027-01-01T21:46:46.000Z"
     },
     {
+     "media": "BFMTV",
+     "titre": "LIGNE ROUGE - Ambition Élysée: David Lisnard, le dynamiteur de la campagne",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-ligne-rouge-ambition-elysee-david-lisnard-le-dynamiteur-de-la-campagne_VN-202701010366.html",
+     "date": "2027-01-01T21:21:46.000Z",
+     "video": true
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Présidentielle 2027. Florange, symbole d’échec vu de Paris, s’agace du défilé des candidats",
+     "url": "https://www.estrepublicain.fr/economie/2026/12/30/florange-symbole-d-echec-vu-de-paris-s-agace-du-defile-des-candidats",
+     "date": "2027-01-01T21:06:25.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Serres. Entre grands projets et contraintes, les ambitions du maire pour 2027",
+     "url": "https://www.ledauphine.com/politique/2027/01/01/entre-grands-projets-et-contraintes-les-ambitions-du-maire-pour-2027",
+     "date": "2027-01-01T17:45:35.000Z"
+    },
+    {
      "media": "Sud Ouest",
      "titre": "Élection présidentielle, intelligence artificielle, industrie… À quoi faut-il s’attendre en 2027 ?",
      "url": "https://www.sudouest.fr/ile-de-france/paris/presidentielles-intelligence-artificielle-industrie-a-quoi-faut-il-s-attendre-en-2027-31944734.php",
      "date": "2027-01-01T17:00:00.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "En campagne pour sa 4e présidentielle, Jean-Luc Mélenchon fait salle comble au Havre, sur les terres d’Édouard Philippe",
-     "url": "https://www.bfmtv.com/politique/video-en-campagne-pour-sa-4e-presidentielle-jean-luc-melenchon-fait-salle-comble-au-havre-sur-les-terres-d-edouard-philippe_VN-202701010274.html",
-     "date": "2027-01-01T15:46:07.000Z",
-     "video": true
     },
     {
      "media": "Le Progrès",
@@ -293,173 +308,77 @@
    ]
   },
   {
-   "id": "bilan",
-   "titre": "Bilan",
+   "id": "publiques",
+   "titre": "Publiques",
    "motifs": [
-    "bilan"
+    "publiques",
+    "remettre"
    ],
    "medias": [
-    "Le JDD",
-    "Nice-Matin",
-    "Sud Ouest",
-    "Le Monde",
-    "Mediapart",
-    "France 24",
-    "L'Humanité",
-    "BFMTV",
-    "RFI"
-   ],
-   "mediasDistincts": 8,
-   "sources": [
-    "Le JDD",
-    "Nice-Matin",
-    "Sud Ouest",
-    "Le Monde",
-    "Mediapart",
-    "France Médias Monde",
-    "L'Humanité",
-    "BFMTV"
-   ],
-   "nb": 11,
-   "derniere": "2027-01-01T13:16:39.000Z",
-   "articles": [
-    {
-     "media": "Le JDD",
-     "titre": "Thierry Breton juge le bilan d’Emmanuel Macron «bien meilleur» que celui de Nicolas Sarkozy",
-     "url": "https://www.lejdd.fr/politique/thierry-breton-juge-le-bilan-demmanuel-macron-bien-meilleur-que-celui-de-nicolas-sarkozy-192615",
-     "date": "2027-01-01T13:16:39.000Z"
-    },
-    {
-     "media": "Nice-Matin",
-     "titre": "« Le chasseur » : comment le Niçois Yann Muller a inspiré Emmanuel Macron pour sa vidéo bilan de l’année 2026",
-     "url": "https://www.nicematin.com/societe/politique/le-chasseur-comment-le-nicois-yann-muller-a-inspire-emmanuel-macron-pour-sa-video-bilan-de-l-annee-2026-10784578",
-     "date": "2027-01-01T12:24:01.000Z"
-    },
-    {
-     "media": "Nice-Matin",
-     "titre": "« Un bilan catastrophique », « un pays essoré » : Éric Coquerel et Boris Vallaud fustigent le bilan d'Emmanuel Macron",
-     "url": "https://www.nicematin.com/societe/politique/un-bilan-catastrophique-un-pays-essore-eric-coquerel-et-boris-vallaud-fustigent-le-bilan-d-emmanuel-macron-10784556",
-     "date": "2027-01-01T09:49:08.000Z"
-    },
-    {
-     "media": "Sud Ouest",
-     "titre": "Politique : « Catastrophique », « pays essoré » : Coquerel (LFI) et Vallaud (PS) fustigent le bilan Macron après ses vœux",
-     "url": "https://www.sudouest.fr/elections/presidentielle/politique-catastrophique-pays-essore-coquerel-lfi-et-vallaud-ps-fustigent-le-bilan-macron-apres-ses-voeux-32077513.php",
-     "date": "2027-01-01T08:47:18.000Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
-     "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html",
-     "date": "2026-12-31T23:41:13.000Z"
-    },
-    {
-     "media": "Mediapart",
-     "titre": "Les derniers vœux d’Emmanuel Macron: l’illusion d’un bilan",
-     "url": "https://www.mediapart.fr/journal/politique/311226/les-derniers-voeux-d-emmanuel-macron-l-illusion-d-un-bilan",
-     "date": "2026-12-31T21:52:01.000Z"
-    },
-    {
-     "media": "France 24",
-     "titre": "Présidentielle à venir, bilan de ses mandats : ce qu'il faut retenir des derniers vœux de Macron",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20261231-replay-emmanuel-macron-prononce-ses-derniers-voeux-du-nouvel-an",
-     "date": "2026-12-31T20:37:31.000Z"
-    },
-    {
-     "media": "L'Humanité",
-     "titre": "« Dix ans, c’est une époque » : pour ses derniers vœux aux Français, Emmanuel Macron repeint son bilan en rose",
-     "url": "https://www.humanite.fr/politique/emmanuel-macron/dix-ans-cest-une-epoque-pour-ses-derniers-voeux-aux-francais-emmanuel-macron-repeint-son-bilan-en-rose",
-     "date": "2026-12-31T19:59:41.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "\"Une année utile\": Emmanuel Macron revient sur le bilan politique de 2026 lors de ses vœux aux Français",
-     "url": "https://www.bfmtv.com/politique/une-annee-utile-emmanuel-macron-revient-sur-le-bilan-politique-de-2026-lors-de-ses-v-ux-aux-francais_AV-202612310468.html",
-     "date": "2026-12-31T19:39:41.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "\"L'histoire jugera\": Emmanuel Macron fait le bilan des 10 dernières années et reconnaît n'avoir \"pas tout réussi\"",
-     "url": "https://www.bfmtv.com/politique/elysee/l-histoire-jugera-emmanuel-macron-fait-le-bilan-des-10-dernieres-annees-et-reconnait-n-avoir-pas-tout-reussi_AD-202612310466.html",
-     "date": "2026-12-31T19:33:15.000Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "«Nous n’avons pas tout réussi»: pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence",
-     "url": "https://www.rfi.fr/fr/france/20261231-direct-emmanuel-macron-adresse-ses-derniers-v%C5%93ux-aux-fran%C3%A7ais-en-tant-que-pr%C3%A9sident",
-     "date": "2026-12-31T18:22:37.000Z"
-    }
-   ]
-  },
-  {
-   "id": "cyberattaques",
-   "titre": "Cyberattaques",
-   "motifs": [
-    "cyberattaques"
-   ],
-   "medias": [
-    "La Dépêche",
-    "France 24",
-    "Sud Ouest",
     "Le Progrès",
     "Dernières Nouvelles d'Alsace",
-    "La Croix",
+    "Le Dauphiné libéré",
+    "L'Est républicain",
+    "Ouest-France",
     "RFI",
+    "France 24",
+    "Nice-Matin",
+    "L'Obs",
     "Le Monde"
    ],
    "mediasDistincts": 6,
    "sources": [
-    "La Dépêche",
-    "France Médias Monde",
-    "Sud Ouest",
     "EBRA",
-    "La Croix",
+    "Ouest-France",
+    "France Médias Monde",
+    "Nice-Matin",
+    "L'Obs",
     "Le Monde"
    ],
    "nb": 13,
-   "derniere": "2027-01-01T11:35:14.000Z",
+   "derniere": "2027-01-02T05:00:00.000Z",
    "articles": [
     {
-     "media": "La Dépêche",
-     "titre": "Cyberattaques : \"J’ai été ciblé, c’est un peu un défi...\" Laurent Nuñez répond à 0xRuby, qui a revendiqué le piratage du site de Bourges, la ville où le ministre de l'Intérieur est né",
-     "url": "https://www.ladepeche.fr/2027/01/01/cyberattaques-jai-ete-cible-cest-un-peu-un-defi-laurent-nunez-repond-a-0xruby-qui-a-revendique-le-piratage-du-site-de-bourges-la-ville-ou-le-ministre-13727235.php",
-     "date": "2027-01-01T11:35:14.000Z"
+     "media": "Le Progrès",
+     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
+     "url": "https://www.leprogres.fr/elections/2027/01/02/pierre-vukovic-60-ans-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
+     "date": "2027-01-02T05:00:00.000Z"
     },
     {
-     "media": "France 24",
-     "titre": "Cyberattaques en série en France : que deviennent nos données volées ?",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-cyberattaques-en-s%C3%A9rie-en-france-que-deviennent-nos-donn%C3%A9es-vol%C3%A9es",
-     "date": "2027-01-01T10:46:41.000Z"
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
+     "url": "https://www.dna.fr/elections/2027/01/02/pour-ce-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
+     "date": "2027-01-02T05:00:00.000Z"
     },
     {
-     "media": "Sud Ouest",
-     "titre": "« Salut Laurent Nuñez, c’est ici que tu as grandi ? », le site de la ville de Bourges cyberattaqué, le ministre de l’Intérieur interpellé par le pirate « 0xRuby »",
-     "url": "https://www.sudouest.fr/economie/cybersecurite/salut-laurent-nunez-c-est-ici-que-tu-as-grandi-le-site-de-la-ville-de-bourges-cyberattaque-le-ministre-de-l-interieur-interpelle-par-le-pirate-0xruby-32077625.php",
-     "date": "2027-01-01T09:05:39.000Z"
+     "media": "Le Dauphiné libéré",
+     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
+     "url": "https://www.ledauphine.com/elections/2027/01/02/pour-ce-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
+     "date": "2027-01-02T05:00:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
+     "url": "https://www.estrepublicain.fr/elections/2027/01/02/pour-ce-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
+     "date": "2027-01-02T05:00:00.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Entrelacs. PFAS à Albens : l’opposition souhaite la tenue d’une réunion publique",
+     "url": "https://www.ledauphine.com/politique/2027/01/01/pfas-a-albens-l-opposition-souhaite-la-tenue-d-une-reunion-publique",
+     "date": "2027-01-01T18:48:35.000Z"
     },
     {
      "media": "Le Progrès",
-     "titre": "Internet. Impôts, permis, Assemblée nationale... face à la vague de cyberattaques, Sébastien Lecornu convoque une cellule de crise",
-     "url": "https://www.leprogres.fr/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
-     "date": "2027-01-01T08:15:00.000Z"
+     "titre": "Métropole de Lyon. Loin d’être enterré, le projet de Métro E fait l’objet d’un premier marché public de 900 000 euros",
+     "url": "https://www.leprogres.fr/economie/2027/01/01/loin-d-etre-enterre-le-projet-de-metro-e-fait-l-objet-d-un-premier-marche-public-de-900-000-euros",
+     "date": "2027-01-01T13:00:00.000Z"
     },
     {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Internet. Impôts, permis, Assemblée nationale... face à la vague de cyberattaques, Sébastien Lecornu convoque une cellule de crise",
-     "url": "https://www.dna.fr/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
-     "date": "2027-01-01T08:15:00.000Z"
-    },
-    {
-     "media": "La Croix",
-     "titre": "Cyberattaques : Lecornu annonce qu’il présidera lundi matin une cellule interministérielle de crise",
-     "url": "https://www.la-croix.com/societe/cyberattaques-lecornu-annonce-qu-il-presidera-lundi-matin-une-cellule-interministerielle-de-crise-20270101",
-     "date": "2027-01-01T07:59:53.000Z"
-    },
-    {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Guyane. Orpaillage illégal, insécurité, cyberattaques : Sébastien Lecornu auprès des militaires pour le Nouvel An",
-     "url": "https://www.dna.fr/politique/2027/01/01/orpaillage-illegal-insecurite-cyberattaques-sebastien-lecornu-aupres-des-militaires-pour-le-nouvel-an",
-     "date": "2027-01-01T07:00:00.000Z"
+     "media": "Ouest-France",
+     "titre": "Ligue des nations. « Un adversaire du calibre de la France, ça te remet dedans » : le sélectionneur de l’Espagne pense déjà au choc",
+     "url": "https://www.ouest-france.fr/sport/football/ligue-des-nations/ligue-des-nations-un-adversaire-du-calibre-de-la-france-ca-te-remet-dedans-le-selectionneur-de-lespagne-pense-deja-au-choc-72b99082-05d6-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "date": "2027-01-01T11:56:29.000Z"
     },
     {
      "media": "RFI",
@@ -474,16 +393,16 @@
      "date": "2026-12-31T22:12:13.000Z"
     },
     {
-     "media": "Le Monde",
-     "titre": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
-     "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
-     "date": "2026-12-31T17:50:22.000Z"
+     "media": "Nice-Matin",
+     "titre": "« Une année où on remet un petit peu d’ordre dans nos comptes » : le souhait pour 2027 d’Édouard Philippe en balade à Toulon ce 31 décembre",
+     "url": "https://www.nicematin.com/societe/une-annee-ou-on-remet-un-petit-peu-d-ordre-dans-nos-comptes-le-souhait-pour-2027-d-edouard-philippe-en-balade-a-toulon-ce-31-decembre-10784309",
+     "date": "2026-12-31T19:19:06.000Z"
     },
     {
-     "media": "La Dépêche",
-     "titre": "Cadastre, Assemblée nationale, Parcoursup, permis de conduire : pourquoi les hackers semblent multiplier les cyberattaques en France durant les vacances de Noël ?",
-     "url": "https://www.ladepeche.fr/2026/12/31/cadastre-assemblee-nationale-parcoursup-permis-de-conduire-pourquoi-les-hackers-semblent-multiplier-les-cyberattaques-en-france-durant-les-vacances-de-13726533.php",
-     "date": "2026-12-31T16:16:02.000Z"
+     "media": "L'Obs",
+     "titre": "Didier Lallement nommé « expert en sécurité publique » dans la commission de qualification des émeutes (et ça ulcère la gauche)",
+     "url": "https://www.nouvelobs.com/politique/20261231.OBS344166/didier-lallement-nomme-expert-en-securite-publique-dans-la-commission-de-qualification-des-emeutes-et-ca-ulcere-la-gauche.html",
+     "date": "2026-12-31T10:55:19.000Z"
     },
     {
      "media": "France 24",
@@ -493,16 +412,135 @@
     },
     {
      "media": "Le Monde",
-     "titre": "Cyberattaque : le site de traitement des permis de conduire suspendu préventivement, annonce Laurent Nuñez",
-     "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-laurent-nunez_6826957_4408996.html",
-     "date": "2026-12-31T08:53:53.000Z"
+     "titre": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html",
+     "date": "2026-12-31T06:31:01.000Z"
+    }
+   ]
+  },
+  {
+   "id": "interroge",
+   "titre": "Interroge",
+   "motifs": [
+    "interroge",
+    "ancien"
+   ],
+   "medias": [
+    "Le Progrès",
+    "Dernières Nouvelles d'Alsace",
+    "L'Est républicain",
+    "Le Dauphiné libéré",
+    "Sud Ouest",
+    "Nice-Matin",
+    "La Dépêche",
+    "BFMTV",
+    "La Croix"
+   ],
+   "mediasDistincts": 6,
+   "sources": [
+    "EBRA",
+    "Sud Ouest",
+    "Nice-Matin",
+    "La Dépêche",
+    "BFMTV",
+    "La Croix"
+   ],
+   "nb": 17,
+   "derniere": "2027-01-02T05:00:00.000Z",
+   "articles": [
+    {
+     "media": "Le Progrès",
+     "titre": "Roannais. Ce qui vous attend en 2027 : Yves Nicolin sera jugé le 1er février pour favoritisme et prise illégale d’intérêt",
+     "url": "https://www.leprogres.fr/faits-divers-justice/2027/01/02/ce-qui-vous-attend-en-2027-yves-nicolin-sera-juge-le-1er-fevrier-pour-favoritisme-et-pris-illegale-d-interet",
+     "date": "2027-01-02T05:00:00.000Z"
+    },
+    {
+     "media": "Le Progrès",
+     "titre": "Manu, 60 ans. « Pourquoi voterais-je pour ceux qui m’ont empêché de travailler ? » interroge l’ancien « nain volant »",
+     "url": "https://www.leprogres.fr/elections/2027/01/02/pourquoi-voterais-je-pour-ceux-qui-m-ont-empeche-de-travailler-interroge-l-ancien-nain-volant",
+     "date": "2027-01-02T04:54:00.000Z"
+    },
+    {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Manu, 60 ans. « Pourquoi voterais-je pour ceux qui m’ont empêché de travailler ? » interroge l’ancien « nain volant » :",
+     "url": "https://www.dna.fr/elections/2027/01/02/pourquoi-voterais-je-pour-ceux-qui-m-ont-empeche-de-travailler-interroge-l-ancien-nain-volant",
+     "date": "2027-01-02T04:54:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Manu, 60 ans. « Pourquoi voterais-je pour ceux qui m’ont empêché de travailler ? » interroge l’ancien « nain volant » :",
+     "url": "https://www.estrepublicain.fr/elections/2027/01/02/pourquoi-voterais-je-pour-ceux-qui-m-ont-empeche-de-travailler-interroge-l-ancien-nain-volant",
+     "date": "2027-01-02T04:54:00.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Manu, 60 ans. L’ancien « nain volant » s'interroge : « Pourquoi voterais-je pour ceux qui m’ont empêché de travailler ? »",
+     "url": "https://www.ledauphine.com/elections/2027/01/02/pourquoi-voterais-je-pour-ceux-qui-m-ont-empeche-de-travailler-interroge-l-ancien-nain-volant",
+     "date": "2027-01-02T04:54:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "L’interview. Sophie Mayeux, communicante à Nancy : « La politique, c’est éphémère, ce n’est pas un métier »",
+     "url": "https://www.estrepublicain.fr/economie/2027/01/01/sophie-mayeux-communicante-a-nancy-la-politique-c-est-ephemere-ce-n-est-pas-un-metier",
+     "date": "2027-01-01T18:00:00.000Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "Paris : la Préfecture de police interdit les rassemblements près de lycées et sites universitaires dès lundi",
+     "url": "https://www.sudouest.fr/politique/education/paris-la-prefecture-de-police-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi-32080859.php",
+     "date": "2027-01-01T15:46:00.000Z"
+    },
+    {
+     "media": "Nice-Matin",
+     "titre": "Le gaz naturel liquéfié russe interdit dans l'Union européenne depuis ce 1er janvier, une mesure pour priver Moscou de revenus",
+     "url": "https://www.nicematin.com/economie/le-gaz-naturel-liquefie-russe-interdit-dans-l-union-europeenne-depuis-ce-1er-janvier-une-mesure-pour-priver-moscou-de-revenus-10784584",
+     "date": "2027-01-01T13:41:00.000Z"
+    },
+    {
+     "media": "La Dépêche",
+     "titre": "Cyberattaques : \"J’ai été ciblé, c’est un peu un défi...\" Laurent Nuñez répond à 0xRuby, qui a revendiqué le piratage du site de Bourges, la ville où le ministre de l'Intérieur est né",
+     "url": "https://www.ladepeche.fr/2027/01/01/cyberattaques-jai-ete-cible-cest-un-peu-un-defi-laurent-nunez-repond-a-0xruby-qui-a-revendique-le-piratage-du-site-de-bourges-la-ville-ou-le-ministre-13727235.php",
+     "date": "2027-01-01T11:35:14.000Z"
+    },
+    {
+     "media": "Sud Ouest",
+     "titre": "« Salut Laurent Nuñez, c’est ici que tu as grandi ? », le site de la ville de Bourges cyberattaqué, le ministre de l’Intérieur interpellé par le pirate « 0xRuby »",
+     "url": "https://www.sudouest.fr/economie/cybersecurite/salut-laurent-nunez-c-est-ici-que-tu-as-grandi-le-site-de-la-ville-de-bourges-cyberattaque-le-ministre-de-l-interieur-interpelle-par-le-pirate-0xruby-32077625.php",
+     "date": "2027-01-01T09:05:39.000Z"
+    },
+    {
+     "media": "BFMTV",
+     "titre": "Thierry Breton, ancien Commissaire européen: \"Je suis toujours interdit de séjour aux États-Unis\"",
+     "url": "https://www.bfmtv.com/politique/video-thierry-breton-ancien-commissaire-europeen-je-suis-toujours-interdit-de-sejour-aux-etats-unis_VN-202701010161.html",
+     "date": "2027-01-01T09:01:03.000Z",
+     "video": true
+    },
+    {
+     "media": "BFMTV",
+     "titre": "Candidat de la droite et du centre pour la présidentielle: \"Je suis convaincu qu’il va y avoir des discussions”, assure Thierry Breton, ancien Commissaire européen",
+     "url": "https://www.bfmtv.com/politique/video-candidat-de-la-droite-et-du-centre-pour-la-presidentielle-je-suis-convaincu-qu-il-va-y-avoir-des-discussions-assure-thierry-breton-ancien-commissaire-europeen_VN-202701010160.html",
+     "date": "2027-01-01T08:59:22.000Z",
+     "video": true
+    },
+    {
+     "media": "BFMTV",
+     "titre": "Présidentielle 2027: \"Les enjeux qui sont devant nous vont être existentiels pour la France\", affirme Thierry Breton, ancien Commissaire européen, ancien ministre de l'Économie",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-les-enjeux-qui-sont-devant-nous-vont-etre-existentiels-pour-la-france-affirme-thierry-breton-ancien-commissaire-europeen-ancien-ministre-de-l-economie_VN-202701010150.html",
+     "date": "2027-01-01T08:17:06.000Z",
+     "video": true
+    },
+    {
+     "media": "La Croix",
+     "titre": "Cyberattaques : Lecornu annonce qu’il présidera lundi matin une cellule interministérielle de crise",
+     "url": "https://www.la-croix.com/societe/cyberattaques-lecornu-annonce-qu-il-presidera-lundi-matin-une-cellule-interministerielle-de-crise-20270101",
+     "date": "2027-01-01T07:59:53.000Z"
     }
    ]
   }
  ],
  "sujets": [
   {
-   "medias": 6,
+   "medias": 7,
    "mediasDistincts": 5,
    "sources": [
     "Nice-Matin",
@@ -557,6 +595,12 @@
      "date": "2027-01-01T17:01:00.000Z"
     },
     {
+     "titre": "Politique. « Je m'insurge » : la veuve de Michel Delpech vent debout contre Emmanuel Macron après l'utilisation d'une chanson",
+     "url": "https://www.estrepublicain.fr/politique/2027/01/01/je-m-insurge-la-veuve-de-michel-delpech-vent-debout-contre-emmanuel-macron-apres-l-utilisation-d-une-chanson",
+     "media": "L'Est républicain",
+     "date": "2027-01-01T17:01:00.000Z"
+    },
+    {
      "titre": "«J’aurais dit non» : la veuve de Michel Delpech fustige l'utilisation d'un titre de son mari par Emmanuel Macron",
      "url": "https://www.lejdd.fr/Societe/jaurais-dit-non-la-veuve-de-michel-delpech-fustige-lutilisation-dun-titre-de-son-mari-par-emmanuel-macron-192621",
      "media": "Le JDD",
@@ -570,7 +614,6 @@
    },
    "fait": "La veuve de Michel Delpech remontée contre Macron après l’utilisation d’une chanson",
    "accroche": "La veuve de Michel Delpech remontée contre Macron après l’utilisation d’une chanson",
-   "essentiel": "La veuve de Michel Delpech remontée contre Macron après l’utilisation d’une chanson. Six médias en parlent : Le Progrès, Nice-Matin, Libération, La Dépêche, Dernières Nouvelles d'Alsace et Le JDD.",
    "rubrique": "Politique"
   },
   {
@@ -962,8 +1005,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Cyberattaques",
-    "origine": "dossier"
+    "titre": "Assemblée nationale : réponse sur les finances publiques",
+    "origine": "regles"
    },
    "fait": "Lecornu annonce qu’il présidera lundi matin une cellule interministérielle de crise",
    "accroche": "Lecornu annonce qu’il présidera lundi matin une cellule interministérielle de crise",
@@ -974,6 +1017,11 @@
      "type": "personnes",
      "texte": "Sébastien Lecornu : premier ministre",
      "source": "Assemblée nationale (mandats du Gouvernement)"
+    },
+    {
+     "type": "agenda",
+     "texte": "À l'ordre du jour de l'Assemblée le 7 janvier",
+     "source": "Assemblée nationale (agenda officiel)"
     }
    ]
   },
@@ -1071,7 +1119,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Cyberattaques",
+    "titre": "Interroge",
     "origine": "dossier"
    },
    "fait": "Le site de la ville de Bourges cyberattaqué, le ministre de l’Intérieur interpellé par le pirate « 0xRuby »",
@@ -1235,8 +1283,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Bilan",
-    "origine": "dossier"
+    "titre": "Fustigent le bilan",
+    "origine": "recoupement"
    },
    "rubrique": "Politique",
    "contexte": [
@@ -1283,8 +1331,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Bilan",
-    "origine": "dossier"
+    "titre": "Histoire jugera",
+    "origine": "recoupement"
    },
    "fait": "Emmanuel Macron fait le bilan des 10 dernières années et reconnaît n'avoir \"pas tout réussi\"",
    "accroche": "Emmanuel Macron fait le bilan des 10 dernières années et reconnaît n'avoir \"pas tout réussi\"",
@@ -1401,8 +1449,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Cyberattaques",
-    "origine": "dossier"
+    "titre": "Numérique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "fait": "Des données personnelles de visiteurs potentiellement compromises; pas d’informations volées sur les députés",
    "accroche": "Des données personnelles de visiteurs potentiellement compromises; pas d’informations volées sur les députés",
@@ -1438,20 +1487,13 @@
     }
    ],
    "titrePropre": {
-    "titre": "Finances publiques : ce que disent les médias",
-    "origine": "regles"
+    "titre": "Publiques",
+    "origine": "dossier"
    },
    "fait": "Le budget 2027 publié au « Journal officiel »",
    "accroche": "Le budget 2027 publié au « Journal officiel »",
    "essentiel": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel. Deux médias en parlent : Libération et Le Monde.",
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "agenda",
-     "texte": "À l'ordre du jour de l'Assemblée le 7 janvier",
-     "source": "Assemblée nationale (agenda officiel)"
-    }
-   ]
+   "rubrique": "Budget"
   },
   {
    "medias": 2,
@@ -1549,7 +1591,7 @@
    ]
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1579,6 +1621,12 @@
      "url": "https://www.ledauphine.com/elections/2027/01/01/guillaume-38-ans-une-france-qui-n-exclut-pas-bosse-et-vit-ses-campagnes",
      "media": "Le Dauphiné libéré",
      "date": "2027-01-02T05:05:00.000Z"
+    },
+    {
+     "titre": "Guillaume, 38 ans. « Je suis pour une fiscalité forte à condition que l’État soit fort, protège » : le sentiment d'abandon de ce boulanger artisanal",
+     "url": "https://www.estrepublicain.fr/elections/2027/01/02/je-suis-pour-une-fiscalite-forte-a-condition-que-l-etat-soit-fort-protege-le-sentiment-d-abandon-de-ce-boulanger-artisanal",
+     "media": "L'Est républicain",
+     "date": "2027-01-02T05:05:00.000Z"
     }
    ],
    "titrePropre": {
@@ -1599,7 +1647,7 @@
    }
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1629,12 +1677,17 @@
      "url": "https://www.ledauphine.com/elections/2027/01/02/pour-ce-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
      "media": "Le Dauphiné libéré",
      "date": "2027-01-02T05:00:00.000Z"
+    },
+    {
+     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
+     "url": "https://www.estrepublicain.fr/elections/2027/01/02/pour-ce-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
+     "media": "L'Est républicain",
+     "date": "2027-01-02T05:00:00.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Publiques",
+    "origine": "dossier"
    },
    "rubrique": "Politique",
    "chiffre": {
@@ -1643,7 +1696,7 @@
    }
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1673,12 +1726,17 @@
      "url": "https://www.ledauphine.com/elections/2027/01/02/pourquoi-voterais-je-pour-ceux-qui-m-ont-empeche-de-travailler-interroge-l-ancien-nain-volant",
      "media": "Le Dauphiné libéré",
      "date": "2027-01-02T04:54:00.000Z"
+    },
+    {
+     "titre": "Manu, 60 ans. « Pourquoi voterais-je pour ceux qui m’ont empêché de travailler ? » interroge l’ancien « nain volant » :",
+     "url": "https://www.estrepublicain.fr/elections/2027/01/02/pourquoi-voterais-je-pour-ceux-qui-m-ont-empeche-de-travailler-interroge-l-ancien-nain-volant",
+     "media": "L'Est républicain",
+     "date": "2027-01-02T04:54:00.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Interroge",
+    "origine": "dossier"
    },
    "rubrique": "Politique",
    "chiffre": {
@@ -1687,7 +1745,7 @@
    }
   },
   {
-   "medias": 2,
+   "medias": 3,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1710,6 +1768,12 @@
      "titre": "Présidentielle 2027. « Une année historique » : les candidats affichent leurs ambitions lors de leurs vœux du Nouvel An",
      "url": "https://www.dna.fr/elections/2027/01/01/une-annee-historique-les-candidats-affichent-leurs-ambitions-lors-de-leurs-voeux-du-nouvel-an",
      "media": "Dernières Nouvelles d'Alsace",
+     "date": "2027-01-01T15:30:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. « Une année historique » : les candidats affichent leurs ambitions lors de leurs vœux du Nouvel An",
+     "url": "https://www.estrepublicain.fr/elections/2027/01/01/une-annee-historique-les-candidats-affichent-leurs-ambitions-lors-de-leurs-voeux-du-nouvel-an",
+     "media": "L'Est républicain",
      "date": "2027-01-01T15:30:00.000Z"
     }
    ],
@@ -1945,9 +2009,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Roannais : actualité locale",
-    "origine": "regles",
-    "generique": true
+    "titre": "Interroge",
+    "origine": "dossier"
    },
    "rubrique": "Justice"
   },
@@ -2201,6 +2264,35 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2027-01-01T21:06:25.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027. Florange, symbole d’échec vu de Paris, s’agace du défilé des candidats",
+     "url": "https://www.estrepublicain.fr/economie/2026/12/30/florange-symbole-d-echec-vu-de-paris-s-agace-du-defile-des-candidats",
+     "media": "L'Est républicain",
+     "date": "2027-01-01T21:06:25.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Présidentielle 2027 : ce que disent les médias",
+    "origine": "regles"
+   },
+   "fait": "Florange, symbole d’échec vu de Paris, s’agace du défilé des candidats",
+   "accroche": "Florange, symbole d’échec vu de Paris, s’agace du défilé des candidats",
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "BFMTV"
    ],
    "derniere": "2027-01-01T20:58:52.000Z",
@@ -2287,6 +2379,118 @@
    ],
    "titrePropre": {
     "titre": "Alpes-de-Haute-Provence : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2027-01-01T20:24:41.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Giromagny. 500 € par an pour le Secours Catholique",
+     "url": "https://www.estrepublicain.fr/politique/2027/01/01/500-par-an-pour-le-secours-catholique",
+     "media": "L'Est républicain",
+     "date": "2027-01-01T20:24:41.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Giromagny : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2027-01-01T20:20:20.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Vauthiermont. Les coupes et travaux forestiers ont été votés",
+     "url": "https://www.estrepublicain.fr/politique/2027/01/01/les-coupes-et-travaux-forestiers-ont-ete-votes",
+     "media": "L'Est républicain",
+     "date": "2027-01-01T20:20:20.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Vauthiermont : projet d'aménagement",
+    "origine": "regles"
+   },
+   "fait": "Les coupes et travaux forestiers ont été votés",
+   "accroche": "Les coupes et travaux forestiers ont été votés",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2027-01-01T20:20:20.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Éloie. Des travaux nécessaires à Eloie",
+     "url": "https://www.estrepublicain.fr/politique/2027/01/01/des-travaux-necessaires-a-eloie",
+     "media": "L'Est républicain",
+     "date": "2027-01-01T20:20:20.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Éloie : projet d'aménagement",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2027-01-01T20:05:59.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Pont-de-Roide-Vermondans. Un conseil pour un tour d'horizon de fin d'année",
+     "url": "https://www.estrepublicain.fr/politique/2027/01/01/un-conseil-pour-un-tour-d-horizon-de-fin-d-annee",
+     "media": "L'Est républicain",
+     "date": "2027-01-01T20:05:59.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Pont-de-Roide-Vermondans : actualité locale",
     "origine": "regles",
     "generique": true
    },
@@ -2561,12 +2765,38 @@
     }
    ],
    "titrePropre": {
-    "titre": "Entrelacs : actualité locale",
-    "origine": "regles",
-    "generique": true
+    "titre": "Publiques",
+    "origine": "dossier"
    },
    "fait": "L’opposition souhaite la tenue d’une réunion publique",
    "accroche": "L’opposition souhaite la tenue d’une réunion publique",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2027-01-01T18:47:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "L'oeil de la rédaction. Edito. La démocratie, ça se dispute aussi aux réveillons",
+     "url": "https://www.estrepublicain.fr/elections/2027/01/01/edito-la-democratie-ca-se-dispute-aussi-aux-reveillons",
+     "media": "L'Est républicain",
+     "date": "2027-01-01T18:47:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : opinion d'un média",
+    "origine": "regles"
+   },
    "rubrique": "Politique"
   },
   {
@@ -2779,6 +3009,33 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2027-01-01T18:00:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "L’interview. Sophie Mayeux, communicante à Nancy : « La politique, c’est éphémère, ce n’est pas un métier »",
+     "url": "https://www.estrepublicain.fr/economie/2027/01/01/sophie-mayeux-communicante-a-nancy-la-politique-c-est-ephemere-ce-n-est-pas-un-metier",
+     "media": "L'Est républicain",
+     "date": "2027-01-01T18:00:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Interroge",
+    "origine": "dossier"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Le Progrès"
    ],
    "derniere": "2027-01-01T17:59:08.000Z",
@@ -2858,6 +3115,35 @@
     "origine": "regles",
     "generique": true
    },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2027-01-01T17:49:49.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Suarce. Les élus votent pour une demande de subvention pour remplacer deux bornes incendie.",
+     "url": "https://www.estrepublicain.fr/politique/2027/01/01/les-elus-votent-pour-une-demande-de-subvention-pour-remplacer-deux-bornes-incendie",
+     "media": "L'Est républicain",
+     "date": "2027-01-01T17:49:49.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Suarce : vie municipale",
+    "origine": "regles"
+   },
+   "fait": "Les élus votent pour une demande de subvention pour remplacer deux bornes incendie",
+   "accroche": "Les élus votent pour une demande de subvention pour remplacer deux bornes incendie",
    "rubrique": "Politique"
   },
   {
@@ -2971,6 +3257,88 @@
    },
    "fait": "Îlot vert : les travaux vont bientôt commencer",
    "accroche": "Îlot vert : les travaux vont bientôt commencer",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2027-01-01T17:35:19.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Breuchotte. Le prix de l'eau fixé",
+     "url": "https://www.estrepublicain.fr/politique/2027/01/01/le-prix-de-l-eau-fixe",
+     "media": "L'Est républicain",
+     "date": "2027-01-01T17:35:19.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Breuchotte : environnement",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2027-01-01T17:34:20.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Un terrain de tennis à couvrir",
+     "url": "https://www.estrepublicain.fr/politique/2027/01/01/un-terrain-de-tennis-a-couvrir",
+     "media": "L'Est républicain",
+     "date": "2027-01-01T17:34:20.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Aménagement : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2027-01-01T17:33:13.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Vauthiermont. Le nombre d'adjoints réduit à deux",
+     "url": "https://www.estrepublicain.fr/politique/2027/01/01/le-nombre-d-adjoints-reduit-a-deux",
+     "media": "L'Est républicain",
+     "date": "2027-01-01T17:33:13.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Vauthiermont : actualité locale",
+    "origine": "regles",
+    "generique": true
+   },
    "rubrique": "Politique"
   },
   {
@@ -3322,6 +3690,34 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2027-01-01T16:21:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Des conventions signées lors du dernier conseil municipal",
+     "url": "https://www.estrepublicain.fr/politique/2027/01/01/des-conventions-signees-lors-du-dernier-conseil-municipal",
+     "media": "L'Est républicain",
+     "date": "2027-01-01T16:21:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Conseil municipal : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Dernières Nouvelles d'Alsace"
    ],
    "derniere": "2027-01-01T16:10:00.000Z",
@@ -3347,6 +3743,62 @@
    "fait": "Couvre-feu et maraudes bienveillantes : à Mulhouse, des tentatives pour contenir les violences urbaines",
    "accroche": "Couvre-feu et maraudes bienveillantes : à Mulhouse, des tentatives pour contenir les violences urbaines",
    "rubrique": "Sécurité"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2027-01-01T16:04:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Neuville-sur-Ornain. Les travaux de restauration de l’église et du lavoir sont reportés à octobre",
+     "url": "https://www.estrepublicain.fr/politique/2027/01/01/les-travaux-de-restauration-de-l-eglise-et-du-lavoir-sont-reportes-a-octobre",
+     "media": "L'Est républicain",
+     "date": "2027-01-01T16:04:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Neuville-sur-Ornain : projet d'aménagement",
+    "origine": "regles"
+   },
+   "fait": "Les travaux de restauration de l’église et du lavoir sont reportés à octobre",
+   "accroche": "Les travaux de restauration de l’église et du lavoir sont reportés à octobre",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2027-01-01T16:00:08.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Écrouves. Le projet d’installation de caméras de vidéoprotection divise le conseil municipal",
+     "url": "https://www.estrepublicain.fr/politique/2027/01/01/le-projet-d-installation-de-cameras-de-videoprotection-divise-le-conseil-municipal",
+     "media": "L'Est républicain",
+     "date": "2027-01-01T16:00:08.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Écrouves : conseil municipal",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
   },
   {
    "medias": 1,
@@ -3544,10 +3996,47 @@
     }
    ],
    "titrePropre": {
-    "titre": "Paris : mobilisation lycéenne",
-    "origine": "regles"
+    "titre": "Interroge",
+    "origine": "dossier"
    },
    "rubrique": "Sécurité"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "L'Est républicain"
+   ],
+   "derniere": "2027-01-01T15:42:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Olivier Rietmann",
+      "photo": "photos/senateurs/20054A.jpg",
+      "photoHd": "photos/senateurs/hd/20054A.jpg",
+      "parti": "LR",
+      "lien": "#senateur-20054A",
+      "credit": "Sénat"
+     }
+    ],
+    "partis": [],
+    "theme": "senat",
+    "vignette": "senat"
+   },
+   "articles": [
+    {
+     "titre": "Luxeuil-les-Bains. « Cessons l’hypocrise, un abattoir n’est pas un institut de beauté » : la réaction du sénateur Olivier Rietmann après le recours de L214",
+     "url": "https://www.estrepublicain.fr/economie/2027/01/01/cessons-l-hypocrise-un-abattoir-n-est-pas-un-institut-de-beaute-la-reaction-du-senateur-olivier-rietmann-apres-le-recours-de-l214",
+     "media": "L'Est républicain",
+     "date": "2027-01-01T15:42:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Olivier Rietmann (Les Républicains) : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Sénat"
   },
   {
    "medias": 1,
@@ -3810,9 +4299,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "International : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Interroge",
+    "origine": "dossier"
    },
    "fait": "Le gaz naturel liquéfié russe interdit dans l'Union européenne depuis ce 1er janvier",
    "accroche": "Le gaz naturel liquéfié russe interdit dans l'Union européenne depuis ce 1er janvier",
@@ -3882,8 +4370,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Bilan",
-    "origine": "dossier"
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Justice"
   },
@@ -3973,8 +4462,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Métropole de Lyon : organisation territoriale",
-    "origine": "regles"
+    "titre": "Publiques",
+    "origine": "dossier"
    },
    "fait": "Loin d’être enterré, le projet de Métro E fait l’objet d’un premier marché public de 900 000 euros",
    "accroche": "Loin d’être enterré, le projet de Métro E fait l’objet d’un premier marché public de 900 000 euros",
@@ -4009,8 +4498,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Bilan",
-    "origine": "dossier"
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Politique"
   },
@@ -4245,495 +4735,6 @@
     "generique": true
    },
    "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Europe 1"
-   ],
-   "derniere": "2027-01-01T11:23:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "«Nous aurions 300 milliards de plus de richesses» : Philippe Crevel plaide pour une augmentation du volume de travail en France",
-     "url": "https://www.europe1.fr/economie/nous-aurions-300-milliards-de-plus-de-richesses-philippe-crevel-plaide-pour-une-augmentation-du-volume-de-travail-en-france-1267123?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2027-01-01T11:23:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Finances publiques : ce que disent les médias",
-    "origine": "regles"
-   },
-   "fait": "Philippe Crevel plaide pour une augmentation du volume de travail en France",
-   "accroche": "Philippe Crevel plaide pour une augmentation du volume de travail en France",
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "agenda",
-     "texte": "À l'ordre du jour de l'Assemblée le 7 janvier",
-     "source": "Assemblée nationale (agenda officiel)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Valeurs actuelles"
-   ],
-   "derniere": "2027-01-01T11:01:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Marine Le Pen",
-      "photo": "photos/deputes/PA720614.jpg",
-      "photoHd": "photos/deputes/hd/PA720614.jpg",
-      "parti": "RN",
-      "lien": "#depute-PA720614",
-      "credit": "Assemblée nationale"
-     },
-     {
-      "nom": "David Lisnard",
-      "photo": "photos/personnalites/david-lisnard.jpg",
-      "photoHd": "photos/personnalites/hd/david-lisnard.jpg",
-      "parti": "DVD",
-      "credit": "Frantogian, CC BY-SA 3.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : les Français, inquiets, font davantage confiance à Marine Le Pen et David Lisnard pour redresser le pays",
-     "url": "https://www.valeursactuelles.com/politique/presidentielle-2027-les-francais-inquiets-font-davantage-confiance-a-marine-le-pen-et-david-lisnard-pour-redresser-le-pays",
-     "media": "Valeurs actuelles",
-     "date": "2027-01-01T11:01:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Marine Le Pen : ce qu'il faut savoir sur la présidentielle de 2027",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Les Français, inquiets, font davantage confiance à Marine Le Pen et David Lisnard pour redresser le pays",
-   "accroche": "Les Français, inquiets, font davantage confiance à Marine Le Pen et David Lisnard pour redresser le pays",
-   "rubrique": "Élysée 2027",
-   "contexte": [
-    {
-     "type": "sondage",
-     "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 15-17 décembre 2026, 2 059 personnes, marge d'erreur ±2,2 pts) : Pen 31–32 %, Lisnard 17–18 %",
-     "source": "Commission des sondages (notice Harris)"
-    },
-    {
-     "type": "personnes",
-     "texte": "Marine Le Pen : députée RN (Pas-de-Calais)",
-     "source": "Assemblée nationale (open data)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Mediapart"
-   ],
-   "derniere": "2027-01-01T10:57:17.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Dix ans de macronisme ont profondément affaibli les syndicats",
-     "url": "https://www.mediapart.fr/journal/economie-et-social/010127/dix-ans-de-macronisme-ont-profondement-affaibli-les-syndicats",
-     "media": "Mediapart",
-     "date": "2027-01-01T10:57:17.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Syndicats : ce qu'il faut savoir sur le social et l'emploi",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "France 24"
-   ],
-   "derniere": "2027-01-01T10:46:41.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Cyberattaques en série en France : que deviennent nos données volées ?",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-cyberattaques-en-s%C3%A9rie-en-france-que-deviennent-nos-donn%C3%A9es-vol%C3%A9es",
-     "media": "France 24",
-     "date": "2027-01-01T10:46:41.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Cyberattaques",
-    "origine": "dossier"
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "La Dépêche"
-   ],
-   "derniere": "2027-01-01T10:46:02.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "DÉCRYPTAGE. \"J'ai fait une faute\" : comment un vote à main levée a entraîné l'annulation de l'élection d'une adjointe au maire dans un village du Gers",
-     "url": "https://www.ladepeche.fr/2027/01/01/decryptage-jai-fait-une-faute-comment-un-vote-a-main-levee-a-entraine-lannulation-de-lelection-dune-adjointe-au-maire-dans-un-village-du-gers-13726315.php",
-     "media": "La Dépêche",
-     "date": "2027-01-01T10:46:02.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "DÉCRYPTAGE : vie municipale",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Europe 1"
-   ],
-   "derniere": "2027-01-01T10:43:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "«Une farce» : Benjamin Netanyahu refuse de quitter son appartement de fonction et semble refuser sa défaite aux élections",
-     "url": "https://www.europe1.fr/international/une-farce-benjamin-netanyahu-refuse-de-quitter-son-appartement-de-fonction-et-semble-refuser-sa-defaite-aux-elections-1267105?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2027-01-01T10:43:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Vie locale : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Benjamin Netanyahu refuse de quitter son appartement de fonction et semble refuser sa défaite aux élections",
-   "accroche": "Benjamin Netanyahu refuse de quitter son appartement de fonction et semble refuser sa défaite aux élections",
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Express"
-   ],
-   "derniere": "2027-01-01T10:30:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Jouer sans règles et sans arbitre : encore une contradiction dans les programmes présidentiels",
-     "url": "https://www.lexpress.fr/politique/jouer-sans-regles-et-sans-arbitre-encore-une-contradiction-dans-les-programmes-presidentiels-P7PDID2NTFH2FBFTNVTLO2K6PI/",
-     "media": "L'Express",
-     "date": "2027-01-01T10:30:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Europe 1"
-   ],
-   "derniere": "2027-01-01T10:22:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Pouvoir d'achat : les Français vont-ils enfin retrouver des marges de manœuvre en 2027 ? La réponse de l'économiste Philippe Crevel",
-     "url": "https://www.europe1.fr/economie/pouvoir-dachat-les-francais-vont-ils-enfin-retrouver-des-marges-de-manoeuvre-en-2027-la-reponse-de-leconomiste-philippe-crevel-1267099?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2027-01-01T10:22:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Finances publiques : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "agenda",
-     "texte": "À l'ordre du jour de l'Assemblée le 7 janvier",
-     "source": "Assemblée nationale (agenda officiel)"
-    }
-   ]
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "RFI"
-   ],
-   "derniere": "2027-01-01T10:15:47.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "France: les vœux d'Emmanuel Macron suscitent les critiques de la classe politique",
-     "url": "https://www.rfi.fr/fr/france/20270101-france-les-v%C5%93ux-d-emmanuel-macron-suscitent-les-critiques-de-la-classe-politique",
-     "media": "RFI",
-     "date": "2027-01-01T10:15:47.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel Macron : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le JDD"
-   ],
-   "derniere": "2027-01-01T10:06:01.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "«Trop vu, trop entendu, trop menti» : la classe politique étrille les derniers vœux d'Emmanuel Macron",
-     "url": "https://www.lejdd.fr/politique/trop-vu-trop-entendu-trop-menti-la-classe-politique-etrille-les-derniers-voeux-demmanuel-macron-192606",
-     "media": "Le JDD",
-     "date": "2027-01-01T10:06:01.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Europe 1"
-   ],
-   "derniere": "2027-01-01T10:02:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "«Un salarié allemand a 23% de plus dans sa poche qu'un salarié français», affirme Philippe Crevel",
-     "url": "https://www.europe1.fr/economie/un-salarie-allemand-a-23-de-plus-dans-sa-poche-quun-salarie-francais-affirme-philippe-crevel-1267093?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2027-01-01T10:02:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Philippe Crevel affirme : « Un salarié allemand a 23% de plus dans sa poche qu'un salarié français »",
-   "accroche": "Philippe Crevel affirme : « Un salarié allemand a 23% de plus dans sa poche qu'un salarié français »",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Sud Ouest"
-   ],
-   "derniere": "2027-01-01T09:58:17.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Rétrospective : 2026, l’année des records battus en Gironde",
-     "url": "https://www.sudouest.fr/bordeaux/retrospective-2026-l-annee-des-records-battus-en-gironde-32072689.php",
-     "media": "Sud Ouest",
-     "date": "2027-01-01T09:58:17.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Rétrospective : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "L'Obs"
-   ],
-   "derniere": "2027-01-01T09:30:15.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Economie française : où en est vraiment la France après dix ans de Macron ?",
-     "url": "https://www.nouvelobs.com/economie/20270101.OBS351018/economie-francaise-ou-en-est-vraiment-la-france-apres-dix-ans-de-macron.html",
-     "media": "L'Obs",
-     "date": "2027-01-01T09:30:15.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Emmanuel Macron : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Economie française : où en est la France après dix ans de Macron ?",
-   "accroche": "Economie française : où en est la France après dix ans de Macron ?",
-   "rubrique": "Budget"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Europe 1"
-   ],
-   "derniere": "2027-01-01T09:30:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Présidentielle 2027 : pourquoi vote-t-on toujours un dimanche de printemps en France ?",
-     "url": "https://www.europe1.fr/societe/presidentielle-2027-pourquoi-vote-t-on-toujours-un-dimanche-de-printemps-en-france-1260479?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2027-01-01T09:30:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Présidentielle 2027 : ce que disent les médias",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "BFMTV"
-   ],
-   "derniere": "2027-01-01T09:21:42.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "election",
-    "vignette": "election"
-   },
-   "articles": [
-    {
-     "titre": "Pour Thierry Breton, la présidentielle va être \"existentielle pour la France\"",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-pour-thierry-breton-la-presidentielle-va-etre-existentielle-pour-la-france_VN-202701010172.html",
-     "media": "BFMTV",
-     "date": "2027-01-01T09:21:42.000Z",
-     "video": true
-    }
-   ],
-   "titrePropre": {
-    "titre": "Présidentielle 2027 : ce que disent les médias",
-    "origine": "regles"
-   },
-   "rubrique": "Élysée 2027"
   }
  ]
 }
