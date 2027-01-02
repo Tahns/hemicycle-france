@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2027-01-02T13:40:47.076Z",
+ "lastUpdated": "2027-01-02T13:45:52.806Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -45,7 +45,7 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": true
+   "lu": false
   },
   {
    "nom": "RFI",
@@ -80,7 +80,7 @@
   {
    "nom": "Dernières Nouvelles d'Alsace",
    "site": "https://www.dna.fr/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Le Dauphiné libéré",
@@ -162,6 +162,7 @@
     "Le JDD",
     "BFMTV",
     "Le Progrès",
+    "Dernières Nouvelles d'Alsace",
     "Le Dauphiné libéré",
     "L'Est républicain",
     "L'Obs",
@@ -172,7 +173,6 @@
     "Sud Ouest",
     "Libération",
     "La Croix",
-    "France 24",
     "Hugo Décrypte",
     "RFI",
     "20 Minutes"
@@ -190,11 +190,11 @@
     "Sud Ouest",
     "Libération",
     "La Croix",
-    "France Médias Monde",
     "Hugo Décrypte",
+    "RFI",
     "20 Minutes"
    ],
-   "nb": 43,
+   "nb": 46,
    "derniere": "2027-01-02T12:52:03.000Z",
    "articles": [
     {
@@ -219,6 +219,12 @@
      "media": "Le Progrès",
      "titre": "Présidentielle 2027. « David Lisnard a nettement creusé l’écart dans les sondages » : Daniel Fasquelle, vice-président des Républicains, lâche Bruno Retailleau",
      "url": "https://www.leprogres.fr/elections/2027/01/02/david-lisnard-a-nettement-creuse-l-ecart-dans-les-sondages-le-vice-president-des-republicains-lache-bruno-retailleau",
+     "date": "2027-01-02T09:11:00.000Z"
+    },
+    {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Présidentielle 2027. « David Lisnard a nettement creusé l’écart dans les sondages » : Daniel Fasquelle, vice-président des Républicains, lâche Bruno Retailleau",
+     "url": "https://www.dna.fr/elections/2027/01/02/david-lisnard-a-nettement-creuse-l-ecart-dans-les-sondages-le-vice-president-des-republicains-lache-bruno-retailleau",
      "date": "2027-01-02T09:11:00.000Z"
     },
     {
@@ -282,12 +288,6 @@
      "date": "2027-01-01T07:59:53.000Z"
     },
     {
-     "media": "France 24",
-     "titre": "En 2027, une élection présidentielle qui crispe la France et l'Europe",
-     "url": "https://www.france24.com/fr/france/20270101-en-2027-election-presidentielle-crispe-france-europe-marine-le-pen-jean-luc-melenchon",
-     "date": "2027-01-01T06:43:15.000Z"
-    },
-    {
      "media": "Hugo Décrypte",
      "titre": "Emmanuel Macron prend la parole sur la présidentielle pour ses vœux 2027",
      "url": "https://www.youtube.com/shorts/ThvwMI042sk",
@@ -309,32 +309,40 @@
    ]
   },
   {
-   "id": "interdit",
-   "titre": "Interdit",
+   "id": "interroge",
+   "titre": "Interroge",
    "motifs": [
-    "interdit"
+    "interroge",
+    "cyberattaques",
+    "ancien"
    ],
    "medias": [
     "Europe 1",
-    "Le Progrès",
-    "L'Est républicain",
-    "Sud Ouest",
     "Nice-Matin",
+    "Le Progrès",
+    "Dernières Nouvelles d'Alsace",
+    "L'Est républicain",
+    "Le Dauphiné libéré",
+    "Sud Ouest",
     "La Dépêche",
     "BFMTV",
-    "La Croix"
+    "La Croix",
+    "RFI",
+    "Le Monde"
    ],
-   "mediasDistincts": 7,
+   "mediasDistincts": 9,
    "sources": [
     "Europe 1",
+    "Nice-Matin",
     "EBRA",
     "Sud Ouest",
-    "Nice-Matin",
     "La Dépêche",
     "BFMTV",
-    "La Croix"
+    "La Croix",
+    "RFI",
+    "Le Monde"
    ],
-   "nb": 11,
+   "nb": 21,
    "derniere": "2027-01-02T09:55:00.000Z",
    "articles": [
     {
@@ -342,6 +350,12 @@
      "titre": "Iran : Jean-Luc Mélenchon et Marine Tondelier dénoncent des frappes américaines liées à des questions de politique intérieure",
      "url": "https://www.europe1.fr/international/iran-jean-luc-melenchon-et-marine-tondelier-denoncent-des-frappes-americaines-liees-a-des-questions-de-politique-interieure-1267612?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
      "date": "2027-01-02T09:55:00.000Z"
+    },
+    {
+     "media": "Nice-Matin",
+     "titre": "« Le côté tranquille, je me le souhaite, mais c’est pas gagné » : Sébastien Lecornu espère cinq derniers mois sans crise à Matignon, mais doit déjà gérer les cyberattaques",
+     "url": "https://www.nicematin.com/societe/politique/le-cote-tranquille-je-me-le-souhaite-mais-c-est-pas-gagne-sebastien-lecornu-espere-cinq-derniers-mois-sans-crise-a-matignon-mais-doit-deja-gerer-les-cyberattaques-10784911",
+     "date": "2027-01-02T07:46:05.000Z"
     },
     {
      "media": "Le Progrès",
@@ -356,9 +370,21 @@
      "date": "2027-01-02T04:54:00.000Z"
     },
     {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Manu, 60 ans. « Pourquoi voterais-je pour ceux qui m’ont empêché de travailler ? » interroge l’ancien « nain volant » :",
+     "url": "https://www.dna.fr/elections/2027/01/02/pourquoi-voterais-je-pour-ceux-qui-m-ont-empeche-de-travailler-interroge-l-ancien-nain-volant",
+     "date": "2027-01-02T04:54:00.000Z"
+    },
+    {
      "media": "L'Est républicain",
      "titre": "Manu, 60 ans. « Pourquoi voterais-je pour ceux qui m’ont empêché de travailler ? » interroge l’ancien « nain volant » :",
      "url": "https://www.estrepublicain.fr/elections/2027/01/02/pourquoi-voterais-je-pour-ceux-qui-m-ont-empeche-de-travailler-interroge-l-ancien-nain-volant",
+     "date": "2027-01-02T04:54:00.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Manu, 60 ans. L’ancien « nain volant » s'interroge : « Pourquoi voterais-je pour ceux qui m’ont empêché de travailler ? »",
+     "url": "https://www.ledauphine.com/elections/2027/01/02/pourquoi-voterais-je-pour-ceux-qui-m-ont-empeche-de-travailler-interroge-l-ancien-nain-volant",
      "date": "2027-01-02T04:54:00.000Z"
     },
     {
@@ -374,22 +400,10 @@
      "date": "2027-01-01T15:46:00.000Z"
     },
     {
-     "media": "Nice-Matin",
-     "titre": "Le gaz naturel liquéfié russe interdit dans l'Union européenne depuis ce 1er janvier, une mesure pour priver Moscou de revenus",
-     "url": "https://www.nicematin.com/economie/le-gaz-naturel-liquefie-russe-interdit-dans-l-union-europeenne-depuis-ce-1er-janvier-une-mesure-pour-priver-moscou-de-revenus-10784584",
-     "date": "2027-01-01T13:41:00.000Z"
-    },
-    {
      "media": "La Dépêche",
      "titre": "Cyberattaques : \"J’ai été ciblé, c’est un peu un défi...\" Laurent Nuñez répond à 0xRuby, qui a revendiqué le piratage du site de Bourges, la ville où le ministre de l'Intérieur est né",
      "url": "https://www.ladepeche.fr/2027/01/01/cyberattaques-jai-ete-cible-cest-un-peu-un-defi-laurent-nunez-repond-a-0xruby-qui-a-revendique-le-piratage-du-site-de-bourges-la-ville-ou-le-ministre-13727235.php",
      "date": "2027-01-01T11:35:14.000Z"
-    },
-    {
-     "media": "Sud Ouest",
-     "titre": "« Salut Laurent Nuñez, c’est ici que tu as grandi ? », le site de la ville de Bourges cyberattaqué, le ministre de l’Intérieur interpellé par le pirate « 0xRuby »",
-     "url": "https://www.sudouest.fr/economie/cybersecurite/salut-laurent-nunez-c-est-ici-que-tu-as-grandi-le-site-de-la-ville-de-bourges-cyberattaque-le-ministre-de-l-interieur-interpelle-par-le-pirate-0xruby-32077625.php",
-     "date": "2027-01-01T09:05:39.000Z"
     },
     {
      "media": "BFMTV",
@@ -403,110 +417,115 @@
      "titre": "Cyberattaques : Lecornu annonce qu’il présidera lundi matin une cellule interministérielle de crise",
      "url": "https://www.la-croix.com/societe/cyberattaques-lecornu-annonce-qu-il-presidera-lundi-matin-une-cellule-interministerielle-de-crise-20270101",
      "date": "2027-01-01T07:59:53.000Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre les sites des services publics",
+     "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
+     "date": "2026-12-31T23:53:06.000Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
+     "date": "2026-12-31T17:50:22.000Z"
     }
    ]
   },
   {
-   "id": "sebastien",
-   "titre": "Sébastien",
+   "id": "publiques",
+   "titre": "Publiques",
    "motifs": [
-    "sébastien"
+    "publiques",
+    "remettre"
    ],
    "medias": [
-    "Le Monde",
-    "Le JDD",
-    "Nice-Matin",
-    "La Dépêche",
-    "BFMTV",
-    "20 Minutes",
-    "Sud Ouest"
+    "Mediapart",
+    "Le Progrès",
+    "Dernières Nouvelles d'Alsace",
+    "Le Dauphiné libéré",
+    "L'Est républicain",
+    "Ouest-France",
+    "RFI",
+    "Nice-Matin"
    ],
-   "mediasDistincts": 7,
+   "mediasDistincts": 5,
    "sources": [
-    "Le Monde",
-    "Le JDD",
-    "Nice-Matin",
-    "La Dépêche",
-    "BFMTV",
-    "20 Minutes",
-    "Sud Ouest"
+    "Mediapart",
+    "EBRA",
+    "Ouest-France",
+    "RFI",
+    "Nice-Matin"
    ],
-   "nb": 11,
-   "derniere": "2027-01-02T13:00:10.000Z",
+   "nb": 10,
+   "derniere": "2027-01-02T07:51:46.000Z",
    "articles": [
     {
-     "media": "Le Monde",
-     "titre": "Les derniers chantiers de Sébastien Lecornu avant un remaniement repoussé à février",
-     "url": "https://www.lemonde.fr/politique/article/2027/01/02/les-derniers-chantiers-de-sebastien-lecornu-avant-un-remaniement-repousse-a-fevrier_6827482_823448.html",
-     "date": "2027-01-02T13:00:10.000Z"
+     "media": "Mediapart",
+     "titre": "Rénovation énergétique: une politique publique méticuleusement sabotée",
+     "url": "https://www.mediapart.fr/journal/ecologie/020127/renovation-energetique-une-politique-publique-meticuleusement-sabotee",
+     "date": "2027-01-02T07:51:46.000Z"
     },
     {
-     "media": "Le JDD",
-     "titre": "Présidentielle 2027 : Sébastien Lecornu prépare un remaniement ministériel à la fin du mois de février",
-     "url": "https://www.lejdd.fr/politique/presidentielle-2027-sebastien-lecornu-prepare-un-remaniement-ministeriel-a-la-fin-du-mois-de-fevrier-192639",
-     "date": "2027-01-02T09:43:44.000Z"
+     "media": "Le Progrès",
+     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
+     "url": "https://www.leprogres.fr/elections/2027/01/02/pierre-vukovic-60-ans-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
+     "date": "2027-01-02T05:00:00.000Z"
+    },
+    {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
+     "url": "https://www.dna.fr/elections/2027/01/02/pour-ce-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
+     "date": "2027-01-02T05:00:00.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
+     "url": "https://www.ledauphine.com/elections/2027/01/02/pour-ce-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
+     "date": "2027-01-02T05:00:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
+     "url": "https://www.estrepublicain.fr/elections/2027/01/02/pour-ce-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
+     "date": "2027-01-02T05:00:00.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Entrelacs. PFAS à Albens : l’opposition souhaite la tenue d’une réunion publique",
+     "url": "https://www.ledauphine.com/politique/2027/01/01/pfas-a-albens-l-opposition-souhaite-la-tenue-d-une-reunion-publique",
+     "date": "2027-01-01T18:48:35.000Z"
+    },
+    {
+     "media": "Le Progrès",
+     "titre": "Métropole de Lyon. Loin d’être enterré, le projet de Métro E fait l’objet d’un premier marché public de 900 000 euros",
+     "url": "https://www.leprogres.fr/economie/2027/01/01/loin-d-etre-enterre-le-projet-de-metro-e-fait-l-objet-d-un-premier-marche-public-de-900-000-euros",
+     "date": "2027-01-01T13:00:00.000Z"
+    },
+    {
+     "media": "Ouest-France",
+     "titre": "Ligue des nations. « Un adversaire du calibre de la France, ça te remet dedans » : le sélectionneur de l’Espagne pense déjà au choc",
+     "url": "https://www.ouest-france.fr/sport/football/ligue-des-nations/ligue-des-nations-un-adversaire-du-calibre-de-la-france-ca-te-remet-dedans-le-selectionneur-de-lespagne-pense-deja-au-choc-72b99082-05d6-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "date": "2027-01-01T11:56:29.000Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre les sites des services publics",
+     "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
+     "date": "2026-12-31T23:53:06.000Z"
     },
     {
      "media": "Nice-Matin",
-     "titre": "« Le côté tranquille, je me le souhaite, mais c’est pas gagné » : Sébastien Lecornu espère cinq derniers mois sans crise à Matignon, mais doit déjà gérer les cyberattaques",
-     "url": "https://www.nicematin.com/societe/politique/le-cote-tranquille-je-me-le-souhaite-mais-c-est-pas-gagne-sebastien-lecornu-espere-cinq-derniers-mois-sans-crise-a-matignon-mais-doit-deja-gerer-les-cyberattaques-10784911",
-     "date": "2027-01-02T07:46:05.000Z"
-    },
-    {
-     "media": "La Dépêche",
-     "titre": "REPLAY. Présidentielle 2027 : le Premier ministre Sébastien Lecornu prépare un remaniement gouvernemental à la fin du mois de février",
-     "url": "https://www.ladepeche.fr/2027/01/01/direct-presidentielle-2027-presidentielle-il-est-possible-que-le-pire-quinquennat-de-la-ve-republique-soit-le-prochain-avertit-sebastien-lecornu-13727098.php",
-     "date": "2027-01-01T21:46:46.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Le Premier ministre Sébastien Lecornu prépare un remaniement gouvernemental à la fin du mois de février",
-     "url": "https://www.bfmtv.com/politique/gouvernement/le-premier-ministre-sebastien-lecornu-prepare-un-remaniement-gouvernemental-a-la-fin-du-mois-de-fevrier_AN-202701010312.html",
-     "date": "2027-01-01T17:43:57.000Z"
-    },
-    {
-     "media": "20 Minutes",
-     "titre": "« Il est possible que le pire quinquennat de la Ve République soit le prochain », lance Sébastien Lecornu",
-     "url": "https://www.20minutes.fr/politique/4273018-20270101-possible-pire-quinquennat-ve-republique-prochain-lance-sebastien-lecornu?at_medium=display&at_campaign=149",
-     "date": "2027-01-01T11:19:18.000Z"
-    },
-    {
-     "media": "Sud Ouest",
-     "titre": "Sébastien Lecornu réveillonne en Guyane avec les militaires et prépare les derniers mois avant la présidentielle",
-     "url": "https://www.sudouest.fr/politique/sebastien-lecornu/sebastien-lecornu-reveillonne-en-guyane-avec-les-militaires-et-prepare-les-derniers-mois-avant-la-presidentielle-32077643.php",
-     "date": "2027-01-01T09:12:54.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Présidentielle 2027: Sébastien Lecornu avertit qu'\"il est possible que le pire quinquennat de la Ve République soit le prochain\"",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-sebastien-lecornu-avertit-qu-il-est-possible-que-le-pire-quinquennat-de-la-ve-republique-soit-le-prochain_AD-202701010121.html",
-     "date": "2027-01-01T07:25:24.000Z"
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Après le vote du budget, le Premier ministre Sébastien Lecornu en déplacement en Guyane pour le réveillon",
-     "url": "https://www.bfmtv.com/politique/video-apres-le-vote-du-budget-le-premier-ministre-sebastien-lecornu-en-deplacement-en-guyane-pour-le-reveillon_VN-202612310504.html",
-     "date": "2026-12-31T21:58:24.000Z",
-     "video": true
-    },
-    {
-     "media": "BFMTV",
-     "titre": "Tempête Éric: Sébastien Lecornu appelle à \"la plus grande prudence\" et à \"limiter les déplacements dans les départements concernés\"",
-     "url": "https://www.bfmtv.com/politique/gouvernement/tempete-eric-sebastien-lecornu-appelle-a-la-plus-grande-prudence-et-a-limiter-les-deplacements-dans-les-departements-concernes_AN-202612310483.html",
-     "date": "2026-12-31T20:36:35.000Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Taxation des indemnités de rupture des contrats de travail : Sébastien Lecornu demande aux impôts de faire « preuve de bienveillance »",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/31/taxation-des-indemnites-de-rupture-des-contrats-de-travail-sebastien-lecornu-demande-aux-impots-de-faire-preuve-de-bienveillance_6827011_823448.html",
-     "date": "2026-12-31T18:01:20.000Z"
+     "titre": "« Une année où on remet un petit peu d’ordre dans nos comptes » : le souhait pour 2027 d’Édouard Philippe en balade à Toulon ce 31 décembre",
+     "url": "https://www.nicematin.com/societe/une-annee-ou-on-remet-un-petit-peu-d-ordre-dans-nos-comptes-le-souhait-pour-2027-d-edouard-philippe-en-balade-a-toulon-ce-31-decembre-10784309",
+     "date": "2026-12-31T19:19:06.000Z"
     }
    ]
   }
  ],
  "sujets": [
   {
-   "medias": 6,
+   "medias": 7,
    "mediasDistincts": 5,
    "sources": [
     "Nice-Matin",
@@ -556,6 +575,12 @@
     },
     {
      "titre": "Politique. « Je m'insurge » : la veuve de Michel Delpech vent debout contre Emmanuel Macron après l'utilisation d'une chanson",
+     "url": "https://www.dna.fr/politique/2027/01/01/je-m-insurge-la-veuve-de-michel-delpech-vent-debout-contre-emmanuel-macron-apres-l-utilisation-d-une-chanson",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2027-01-01T17:01:00.000Z"
+    },
+    {
+     "titre": "Politique. « Je m'insurge » : la veuve de Michel Delpech vent debout contre Emmanuel Macron après l'utilisation d'une chanson",
      "url": "https://www.estrepublicain.fr/politique/2027/01/01/je-m-insurge-la-veuve-de-michel-delpech-vent-debout-contre-emmanuel-macron-apres-l-utilisation-d-une-chanson",
      "media": "L'Est républicain",
      "date": "2027-01-01T17:01:00.000Z"
@@ -574,7 +599,6 @@
    },
    "fait": "La veuve de Michel Delpech remontée contre Macron après l’utilisation d’une chanson",
    "accroche": "La veuve de Michel Delpech remontée contre Macron après l’utilisation d’une chanson",
-   "essentiel": "La veuve de Michel Delpech remontée contre Macron après l’utilisation d’une chanson. Six médias en parlent : Le Progrès, Nice-Matin, Libération, La Dépêche, L'Est républicain et Le JDD.",
    "rubrique": "Politique"
   },
   {
@@ -627,8 +651,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Sébastien",
-    "origine": "dossier"
+    "titre": "Premier ministre : ce qu'il faut savoir sur la présidentielle de 2027",
+    "origine": "regles",
+    "generique": true
    },
    "fait": "Sébastien Lecornu prépare un remaniement ministériel à la fin du mois de février",
    "accroche": "Sébastien Lecornu prépare un remaniement ministériel à la fin du mois de février",
@@ -697,11 +722,11 @@
    "medias": 3,
    "mediasDistincts": 3,
    "sources": [
-    "France 24",
-    "BFMTV",
-    "L'Obs"
+    "La Dépêche",
+    "Nice-Matin",
+    "Dernières Nouvelles d'Alsace"
    ],
-   "derniere": "2027-01-01T11:38:49.000Z",
+   "derniere": "2027-01-01T14:47:28.000Z",
    "illustration": {
     "personnes": [
      {
@@ -717,91 +742,36 @@
    },
    "articles": [
     {
-     "titre": "Macron clame sa \"fidélité à la France\" dans ses derniers voeux de président",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-clame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france-dans-ses-derniers-voeux-de-pr%C3%A9sident",
-     "media": "France 24",
-     "date": "2027-01-01T11:38:49.000Z"
+     "titre": "Les derniers vœux d'Emmanuel Macron suivis par 9,5 millions de téléspectateurs, loin du record de 2020",
+     "url": "https://www.nicematin.com/societe/politique/les-derniers-vux-d-emmanuel-macron-suivis-par-9-5-millions-de-telespectateurs-loin-du-record-de-2020-10784555",
+     "media": "Nice-Matin",
+     "date": "2027-01-01T09:36:08.000Z"
     },
     {
-     "titre": "Emmanuel Macron clame sa \"fidélité à la France\" dans ses derniers vœux de président",
-     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-clame-sa-fidelite-a-la-france-dans-ses-derniers-v-ux-de-president_AD-202612310480.html",
-     "media": "BFMTV",
-     "date": "2026-12-31T20:06:08.000Z"
+     "titre": "Emmanuel Macron : 9,5 millions de téléspectateurs ont écouté les derniers vœux du Président, c'est plus qu'en 2025 mais très loin de son record",
+     "url": "https://www.ladepeche.fr/2027/01/01/emmanuel-macron-95-millions-de-telespectateurs-ont-ecoute-les-derniers-voeux-du-president-cest-plus-quen-2025-mais-tres-loin-de-son-record-13727362.php",
+     "media": "La Dépêche",
+     "date": "2027-01-01T14:47:28.000Z"
     },
     {
-     "titre": "« Des fonctions qui cessent, mais des fidélités qui restent » : pour ses derniers vœux, Macron clame sa « fidélité à la France »",
-     "url": "https://www.nouvelobs.com/politique/20261231.OBS346941/des-fonctions-qui-cessent-mais-des-fidelites-qui-restent-pour-ses-derniers-v-ux-macron-clame-sa-fidelite-a-la-france.html",
-     "media": "L'Obs",
-     "date": "2026-12-31T19:55:10.000Z"
+     "titre": "Télévision. Derniers vœux d'Emmanuel Macron : 9,5 millions de téléspectateurs ont suivi l'allocution du président",
+     "url": "https://www.dna.fr/politique/2027/01/01/l-histoire-jugera-9-5-millions-de-telespectateurs-ont-suivi-les-derniers-voeux-d-emmanuel-macron",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2027-01-01T09:17:00.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Fidélité à la France",
+    "titre": "Millions de téléspectateurs",
     "origine": "recoupement"
    },
-   "accroche": "Emmanuel Macron clame sa \"fidélité à la France\" dans ses derniers vœux de président",
-   "essentiel": "Emmanuel Macron clame sa \"fidélité à la France\" dans ses derniers vœux de président. Trois médias en parlent : France 24, BFMTV et L'Obs.",
-   "fait": "Emmanuel Macron clame sa \"fidélité à la France\" dans ses derniers vœux de président",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 3,
-   "sources": [
-    "20 Minutes",
-    "Nice-Matin",
-    "France 24"
-   ],
-   "derniere": "2026-12-30T16:25:07.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "assemblee",
-    "vignette": "assemblee"
-   },
-   "articles": [
-    {
-     "titre": "Cyberattaques : Lecornu veut « accélérer » la sécurisation des sites de l’État après une vague « sans précédent »",
-     "url": "https://www.20minutes.fr/politique/4272775-20261230-cyberattaques-lecornu-veut-accelerer-securisation-sites-etat-apres-vague-precedent?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-30T16:25:07.000Z"
-    },
-    {
-     "titre": "« Une vague de cyberattaques d’une ampleur et d’une intensité sans précédent » : après le piratage de l’Assemblée, Sébastien Lecornu veut accélérer la sécurisation de l’État",
-     "url": "https://www.nicematin.com/societe/politique/une-vague-de-cyberattaques-d-une-ampleur-et-d-une-intensite-sans-precedent-apres-le-piratage-de-l-assemblee-sebastien-lecornu-veut-accelerer-la-securisation-de-l-etat-10783838",
-     "media": "Nice-Matin",
-     "date": "2026-12-30T13:55:29.000Z"
-    },
-    {
-     "titre": "Après le piratage du site de l'Assemblée, Lecornu dénonce des cyberattaques \"sans précédent\"",
-     "url": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s",
-     "media": "France 24",
-     "date": "2026-12-30T07:28:39.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Numérique : ce qu'il faut savoir sur le numérique et les données",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Lecornu veut « accélérer » la sécurisation des sites de l’État après une vague « sans précédent »",
-   "accroche": "Lecornu veut « accélérer » la sécurisation des sites de l’État après une vague « sans précédent »",
-   "essentiel": "Lecornu veut « accélérer » la sécurisation des sites de l’État après une vague « sans précédent ». Trois médias en parlent : 20 Minutes, Nice-Matin et France 24.",
-   "rubrique": "Assemblée nationale",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
+   "fait": "Derniers vœux d'Emmanuel Macron : 9,5 millions de téléspectateurs ont suivi l'allocution du président",
+   "accroche": "Derniers vœux d'Emmanuel Macron : 9,5 millions de téléspectateurs ont suivi l'allocution du président",
+   "essentiel": "Emmanuel Macron : 9,5 millions de téléspectateurs ont écouté les derniers vœux du Président, c'est plus qu'en 2025 mais très loin de son record. Trois médias en parlent : Nice-Matin, La Dépêche et Dernières Nouvelles d'Alsace.",
+   "rubrique": "Politique",
+   "chiffre": {
+    "valeur": "9,5",
+    "unite": "millions"
+   }
   },
   {
    "medias": 3,
@@ -935,7 +905,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Interdit",
+    "titre": "Interroge",
     "origine": "dossier"
    },
    "rubrique": "International",
@@ -946,101 +916,6 @@
      "source": "Wikipédia (infobox du parti)"
     }
    ]
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "France 24",
-    "Mediapart"
-   ],
-   "derniere": "2027-01-02T08:19:51.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Tempête Éric : 350 000 foyers toujours privés d'électricité",
-     "url": "https://www.france24.com/fr/france/20270102-temp%C3%AAte-eric-fin-de-vigilance-rouge-gironde-landes-13-d%C3%A9partements-orange",
-     "media": "France 24",
-     "date": "2027-01-02T08:19:51.000Z"
-    },
-    {
-     "titre": "La tempête Éric balaie la France, 400 000 foyers sans électricité",
-     "url": "https://www.mediapart.fr/journal/ecologie/010127/la-tempete-eric-balaie-la-france-400-000-foyers-sans-electricite",
-     "media": "Mediapart",
-     "date": "2027-01-01T15:34:29.000Z"
-    },
-    {
-     "titre": "Tempête Éric : 52.000 foyers sont privés d'électricité, selon Enedis",
-     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-temp%C3%AAte-%C3%A9ric-52-000-foyers-sont-priv%C3%A9s-d-%C3%A9lectricit%C3%A9-selon-enedis",
-     "media": "France 24",
-     "date": "2027-01-01T13:24:19.000Z"
-    },
-    {
-     "titre": "Tempête Éric : 550 000 foyers privés d'électricité en France, cinq blessés dont deux grièvement",
-     "url": "https://www.france24.com/fr/france/20270101-la-temp%C3%AAte-%C3%A9ric-d%C3%A9ferle-sur-la-france-appels-%C3%A0-la-vigilance-pour-le-jour-de-l-an",
-     "media": "France 24",
-     "date": "2027-01-01T00:44:18.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Tempête Éric : actualité locale",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "52 000 foyers sont privés d'électricité, selon Enedis",
-   "accroche": "52 000 foyers sont privés d'électricité, selon Enedis",
-   "essentiel": "550 000 foyers privés d'électricité en France, cinq blessés dont deux grièvement. Deux médias en parlent : France 24 et Mediapart.",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "La Dépêche",
-    "Nice-Matin"
-   ],
-   "derniere": "2027-01-01T14:47:28.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Emmanuel Macron",
-      "photo": "photos/personnalites/emmanuel-macron.jpg",
-      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
-      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Emmanuel Macron : 9,5 millions de téléspectateurs ont écouté les derniers vœux du Président, c'est plus qu'en 2025 mais très loin de son record",
-     "url": "https://www.ladepeche.fr/2027/01/01/emmanuel-macron-95-millions-de-telespectateurs-ont-ecoute-les-derniers-voeux-du-president-cest-plus-quen-2025-mais-tres-loin-de-son-record-13727362.php",
-     "media": "La Dépêche",
-     "date": "2027-01-01T14:47:28.000Z"
-    },
-    {
-     "titre": "Les derniers vœux d'Emmanuel Macron suivis par 9,5 millions de téléspectateurs, loin du record de 2020",
-     "url": "https://www.nicematin.com/societe/politique/les-derniers-vux-d-emmanuel-macron-suivis-par-9-5-millions-de-telespectateurs-loin-du-record-de-2020-10784555",
-     "media": "Nice-Matin",
-     "date": "2027-01-01T09:36:08.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Millions de téléspectateurs",
-    "origine": "recoupement"
-   },
-   "rubrique": "Politique",
-   "chiffre": {
-    "valeur": "9,5",
-    "unite": "millions"
-   }
   },
   {
    "medias": 2,
@@ -1136,7 +1011,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Interdit",
+    "titre": "Interroge",
     "origine": "dossier"
    },
    "fait": "Le site de la ville de Bourges cyberattaqué, le ministre de l’Intérieur interpellé par le pirate « 0xRuby »",
@@ -1180,8 +1055,9 @@
     }
    ],
    "titrePropre": {
-    "titre": "Sébastien",
-    "origine": "dossier"
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
    "rubrique": "Élysée 2027",
    "contexte": [
@@ -1228,6 +1104,50 @@
    "accroche": "Le Conseil constitutionnel valide l'élargissement de l'indemnisation des victimes des essais nucléaires",
    "essentiel": "Le Conseil constitutionnel valide l'élargissement de l'indemnisation des victimes des essais nucléaires. Deux médias en parlent : RFI et La Croix.",
    "rubrique": "Justice"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "BFMTV",
+    "L'Obs"
+   ],
+   "derniere": "2026-12-31T20:06:08.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Emmanuel Macron clame sa \"fidélité à la France\" dans ses derniers vœux de président",
+     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-clame-sa-fidelite-a-la-france-dans-ses-derniers-v-ux-de-president_AD-202612310480.html",
+     "media": "BFMTV",
+     "date": "2026-12-31T20:06:08.000Z"
+    },
+    {
+     "titre": "« Des fonctions qui cessent, mais des fidélités qui restent » : pour ses derniers vœux, Macron clame sa « fidélité à la France »",
+     "url": "https://www.nouvelobs.com/politique/20261231.OBS346941/des-fonctions-qui-cessent-mais-des-fidelites-qui-restent-pour-ses-derniers-v-ux-macron-clame-sa-fidelite-a-la-france.html",
+     "media": "L'Obs",
+     "date": "2026-12-31T19:55:10.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Fidélité à la France",
+    "origine": "recoupement"
+   },
+   "accroche": "Emmanuel Macron clame sa \"fidélité à la France\" dans ses derniers vœux de président",
+   "essentiel": "Emmanuel Macron clame sa \"fidélité à la France\" dans ses derniers vœux de président. Deux médias en parlent : BFMTV et L'Obs.",
+   "fait": "Emmanuel Macron clame sa \"fidélité à la France\" dans ses derniers vœux de président",
+   "rubrique": "Politique"
   },
   {
    "medias": 2,
@@ -1407,7 +1327,59 @@
    ]
   },
   {
-   "medias": 3,
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
+    "20 Minutes",
+    "Nice-Matin"
+   ],
+   "derniere": "2026-12-30T16:25:07.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "assemblee",
+    "vignette": "assemblee"
+   },
+   "articles": [
+    {
+     "titre": "Cyberattaques : Lecornu veut « accélérer » la sécurisation des sites de l’État après une vague « sans précédent »",
+     "url": "https://www.20minutes.fr/politique/4272775-20261230-cyberattaques-lecornu-veut-accelerer-securisation-sites-etat-apres-vague-precedent?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-30T16:25:07.000Z"
+    },
+    {
+     "titre": "« Une vague de cyberattaques d’une ampleur et d’une intensité sans précédent » : après le piratage de l’Assemblée, Sébastien Lecornu veut accélérer la sécurisation de l’État",
+     "url": "https://www.nicematin.com/societe/politique/une-vague-de-cyberattaques-d-une-ampleur-et-d-une-intensite-sans-precedent-apres-le-piratage-de-l-assemblee-sebastien-lecornu-veut-accelerer-la-securisation-de-l-etat-10783838",
+     "media": "Nice-Matin",
+     "date": "2026-12-30T13:55:29.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Numérique : ce qu'il faut savoir sur le numérique et les données",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Lecornu veut « accélérer » la sécurisation des sites de l’État après une vague « sans précédent »",
+   "accroche": "Lecornu veut « accélérer » la sécurisation des sites de l’État après une vague « sans précédent »",
+   "essentiel": "Lecornu veut « accélérer » la sécurisation des sites de l’État après une vague « sans précédent ». Deux médias en parlent : 20 Minutes et Nice-Matin.",
+   "rubrique": "Assemblée nationale",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
+  },
+  {
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1444,6 +1416,12 @@
     },
     {
      "titre": "Présidentielle 2027. « David Lisnard a nettement creusé l’écart dans les sondages » : Daniel Fasquelle, vice-président des Républicains, lâche Bruno Retailleau",
+     "url": "https://www.dna.fr/elections/2027/01/02/david-lisnard-a-nettement-creuse-l-ecart-dans-les-sondages-le-vice-president-des-republicains-lache-bruno-retailleau",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2027-01-02T09:11:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. « David Lisnard a nettement creusé l’écart dans les sondages » : Daniel Fasquelle, vice-président des Républicains, lâche Bruno Retailleau",
      "url": "https://www.ledauphine.com/elections/2027/01/02/david-lisnard-a-nettement-creuse-l-ecart-dans-les-sondages-le-vice-president-des-republicains-lache-bruno-retailleau",
      "media": "Le Dauphiné libéré",
      "date": "2027-01-02T09:11:00.000Z"
@@ -1475,7 +1453,7 @@
    ]
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1492,6 +1470,12 @@
      "titre": "Guillaume, 38 ans. « Je suis pour une fiscalité forte à condition que l’État soit fort, protège » : le sentiment d'abandon de ce boulanger artisanal",
      "url": "https://www.leprogres.fr/elections/2027/01/02/je-suis-pour-une-fiscalite-forte-a-condition-que-l-etat-soit-fort-protege-le-sentiment-d-abandon-de-ce-boulanger-artisanal",
      "media": "Le Progrès",
+     "date": "2027-01-02T05:05:00.000Z"
+    },
+    {
+     "titre": "Guillaume, 38 ans. « Je suis pour une fiscalité forte à condition que l’État soit fort, protège » : le sentiment d'abandon de ce boulanger artisanal",
+     "url": "https://www.dna.fr/elections/2027/01/02/je-suis-pour-une-fiscalite-forte-a-condition-que-l-etat-soit-fort-protege-le-sentiment-d-abandon-de-ce-boulanger-artisanal",
+     "media": "Dernières Nouvelles d'Alsace",
      "date": "2027-01-02T05:05:00.000Z"
     },
     {
@@ -1525,7 +1509,7 @@
    }
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1546,6 +1530,12 @@
     },
     {
      "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
+     "url": "https://www.dna.fr/elections/2027/01/02/pour-ce-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2027-01-02T05:00:00.000Z"
+    },
+    {
+     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
      "url": "https://www.ledauphine.com/elections/2027/01/02/pour-ce-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
      "media": "Le Dauphiné libéré",
      "date": "2027-01-02T05:00:00.000Z"
@@ -1558,9 +1548,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Publiques",
+    "origine": "dossier"
    },
    "rubrique": "Politique",
    "chiffre": {
@@ -1569,7 +1558,7 @@
    }
   },
   {
-   "medias": 3,
+   "medias": 4,
    "mediasDistincts": 1,
    "sources": [
     "EBRA"
@@ -1589,6 +1578,12 @@
      "date": "2027-01-02T04:54:00.000Z"
     },
     {
+     "titre": "Manu, 60 ans. « Pourquoi voterais-je pour ceux qui m’ont empêché de travailler ? » interroge l’ancien « nain volant » :",
+     "url": "https://www.dna.fr/elections/2027/01/02/pourquoi-voterais-je-pour-ceux-qui-m-ont-empeche-de-travailler-interroge-l-ancien-nain-volant",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2027-01-02T04:54:00.000Z"
+    },
+    {
      "titre": "Manu, 60 ans. L’ancien « nain volant » s'interroge : « Pourquoi voterais-je pour ceux qui m’ont empêché de travailler ? »",
      "url": "https://www.ledauphine.com/elections/2027/01/02/pourquoi-voterais-je-pour-ceux-qui-m-ont-empeche-de-travailler-interroge-l-ancien-nain-volant",
      "media": "Le Dauphiné libéré",
@@ -1602,7 +1597,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Interdit",
+    "titre": "Interroge",
     "origine": "dossier"
    },
    "rubrique": "Politique",
@@ -1615,9 +1610,42 @@
    "medias": 2,
    "mediasDistincts": 1,
    "sources": [
-    "France Médias Monde"
+    "EBRA"
    ],
-   "derniere": "2027-01-01T18:28:10.000Z",
+   "derniere": "2027-01-01T15:30:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "election",
+    "vignette": "election"
+   },
+   "articles": [
+    {
+     "titre": "Présidentielle 2027. « Une année historique » : les candidats affichent leurs ambitions lors de leurs vœux du Nouvel An",
+     "url": "https://www.leprogres.fr/elections/2027/01/01/une-annee-historique-les-candidats-affichent-leurs-ambitions-lors-de-leurs-voeux-du-nouvel-an",
+     "media": "Le Progrès",
+     "date": "2027-01-01T15:30:00.000Z"
+    },
+    {
+     "titre": "Présidentielle 2027. « Une année historique » : les candidats affichent leurs ambitions lors de leurs vœux du Nouvel An",
+     "url": "https://www.dna.fr/elections/2027/01/01/une-annee-historique-les-candidats-affichent-leurs-ambitions-lors-de-leurs-voeux-du-nouvel-an",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2027-01-01T15:30:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Présidentielle 2027 : ce que disent les médias",
+    "origine": "regles"
+   },
+   "rubrique": "Élysée 2027"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "EBRA"
+   ],
+   "derniere": "2027-01-01T14:30:00.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
@@ -1626,27 +1654,26 @@
    },
    "articles": [
     {
-     "titre": "Tempête Éric en France: la vigilance rouge levée dans le Sud-Ouest, 13 départements en orange",
-     "url": "https://www.rfi.fr/fr/france/20270101-routes-coup%C3%A9es-trains-annul%C3%A9s-pannes-de-courant-la-temp%C3%AAte-%C3%A9ric-perturbe-le-d%C3%A9but-d-ann%C3%A9e-en-france",
-     "media": "RFI",
-     "date": "2027-01-01T18:28:10.000Z"
+     "titre": "Social. Licenciement, rupture conventionnelle : les indemnités perçues en 2026 seront bien imposées grâce à un tour de passe-passe",
+     "url": "https://www.leprogres.fr/economie/2027/01/01/licenciement-rupture-conventionnelle-les-indemnites-percues-en-2026-seront-bien-imposees-grace-a-un-tour-de-passe-passe",
+     "media": "Le Progrès",
+     "date": "2027-01-01T14:30:00.000Z"
     },
     {
-     "titre": "Tempête Éric : 63 départements de France en vigilance orange, les transports perturbés",
-     "url": "https://www.france24.com/fr/france/20261231-temp%C3%AAte-eric-56-d%C3%A9partements-en-vigilance-orange-les-transports-perturb%C3%A9s",
-     "media": "France 24",
-     "date": "2026-12-31T11:40:16.000Z"
+     "titre": "Social. Licenciement, rupture conventionnelle : les indemnités perçues en 2026 seront bien imposées grâce à un tour de passe-passe",
+     "url": "https://www.dna.fr/economie/2027/01/01/licenciement-rupture-conventionnelle-les-indemnites-percues-en-2026-seront-bien-imposees-grace-a-un-tour-de-passe-passe",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2027-01-01T14:30:00.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Département : ce qu'il faut savoir sur collectivités locales",
-    "origine": "regles",
-    "generique": true
+    "titre": "Finances publiques : ce que disent les médias",
+    "origine": "regles"
    },
-   "fait": "La vigilance rouge levée dans le Sud-Ouest, 13 départements en orange",
-   "accroche": "La vigilance rouge levée dans le Sud-Ouest, 13 départements en orange",
-   "essentiel": "La vigilance rouge levée dans le Sud-Ouest, 13 départements en orange. Deux médias en parlent : RFI et France 24.",
-   "rubrique": "Politique",
+   "fait": "Les indemnités perçues en 2026 seront bien imposées grâce à un tour de passe-passe",
+   "accroche": "Les indemnités perçues en 2026 seront bien imposées grâce à un tour de passe-passe",
+   "essentiel": "Licenciement, rupture conventionnelle : les indemnités perçues en 2026 seront bien imposées grâce à un tour de passe-passe. Deux médias en parlent : Le Progrès et Dernières Nouvelles d'Alsace.",
+   "rubrique": "Budget",
    "contexte": [
     {
      "type": "agenda",
@@ -1654,6 +1681,34 @@
      "source": "Assemblée nationale (agenda officiel)"
     }
    ]
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Le Dauphiné libéré"
+   ],
+   "derniere": "2027-01-02T13:42:38.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Projet de poulailler : « Nous recherchons une solution plus consensuelle »",
+     "url": "https://www.ledauphine.com/politique/2027/01/02/projet-de-poulailler-nous-recherchons-une-solution-plus-consensuelle",
+     "media": "Le Dauphiné libéré",
+     "date": "2027-01-02T13:42:38.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -1779,7 +1834,7 @@
    "sources": [
     "Le Progrès"
    ],
-   "derniere": "2027-01-02T12:59:49.000Z",
+   "derniere": "2027-01-02T12:59:00.000Z",
    "illustration": {
     "personnes": [],
     "partis": [],
@@ -1791,7 +1846,7 @@
      "titre": "Lyon. « Je veux faire comprendre ce qui se joue au cœur de la parole politique » : Clément Viktorovitch relance son spectacle l’Art de ne pas dire",
      "url": "https://www.leprogres.fr/elections/2027/01/02/je-veux-faire-comprendre-ce-qui-se-joue-au-coeur-de-la-parole-politique-clement-viktorovitch-relance-son-spectacle-l-art-de-ne-pas-dire",
      "media": "Le Progrès",
-     "date": "2027-01-02T12:59:49.000Z"
+     "date": "2027-01-02T12:59:00.000Z"
     }
    ],
    "titrePropre": {
@@ -2739,9 +2794,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
+    "titre": "Publiques",
+    "origine": "dossier"
    },
    "rubrique": "Politique"
   },
@@ -2802,8 +2856,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Sébastien",
-    "origine": "dossier"
+    "titre": "Numérique : déclaration sur le numérique et les données",
+    "origine": "regles"
    },
    "fait": "Sébastien Lecornu espère cinq derniers mois sans crise à Matignon, mais doit déjà gérer les cyberattaques",
    "accroche": "Sébastien Lecornu espère cinq derniers mois sans crise à Matignon, mais doit déjà gérer les cyberattaques",
@@ -3320,10 +3374,39 @@
     }
    ],
    "titrePropre": {
-    "titre": "Interdit",
+    "titre": "Interroge",
     "origine": "dossier"
    },
    "rubrique": "Justice"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "Dernières Nouvelles d'Alsace"
+   ],
+   "derniere": "2027-01-02T05:00:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Mossig-Vignoble. 1,26 million d’euros pour agrandir et réaménager le périscolaire de Scharrachbergheim-Irmstett",
+     "url": "https://www.dna.fr/economie/2027/01/02/1-26-million-d-euros-pour-agrandir-et-reamenage-le-periscolaire-de-scharrachbergheim-irmstett",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2027-01-02T05:00:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Mossig-Vignoble : actualité scolaire",
+    "origine": "regles"
+   },
+   "fait": "1,26 million d’euros pour agrandir et réaménager le périscolaire de Scharrachbergheim-Irmstett",
+   "accroche": "1,26 million d’euros pour agrandir et réaménager le périscolaire de Scharrachbergheim-Irmstett",
+   "rubrique": "Politique"
   },
   {
    "medias": 1,
@@ -4047,9 +4130,8 @@
     }
    ],
    "titrePropre": {
-    "titre": "Entrelacs : actualité locale",
-    "origine": "regles",
-    "generique": true
+    "titre": "Publiques",
+    "origine": "dossier"
    },
    "fait": "L’opposition souhaite la tenue d’une réunion publique",
    "accroche": "L’opposition souhaite la tenue d’une réunion publique",
@@ -4081,6 +4163,43 @@
     "origine": "regles"
    },
    "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
+    "RFI"
+   ],
+   "derniere": "2027-01-01T18:28:10.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Tempête Éric en France: la vigilance rouge levée dans le Sud-Ouest, 13 départements en orange",
+     "url": "https://www.rfi.fr/fr/france/20270101-routes-coup%C3%A9es-trains-annul%C3%A9s-pannes-de-courant-la-temp%C3%AAte-%C3%A9ric-perturbe-le-d%C3%A9but-d-ann%C3%A9e-en-france",
+     "media": "RFI",
+     "date": "2027-01-01T18:28:10.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Département : ce qu'il faut savoir sur collectivités locales",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "La vigilance rouge levée dans le Sud-Ouest, 13 départements en orange",
+   "accroche": "La vigilance rouge levée dans le Sud-Ouest, 13 départements en orange",
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "agenda",
+     "texte": "À l'ordre du jour de l'Assemblée le 7 janvier",
+     "source": "Assemblée nationale (agenda officiel)"
+    }
+   ]
   },
   {
    "medias": 1,
@@ -4177,33 +4296,6 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
-    "Le Dauphiné libéré"
-   ],
-   "derniere": "2027-01-01T18:03:11.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "securite",
-    "vignette": "securite"
-   },
-   "articles": [
-    {
-     "titre": "La Roche-sur-Foron. Pour faire face aux situations de crise, la Ville crée une réserve de sécurité civile",
-     "url": "https://www.ledauphine.com/defense-guerre-conflit/2027/01/01/pour-faire-face-aux-situations-de-crise-la-ville-cree-une-reserve-de-securite-civile",
-     "media": "Le Dauphiné libéré",
-     "date": "2027-01-01T18:03:11.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "La Roche-sur-Foron : sécurité",
-    "origine": "regles"
-   },
-   "rubrique": "Sécurité"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
     "Mediapart"
    ],
    "derniere": "2027-01-01T18:01:01.000Z",
@@ -4250,7 +4342,7 @@
     }
    ],
    "titrePropre": {
-    "titre": "Interdit",
+    "titre": "Interroge",
     "origine": "dossier"
    },
    "rubrique": "Politique"
@@ -4516,6 +4608,33 @@
    "medias": 1,
    "mediasDistincts": 1,
    "sources": [
+    "Dernières Nouvelles d'Alsace"
+   ],
+   "derniere": "2027-01-01T17:06:00.000Z",
+   "illustration": {
+    "personnes": [],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Munster. Éducation : un modèle d'organisation du temps scolaire conforté",
+     "url": "https://www.dna.fr/education/2027/01/01/education-un-modele-d-organisation-du-temps-scolaire-conforte",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2027-01-01T17:06:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Munster : actualité scolaire",
+    "origine": "regles"
+   },
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 1,
+   "mediasDistincts": 1,
+   "sources": [
     "Sud Ouest"
    ],
    "derniere": "2027-01-01T17:02:30.000Z",
@@ -4656,92 +4775,6 @@
     "titre": "Emmanuel Macron : ce que disent les médias",
     "origine": "regles",
     "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Sud Ouest"
-   ],
-   "derniere": "2027-01-01T16:30:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": "education"
-   },
-   "articles": [
-    {
-     "titre": "La Brée-les-Bains : l’école communale est désormais équipée d’une climatisation réversible",
-     "url": "https://www.sudouest.fr/charente-maritime/ile-d-oleron/la-bree-les-bains/la-bree-les-bains-l-ecole-communale-est-desormais-equipee-d-une-climatisation-reversible-32071536.php",
-     "media": "Sud Ouest",
-     "date": "2027-01-01T16:30:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "La Brée-les-Bains : environnement",
-    "origine": "regles"
-   },
-   "fait": "La Brée-les-Bains : l’école communale est équipée d’une climatisation réversible",
-   "accroche": "La Brée-les-Bains : l’école communale est équipée d’une climatisation réversible",
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Sud Ouest"
-   ],
-   "derniere": "2027-01-01T16:25:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "justice",
-    "vignette": "justice"
-   },
-   "articles": [
-    {
-     "titre": "Comptes de campagne. « Pour moi, le risque d’inéligibilité est de 100 % » : Serge Blanco sur la sellette, quels scénarios se dessinent ?",
-     "url": "https://www.sudouest.fr/pyrenees-atlantiques/biarritz/comptes-de-campagne-pour-moi-le-risque-d-ineligibilite-est-de-100-serge-blanco-sur-la-sellette-quels-scenarios-se-dessinent-32056937.php",
-     "media": "Sud Ouest",
-     "date": "2027-01-01T16:25:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Justice : actualité de la justice",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Serge Blanco sur la sellette, quels scénarios se dessinent ?",
-   "accroche": "Serge Blanco sur la sellette, quels scénarios se dessinent ?",
-   "rubrique": "Justice"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Le Progrès"
-   ],
-   "derniere": "2027-01-01T16:23:47.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "Solaize. La commune cherche des agents vacataires pour le recensement",
-     "url": "https://www.leprogres.fr/politique/2027/01/01/la-commune-cherche-des-agents-vacataires-pour-le-recensement",
-     "media": "Le Progrès",
-     "date": "2027-01-01T16:23:47.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Solaize : vie municipale",
-    "origine": "regles"
    },
    "rubrique": "Politique"
   }
