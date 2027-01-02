@@ -1,5 +1,5 @@
 {
- "lastUpdated": "2027-01-02T06:15:47.585Z",
+ "lastUpdated": "2027-01-02T06:20:47.245Z",
  "source": "Flux RSS publics de la rubrique politique de médias nationaux",
  "medias": [
   {
@@ -30,7 +30,7 @@
   {
    "nom": "Hugo Décrypte",
    "site": "https://www.youtube.com/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "Public Sénat",
@@ -45,7 +45,7 @@
   {
    "nom": "France 24",
    "site": "https://www.france24.com/",
-   "lu": false
+   "lu": true
   },
   {
    "nom": "RFI",
@@ -173,10 +173,12 @@
     "Valeurs actuelles",
     "L'Express",
     "La Croix",
+    "France 24",
+    "Hugo Décrypte",
     "RFI",
     "20 Minutes"
    ],
-   "mediasDistincts": 13,
+   "mediasDistincts": 14,
    "sources": [
     "La Dépêche",
     "Groupe Bolloré",
@@ -189,10 +191,11 @@
     "Valeurs actuelles",
     "L'Express",
     "La Croix",
-    "RFI",
+    "France Médias Monde",
+    "Hugo Décrypte",
     "20 Minutes"
    ],
-   "nb": 47,
+   "nb": 50,
    "derniere": "2027-01-02T06:01:06.000Z",
    "articles": [
     {
@@ -287,6 +290,19 @@
      "date": "2027-01-01T07:59:53.000Z"
     },
     {
+     "media": "France 24",
+     "titre": "En 2027, une élection présidentielle qui crispe la France et l'Europe",
+     "url": "https://www.france24.com/fr/france/20270101-en-2027-election-presidentielle-crispe-france-europe-marine-le-pen-jean-luc-melenchon",
+     "date": "2027-01-01T06:43:15.000Z"
+    },
+    {
+     "media": "Hugo Décrypte",
+     "titre": "Emmanuel Macron prend la parole sur la présidentielle pour ses vœux 2027",
+     "url": "https://www.youtube.com/shorts/ThvwMI042sk",
+     "date": "2026-12-31T19:55:50.000Z",
+     "video": true
+    },
+    {
      "media": "RFI",
      "titre": "«Nous n’avons pas tout réussi»: pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence",
      "url": "https://www.rfi.fr/fr/france/20261231-direct-emmanuel-macron-adresse-ses-derniers-v%C5%93ux-aux-fran%C3%A7ais-en-tant-que-pr%C3%A9sident",
@@ -301,11 +317,121 @@
    ]
   },
   {
+   "id": "publiques",
+   "titre": "Publiques",
+   "motifs": [
+    "publiques",
+    "remettre"
+   ],
+   "medias": [
+    "Le Progrès",
+    "Dernières Nouvelles d'Alsace",
+    "Le Dauphiné libéré",
+    "L'Est républicain",
+    "Ouest-France",
+    "RFI",
+    "France 24",
+    "Nice-Matin",
+    "L'Obs",
+    "Le Monde"
+   ],
+   "mediasDistincts": 6,
+   "sources": [
+    "EBRA",
+    "Ouest-France",
+    "France Médias Monde",
+    "Nice-Matin",
+    "L'Obs",
+    "Le Monde"
+   ],
+   "nb": 13,
+   "derniere": "2027-01-02T05:00:00.000Z",
+   "articles": [
+    {
+     "media": "Le Progrès",
+     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
+     "url": "https://www.leprogres.fr/elections/2027/01/02/pierre-vukovic-60-ans-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
+     "date": "2027-01-02T05:00:00.000Z"
+    },
+    {
+     "media": "Dernières Nouvelles d'Alsace",
+     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
+     "url": "https://www.dna.fr/elections/2027/01/02/pour-ce-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
+     "date": "2027-01-02T05:00:00.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
+     "url": "https://www.ledauphine.com/elections/2027/01/02/pour-ce-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
+     "date": "2027-01-02T05:00:00.000Z"
+    },
+    {
+     "media": "L'Est républicain",
+     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
+     "url": "https://www.estrepublicain.fr/elections/2027/01/02/pour-ce-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
+     "date": "2027-01-02T05:00:00.000Z"
+    },
+    {
+     "media": "Le Dauphiné libéré",
+     "titre": "Entrelacs. PFAS à Albens : l’opposition souhaite la tenue d’une réunion publique",
+     "url": "https://www.ledauphine.com/politique/2027/01/01/pfas-a-albens-l-opposition-souhaite-la-tenue-d-une-reunion-publique",
+     "date": "2027-01-01T18:48:35.000Z"
+    },
+    {
+     "media": "Le Progrès",
+     "titre": "Métropole de Lyon. Loin d’être enterré, le projet de Métro E fait l’objet d’un premier marché public de 900 000 euros",
+     "url": "https://www.leprogres.fr/economie/2027/01/01/loin-d-etre-enterre-le-projet-de-metro-e-fait-l-objet-d-un-premier-marche-public-de-900-000-euros",
+     "date": "2027-01-01T13:00:00.000Z"
+    },
+    {
+     "media": "Ouest-France",
+     "titre": "Ligue des nations. « Un adversaire du calibre de la France, ça te remet dedans » : le sélectionneur de l’Espagne pense déjà au choc",
+     "url": "https://www.ouest-france.fr/sport/football/ligue-des-nations/ligue-des-nations-un-adversaire-du-calibre-de-la-france-ca-te-remet-dedans-le-selectionneur-de-lespagne-pense-deja-au-choc-72b99082-05d6-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "date": "2027-01-01T11:56:29.000Z"
+    },
+    {
+     "media": "RFI",
+     "titre": "France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre les sites des services publics",
+     "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
+     "date": "2026-12-31T23:53:06.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Sites suspendus, données volées : les services publics sous une vague de cyberattaques",
+     "url": "https://www.france24.com/fr/france/20261231-sites-suspendus-donn%C3%A9es-vol%C3%A9es-les-services-publics-sous-une-vague-de-cyberattaques",
+     "date": "2026-12-31T22:12:13.000Z"
+    },
+    {
+     "media": "Nice-Matin",
+     "titre": "« Une année où on remet un petit peu d’ordre dans nos comptes » : le souhait pour 2027 d’Édouard Philippe en balade à Toulon ce 31 décembre",
+     "url": "https://www.nicematin.com/societe/une-annee-ou-on-remet-un-petit-peu-d-ordre-dans-nos-comptes-le-souhait-pour-2027-d-edouard-philippe-en-balade-a-toulon-ce-31-decembre-10784309",
+     "date": "2026-12-31T19:19:06.000Z"
+    },
+    {
+     "media": "L'Obs",
+     "titre": "Didier Lallement nommé « expert en sécurité publique » dans la commission de qualification des émeutes (et ça ulcère la gauche)",
+     "url": "https://www.nouvelobs.com/politique/20261231.OBS344166/didier-lallement-nomme-expert-en-securite-publique-dans-la-commission-de-qualification-des-emeutes-et-ca-ulcere-la-gauche.html",
+     "date": "2026-12-31T10:55:19.000Z"
+    },
+    {
+     "media": "France 24",
+     "titre": "Face à une vague de cyberattaques, plusieurs sites des services publics suspendus",
+     "url": "https://www.france24.com/fr/france/20261231-cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-pr%C3%A9ventivement-annonce-nu%C3%B1ez",
+     "date": "2026-12-31T09:00:21.000Z"
+    },
+    {
+     "media": "Le Monde",
+     "titre": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html",
+     "date": "2026-12-31T06:31:01.000Z"
+    }
+   ]
+  },
+  {
    "id": "interroge",
    "titre": "Interroge",
    "motifs": [
     "interroge",
-    "cyberattaques",
     "ancien"
    ],
    "medias": [
@@ -317,22 +443,18 @@
     "Nice-Matin",
     "La Dépêche",
     "BFMTV",
-    "La Croix",
-    "RFI",
-    "Le Monde"
+    "La Croix"
    ],
-   "mediasDistincts": 8,
+   "mediasDistincts": 6,
    "sources": [
     "EBRA",
     "Sud Ouest",
     "Nice-Matin",
     "La Dépêche",
     "BFMTV",
-    "La Croix",
-    "RFI",
-    "Le Monde"
+    "La Croix"
    ],
-   "nb": 21,
+   "nb": 17,
    "derniere": "2027-01-02T05:00:00.000Z",
    "articles": [
     {
@@ -403,120 +525,24 @@
      "video": true
     },
     {
+     "media": "BFMTV",
+     "titre": "Candidat de la droite et du centre pour la présidentielle: \"Je suis convaincu qu’il va y avoir des discussions”, assure Thierry Breton, ancien Commissaire européen",
+     "url": "https://www.bfmtv.com/politique/video-candidat-de-la-droite-et-du-centre-pour-la-presidentielle-je-suis-convaincu-qu-il-va-y-avoir-des-discussions-assure-thierry-breton-ancien-commissaire-europeen_VN-202701010160.html",
+     "date": "2027-01-01T08:59:22.000Z",
+     "video": true
+    },
+    {
+     "media": "BFMTV",
+     "titre": "Présidentielle 2027: \"Les enjeux qui sont devant nous vont être existentiels pour la France\", affirme Thierry Breton, ancien Commissaire européen, ancien ministre de l'Économie",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-les-enjeux-qui-sont-devant-nous-vont-etre-existentiels-pour-la-france-affirme-thierry-breton-ancien-commissaire-europeen-ancien-ministre-de-l-economie_VN-202701010150.html",
+     "date": "2027-01-01T08:17:06.000Z",
+     "video": true
+    },
+    {
      "media": "La Croix",
      "titre": "Cyberattaques : Lecornu annonce qu’il présidera lundi matin une cellule interministérielle de crise",
      "url": "https://www.la-croix.com/societe/cyberattaques-lecornu-annonce-qu-il-presidera-lundi-matin-une-cellule-interministerielle-de-crise-20270101",
      "date": "2027-01-01T07:59:53.000Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre les sites des services publics",
-     "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
-     "date": "2026-12-31T23:53:06.000Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
-     "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
-     "date": "2026-12-31T17:50:22.000Z"
-    }
-   ]
-  },
-  {
-   "id": "publiques",
-   "titre": "Publiques",
-   "motifs": [
-    "publiques",
-    "remettre"
-   ],
-   "medias": [
-    "Le Progrès",
-    "Dernières Nouvelles d'Alsace",
-    "Le Dauphiné libéré",
-    "L'Est républicain",
-    "Ouest-France",
-    "RFI",
-    "Nice-Matin",
-    "L'Obs",
-    "Le Monde"
-   ],
-   "mediasDistincts": 6,
-   "sources": [
-    "EBRA",
-    "Ouest-France",
-    "RFI",
-    "Nice-Matin",
-    "L'Obs",
-    "Le Monde"
-   ],
-   "nb": 11,
-   "derniere": "2027-01-02T05:00:00.000Z",
-   "articles": [
-    {
-     "media": "Le Progrès",
-     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
-     "url": "https://www.leprogres.fr/elections/2027/01/02/pierre-vukovic-60-ans-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
-     "date": "2027-01-02T05:00:00.000Z"
-    },
-    {
-     "media": "Dernières Nouvelles d'Alsace",
-     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
-     "url": "https://www.dna.fr/elections/2027/01/02/pour-ce-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
-     "date": "2027-01-02T05:00:00.000Z"
-    },
-    {
-     "media": "Le Dauphiné libéré",
-     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
-     "url": "https://www.ledauphine.com/elections/2027/01/02/pour-ce-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
-     "date": "2027-01-02T05:00:00.000Z"
-    },
-    {
-     "media": "L'Est républicain",
-     "titre": "Pierre, 60 ans. Pour ce pharmacien, « il faut remettre de l’aplomb dans les dépenses publiques »",
-     "url": "https://www.estrepublicain.fr/elections/2027/01/02/pour-ce-pharmacien-il-faut-remettre-de-l-aplomb-dans-les-depenses-publiques",
-     "date": "2027-01-02T05:00:00.000Z"
-    },
-    {
-     "media": "Le Dauphiné libéré",
-     "titre": "Entrelacs. PFAS à Albens : l’opposition souhaite la tenue d’une réunion publique",
-     "url": "https://www.ledauphine.com/politique/2027/01/01/pfas-a-albens-l-opposition-souhaite-la-tenue-d-une-reunion-publique",
-     "date": "2027-01-01T18:48:35.000Z"
-    },
-    {
-     "media": "Le Progrès",
-     "titre": "Métropole de Lyon. Loin d’être enterré, le projet de Métro E fait l’objet d’un premier marché public de 900 000 euros",
-     "url": "https://www.leprogres.fr/economie/2027/01/01/loin-d-etre-enterre-le-projet-de-metro-e-fait-l-objet-d-un-premier-marche-public-de-900-000-euros",
-     "date": "2027-01-01T13:00:00.000Z"
-    },
-    {
-     "media": "Ouest-France",
-     "titre": "Ligue des nations. « Un adversaire du calibre de la France, ça te remet dedans » : le sélectionneur de l’Espagne pense déjà au choc",
-     "url": "https://www.ouest-france.fr/sport/football/ligue-des-nations/ligue-des-nations-un-adversaire-du-calibre-de-la-france-ca-te-remet-dedans-le-selectionneur-de-lespagne-pense-deja-au-choc-72b99082-05d6-11f2-8d15-f9bf5d599aa3?utm_source=fluxpublicfrance&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-     "date": "2027-01-01T11:56:29.000Z"
-    },
-    {
-     "media": "RFI",
-     "titre": "France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre les sites des services publics",
-     "url": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics",
-     "date": "2026-12-31T23:53:06.000Z"
-    },
-    {
-     "media": "Nice-Matin",
-     "titre": "« Une année où on remet un petit peu d’ordre dans nos comptes » : le souhait pour 2027 d’Édouard Philippe en balade à Toulon ce 31 décembre",
-     "url": "https://www.nicematin.com/societe/une-annee-ou-on-remet-un-petit-peu-d-ordre-dans-nos-comptes-le-souhait-pour-2027-d-edouard-philippe-en-balade-a-toulon-ce-31-decembre-10784309",
-     "date": "2026-12-31T19:19:06.000Z"
-    },
-    {
-     "media": "L'Obs",
-     "titre": "Didier Lallement nommé « expert en sécurité publique » dans la commission de qualification des émeutes (et ça ulcère la gauche)",
-     "url": "https://www.nouvelobs.com/politique/20261231.OBS344166/didier-lallement-nomme-expert-en-securite-publique-dans-la-commission-de-qualification-des-emeutes-et-ca-ulcere-la-gauche.html",
-     "date": "2026-12-31T10:55:19.000Z"
-    },
-    {
-     "media": "Le Monde",
-     "titre": "Le budget 2027 publié au « Journal officiel », au lendemain de la décision du Conseil constitutionnel",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/31/le-budget-2027-publie-au-journal-officiel-une-premiere-a-cette-date-depuis-deux-ans_6826951_823448.html",
-     "date": "2026-12-31T06:31:01.000Z"
     }
    ]
   }
@@ -730,6 +756,181 @@
    "medias": 3,
    "mediasDistincts": 3,
    "sources": [
+    "Mediapart",
+    "France 24",
+    "Europe 1"
+   ],
+   "derniere": "2027-01-01T15:34:29.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "La tempête Éric balaie la France, 400 000 foyers sans électricité",
+     "url": "https://www.mediapart.fr/journal/ecologie/010127/la-tempete-eric-balaie-la-france-400-000-foyers-sans-electricite",
+     "media": "Mediapart",
+     "date": "2027-01-01T15:34:29.000Z"
+    },
+    {
+     "titre": "Tempête Éric : 52.000 foyers sont privés d'électricité, selon Enedis",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-temp%C3%AAte-%C3%A9ric-52-000-foyers-sont-priv%C3%A9s-d-%C3%A9lectricit%C3%A9-selon-enedis",
+     "media": "France 24",
+     "date": "2027-01-01T13:24:19.000Z"
+    },
+    {
+     "titre": "En direct - Tempête Éric : «550.000 foyers sont actuellement privés d'électricité», annonce Sébastien Lecornu",
+     "url": "https://www.europe1.fr/societe/en-direct-tempete-eric-550000-foyers-sont-actuellement-prives-delectricite-annonce-sebastien-lecornu-1266976?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
+     "media": "Europe 1",
+     "date": "2027-01-01T05:40:00.000Z"
+    },
+    {
+     "titre": "Tempête Éric : 550 000 foyers privés d'électricité en France, cinq blessés dont deux grièvement",
+     "url": "https://www.france24.com/fr/france/20270101-la-temp%C3%AAte-%C3%A9ric-d%C3%A9ferle-sur-la-france-appels-%C3%A0-la-vigilance-pour-le-jour-de-l-an",
+     "media": "France 24",
+     "date": "2027-01-01T00:44:18.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Politique : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "52 000 foyers sont privés d'électricité, selon Enedis",
+   "accroche": "52 000 foyers sont privés d'électricité, selon Enedis",
+   "essentiel": "550 000 foyers privés d'électricité en France, cinq blessés dont deux grièvement. Trois médias en parlent : Mediapart, France 24 et Europe 1.",
+   "rubrique": "Politique",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
+    "France 24",
+    "BFMTV",
+    "L'Obs"
+   ],
+   "derniere": "2027-01-01T11:38:49.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Macron clame sa \"fidélité à la France\" dans ses derniers voeux de président",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-clame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france-dans-ses-derniers-voeux-de-pr%C3%A9sident",
+     "media": "France 24",
+     "date": "2027-01-01T11:38:49.000Z"
+    },
+    {
+     "titre": "Emmanuel Macron clame sa \"fidélité à la France\" dans ses derniers vœux de président",
+     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-clame-sa-fidelite-a-la-france-dans-ses-derniers-v-ux-de-president_AD-202612310480.html",
+     "media": "BFMTV",
+     "date": "2026-12-31T20:06:08.000Z"
+    },
+    {
+     "titre": "« Des fonctions qui cessent, mais des fidélités qui restent » : pour ses derniers vœux, Macron clame sa « fidélité à la France »",
+     "url": "https://www.nouvelobs.com/politique/20261231.OBS346941/des-fonctions-qui-cessent-mais-des-fidelites-qui-restent-pour-ses-derniers-v-ux-macron-clame-sa-fidelite-a-la-france.html",
+     "media": "L'Obs",
+     "date": "2026-12-31T19:55:10.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Fidélité à la France",
+    "origine": "recoupement"
+   },
+   "accroche": "Emmanuel Macron clame sa \"fidélité à la France\" dans ses derniers vœux de président",
+   "essentiel": "Emmanuel Macron clame sa \"fidélité à la France\" dans ses derniers vœux de président. Trois médias en parlent : France 24, BFMTV et L'Obs.",
+   "fait": "Emmanuel Macron clame sa \"fidélité à la France\" dans ses derniers vœux de président",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
+    "20 Minutes",
+    "Nice-Matin",
+    "France 24"
+   ],
+   "derniere": "2026-12-30T16:25:07.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "assemblee",
+    "vignette": "assemblee"
+   },
+   "articles": [
+    {
+     "titre": "Cyberattaques : Lecornu veut « accélérer » la sécurisation des sites de l’État après une vague « sans précédent »",
+     "url": "https://www.20minutes.fr/politique/4272775-20261230-cyberattaques-lecornu-veut-accelerer-securisation-sites-etat-apres-vague-precedent?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-30T16:25:07.000Z"
+    },
+    {
+     "titre": "« Une vague de cyberattaques d’une ampleur et d’une intensité sans précédent » : après le piratage de l’Assemblée, Sébastien Lecornu veut accélérer la sécurisation de l’État",
+     "url": "https://www.nicematin.com/societe/politique/une-vague-de-cyberattaques-d-une-ampleur-et-d-une-intensite-sans-precedent-apres-le-piratage-de-l-assemblee-sebastien-lecornu-veut-accelerer-la-securisation-de-l-etat-10783838",
+     "media": "Nice-Matin",
+     "date": "2026-12-30T13:55:29.000Z"
+    },
+    {
+     "titre": "Après le piratage du site de l'Assemblée, Lecornu dénonce des cyberattaques \"sans précédent\"",
+     "url": "https://www.france24.com/fr/france/20261230-cyberattaque-les-sites-de-l-assembl%C3%A9e-nationale-et-des-%C3%A9lections-l%C3%A9gislatives-pirat%C3%A9s",
+     "media": "France 24",
+     "date": "2026-12-30T07:28:39.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Numérique : ce qu'il faut savoir sur le numérique et les données",
+    "origine": "regles",
+    "generique": true
+   },
+   "fait": "Lecornu veut « accélérer » la sécurisation des sites de l’État après une vague « sans précédent »",
+   "accroche": "Lecornu veut « accélérer » la sécurisation des sites de l’État après une vague « sans précédent »",
+   "essentiel": "Lecornu veut « accélérer » la sécurisation des sites de l’État après une vague « sans précédent ». Trois médias en parlent : 20 Minutes, Nice-Matin et France 24.",
+   "rubrique": "Assemblée nationale",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    }
+   ]
+  },
+  {
+   "medias": 3,
+   "mediasDistincts": 3,
+   "sources": [
     "RFI",
     "La Croix",
     "Nice-Matin"
@@ -770,117 +971,6 @@
    "accroche": "Le site de l’Assemblée Nationale victime d’une cyberattaque au cours de la nuit est inaccessible",
    "essentiel": "Le site de l’Assemblée Nationale victime d’une cyberattaque au cours de la nuit est inaccessible. Trois médias en parlent : RFI, La Croix et Nice-Matin.",
    "rubrique": "Assemblée nationale"
-  },
-  {
-   "medias": 3,
-   "mediasDistincts": 2,
-   "sources": [
-    "EBRA",
-    "La Croix"
-   ],
-   "derniere": "2027-01-01T08:15:00.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Internet. Impôts, permis, Assemblée nationale... face à la vague de cyberattaques, Sébastien Lecornu convoque une cellule de crise",
-     "url": "https://www.leprogres.fr/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
-     "media": "Le Progrès",
-     "date": "2027-01-01T08:15:00.000Z"
-    },
-    {
-     "titre": "Internet. Impôts, permis, Assemblée nationale... face à la vague de cyberattaques, Sébastien Lecornu convoque une cellule de crise",
-     "url": "https://www.dna.fr/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2027-01-01T08:15:00.000Z"
-    },
-    {
-     "titre": "Cyberattaques : Lecornu annonce qu’il présidera lundi matin une cellule interministérielle de crise",
-     "url": "https://www.la-croix.com/societe/cyberattaques-lecornu-annonce-qu-il-presidera-lundi-matin-une-cellule-interministerielle-de-crise-20270101",
-     "media": "La Croix",
-     "date": "2027-01-01T07:59:53.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Assemblée nationale : réponse sur les finances publiques",
-    "origine": "regles"
-   },
-   "fait": "Lecornu annonce qu’il présidera lundi matin une cellule interministérielle de crise",
-   "accroche": "Lecornu annonce qu’il présidera lundi matin une cellule interministérielle de crise",
-   "essentiel": "Lecornu annonce qu’il présidera lundi matin une cellule interministérielle de crise. Trois médias en parlent : Le Progrès, Dernières Nouvelles d'Alsace et La Croix.",
-   "rubrique": "Budget",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    },
-    {
-     "type": "agenda",
-     "texte": "À l'ordre du jour de l'Assemblée le 7 janvier",
-     "source": "Assemblée nationale (agenda officiel)"
-    }
-   ]
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "Mediapart",
-    "Europe 1"
-   ],
-   "derniere": "2027-01-01T15:34:29.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "La tempête Éric balaie la France, 400 000 foyers sans électricité",
-     "url": "https://www.mediapart.fr/journal/ecologie/010127/la-tempete-eric-balaie-la-france-400-000-foyers-sans-electricite",
-     "media": "Mediapart",
-     "date": "2027-01-01T15:34:29.000Z"
-    },
-    {
-     "titre": "En direct - Tempête Éric : «550.000 foyers sont actuellement privés d'électricité», annonce Sébastien Lecornu",
-     "url": "https://www.europe1.fr/societe/en-direct-tempete-eric-550000-foyers-sont-actuellement-prives-delectricite-annonce-sebastien-lecornu-1266976?at_medium=RSS%20feeds&at_campaign=Flux%20Generique",
-     "media": "Europe 1",
-     "date": "2027-01-01T05:40:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
-    }
-   ]
   },
   {
    "medias": 2,
@@ -1037,6 +1127,58 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
+    "France 24",
+    "BFMTV"
+   ],
+   "derniere": "2027-01-01T10:43:29.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Emmanuel Macron",
+      "photo": "photos/personnalites/emmanuel-macron.jpg",
+      "photoHd": "photos/personnalites/hd/emmanuel-macron.jpg",
+      "credit": "Nebojša Tejić, Public domain, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "politique",
+    "vignette": null
+   },
+   "articles": [
+    {
+     "titre": "Derniers vœux: Emmanuel Macron concède ne \"pas avoir tout réussi\" et \"en prend sa part\"",
+     "url": "https://www.bfmtv.com/politique/video-derniers-v-ux-emmanuel-macron-concede-ne-pas-avoir-tout-reussi-et-en-prend-sa-part_VN-202612310469.html",
+     "media": "BFMTV",
+     "date": "2026-12-31T19:39:20.000Z",
+     "video": true
+    },
+    {
+     "titre": "Macron concède n'avoir pas \"tout réussi\" mais proclame sa \"fidélité\" à la France",
+     "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-macron-conc%C3%A8de-n-avoir-pas-tout-r%C3%A9ussi-mais-proclame-sa-fid%C3%A9lit%C3%A9-%C3%A0-la-france",
+     "media": "France 24",
+     "date": "2027-01-01T10:43:29.000Z"
+    },
+    {
+     "titre": "Derniers vœux: Emmanuel Macron concède ne “pas avoir tout réussi” et “en prend sa part”",
+     "url": "https://www.bfmtv.com/politique/video-derniers-v-ux-emmanuel-macron-concede-ne-pas-avoir-tout-reussi-et-en-prend-sa-part_VN-202612310465.html",
+     "media": "BFMTV",
+     "date": "2026-12-31T19:27:00.000Z",
+     "video": true
+    }
+   ],
+   "titrePropre": {
+    "titre": "Avoir tout réussi",
+    "origine": "recoupement"
+   },
+   "accroche": "Macron concède n'avoir pas \"tout réussi\" mais proclame sa \"fidélité\" à la France",
+   "essentiel": "Macron concède n'avoir pas \"tout réussi\" mais proclame sa \"fidélité\" à la France. Deux médias en parlent : BFMTV et France 24.",
+   "fait": "Macron concède n'avoir pas \"tout réussi\" mais proclame sa \"fidélité\" à la France",
+   "rubrique": "Politique"
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 2,
+   "sources": [
     "Nice-Matin",
     "Sud Ouest"
    ],
@@ -1149,7 +1291,7 @@
    "mediasDistincts": 2,
    "sources": [
     "La Dépêche",
-    "RFI"
+    "20 Minutes"
    ],
    "derniere": "2026-12-31T21:28:02.000Z",
    "illustration": {
@@ -1173,16 +1315,19 @@
      "date": "2026-12-31T21:28:02.000Z"
     },
     {
-     "titre": "«Nous n’avons pas tout réussi»: pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence",
-     "url": "https://www.rfi.fr/fr/france/20261231-direct-emmanuel-macron-adresse-ses-derniers-v%C5%93ux-aux-fran%C3%A7ais-en-tant-que-pr%C3%A9sident",
-     "media": "RFI",
-     "date": "2026-12-31T18:22:37.000Z"
+     "titre": "Vœux d’Emmanuel Macron : Que faut-il retenir de la dernière allocution du président ?",
+     "url": "https://www.20minutes.fr/politique/4272975-20261231-voeux-emmanuel-macron-faut-retenir-derniere-allocution-president?at_medium=display&at_campaign=149",
+     "media": "20 Minutes",
+     "date": "2026-12-31T20:14:55.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Avons pas tout réussi",
+    "titre": "Allocution du président",
     "origine": "recoupement"
    },
+   "fait": "Que faut-il retenir de la dernière allocution du président ?",
+   "accroche": "Que faut-il retenir de la dernière allocution du président ?",
+   "essentiel": "Que faut-il retenir de la dernière allocution du président ? Deux médias en parlent : La Dépêche et 20 Minutes.",
    "rubrique": "Politique"
   },
   {
@@ -1226,10 +1371,10 @@
    "medias": 2,
    "mediasDistincts": 2,
    "sources": [
-    "BFMTV",
-    "L'Obs"
+    "Hugo Décrypte",
+    "BFMTV"
    ],
-   "derniere": "2026-12-31T20:06:08.000Z",
+   "derniere": "2026-12-31T19:49:19.000Z",
    "illustration": {
     "personnes": [
      {
@@ -1245,26 +1390,28 @@
    },
    "articles": [
     {
-     "titre": "Emmanuel Macron clame sa \"fidélité à la France\" dans ses derniers vœux de président",
-     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-clame-sa-fidelite-a-la-france-dans-ses-derniers-v-ux-de-president_AD-202612310480.html",
-     "media": "BFMTV",
-     "date": "2026-12-31T20:06:08.000Z"
+     "titre": "Emmanuel Macron revient sur les 10 dernières années pour ses vœux 2027",
+     "url": "https://www.youtube.com/shorts/Uqx2PdNvaCk",
+     "media": "Hugo Décrypte",
+     "date": "2026-12-31T19:49:19.000Z",
+     "video": true
     },
     {
-     "titre": "« Des fonctions qui cessent, mais des fidélités qui restent » : pour ses derniers vœux, Macron clame sa « fidélité à la France »",
-     "url": "https://www.nouvelobs.com/politique/20261231.OBS346941/des-fonctions-qui-cessent-mais-des-fidelites-qui-restent-pour-ses-derniers-v-ux-macron-clame-sa-fidelite-a-la-france.html",
-     "media": "L'Obs",
-     "date": "2026-12-31T19:55:10.000Z"
+     "titre": "\"Une année utile\": Emmanuel Macron revient sur le bilan politique de 2026 lors de ses vœux aux Français",
+     "url": "https://www.bfmtv.com/politique/une-annee-utile-emmanuel-macron-revient-sur-le-bilan-politique-de-2026-lors-de-ses-v-ux-aux-francais_AV-202612310468.html",
+     "media": "BFMTV",
+     "date": "2026-12-31T19:39:41.000Z"
     }
    ],
    "titrePropre": {
-    "titre": "Fidélité à la France",
-    "origine": "recoupement"
+    "titre": "Emmanuel Macron : ce que disent les médias",
+    "origine": "regles",
+    "generique": true
    },
-   "accroche": "Emmanuel Macron clame sa \"fidélité à la France\" dans ses derniers vœux de président",
-   "essentiel": "Emmanuel Macron clame sa \"fidélité à la France\" dans ses derniers vœux de président. Deux médias en parlent : BFMTV et L'Obs.",
-   "fait": "Emmanuel Macron clame sa \"fidélité à la France\" dans ses derniers vœux de président",
-   "rubrique": "Politique"
+   "fait": "Emmanuel Macron revient sur le bilan politique de 2026 lors de ses vœux aux Français",
+   "accroche": "Emmanuel Macron revient sur le bilan politique de 2026 lors de ses vœux aux Français",
+   "essentiel": "Emmanuel Macron revient sur le bilan politique de 2026 lors de ses vœux aux Français. Emmanuel Macron revient sur les 10 dernières années pour ses vœux 2027. Deux médias en parlent : Hugo Décrypte et BFMTV.",
+   "rubrique": "Élysée 2027"
   },
   {
    "medias": 2,
@@ -1433,58 +1580,6 @@
      "type": "sondage",
      "texte": "Dernier sondage Harris pour M6 , RTL et L’Express (terrain : 15-17 décembre 2026, 2 059 personnes, marge d'erreur ±2,2 pts) : Mélenchon 18–19 %",
      "source": "Commission des sondages (notice Harris)"
-    }
-   ]
-  },
-  {
-   "medias": 2,
-   "mediasDistincts": 2,
-   "sources": [
-    "20 Minutes",
-    "Nice-Matin"
-   ],
-   "derniere": "2026-12-30T16:25:07.000Z",
-   "illustration": {
-    "personnes": [
-     {
-      "nom": "Sébastien Lecornu",
-      "photo": "photos/personnalites/sebastien-lecornu.jpg",
-      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
-      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
-     }
-    ],
-    "partis": [],
-    "theme": "assemblee",
-    "vignette": "assemblee"
-   },
-   "articles": [
-    {
-     "titre": "Cyberattaques : Lecornu veut « accélérer » la sécurisation des sites de l’État après une vague « sans précédent »",
-     "url": "https://www.20minutes.fr/politique/4272775-20261230-cyberattaques-lecornu-veut-accelerer-securisation-sites-etat-apres-vague-precedent?at_medium=display&at_campaign=149",
-     "media": "20 Minutes",
-     "date": "2026-12-30T16:25:07.000Z"
-    },
-    {
-     "titre": "« Une vague de cyberattaques d’une ampleur et d’une intensité sans précédent » : après le piratage de l’Assemblée, Sébastien Lecornu veut accélérer la sécurisation de l’État",
-     "url": "https://www.nicematin.com/societe/politique/une-vague-de-cyberattaques-d-une-ampleur-et-d-une-intensite-sans-precedent-apres-le-piratage-de-l-assemblee-sebastien-lecornu-veut-accelerer-la-securisation-de-l-etat-10783838",
-     "media": "Nice-Matin",
-     "date": "2026-12-30T13:55:29.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Numérique : ce qu'il faut savoir sur le numérique et les données",
-    "origine": "regles",
-    "generique": true
-   },
-   "fait": "Lecornu veut « accélérer » la sécurisation des sites de l’État après une vague « sans précédent »",
-   "accroche": "Lecornu veut « accélérer » la sécurisation des sites de l’État après une vague « sans précédent »",
-   "essentiel": "Lecornu veut « accélérer » la sécurisation des sites de l’État après une vague « sans précédent ». Deux médias en parlent : 20 Minutes et Nice-Matin.",
-   "rubrique": "Assemblée nationale",
-   "contexte": [
-    {
-     "type": "personnes",
-     "texte": "Sébastien Lecornu : premier ministre",
-     "source": "Assemblée nationale (mandats du Gouvernement)"
     }
    ]
   },
@@ -1717,6 +1812,58 @@
    "essentiel": "Licenciement, rupture conventionnelle : les indemnités perçues en 2026 seront bien imposées grâce à un tour de passe-passe. Deux médias en parlent : Le Progrès et Dernières Nouvelles d'Alsace.",
    "rubrique": "Budget",
    "contexte": [
+    {
+     "type": "agenda",
+     "texte": "À l'ordre du jour de l'Assemblée le 7 janvier",
+     "source": "Assemblée nationale (agenda officiel)"
+    }
+   ]
+  },
+  {
+   "medias": 2,
+   "mediasDistincts": 1,
+   "sources": [
+    "EBRA"
+   ],
+   "derniere": "2027-01-01T08:15:00.000Z",
+   "illustration": {
+    "personnes": [
+     {
+      "nom": "Sébastien Lecornu",
+      "photo": "photos/personnalites/sebastien-lecornu.jpg",
+      "photoHd": "photos/personnalites/hd/sebastien-lecornu.jpg",
+      "credit": "© Patrice Normand/Leextra via opale, CC BY-SA 4.0, Wikimedia Commons"
+     }
+    ],
+    "partis": [],
+    "theme": "budget",
+    "vignette": "budget"
+   },
+   "articles": [
+    {
+     "titre": "Internet. Impôts, permis, Assemblée nationale... face à la vague de cyberattaques, Sébastien Lecornu convoque une cellule de crise",
+     "url": "https://www.leprogres.fr/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
+     "media": "Le Progrès",
+     "date": "2027-01-01T08:15:00.000Z"
+    },
+    {
+     "titre": "Internet. Impôts, permis, Assemblée nationale... face à la vague de cyberattaques, Sébastien Lecornu convoque une cellule de crise",
+     "url": "https://www.dna.fr/faits-divers-justice/2027/01/01/impots-permis-assemblee-nationale-face-a-la-vague-de-cyberattaques-lecornu-convoque-une-cellule-de-crise",
+     "media": "Dernières Nouvelles d'Alsace",
+     "date": "2027-01-01T08:15:00.000Z"
+    }
+   ],
+   "titrePropre": {
+    "titre": "Assemblée nationale : réponse sur les finances publiques",
+    "origine": "regles"
+   },
+   "rubrique": "Budget",
+   "contexte": [
+    {
+     "type": "personnes",
+     "texte": "Sébastien Lecornu : premier ministre",
+     "source": "Assemblée nationale (mandats du Gouvernement)"
+    },
     {
      "type": "agenda",
      "texte": "À l'ordre du jour de l'Assemblée le 7 janvier",
@@ -4637,63 +4784,6 @@
     "generique": true
    },
    "rubrique": "Élysée 2027"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "La Dépêche"
-   ],
-   "derniere": "2027-01-01T11:47:23.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "politique",
-    "vignette": null
-   },
-   "articles": [
-    {
-     "titre": "\"Ça ne me préoccupe pas du tout\" : au TFC, comment la transition entre Olivier Cloarec et Richard Declaude, futur président, se passe en douceur",
-     "url": "https://www.ladepeche.fr/2027/01/01/ca-ne-me-preoccupe-pas-du-tout-au-tfc-comment-la-transition-entre-olivier-cloarec-et-richard-declaude-futur-president-se-passe-en-douceur-13727248.php",
-     "media": "La Dépêche",
-     "date": "2027-01-01T11:47:23.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Politique : ce que disent les médias",
-    "origine": "regles",
-    "generique": true
-   },
-   "rubrique": "Politique"
-  },
-  {
-   "medias": 1,
-   "mediasDistincts": 1,
-   "sources": [
-    "Dernières Nouvelles d'Alsace"
-   ],
-   "derniere": "2027-01-01T11:39:00.000Z",
-   "illustration": {
-    "personnes": [],
-    "partis": [],
-    "theme": "budget",
-    "vignette": "budget"
-   },
-   "articles": [
-    {
-     "titre": "Alsace. Aéroport de Strasbourg-Entzheim : le Conseil constitutionnel valide la suppression d’une taxe aérienne",
-     "url": "https://www.dna.fr/economie/2027/01/02/aeroport-de-strasbourg-entzheim-le-conseil-constitutionnel-valide-la-suppression-d-une-taxe-aerienne",
-     "media": "Dernières Nouvelles d'Alsace",
-     "date": "2027-01-01T11:39:00.000Z"
-    }
-   ],
-   "titrePropre": {
-    "titre": "Alsace : finances locales",
-    "origine": "regles"
-   },
-   "fait": "Le Conseil constitutionnel valide la suppression d’une taxe aérienne",
-   "accroche": "Le Conseil constitutionnel valide la suppression d’une taxe aérienne",
-   "rubrique": "Budget"
   }
  ]
 }
